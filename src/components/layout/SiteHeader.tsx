@@ -3,8 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { Cancel01Icon, Menu01Icon } from "@hugeicons/core-free-icons";
 import { navTree } from "@/lib/content/categories";
 import { SITE_NAME } from "@/lib/site";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -33,16 +36,23 @@ export function SiteHeader() {
           })}
         </nav>
 
-        <button
-          type="button"
-          className="menu-toggle"
-          aria-expanded={open}
-          aria-controls="mobile-nav"
-          aria-label={open ? "Close menu" : "Open menu"}
-          onClick={() => setOpen((value) => !value)}
-        >
-          <span />
-        </button>
+        <div className="masthead-actions">
+          <ThemeToggle />
+          <button
+            type="button"
+            className="menu-toggle"
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            aria-label={open ? "Close menu" : "Open menu"}
+            onClick={() => setOpen((value) => !value)}
+          >
+            <HugeiconsIcon
+              icon={open ? Cancel01Icon : Menu01Icon}
+              size={20}
+              strokeWidth={1.8}
+            />
+          </button>
+        </div>
       </div>
 
       <div id="mobile-nav" className="container mobile-panel" data-open={open}>

@@ -8,6 +8,8 @@ export type ArticleInput = {
   tags: string[];
   author: string;
   cover?: string;
+  sourceUrl?: string;
+  sourceName?: string;
   publishedAt?: string;
   draft?: boolean;
   slug?: string;
@@ -22,6 +24,8 @@ export type Article = {
   tags: string[];
   author: string;
   cover?: string;
+  sourceUrl?: string;
+  sourceName?: string;
   publishedAt: string;
   updatedAt: string;
   draft: boolean;

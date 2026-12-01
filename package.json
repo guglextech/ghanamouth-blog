@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "ingest:news": "npx --yes tsx scripts/ingest-news.ts",
+    "ingest:news:dry": "npx --yes tsx scripts/ingest-news.ts --dry-run"
   },
   "dependencies": {
     "@hugeicons/core-free-icons": "^4.4.0",

@@ -41,6 +41,8 @@ function toArticle(
   if (!title) return null;
   const publishedAt = asString(data.publishedAt, new Date().toISOString());
   const cover = asString(data.cover) || undefined;
+  const sourceUrl = asString(data.sourceUrl) || undefined;
+  const sourceName = asString(data.sourceName) || undefined;
   return {
     slug,
     title,
@@ -50,6 +52,8 @@ function toArticle(
     tags: asTags(data.tags),
     author: asString(data.author, "GhanaMouth Desk"),
     cover,
+    sourceUrl,
+    sourceName,
     publishedAt,
     updatedAt: asString(data.updatedAt, publishedAt),
     draft: data.draft === true,
@@ -65,6 +69,8 @@ function serialize(article: Article): string {
     tags: article.tags,
     author: article.author,
     cover: article.cover || "",
+    sourceUrl: article.sourceUrl || "",
+    sourceName: article.sourceName || "",
     publishedAt: article.publishedAt,
     updatedAt: article.updatedAt,
     draft: article.draft,
@@ -156,6 +162,8 @@ export async function saveArticle(
     tags: input.tags.map((tag) => tag.trim()).filter(Boolean),
     author: input.author.trim() || "GhanaMouth Desk",
     cover: input.cover?.trim() || existing?.cover,
+    sourceUrl: input.sourceUrl?.trim() || existing?.sourceUrl,
+    sourceName: input.sourceName?.trim() || existing?.sourceName,
     publishedAt: existing?.publishedAt || input.publishedAt || now,
     updatedAt: now,
     draft: Boolean(input.draft),

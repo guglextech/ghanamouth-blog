@@ -1,6 +1,12 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import {
+  AiMagicIcon,
+  SquareStopIcon,
+  VolumeHighIcon,
+} from "@hugeicons/core-free-icons";
 
 type Props = {
   title: string;
@@ -48,9 +54,14 @@ export function AiTools({ title, summary, points, body }: Props) {
   return (
     <aside className="ai-panel">
       <div className="ai-panel-head">
-        <div>
-          <p className="ai-kicker">AI summary</p>
-          <h2 className="ai-title">Quick read</h2>
+        <div className="ai-heading">
+          <span className="ai-badge" aria-hidden>
+            <HugeiconsIcon icon={AiMagicIcon} size={20} strokeWidth={1.7} />
+          </span>
+          <div className="ai-copy">
+            <p className="ai-kicker">AI summary</p>
+            <h2 className="ai-title">Quick read</h2>
+          </div>
         </div>
         <button
           type="button"
@@ -59,7 +70,12 @@ export function AiTools({ title, summary, points, body }: Props) {
           disabled={!supported}
           aria-pressed={listening}
         >
-          {listening ? "Stop" : "Listen"}
+          <HugeiconsIcon
+            icon={listening ? SquareStopIcon : VolumeHighIcon}
+            size={16}
+            strokeWidth={1.8}
+          />
+          <span>{listening ? "Stop" : "Listen"}</span>
         </button>
       </div>
       <p className="ai-summary">{summary}</p>

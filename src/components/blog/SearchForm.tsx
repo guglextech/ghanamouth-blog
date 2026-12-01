@@ -2,6 +2,8 @@
 
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { Search02Icon } from "@hugeicons/core-free-icons";
 
 type Props = {
   initialQuery?: string;
@@ -33,15 +35,7 @@ export function SearchForm({
   return (
     <form className="blog-search" onSubmit={onSubmit} role="search">
       <span className="blog-search-icon" aria-hidden>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-          <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="1.8" />
-          <path
-            d="M20 20l-3.5-3.5"
-            stroke="currentColor"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-          />
-        </svg>
+        <HugeiconsIcon icon={Search02Icon} size={22} strokeWidth={1.8} />
       </span>
       <input
         type="search"

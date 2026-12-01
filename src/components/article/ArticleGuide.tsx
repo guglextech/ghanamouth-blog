@@ -45,6 +45,16 @@ export async function ArticleGuide({ slug }: { slug: string }) {
           <span>
             {formatGuideDate(article.publishedAt)} · {minutes} min read
           </span>
+          {article.sourceUrl ? (
+            <a
+              href={article.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="article-source"
+            >
+              Source{article.sourceName ? `: ${article.sourceName}` : ""}
+            </a>
+          ) : null}
         </div>
 
         <AiTools
