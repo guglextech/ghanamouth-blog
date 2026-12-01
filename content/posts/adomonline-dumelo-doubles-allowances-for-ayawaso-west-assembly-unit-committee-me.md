@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/dumelo-doubles-allowances-for-ayawaso-west-assembly-unit-committee-members-for-november-december/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T09:58:24.000Z'
-updatedAt: '2026-12-01T15:47:10.619Z'
+updatedAt: '2026-12-01T15:50:38.740Z'
 draft: false
 ---
 

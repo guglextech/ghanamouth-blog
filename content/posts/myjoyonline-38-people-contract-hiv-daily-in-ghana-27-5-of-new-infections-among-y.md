@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/38-people-contract-hiv-daily-in-ghana-27-5-of-new-infections-among-youth-opare-addo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T14:51:53.000Z'
-updatedAt: '2026-12-01T15:47:08.587Z'
+updatedAt: '2026-12-01T15:50:37.074Z'
 draft: false
 ---
 

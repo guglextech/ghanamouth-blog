@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/george-boateng-targets-return-to-coaching-names-england-as-preferred-destination/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:54:44.000Z'
-updatedAt: '2026-12-01T15:47:10.537Z'
+updatedAt: '2026-12-01T15:50:38.655Z'
 draft: false
 ---
 

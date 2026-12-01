@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/energy-minister-vows-to-reject-private-sector-partnerships-that-fail-to-benefit-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:40:59.000Z'
-updatedAt: '2026-12-01T15:47:08.667Z'
+updatedAt: '2026-12-01T15:50:37.148Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/golden-stool-akwasidae-january-3'
 sourceName: 3News
 publishedAt: '2026-12-01T11:38:27.000Z'
-updatedAt: '2026-12-01T15:47:12.807Z'
+updatedAt: '2026-12-01T15:50:40.978Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/ken-ad-1024x682.j
 sourceUrl: 'https://www.myjoyonline.com/adisco-honours-kennedy-agyapong-three-others/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:54:49.000Z'
-updatedAt: '2026-12-01T15:47:08.639Z'
+updatedAt: '2026-12-01T15:50:37.121Z'
 draft: false
 ---
 

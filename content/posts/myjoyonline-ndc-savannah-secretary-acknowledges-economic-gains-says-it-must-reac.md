@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-savannah-secretary-acknowledges-economic-gains-says-it-must-reach-households/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:57:58.000Z'
-updatedAt: '2026-12-01T15:47:08.632Z'
+updatedAt: '2026-12-01T15:50:37.115Z'
 draft: false
 ---
 

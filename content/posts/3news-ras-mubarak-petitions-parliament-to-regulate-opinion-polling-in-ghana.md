@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/ras-mubarak-petitions-parliament-regulate-opinion-polling
 sourceName: 3News
 publishedAt: '2026-12-01T10:12:10.000Z'
-updatedAt: '2026-12-01T15:47:12.833Z'
+updatedAt: '2026-12-01T15:50:41.012Z'
 draft: false
 ---
 

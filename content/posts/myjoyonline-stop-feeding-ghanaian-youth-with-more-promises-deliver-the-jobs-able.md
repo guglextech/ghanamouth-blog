@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/stop-feeding-ghanaian-youth-with-more-promises-deliver-the-jobs-ablekuma-west-npp-organiser-tells-ndc/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T14:10:28.000Z'
-updatedAt: '2026-12-01T15:47:08.602Z'
+updatedAt: '2026-12-01T15:50:37.091Z'
 draft: false
 ---
 

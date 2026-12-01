@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-25 at 17.31.26-1200x800.w
 sourceUrl: 'https://3news.com/news/diaspora/germany-eu-blue-card-nurses-teachers'
 sourceName: 3News
 publishedAt: '2026-12-01T11:46:27.000Z'
-updatedAt: '2026-12-01T15:47:12.783Z'
+updatedAt: '2026-12-01T15:50:40.951Z'
 draft: false
 ---
 

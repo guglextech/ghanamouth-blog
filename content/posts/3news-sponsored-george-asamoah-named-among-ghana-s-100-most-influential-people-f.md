@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 11.50.42 AM-800x112
 sourceUrl: 'https://3news.com/info/george-asamoah-named-among-ghanas-100-most-influential'
 sourceName: 3News
 publishedAt: '2026-12-01T12:11:40.000Z'
-updatedAt: '2026-12-01T15:47:12.763Z'
+updatedAt: '2026-12-01T15:50:40.935Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/stress-relief-accounts-for-57-of-reported-student-substance-use-cases-opare-addo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T14:06:32.000Z'
-updatedAt: '2026-12-01T15:47:08.607Z'
+updatedAt: '2026-12-01T15:50:37.096Z'
 draft: false
 ---
 

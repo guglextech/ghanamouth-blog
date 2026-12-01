@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/constitutional-amendment-bills-to-be-published-in-january-2027-barker-vormawor/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T11:28:21.000Z'
-updatedAt: '2026-12-01T15:47:10.582Z'
+updatedAt: '2026-12-01T15:50:38.695Z'
 draft: false
 ---
 

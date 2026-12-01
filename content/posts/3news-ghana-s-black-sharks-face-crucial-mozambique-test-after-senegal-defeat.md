@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/ghanas-black-sharks-face-crucial-mozambique-test'
 sourceName: 3News
 publishedAt: '2026-12-01T09:46:37.000Z'
-updatedAt: '2026-12-01T15:47:12.839Z'
+updatedAt: '2026-12-01T15:50:41.017Z'
 draft: false
 ---
 

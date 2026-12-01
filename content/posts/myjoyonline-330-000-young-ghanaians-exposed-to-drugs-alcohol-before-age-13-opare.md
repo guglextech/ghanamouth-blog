@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/330000-young-ghanaians-exposed-to-drugs-alcohol-before-age-13-opare-addo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T14:44:25.000Z'
-updatedAt: '2026-12-01T15:47:08.593Z'
+updatedAt: '2026-12-01T15:50:37.080Z'
 draft: false
 ---
 

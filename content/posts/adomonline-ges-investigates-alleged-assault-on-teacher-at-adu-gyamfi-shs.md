@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/ges-investigates-alleged-assault-on-teacher-at-adu-gyamfi-shs/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:48:27.000Z'
-updatedAt: '2026-12-01T15:47:10.566Z'
+updatedAt: '2026-12-01T15:50:38.680Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/ghanas-banks-failing-prioritize-cybersecurity-board-level
 sourceName: 3News
 publishedAt: '2026-12-01T13:14:42.000Z'
-updatedAt: '2026-12-01T15:47:12.682Z'
+updatedAt: '2026-12-01T15:50:40.873Z'
 draft: false
 ---
 

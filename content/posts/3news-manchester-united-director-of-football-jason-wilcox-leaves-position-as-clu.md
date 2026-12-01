@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/sports/manchester-united-director-football-jason-wilcox-leaves
 sourceName: 3News
 publishedAt: '2026-12-01T14:28:51.000Z'
-updatedAt: '2026-12-01T15:47:12.593Z'
+updatedAt: '2026-12-01T15:50:40.758Z'
 draft: false
 ---
 

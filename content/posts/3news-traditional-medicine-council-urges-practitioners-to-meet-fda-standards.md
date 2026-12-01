@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/traditional-medicine-council-urges-practitioners-meet-fda
 sourceName: 3News
 publishedAt: '2026-12-01T11:12:12.000Z'
-updatedAt: '2026-12-01T15:47:12.821Z'
+updatedAt: '2026-12-01T15:50:40.994Z'
 draft: false
 ---
 

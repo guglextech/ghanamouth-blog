@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-has-africas-highest-number-of-electric-vehicles-energy-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:30:13.000Z'
-updatedAt: '2026-12-01T15:47:08.691Z'
+updatedAt: '2026-12-01T15:50:37.174Z'
 draft: false
 ---
 

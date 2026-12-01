@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/cyberattacks-dont-blame-bank-ghana-payment-system-disruption
 sourceName: 3News
 publishedAt: '2026-12-01T14:09:31.000Z'
-updatedAt: '2026-12-01T15:47:12.599Z'
+updatedAt: '2026-12-01T15:50:40.767Z'
 draft: false
 ---
 

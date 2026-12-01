@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/4a0074bb-d5b6-4e31-8de7-89b2e222f939 (1)-800x534
 sourceUrl: 'https://3news.com/sports/kenya-part-ways-head-coach-benny-mccarthy'
 sourceName: 3News
 publishedAt: '2026-12-01T14:37:54.000Z'
-updatedAt: '2026-12-01T15:47:12.581Z'
+updatedAt: '2026-12-01T15:50:40.743Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/banking-cyberattack-customers-report-continued-mobile-transaction-failures-three-days-on/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T11:33:21.000Z'
-updatedAt: '2026-12-01T15:47:10.576Z'
+updatedAt: '2026-12-01T15:50:38.689Z'
 draft: false
 ---
 

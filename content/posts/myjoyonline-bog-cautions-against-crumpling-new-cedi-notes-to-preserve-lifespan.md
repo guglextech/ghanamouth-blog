@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bog-cautions-against-crumpling-new-cedi-notes-to-preserve-lifespan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:25:15.000Z'
-updatedAt: '2026-12-01T15:47:08.707Z'
+updatedAt: '2026-12-01T15:50:37.189Z'
 draft: false
 ---
 

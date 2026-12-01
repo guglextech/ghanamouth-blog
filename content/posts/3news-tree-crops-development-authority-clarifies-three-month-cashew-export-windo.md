@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/tree-crops-development-authority-clarifies-three-month'
 sourceName: 3News
 publishedAt: '2026-12-01T10:59:25.000Z'
-updatedAt: '2026-12-01T15:47:12.825Z'
+updatedAt: '2026-12-01T15:50:41.000Z'
 draft: false
 ---
 

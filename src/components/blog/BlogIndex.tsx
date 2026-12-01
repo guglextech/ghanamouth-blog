@@ -3,7 +3,12 @@ import { connection } from "next/server";
 import { categoryCatalog, isCategory } from "@/lib/content/categories";
 import { listArticles } from "@/lib/content/repository";
 import { searchArticles } from "@/lib/content/search";
-import { PAGE_SIZE, pageCount, parsePage } from "@/lib/content/pagination";
+import {
+  PAGE_SIZE,
+  pageCount,
+  pageWindow,
+  parsePage,
+} from "@/lib/content/pagination";
 import { SearchForm } from "@/components/blog/SearchForm";
 import { CategoryFilter } from "@/components/blog/CategoryFilter";
 import { PostListItem } from "@/components/blog/PostListItem";
@@ -92,23 +97,30 @@ export async function BlogIndex({
 
       {pages > 1 ? (
         <div className="pager">
-          {Array.from({ length: pages }, (_, index) => {
-            const next = index + 1;
+          {pageWindow(page, pages).map((item, index) => {
+            if (item === "gap") {
+              return (
+                <span key={`gap-${index}`} className="pager-gap" aria-hidden>
+                  …
+                </span>
+              );
+            }
+
             const paramsNext = new URLSearchParams();
             if (query) paramsNext.set("q", query);
             if (!lockedCategory && category !== "all") {
               paramsNext.set("category", category);
             }
-            if (next > 1) paramsNext.set("page", String(next));
+            if (item > 1) paramsNext.set("page", String(item));
             const base = lockedCategory ? `/category/${lockedCategory}` : "/";
             const qs = paramsNext.toString();
             return (
               <Link
-                key={next}
+                key={item}
                 href={qs ? `${base}?${qs}` : base}
-                data-active={page === next}
+                data-active={page === item}
               >
-                {next}
+                {item}
               </Link>
             );
           })}

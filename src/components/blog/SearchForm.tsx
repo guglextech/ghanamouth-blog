@@ -35,7 +35,7 @@ export function SearchForm({
   return (
     <form className="blog-search" onSubmit={onSubmit} role="search">
       <span className="blog-search-icon" aria-hidden>
-        <HugeiconsIcon icon={Search02Icon} size={22} strokeWidth={1.8} />
+        <HugeiconsIcon icon={Search02Icon} size={17} strokeWidth={1.75} />
       </span>
       <input
         type="search"

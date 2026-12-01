@@ -161,10 +161,10 @@ export async function saveArticle(
     category: input.category,
     tags: input.tags.map((tag) => tag.trim()).filter(Boolean),
     author: input.author.trim() || "GhanaMouth Desk",
-    cover: input.cover?.trim() || existing?.cover,
+    cover: input.cover?.trim() || undefined,
     sourceUrl: input.sourceUrl?.trim() || existing?.sourceUrl,
     sourceName: input.sourceName?.trim() || existing?.sourceName,
-    publishedAt: existing?.publishedAt || input.publishedAt || now,
+    publishedAt: input.publishedAt || existing?.publishedAt || now,
     updatedAt: now,
     draft: Boolean(input.draft),
   };

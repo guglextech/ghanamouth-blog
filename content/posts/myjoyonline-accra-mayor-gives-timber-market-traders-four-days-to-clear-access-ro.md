@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/accra-mayor-gives-timber-market-traders-four-days-to-clear-access-routes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:24:47.000Z'
-updatedAt: '2026-12-01T15:47:08.820Z'
+updatedAt: '2026-12-01T15:50:37.290Z'
 draft: false
 ---
 

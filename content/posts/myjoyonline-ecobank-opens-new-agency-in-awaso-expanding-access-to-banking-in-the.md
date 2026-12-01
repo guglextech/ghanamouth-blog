@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ecobank-opens-new-agency-in-awaso-expanding-access-to-banking-in-the-western-north-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:02:18.000Z'
-updatedAt: '2026-12-01T15:47:08.759Z'
+updatedAt: '2026-12-01T15:50:37.228Z'
 draft: false
 ---
 

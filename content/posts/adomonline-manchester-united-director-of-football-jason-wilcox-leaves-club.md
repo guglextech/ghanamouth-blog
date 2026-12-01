@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/manchester-united-director-of-football-jason-wilcox-leaves-club/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:53:26.000Z'
-updatedAt: '2026-12-01T15:47:10.552Z'
+updatedAt: '2026-12-01T15:50:38.667Z'
 draft: false
 ---
 

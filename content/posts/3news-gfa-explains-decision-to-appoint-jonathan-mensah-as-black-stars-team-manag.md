@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/sports/gfa-explains-decision-appoint-jonathan-mensah-black-stars
 sourceName: 3News
 publishedAt: '2026-12-01T13:51:11.000Z'
-updatedAt: '2026-12-01T15:47:12.639Z'
+updatedAt: '2026-12-01T15:50:40.815Z'
 draft: false
 ---
 

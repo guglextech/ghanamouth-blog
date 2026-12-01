@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/when-ghanaian-sand-starts-speaking-american-english/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:04:05.000Z'
-updatedAt: '2026-12-01T15:47:08.562Z'
+updatedAt: '2026-12-01T15:50:37.050Z'
 draft: false
 ---
 

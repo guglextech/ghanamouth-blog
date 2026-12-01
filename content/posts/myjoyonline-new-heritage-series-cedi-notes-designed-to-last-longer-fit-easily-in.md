@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-heritage-series-cedi-notes-designed-to-last-longer-fit-easily-into-wallets-bog/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:49:01.000Z'
-updatedAt: '2026-12-01T15:47:08.776Z'
+updatedAt: '2026-12-01T15:50:37.244Z'
 draft: false
 ---
 

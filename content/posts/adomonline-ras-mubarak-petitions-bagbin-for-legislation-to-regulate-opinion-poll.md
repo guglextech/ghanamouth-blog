@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ras-mubarak-petitions-bagbin-for-legislation-to-regulate-opinion-polls-in-ghana/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T10:38:21.000Z'
-updatedAt: '2026-12-01T15:47:10.614Z'
+updatedAt: '2026-12-01T15:50:38.732Z'
 draft: false
 ---
 

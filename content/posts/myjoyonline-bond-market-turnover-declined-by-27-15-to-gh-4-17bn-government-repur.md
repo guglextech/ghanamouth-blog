@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bond-market-turnover-declined-by-27-15-to-gh%c2%a24-17bn-government-repurchased-gh%c2%a212-6bn-of-voluntary-buyback-programme/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:29:50.000Z'
-updatedAt: '2026-12-01T15:47:08.814Z'
+updatedAt: '2026-12-01T15:50:37.285Z'
 draft: false
 ---
 

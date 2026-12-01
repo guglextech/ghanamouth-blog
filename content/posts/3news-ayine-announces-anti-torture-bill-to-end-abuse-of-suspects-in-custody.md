@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/ayine-anti-torture-law'
 sourceName: 3News
 publishedAt: '2026-12-01T14:01:28.000Z'
-updatedAt: '2026-12-01T15:47:12.618Z'
+updatedAt: '2026-12-01T15:50:40.792Z'
 draft: false
 ---
 

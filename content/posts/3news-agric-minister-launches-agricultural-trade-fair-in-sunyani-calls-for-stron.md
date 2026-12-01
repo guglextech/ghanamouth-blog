@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/Eric Opoku Agric Minister-1-1200x800.webp'
 sourceUrl: 'https://3news.com/news/agric-minister-launches-agricultural-trade-fair-sunyani'
 sourceName: 3News
 publishedAt: '2026-12-01T10:39:35.000Z'
-updatedAt: '2026-12-01T15:47:12.829Z'
+updatedAt: '2026-12-01T15:50:41.006Z'
 draft: false
 ---
 

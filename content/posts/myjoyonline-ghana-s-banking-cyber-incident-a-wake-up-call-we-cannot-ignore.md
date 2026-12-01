@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-banking-cyber-incident-a-wake-up-call-we-cannot-ignore/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:02:23.000Z'
-updatedAt: '2026-12-01T15:47:08.570Z'
+updatedAt: '2026-12-01T15:50:37.056Z'
 draft: false
 ---
 

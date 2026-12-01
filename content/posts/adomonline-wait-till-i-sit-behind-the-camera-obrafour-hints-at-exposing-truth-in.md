@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/wait-till-i-sit-behind-the-camera-obrafour-hints-at-exposing-truth-in-hammer-saga/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:05:21.000Z'
-updatedAt: '2026-12-01T15:47:10.471Z'
+updatedAt: '2026-12-01T15:50:38.584Z'
 draft: false
 ---
 

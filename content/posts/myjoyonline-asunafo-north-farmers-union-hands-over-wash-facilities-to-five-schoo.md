@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/asunafo-north-farmers-union-hands-over-wash-facilities-to-five-schools-to-curb-period-absenteeism/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T14:02:59.000Z'
-updatedAt: '2026-12-01T15:47:08.621Z'
+updatedAt: '2026-12-01T15:50:37.105Z'
 draft: false
 ---
 

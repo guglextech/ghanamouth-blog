@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/public-reception-of-heritage-series-banknotes-encouraging-bog/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:41:22.000Z'
-updatedAt: '2026-12-01T15:47:08.663Z'
+updatedAt: '2026-12-01T15:50:37.141Z'
 draft: false
 ---
 

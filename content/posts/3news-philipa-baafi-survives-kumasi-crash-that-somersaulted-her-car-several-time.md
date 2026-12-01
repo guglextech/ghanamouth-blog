@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/celebrities/philipa-baafi-kumasi-car-crash'
 sourceName: 3News
 publishedAt: '2026-12-01T13:21:27.000Z'
-updatedAt: '2026-12-01T15:47:12.662Z'
+updatedAt: '2026-12-01T15:50:40.846Z'
 draft: false
 ---
 

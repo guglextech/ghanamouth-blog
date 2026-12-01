@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/interior-ministry-hands-over-vehicles-to-nia-to-strengthen-operations/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:31:28.000Z'
-updatedAt: '2026-12-01T15:47:08.810Z'
+updatedAt: '2026-12-01T15:50:37.280Z'
 draft: false
 ---
 

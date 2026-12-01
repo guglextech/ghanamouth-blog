@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/cocobods-claim-it-didnt-knowingly-distribute-expired-fertiliser-is-false-minority/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T13:20:41.000Z'
-updatedAt: '2026-12-01T15:47:10.511Z'
+updatedAt: '2026-12-01T15:50:38.624Z'
 draft: false
 ---
 

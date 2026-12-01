@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 12.47.14-1200x876.w
 sourceUrl: 'https://3news.com/opinion/ghanas-banking-cyber-incident-wake-up-call-cannot'
 sourceName: 3News
 publishedAt: '2026-12-01T14:31:36.000Z'
-updatedAt: '2026-12-01T15:47:12.587Z'
+updatedAt: '2026-12-01T15:50:40.750Z'
 draft: false
 ---
 

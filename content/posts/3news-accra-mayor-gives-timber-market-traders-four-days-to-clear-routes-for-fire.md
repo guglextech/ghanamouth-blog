@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/accra-mayor-timber-market-four-days'
 sourceName: 3News
 publishedAt: '2026-12-01T13:20:27.000Z'
-updatedAt: '2026-12-01T15:47:12.667Z'
+updatedAt: '2026-12-01T15:50:40.850Z'
 draft: false
 ---
 

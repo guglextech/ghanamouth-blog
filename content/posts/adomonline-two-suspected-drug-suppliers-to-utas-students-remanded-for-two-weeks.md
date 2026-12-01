@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/two-suspected-drug-suppliers-to-utas-students-remanded-for-two-weeks/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T09:53:51.000Z'
-updatedAt: '2026-12-01T15:47:10.624Z'
+updatedAt: '2026-12-01T15:50:38.744Z'
 draft: false
 ---
 

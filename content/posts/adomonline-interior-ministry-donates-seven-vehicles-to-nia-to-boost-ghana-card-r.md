@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/interior-ministry-donates-seven-vehicles-to-nia-to-boost-ghana-card-registration/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T13:24:04.000Z'
-updatedAt: '2026-12-01T15:47:10.499Z'
+updatedAt: '2026-12-01T15:50:38.614Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gcb-banks-corporate-banking-hands-over-improved-school-facilities-to-bishop-girls-school/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T14:41:40.000Z'
-updatedAt: '2026-12-01T15:47:08.597Z'
+updatedAt: '2026-12-01T15:50:37.086Z'
 draft: false
 ---
 

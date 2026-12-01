@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/gmtf-calls-ashanti-chiefs-businesses-support-fight-against
 sourceName: 3News
 publishedAt: '2026-12-01T12:46:47.000Z'
-updatedAt: '2026-12-01T15:47:12.707Z'
+updatedAt: '2026-12-01T15:50:40.904Z'
 draft: false
 ---
 

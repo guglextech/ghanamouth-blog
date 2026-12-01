@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-workers-earn-gh%c2%a245000-monthly-research-reveals/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:04:46.000Z'
-updatedAt: '2026-12-01T15:47:08.553Z'
+updatedAt: '2026-12-01T15:50:37.043Z'
 draft: false
 ---
 

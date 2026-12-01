@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/two-men-jailed-for-viral-asokore-mampong-motorbike-robbery/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T11:25:50.000Z'
-updatedAt: '2026-12-01T15:47:10.596Z'
+updatedAt: '2026-12-01T15:50:38.709Z'
 draft: false
 ---
 

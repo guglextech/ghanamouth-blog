@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 10.13.54-800x530.we
 sourceUrl: 'https://3news.com/news/health/84-9-percent-adults-ghana-never-received-dental'
 sourceName: 3News
 publishedAt: '2026-12-01T13:26:25.000Z'
-updatedAt: '2026-12-01T15:47:12.654Z'
+updatedAt: '2026-12-01T15:50:40.832Z'
 draft: false
 ---
 

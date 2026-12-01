@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/L.K-612x406.webp'
 sourceUrl: 'https://3news.com/sports/u17-wc-laryea-kingston-confident-ahead-uganda-france'
 sourceName: 3News
 publishedAt: '2026-12-01T13:03:31.000Z'
-updatedAt: '2026-12-01T15:47:12.696Z'
+updatedAt: '2026-12-01T15:50:40.891Z'
 draft: false
 ---
 

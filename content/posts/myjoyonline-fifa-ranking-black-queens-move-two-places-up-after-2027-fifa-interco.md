@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fifa-ranking-black-queens-move-two-places-up-after-2027-fifa-intercontinental-playoff-win-over-ecuador/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:05:16.000Z'
-updatedAt: '2026-12-01T15:47:08.743Z'
+updatedAt: '2026-12-01T15:50:37.213Z'
 draft: false
 ---
 

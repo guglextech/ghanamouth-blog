@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/bond-market-turnover-falls-27-percent'
 sourceName: 3News
 publishedAt: '2026-12-01T14:04:28.000Z'
-updatedAt: '2026-12-01T15:47:12.610Z'
+updatedAt: '2026-12-01T15:50:40.780Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/sarkodies-london-o2-show-hits-85-percent-ticket
 sourceName: 3News
 publishedAt: '2026-12-01T13:39:54.000Z'
-updatedAt: '2026-12-01T15:47:12.650Z'
+updatedAt: '2026-12-01T15:50:40.826Z'
 draft: false
 ---
 

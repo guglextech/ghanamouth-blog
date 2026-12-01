@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanas-deputy-education-minister-nominated-to-global-disability-inclusive-education-council/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T10:38:52.000Z'
-updatedAt: '2026-12-01T15:47:10.611Z'
+updatedAt: '2026-12-01T15:50:38.727Z'
 draft: false
 ---
 

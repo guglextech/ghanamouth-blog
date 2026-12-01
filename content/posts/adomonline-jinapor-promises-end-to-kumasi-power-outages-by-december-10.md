@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/jinapor-promises-end-to-kumasi-power-outages-by-december-10/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:03:34.000Z'
-updatedAt: '2026-12-01T15:47:10.410Z'
+updatedAt: '2026-12-01T15:50:38.527Z'
 draft: false
 ---
 

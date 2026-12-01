@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/bank-cyberattack-what-works-limits'
 sourceName: 3News
 publishedAt: '2026-12-01T13:11:08.000Z'
-updatedAt: '2026-12-01T15:47:12.691Z'
+updatedAt: '2026-12-01T15:50:40.885Z'
 draft: false
 ---
 

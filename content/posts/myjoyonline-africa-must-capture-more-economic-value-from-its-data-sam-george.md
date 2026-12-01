@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/africa-must-capture-more-economic-value-from-its-data-sam-george/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:02:07.000Z'
-updatedAt: '2026-12-01T15:47:08.764Z'
+updatedAt: '2026-12-01T15:50:37.233Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jason-wilcox-leaves-role-as-manchester-united-director-of-football/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:29:16.000Z'
-updatedAt: '2026-12-01T15:47:08.697Z'
+updatedAt: '2026-12-01T15:50:37.180Z'
 draft: false
 ---
 

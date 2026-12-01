@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/some-ghanaian-institutions-ignored-warnings-over-vulnerable
 sourceName: 3News
 publishedAt: '2026-12-01T12:32:08.000Z'
-updatedAt: '2026-12-01T15:47:12.717Z'
+updatedAt: '2026-12-01T15:50:40.916Z'
 draft: false
 ---
 

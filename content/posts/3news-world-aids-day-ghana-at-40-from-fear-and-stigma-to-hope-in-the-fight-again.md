@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 12.55.13-645x475.we
 sourceUrl: 'https://3news.com/news/health/world-aids-day-ghana-40-fear-stigma-hope'
 sourceName: 3News
 publishedAt: '2026-12-01T13:00:31.000Z'
-updatedAt: '2026-12-01T15:47:12.702Z'
+updatedAt: '2026-12-01T15:50:40.899Z'
 draft: false
 ---
 

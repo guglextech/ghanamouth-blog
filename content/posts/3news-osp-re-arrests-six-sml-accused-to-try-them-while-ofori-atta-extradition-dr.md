@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/osp-sml-case-accused-abroad'
 sourceName: 3News
 publishedAt: '2026-12-01T11:48:27.000Z'
-updatedAt: '2026-12-01T15:47:12.778Z'
+updatedAt: '2026-12-01T15:50:40.945Z'
 draft: false
 ---
 

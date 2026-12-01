@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/man-utd-sack-jason-wilcox'
 sourceName: 3News
 publishedAt: '2026-12-01T14:02:28.000Z'
-updatedAt: '2026-12-01T15:47:12.614Z'
+updatedAt: '2026-12-01T15:50:40.786Z'
 draft: false
 ---
 

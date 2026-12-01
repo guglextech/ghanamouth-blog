@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/330000-ghanaian-youth-introduced-drugs-before-age-13'
 sourceName: 3News
 publishedAt: '2026-12-01T13:52:25.000Z'
-updatedAt: '2026-12-01T15:47:12.633Z'
+updatedAt: '2026-12-01T15:50:40.810Z'
 draft: false
 ---
 

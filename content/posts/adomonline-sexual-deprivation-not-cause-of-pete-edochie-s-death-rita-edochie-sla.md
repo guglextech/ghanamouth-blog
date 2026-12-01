@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/sexual-deprivation-not-cause-of-pete-edochies-death-rita-edochie-slams-naysayers/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T13:22:40.000Z'
-updatedAt: '2026-12-01T15:47:10.505Z'
+updatedAt: '2026-12-01T15:50:38.618Z'
 draft: false
 ---
 

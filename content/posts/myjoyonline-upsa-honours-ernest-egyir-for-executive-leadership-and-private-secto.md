@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/upsa-honours-ernest-egyir-for-executive-leadership-and-private-sector-advocacy/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:01:52.000Z'
-updatedAt: '2026-12-01T15:47:08.575Z'
+updatedAt: '2026-12-01T15:50:37.062Z'
 draft: false
 ---
 

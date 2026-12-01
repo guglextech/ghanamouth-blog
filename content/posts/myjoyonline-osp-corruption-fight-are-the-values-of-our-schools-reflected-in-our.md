@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/osp-corruption-fight-are-the-values-of-our-schools-reflected-in-our-conduct/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:59:58.000Z'
-updatedAt: '2026-12-01T15:47:08.627Z'
+updatedAt: '2026-12-01T15:50:37.109Z'
 draft: false
 ---
 

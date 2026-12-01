@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nacoc-confirms-four-tema-port-cocaine-bust-suspects-are-dutch-nationals/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:24:02.000Z'
-updatedAt: '2026-12-01T15:47:08.827Z'
+updatedAt: '2026-12-01T15:50:37.296Z'
 draft: false
 ---
 

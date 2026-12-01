@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-assure-insurance-industry-of-48-hour-accident-report-delivery-to-fast-track-claims-settlement/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T13:40:12.000Z'
-updatedAt: '2026-12-01T15:47:10.495Z'
+updatedAt: '2026-12-01T15:50:38.609Z'
 draft: false
 ---
 

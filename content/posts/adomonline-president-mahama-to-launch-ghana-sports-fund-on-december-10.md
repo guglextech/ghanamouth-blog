@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/president-mahama-to-launch-ghana-sports-fund-on-december-10/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:55:31.000Z'
-updatedAt: '2026-12-01T15:47:10.526Z'
+updatedAt: '2026-12-01T15:50:38.639Z'
 draft: false
 ---
 

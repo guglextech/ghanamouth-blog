@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ofori-atta-deserves-apology-from-osp-over-public-pronouncements-frank-davies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:17:56.000Z'
-updatedAt: '2026-12-01T15:47:08.545Z'
+updatedAt: '2026-12-01T15:50:37.036Z'
 draft: false
 ---
 

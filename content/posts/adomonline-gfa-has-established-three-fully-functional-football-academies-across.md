@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/gfa-has-established-three-fully-functional-football-academies-across-ghana-henry-asante-twum/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:56:51.000Z'
-updatedAt: '2026-12-01T15:47:10.515Z'
+updatedAt: '2026-12-01T15:50:38.629Z'
 draft: false
 ---
 

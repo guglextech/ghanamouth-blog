@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cyberattack-on-banks-companies-failing-to-prioritise-hiring-cybersecurity-experts-to-protect-their-services-financial-crime-expert/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:32:27.000Z'
-updatedAt: '2026-12-01T15:47:08.798Z'
+updatedAt: '2026-12-01T15:50:37.267Z'
 draft: false
 ---
 

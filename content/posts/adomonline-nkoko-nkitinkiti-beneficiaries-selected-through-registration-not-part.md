@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/nkoko-nkitinkiti-beneficiaries-selected-through-registration-not-party-affiliation-eric-opoku/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T11:03:45.000Z'
-updatedAt: '2026-12-01T15:47:10.600Z'
+updatedAt: '2026-12-01T15:50:38.716Z'
 draft: false
 ---
 

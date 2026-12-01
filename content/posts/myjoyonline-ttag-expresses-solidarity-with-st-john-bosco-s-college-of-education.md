@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ttag-expresses-solidarity-with-st-john-boscos-college-of-education-after-fire-outbreak/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:31:47.000Z'
-updatedAt: '2026-12-01T15:47:08.804Z'
+updatedAt: '2026-12-01T15:50:37.275Z'
 draft: false
 ---
 

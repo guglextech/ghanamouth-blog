@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kumasi-power-outages-expected-to-end-by-december-10-jinapor/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:50:02.000Z'
-updatedAt: '2026-12-01T15:47:08.651Z'
+updatedAt: '2026-12-01T15:50:37.130Z'
 draft: false
 ---
 

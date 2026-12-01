@@ -32,7 +32,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/hiv-treatment-has-changed-lives-ghana-must-change-how-we-talk-about-hiv/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:48:22.000Z'
-updatedAt: '2026-12-01T15:47:08.786Z'
+updatedAt: '2026-12-01T15:50:37.255Z'
 draft: false
 ---
 

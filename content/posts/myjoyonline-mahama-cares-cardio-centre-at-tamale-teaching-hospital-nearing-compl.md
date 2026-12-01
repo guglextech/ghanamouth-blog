@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-cares-cardio-centre-at-tamale-teaching-hospital-nearing-completion/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:22:11.000Z'
-updatedAt: '2026-12-01T15:47:08.712Z'
+updatedAt: '2026-12-01T15:50:37.195Z'
 draft: false
 ---
 

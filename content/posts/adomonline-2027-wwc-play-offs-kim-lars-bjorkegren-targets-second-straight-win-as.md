@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-wwc-play-offs-kim-lars-bjorkegren-targets-second-straight-win-as-black-queens-face-uzbekistan/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:55:09.000Z'
-updatedAt: '2026-12-01T15:47:10.532Z'
+updatedAt: '2026-12-01T15:50:38.647Z'
 draft: false
 ---
 

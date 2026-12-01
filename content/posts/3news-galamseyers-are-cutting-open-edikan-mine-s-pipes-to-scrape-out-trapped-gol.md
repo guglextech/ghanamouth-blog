@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Perseus mining General Manager-800x600.webp'
 sourceUrl: 'https://3news.com/news/galamsey-attacks-large-mines-tailings-pipes'
 sourceName: 3News
 publishedAt: '2026-12-01T13:14:27.000Z'
-updatedAt: '2026-12-01T15:47:12.686Z'
+updatedAt: '2026-12-01T15:50:40.879Z'
 draft: false
 ---
 

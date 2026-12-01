@@ -8,35 +8,15 @@ type IngestState = {
   updatedAt: string;
 };
 
-async function readState(): Promise<IngestState> {
-  try {
-    const raw = await fs.readFile(STATE_PATH, "utf8");
-    const parsed = JSON.parse(raw) as IngestState;
-    return {
-      seen: Array.isArray(parsed.seen) ? parsed.seen : [],
-      updatedAt: parsed.updatedAt || new Date().toISOString(),
-    };
-  } catch {
-    return { seen: [], updatedAt: new Date().toISOString() };
-  }
-}
-
-export async function getSeenLinks() {
-  const state = await readState();
-  return new Set(state.seen);
-}
-
-export async function rememberLinks(links: string[]) {
-  const state = await readState();
-  const merged = Array.from(new Set([...links, ...state.seen])).slice(0, 5000);
+export async function writeSeenLinks(links: string[]) {
   await fs.mkdir(path.dirname(STATE_PATH), { recursive: true });
   await fs.writeFile(
     STATE_PATH,
     JSON.stringify(
       {
-        seen: merged,
+        seen: Array.from(new Set(links)),
         updatedAt: new Date().toISOString(),
-      },
+      } satisfies IngestState,
       null,
       2,
     ),

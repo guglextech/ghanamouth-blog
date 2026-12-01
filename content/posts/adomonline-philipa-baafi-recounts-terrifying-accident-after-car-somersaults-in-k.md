@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/philipa-baafi-recounts-terrifying-accident-after-car-somersaults-in-kumasi/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T13:55:01.000Z'
-updatedAt: '2026-12-01T15:47:10.491Z'
+updatedAt: '2026-12-01T15:50:38.604Z'
 draft: false
 ---
 

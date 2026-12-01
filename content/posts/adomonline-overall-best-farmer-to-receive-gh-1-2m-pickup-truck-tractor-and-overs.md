@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/overall-best-farmer-to-receive-gh%c2%a21-2m-pickup-truck-tractor-and-overseas-study-trip/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T11:27:20.000Z'
-updatedAt: '2026-12-01T15:47:10.585Z'
+updatedAt: '2026-12-01T15:50:38.700Z'
 draft: false
 ---
 

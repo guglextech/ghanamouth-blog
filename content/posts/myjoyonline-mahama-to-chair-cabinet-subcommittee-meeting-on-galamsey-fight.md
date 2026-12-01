@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-to-chair-cabinet-subcommittee-meeting-on-galamsey-fight/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:40:07.000Z'
-updatedAt: '2026-12-01T15:47:08.675Z'
+updatedAt: '2026-12-01T15:50:37.159Z'
 draft: false
 ---
 

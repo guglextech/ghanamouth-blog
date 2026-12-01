@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/PETROSOL+2021_38-1200x800.webp'
 sourceUrl: 'https://3news.com/business/energy/star-oil-petrol-12-99-diesel-17-95-december'
 sourceName: 3News
 publishedAt: '2026-12-01T13:57:59.000Z'
-updatedAt: '2026-12-01T15:47:12.628Z'
+updatedAt: '2026-12-01T15:50:40.805Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-targets-ghana-airways-revival-within-24-months-schedules-december-7-meeting-with-boeing/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:49:44.000Z'
-updatedAt: '2026-12-01T15:47:10.557Z'
+updatedAt: '2026-12-01T15:50:38.672Z'
 draft: false
 ---
 

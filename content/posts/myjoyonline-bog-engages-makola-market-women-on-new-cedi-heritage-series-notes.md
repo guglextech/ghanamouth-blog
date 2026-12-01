@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bog-engages-makola-market-women-on-new-cedi-heritage-series-notes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:13:09.000Z'
-updatedAt: '2026-12-01T15:47:08.734Z'
+updatedAt: '2026-12-01T15:50:37.203Z'
 draft: false
 ---
 

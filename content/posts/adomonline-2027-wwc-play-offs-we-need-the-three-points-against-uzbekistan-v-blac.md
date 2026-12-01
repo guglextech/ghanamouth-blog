@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-wwc-play-offs-we-need-the-three-points-against-uzbekistan-v-black-queens-midfielder-chantelle-boye-hlorkah/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:54:06.000Z'
-updatedAt: '2026-12-01T15:47:10.547Z'
+updatedAt: '2026-12-01T15:50:38.662Z'
 draft: false
 ---
 

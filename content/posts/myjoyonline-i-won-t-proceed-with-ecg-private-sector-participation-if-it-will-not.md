@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-wont-proceed-with-ecg-private-sector-participation-if-it-will-not-benefit-ghana-energy-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:35:18.000Z'
-updatedAt: '2026-12-01T15:47:08.687Z'
+updatedAt: '2026-12-01T15:50:37.169Z'
 draft: false
 ---
 

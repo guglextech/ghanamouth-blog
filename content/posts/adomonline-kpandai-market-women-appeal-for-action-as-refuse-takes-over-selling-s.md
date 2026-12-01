@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/kpandai-market-women-appeal-for-action-as-refuse-takes-over-selling-space/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T10:50:58.000Z'
-updatedAt: '2026-12-01T15:47:10.606Z'
+updatedAt: '2026-12-01T15:50:38.722Z'
 draft: false
 ---
 

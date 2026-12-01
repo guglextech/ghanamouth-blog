@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/global-banks-remain-resilient-significant-share-weak
 sourceName: 3News
 publishedAt: '2026-12-01T12:31:58.000Z'
-updatedAt: '2026-12-01T15:47:12.723Z'
+updatedAt: '2026-12-01T15:50:40.923Z'
 draft: false
 ---
 

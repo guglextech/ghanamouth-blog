@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/ghc1-note-hybrid-material-why'
 sourceName: 3News
 publishedAt: '2026-12-01T13:18:27.000Z'
-updatedAt: '2026-12-01T15:47:12.671Z'
+updatedAt: '2026-12-01T15:50:40.854Z'
 draft: false
 ---
 

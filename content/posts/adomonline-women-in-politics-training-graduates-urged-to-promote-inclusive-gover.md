@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/women-in-politics-training-graduates-urged-to-promote-inclusive-governance/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:49:17.000Z'
-updatedAt: '2026-12-01T15:47:10.563Z'
+updatedAt: '2026-12-01T15:50:38.676Z'
 draft: false
 ---
 

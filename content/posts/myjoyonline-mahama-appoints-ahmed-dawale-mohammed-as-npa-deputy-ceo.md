@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-appoints-ahmed-dawale-mohammed-as-npa-deputy-ceo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:02:59.000Z'
-updatedAt: '2026-12-01T15:47:08.754Z'
+updatedAt: '2026-12-01T15:50:37.223Z'
 draft: false
 ---
 

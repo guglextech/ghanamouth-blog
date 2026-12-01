@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/lands-ministry-rejects-calls-sack-buah-galamsey
 sourceName: 3News
 publishedAt: '2026-12-01T13:59:00.000Z'
-updatedAt: '2026-12-01T15:47:12.623Z'
+updatedAt: '2026-12-01T15:50:40.799Z'
 draft: false
 ---
 

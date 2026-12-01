@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-fight-must-shift-from-top-down-to-bottom-up-approach-ken-ashigbey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T14:05:39.000Z'
-updatedAt: '2026-12-01T15:47:08.613Z'
+updatedAt: '2026-12-01T15:50:37.101Z'
 draft: false
 ---
 

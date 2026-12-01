@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/24-inmates-of-ankaful-maximum-security-prison-complete-quranic-studies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:40:43.000Z'
-updatedAt: '2026-12-01T15:47:08.671Z'
+updatedAt: '2026-12-01T15:50:37.153Z'
 draft: false
 ---
 

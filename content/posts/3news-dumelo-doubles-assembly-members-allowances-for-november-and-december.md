@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/dumelo-doubles-assembly-members-allowances'
 sourceName: 3News
 publishedAt: '2026-12-01T11:43:27.000Z'
-updatedAt: '2026-12-01T15:47:12.791Z'
+updatedAt: '2026-12-01T15:50:40.961Z'
 draft: false
 ---
 

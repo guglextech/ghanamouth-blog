@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/no-need-to-rush-for-heritage-series-banknotes-bog-assures-public/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:54:21.000Z'
-updatedAt: '2026-12-01T15:47:08.645Z'
+updatedAt: '2026-12-01T15:50:37.125Z'
 draft: false
 ---
 

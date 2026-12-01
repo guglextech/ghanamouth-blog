@@ -1,13 +1,17 @@
-import { listArticles, saveArticle } from "@/lib/content/repository";
+import {
+  deleteArticle,
+  listArticles,
+  saveArticle,
+} from "@/lib/content/repository";
 import { slugify } from "@/lib/content/slug";
 import { categorizeItem } from "@/lib/ingest/categorize";
 import { fetchRss } from "@/lib/ingest/rss";
-import { getSeenLinks, rememberLinks } from "@/lib/ingest/state";
+import { writeSeenLinks } from "@/lib/ingest/state";
 import { NEWS_SOURCES, type NewsSource } from "@/lib/ingest/sources";
 
 export type IngestResult = {
-  published: Array<{ slug: string; title: string; source: string }>;
-  skipped: number;
+  published: Array<{ slug: string; title: string; source: string; action: "created" | "replaced" }>;
+  removed: Array<{ slug: string; title: string }>;
   errors: string[];
 };
 
@@ -41,18 +45,17 @@ export async function ingestGhanaNews(options?: {
   dryRun?: boolean;
 }): Promise<IngestResult> {
   const dryRun = Boolean(options?.dryRun);
-  const seen = await getSeenLinks();
-  const existing = dryRun ? [] : await listArticles({ includeDrafts: true });
+  const existing = await listArticles({ includeDrafts: true });
   const bySourceUrl = new Map(
     existing
       .filter((article) => article.sourceUrl)
-      .map((article) => [article.sourceUrl!, article.slug]),
+      .map((article) => [article.sourceUrl!, article]),
   );
 
   const published: IngestResult["published"] = [];
+  const removed: IngestResult["removed"] = [];
   const errors: string[] = [];
-  let skipped = 0;
-  const newlySeen: string[] = [];
+  const liveSourceUrls = new Set<string>();
 
   for (const source of NEWS_SOURCES) {
     let items = [];
@@ -66,11 +69,7 @@ export async function ingestGhanaNews(options?: {
     }
 
     for (const item of items) {
-      const alreadySaved = bySourceUrl.has(item.link);
-      if (!alreadySaved && (seen.has(item.link) || newlySeen.includes(item.link))) {
-        skipped += 1;
-        continue;
-      }
+      liveSourceUrls.add(item.link);
 
       const { category, tag } = categorizeItem(
         source,
@@ -81,8 +80,9 @@ export async function ingestGhanaNews(options?: {
         item.description ||
         item.contentMarkdown.slice(0, 240) ||
         `Story via ${source.name}.`;
+      const current = bySourceUrl.get(item.link);
       const slugBase = slugify(`${source.id}-${item.title}`);
-      const currentSlug = bySourceUrl.get(item.link);
+      const action = current ? "replaced" : "created";
 
       if (!dryRun) {
         const article = await saveArticle(
@@ -100,33 +100,49 @@ export async function ingestGhanaNews(options?: {
             author: `${source.name} via GhanaMouth`,
             publishedAt: item.publishedAt,
             draft: false,
-            slug: currentSlug || slugBase,
-            cover: item.image,
+            slug: current?.slug || slugBase,
+            cover: item.image || "",
             sourceUrl: item.link,
             sourceName: source.name,
           },
-          currentSlug,
+          current?.slug,
         );
         published.push({
           slug: article.slug,
           title: article.title,
           source: source.name,
+          action,
         });
+        bySourceUrl.set(item.link, article);
       } else {
         published.push({
-          slug: currentSlug || slugBase,
+          slug: current?.slug || slugBase,
           title: item.title,
           source: source.name,
+          action,
         });
       }
-
-      newlySeen.push(item.link);
     }
   }
 
-  if (!dryRun && newlySeen.length) {
-    await rememberLinks(newlySeen);
+  // Remove wire stories that disappeared from the live feeds.
+  const wireArticles = existing.filter(
+    (article) =>
+      article.tags.includes("wire") ||
+      Boolean(article.sourceUrl && article.sourceName),
+  );
+
+  for (const article of wireArticles) {
+    if (!article.sourceUrl || liveSourceUrls.has(article.sourceUrl)) continue;
+    if (!dryRun) {
+      await deleteArticle(article.slug);
+    }
+    removed.push({ slug: article.slug, title: article.title });
   }
 
-  return { published, skipped, errors };
+  if (!dryRun) {
+    await writeSeenLinks(Array.from(liveSourceUrls));
+  }
+
+  return { published, removed, errors };
 }

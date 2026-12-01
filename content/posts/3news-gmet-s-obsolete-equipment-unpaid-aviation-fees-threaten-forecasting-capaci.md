@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/GMet building-738x381.webp'
 sourceUrl: 'https://3news.com/news/gmets-obsolete-equipment-unpaid-aviation-fees-threaten'
 sourceName: 3News
 publishedAt: '2026-12-01T12:02:05.000Z'
-updatedAt: '2026-12-01T15:47:12.770Z'
+updatedAt: '2026-12-01T15:50:40.940Z'
 draft: false
 ---
 

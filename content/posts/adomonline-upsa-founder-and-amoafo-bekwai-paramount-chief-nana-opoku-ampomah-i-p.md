@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/upsa-founder-and-amoafo-bekwai-paramount-chief-nana-opoku-ampomah-i-passes-on/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T13:56:25.000Z'
-updatedAt: '2026-12-01T15:47:10.481Z'
+updatedAt: '2026-12-01T15:50:38.595Z'
 draft: false
 ---
 

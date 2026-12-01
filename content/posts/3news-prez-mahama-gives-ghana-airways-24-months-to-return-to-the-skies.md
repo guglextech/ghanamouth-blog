@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/ghana-airways-revival-24-months-boeing'
 sourceName: 3News
 publishedAt: '2026-12-01T11:34:19.000Z'
-updatedAt: '2026-12-01T15:47:12.816Z'
+updatedAt: '2026-12-01T15:50:40.989Z'
 draft: false
 ---
 

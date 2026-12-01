@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/odd-but-true/trotro-mate-returns-lost-phone'
 sourceName: 3News
 publishedAt: '2026-12-01T12:45:27.000Z'
-updatedAt: '2026-12-01T15:47:12.712Z'
+updatedAt: '2026-12-01T15:50:40.910Z'
 draft: false
 ---
 

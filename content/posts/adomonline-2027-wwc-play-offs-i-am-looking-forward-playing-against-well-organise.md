@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-wwc-play-offs-i-am-looking-forward-playing-against-well-organised-uzbekistan-kim-lars-bjorkegren/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:54:10.000Z'
-updatedAt: '2026-12-01T15:47:10.541Z'
+updatedAt: '2026-12-01T15:50:38.658Z'
 draft: false
 ---
 

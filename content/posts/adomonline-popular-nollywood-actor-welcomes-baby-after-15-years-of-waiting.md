@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/popular-nollywood-actor-welcomes-baby-after-15-years-of-waiting/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:45:52.000Z'
-updatedAt: '2026-12-01T15:47:10.424Z'
+updatedAt: '2026-12-01T15:50:38.542Z'
 draft: false
 ---
 

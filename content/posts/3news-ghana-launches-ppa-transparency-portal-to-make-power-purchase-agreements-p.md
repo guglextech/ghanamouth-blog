@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/ghana-launches-ppa-transparency-portal-make-power-purchase
 sourceName: 3News
 publishedAt: '2026-12-01T14:49:34.000Z'
-updatedAt: '2026-12-01T15:47:12.574Z'
+updatedAt: '2026-12-01T15:50:40.737Z'
 draft: false
 ---
 

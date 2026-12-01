@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/why-jonathan-mensah-has-been-appointed-black-stars-team-manager-gfa/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T12:56:11.000Z'
-updatedAt: '2026-12-01T15:47:10.521Z'
+updatedAt: '2026-12-01T15:50:38.634Z'
 draft: false
 ---
 

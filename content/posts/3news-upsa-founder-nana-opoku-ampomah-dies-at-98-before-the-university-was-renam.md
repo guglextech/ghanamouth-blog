@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/upsa-founder-nana-opoku-ampomah-dies'
 sourceName: 3News
 publishedAt: '2026-12-01T11:36:27.000Z'
-updatedAt: '2026-12-01T15:47:12.811Z'
+updatedAt: '2026-12-01T15:50:40.983Z'
 draft: false
 ---
 

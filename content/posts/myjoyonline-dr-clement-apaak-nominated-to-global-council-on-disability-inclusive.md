@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dr-clement-apaak-nominated-to-global-council-on-disability-inclusive-education/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:18:54.000Z'
-updatedAt: '2026-12-01T15:47:08.720Z'
+updatedAt: '2026-12-01T15:50:37.199Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gcb-bank-mobilises-95-staff-groups-for-community-support-projects/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:38:29.000Z'
-updatedAt: '2026-12-01T15:47:08.680Z'
+updatedAt: '2026-12-01T15:50:37.164Z'
 draft: false
 ---
 

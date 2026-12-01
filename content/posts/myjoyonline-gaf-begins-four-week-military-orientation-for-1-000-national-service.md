@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gaf-begins-four-week-military-orientation-for-1000-national-service-personnel/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:26:25.000Z'
-updatedAt: '2026-12-01T15:47:08.702Z'
+updatedAt: '2026-12-01T15:50:37.184Z'
 draft: false
 ---
 

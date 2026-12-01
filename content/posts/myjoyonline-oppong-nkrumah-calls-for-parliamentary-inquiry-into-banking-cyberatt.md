@@ -32,7 +32,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oppong-nkrumah-calls-for-parliamentary-inquiry-into-banking-cyberattacks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:41:47.000Z'
-updatedAt: '2026-12-01T15:47:08.531Z'
+updatedAt: '2026-12-01T15:50:37.027Z'
 draft: false
 ---
 

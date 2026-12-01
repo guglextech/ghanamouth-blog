@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/real-estate/what-rent-buys-accra-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-01T12:15:27.000Z'
-updatedAt: '2026-12-01T15:47:12.727Z'
+updatedAt: '2026-12-01T15:50:40.929Z'
 draft: false
 ---
 

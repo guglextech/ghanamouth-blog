@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/lands-ministry-rejects-calls-to-dismiss-buah-minerals-commission-ceo-over-galamsey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T12:48:44.000Z'
-updatedAt: '2026-12-01T15:47:08.782Z'
+updatedAt: '2026-12-01T15:50:37.250Z'
 draft: false
 ---
 

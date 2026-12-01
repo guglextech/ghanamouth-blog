@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-working-to-improve-power-supply-but-new-plants-take-3-4-years-to-build-energy-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:49:05.000Z'
-updatedAt: '2026-12-01T15:47:08.656Z'
+updatedAt: '2026-12-01T15:50:37.135Z'
 draft: false
 ---
 

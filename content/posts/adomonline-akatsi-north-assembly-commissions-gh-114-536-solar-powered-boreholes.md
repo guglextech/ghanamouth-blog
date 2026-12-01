@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/akatsi-north-assembly-commissions-gh%c2%a2114536-solar-powered-boreholes-with-water-treatment-systems/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T11:26:52.000Z'
-updatedAt: '2026-12-01T15:47:10.591Z'
+updatedAt: '2026-12-01T15:50:38.704Z'
 draft: false
 ---
 

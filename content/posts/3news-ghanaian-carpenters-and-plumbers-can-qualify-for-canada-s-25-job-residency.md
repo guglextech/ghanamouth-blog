@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/canada-express-entry-trades-carpenters-plumbers
 sourceName: 3News
 publishedAt: '2026-12-01T13:15:27.000Z'
-updatedAt: '2026-12-01T15:47:12.678Z'
+updatedAt: '2026-12-01T15:50:40.865Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-plans-solar-powered-ev-charging-stations-at-ministries-to-ease-grid-pressure/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T13:04:13.000Z'
-updatedAt: '2026-12-01T15:47:08.749Z'
+updatedAt: '2026-12-01T15:50:37.218Z'
 draft: false
 ---
 
