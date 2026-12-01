@@ -57,9 +57,11 @@ export async function saveArticleAction(formData: FormData) {
   );
 
   revalidatePath("/");
+  revalidatePath("/explore");
   revalidatePath("/studio");
   revalidatePath(`/post/${article.slug}`);
   revalidatePath(`/category/${article.category}`);
+  revalidatePath("/sitemap.xml");
   redirect(`/studio/${article.slug}?saved=1`);
 }
 
@@ -68,6 +70,8 @@ export async function deleteArticleAction(formData: FormData) {
   const slug = String(formData.get("slug") ?? "");
   if (slug) await deleteArticle(slug);
   revalidatePath("/");
+  revalidatePath("/explore");
   revalidatePath("/studio");
+  revalidatePath("/sitemap.xml");
   redirect("/studio");
 }

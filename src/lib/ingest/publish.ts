@@ -1,8 +1,4 @@
-import {
-  deleteArticle,
-  listArticles,
-  saveArticle,
-} from "@/lib/content/repository";
+import { listArticles, saveArticle } from "@/lib/content/repository";
 import { slugify } from "@/lib/content/slug";
 import { categorizeItem } from "@/lib/ingest/categorize";
 import { fetchRss } from "@/lib/ingest/rss";
@@ -11,6 +7,7 @@ import { NEWS_SOURCES, type NewsSource } from "@/lib/ingest/sources";
 
 export type IngestResult = {
   published: Array<{ slug: string; title: string; source: string; action: "created" | "replaced" }>;
+  /** Retained for API compatibility; ingest no longer deletes published stories. */
   removed: Array<{ slug: string; title: string }>;
   errors: string[];
 };
@@ -125,21 +122,7 @@ export async function ingestGhanaNews(options?: {
     }
   }
 
-  // Remove wire stories that disappeared from the live feeds.
-  const wireArticles = existing.filter(
-    (article) =>
-      article.tags.includes("wire") ||
-      Boolean(article.sourceUrl && article.sourceName),
-  );
-
-  for (const article of wireArticles) {
-    if (!article.sourceUrl || liveSourceUrls.has(article.sourceUrl)) continue;
-    if (!dryRun) {
-      await deleteArticle(article.slug);
-    }
-    removed.push({ slug: article.slug, title: article.title });
-  }
-
+  // Keep published stories forever: feeds may rotate, but we only create/update.
   if (!dryRun) {
     await writeSeenLinks(Array.from(liveSourceUrls));
   }

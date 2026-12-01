@@ -21,15 +21,14 @@ async function run(request: Request) {
   const dryRun = new URL(request.url).searchParams.get("dryRun") === "1";
   const result = await ingestGhanaNews({ dryRun });
 
-  if (!dryRun && (result.published.length > 0 || result.removed.length > 0)) {
+  if (!dryRun && result.published.length > 0) {
     revalidatePath("/");
+    revalidatePath("/explore");
     for (const item of result.published) {
       revalidatePath(`/post/${item.slug}`);
     }
-    for (const item of result.removed) {
-      revalidatePath(`/post/${item.slug}`);
-    }
     revalidatePath("/sitemap.xml");
+    revalidatePath("/robots.txt");
   }
 
   return NextResponse.json({

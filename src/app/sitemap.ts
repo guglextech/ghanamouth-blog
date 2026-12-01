@@ -1,31 +1,92 @@
 import type { MetadataRoute } from "next";
+import { connection } from "next/server";
 import { categoryCatalog } from "@/lib/content/categories";
-import { listArticles, siteUrl } from "@/lib/content/repository";
 import { articlePath } from "@/lib/content/paths";
+import { listArticles, siteUrl } from "@/lib/content/repository";
+import { absoluteUrl, STATIC_PUBLIC_ROUTES } from "@/lib/seo/routes";
+
+function latestDate(dates: Array<string | Date | undefined>): Date {
+  let latest = 0;
+  for (const value of dates) {
+    if (!value) continue;
+    const time = new Date(value).getTime();
+    if (!Number.isNaN(time) && time > latest) latest = time;
+  }
+  return new Date(latest || Date.now());
+}
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // Request-time so newly created/updated posts appear immediately.
+  await connection();
+
   const base = siteUrl();
   const articles = await listArticles();
   const now = new Date();
+  const newestArticleAt = latestDate(
+    articles.flatMap((article) => [article.updatedAt, article.publishedAt]),
+  );
 
-  return [
-    {
-      url: base,
-      lastModified: now,
+  const entries = new Map<string, MetadataRoute.Sitemap[number]>();
+
+  const put = (entry: MetadataRoute.Sitemap[number]) => {
+    const existing = entries.get(entry.url);
+    if (!existing) {
+      entries.set(entry.url, entry);
+      return;
+    }
+
+    // Prefer the freshest lastModified; never drop a previously known URL.
+    const nextModified = latestDate([existing.lastModified, entry.lastModified]);
+    entries.set(entry.url, {
+      ...existing,
+      ...entry,
+      lastModified: nextModified,
+      priority: Math.max(existing.priority ?? 0, entry.priority ?? 0),
+      images: Array.from(
+        new Set([...(existing.images ?? []), ...(entry.images ?? [])]),
+      ),
+    });
+  };
+
+  for (const route of STATIC_PUBLIC_ROUTES) {
+    put({
+      url: absoluteUrl(base, route.path),
+      lastModified: route.path === "/" || route.path === "/explore" ? newestArticleAt : now,
+      changeFrequency: route.changeFrequency,
+      priority: route.priority,
+    });
+  }
+
+  for (const category of categoryCatalog) {
+    const categoryArticles = articles.filter(
+      (article) => article.category === category.slug,
+    );
+    put({
+      url: absoluteUrl(base, `/category/${category.slug}`),
+      lastModified: latestDate(
+        categoryArticles.flatMap((article) => [
+          article.updatedAt,
+          article.publishedAt,
+        ]),
+      ),
       changeFrequency: "hourly",
-      priority: 1,
-    },
-    ...categoryCatalog.map((category) => ({
-      url: `${base}/category/${category.slug}`,
-      lastModified: now,
-      changeFrequency: "daily" as const,
       priority: 0.8,
-    })),
-    ...articles.map((article) => ({
-      url: `${base}${articlePath(article.slug)}`,
-      lastModified: new Date(article.updatedAt),
-      changeFrequency: "weekly" as const,
+    });
+  }
+
+  for (const article of articles) {
+    const images = article.cover
+      ? [absoluteUrl(base, article.cover)]
+      : undefined;
+
+    put({
+      url: absoluteUrl(base, articlePath(article.slug)),
+      lastModified: latestDate([article.updatedAt, article.publishedAt]),
+      changeFrequency: "daily",
       priority: 0.7,
-    })),
-  ];
+      images,
+    });
+  }
+
+  return Array.from(entries.values());
 }
