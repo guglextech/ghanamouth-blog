@@ -3,7 +3,11 @@ import { connection } from "next/server";
 import { categoryCatalog } from "@/lib/content/categories";
 import { articlePath } from "@/lib/content/paths";
 import { listArticles, siteUrl } from "@/lib/content/repository";
-import { absoluteUrl, STATIC_PUBLIC_ROUTES } from "@/lib/seo/routes";
+import {
+  absoluteUrl,
+  sitemapXmlUrl,
+  STATIC_PUBLIC_ROUTES,
+} from "@/lib/seo/routes";
 
 function latestDate(dates: Array<string | Date | undefined>): Date {
   let latest = 0;
@@ -29,21 +33,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries = new Map<string, MetadataRoute.Sitemap[number]>();
 
   const put = (entry: MetadataRoute.Sitemap[number]) => {
-    const existing = entries.get(entry.url);
+    const normalized: MetadataRoute.Sitemap[number] = {
+      ...entry,
+      url: sitemapXmlUrl(entry.url),
+      images: entry.images?.map(sitemapXmlUrl),
+    };
+    const existing = entries.get(normalized.url);
     if (!existing) {
-      entries.set(entry.url, entry);
+      entries.set(normalized.url, normalized);
       return;
     }
 
     // Prefer the freshest lastModified; never drop a previously known URL.
-    const nextModified = latestDate([existing.lastModified, entry.lastModified]);
-    entries.set(entry.url, {
+    const nextModified = latestDate([
+      existing.lastModified,
+      normalized.lastModified,
+    ]);
+    entries.set(normalized.url, {
       ...existing,
-      ...entry,
+      ...normalized,
       lastModified: nextModified,
-      priority: Math.max(existing.priority ?? 0, entry.priority ?? 0),
+      priority: Math.max(existing.priority ?? 0, normalized.priority ?? 0),
       images: Array.from(
-        new Set([...(existing.images ?? []), ...(entry.images ?? [])]),
+        new Set([...(existing.images ?? []), ...(normalized.images ?? [])]),
       ),
     });
   };
@@ -51,7 +63,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const route of STATIC_PUBLIC_ROUTES) {
     put({
       url: absoluteUrl(base, route.path),
-      lastModified: route.path === "/" || route.path === "/explore" ? newestArticleAt : now,
+      lastModified:
+        route.path === "/" || route.path === "/explore" ? newestArticleAt : now,
       changeFrequency: route.changeFrequency,
       priority: route.priority,
     });

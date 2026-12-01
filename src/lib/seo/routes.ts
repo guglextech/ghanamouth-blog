@@ -43,3 +43,13 @@ export function absoluteUrl(base: string, path: string): string {
   const normalized = path.startsWith("/") ? path : `/${path}`;
   return `${base}${normalized}`;
 }
+
+/** Escape URL text for sitemap XML (bare `&` breaks EntityRef parsing). */
+export function sitemapXmlUrl(url: string): string {
+  return url
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
