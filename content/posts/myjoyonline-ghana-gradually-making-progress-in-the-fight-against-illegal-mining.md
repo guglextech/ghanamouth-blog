@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-gradually-making-progress-in-the-fight-against-illegal-mining-cesis/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T17:08:23.000Z'
-updatedAt: '2026-12-01T21:43:39.166Z'
+updatedAt: '2026-12-01T22:11:47.974Z'
 draft: false
 ---
 

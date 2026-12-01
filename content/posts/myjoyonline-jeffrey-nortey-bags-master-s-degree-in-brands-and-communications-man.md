@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jeffrey-nortey-bags-masters-degree-in-brands-and-communications-management-from-upsa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:47:39.000Z'
-updatedAt: '2026-12-01T21:43:39.167Z'
+updatedAt: '2026-12-01T22:11:48.039Z'
 draft: false
 ---
 

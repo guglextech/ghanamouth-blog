@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-banking-cyber-attacks-what-they-reveal-about-ai-and-cyber-resilience/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T17:21:33.000Z'
-updatedAt: '2026-12-01T21:43:39.166Z'
+updatedAt: '2026-12-01T22:11:47.955Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/obrafour-black-white-portrait-2026-720x405.webp'
 sourceUrl: 'https://3news.com/showbiz/music/obrafour-hammer-behind-the-camera'
 sourceName: 3News
 publishedAt: '2026-12-01T16:36:00.000Z'
-updatedAt: '2026-12-01T21:43:43.009Z'
+updatedAt: '2026-12-01T22:11:54.207Z'
 draft: false
 ---
 

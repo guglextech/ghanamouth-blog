@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/one-more-suspect-arrested-over-javits-frimpongs-murder-in-new-york/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T20:39:13.000Z'
-updatedAt: '2026-12-01T21:43:39.160Z'
+updatedAt: '2026-12-01T22:11:47.520Z'
 draft: false
 ---
 

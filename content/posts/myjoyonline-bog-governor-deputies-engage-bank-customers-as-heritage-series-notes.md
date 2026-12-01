@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bog-governor-deputies-engage-bank-customers-as-heritage-series-notes-enter-circulation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:55:38.000Z'
-updatedAt: '2026-12-01T21:43:39.166Z'
+updatedAt: '2026-12-01T22:11:47.995Z'
 draft: false
 ---
 

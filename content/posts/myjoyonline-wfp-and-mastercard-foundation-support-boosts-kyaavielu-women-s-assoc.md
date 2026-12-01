@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wfp-and-mastercard-foundation-support-boosts-kyaavielu-womens-association-to-win-best-farmer-based-organisation-award/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T21:01:35.000Z'
-updatedAt: '2026-12-01T21:43:39.159Z'
+updatedAt: '2026-12-01T22:11:47.481Z'
 draft: false
 ---
 

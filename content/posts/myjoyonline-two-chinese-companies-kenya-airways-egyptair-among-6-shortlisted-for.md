@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/two-chinese-companies-kenya-airways-egyptair-among-6-shortlisted-for-ghanas-new-national-airline/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T19:00:05.000Z'
-updatedAt: '2026-12-01T21:43:39.161Z'
+updatedAt: '2026-12-01T22:11:47.635Z'
 draft: false
 ---
 

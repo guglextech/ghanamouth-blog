@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/un-says-israel-and-hezbollah-may-have-committed-war-crimes-in-lebanon-conflict/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T21:15:45.000Z'
-updatedAt: '2026-12-01T21:43:39.158Z'
+updatedAt: '2026-12-01T22:11:47.418Z'
 draft: false
 ---
 

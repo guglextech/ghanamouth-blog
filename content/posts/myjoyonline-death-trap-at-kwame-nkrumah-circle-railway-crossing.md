@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/death-trap-at-kwame-nkrumah-circle-railway-crossing/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T17:48:33.000Z'
-updatedAt: '2026-12-01T21:43:39.165Z'
+updatedAt: '2026-12-01T22:11:47.886Z'
 draft: false
 ---
 

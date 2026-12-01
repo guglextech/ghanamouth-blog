@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/crime/spintex-bank-customer-robbers-arrested'
 sourceName: 3News
 publishedAt: '2026-12-01T20:00:10.000Z'
-updatedAt: '2026-12-01T21:43:42.997Z'
+updatedAt: '2026-12-01T22:11:53.649Z'
 draft: false
 ---
 

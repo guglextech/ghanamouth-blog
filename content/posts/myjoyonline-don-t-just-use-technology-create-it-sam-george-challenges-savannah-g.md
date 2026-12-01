@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dont-just-use-technology-create-it-sam-george-challenges-savannah-girls-to-lead-digital-revolution/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:40:24.000Z'
-updatedAt: '2026-12-01T21:43:39.163Z'
+updatedAt: '2026-12-01T22:11:47.716Z'
 draft: false
 ---
 

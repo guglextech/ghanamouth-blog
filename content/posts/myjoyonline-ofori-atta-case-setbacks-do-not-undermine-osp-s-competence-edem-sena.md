@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ofori-atta-case-setbacks-do-not-undermine-osps-competence-edem-senanu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T17:49:53.000Z'
-updatedAt: '2026-12-01T21:43:39.165Z'
+updatedAt: '2026-12-01T22:11:47.866Z'
 draft: false
 ---
 

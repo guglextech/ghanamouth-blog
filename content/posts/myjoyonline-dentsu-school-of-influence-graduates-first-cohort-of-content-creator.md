@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dentsu-school-of-influence-graduates-first-cohort-of-content-creators/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:40:31.000Z'
-updatedAt: '2026-12-01T21:43:39.167Z'
+updatedAt: '2026-12-01T22:11:48.058Z'
 draft: false
 ---
 

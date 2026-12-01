@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/quebec-lawmakers-refuse-to-take-oath-to-king-charles-after-court-allows-it/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T21:28:37.000Z'
-updatedAt: '2026-12-01T21:43:39.153Z'
+updatedAt: '2026-12-01T22:11:47.374Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/minority-rejects-proposed-five-year-presidential-parliamentary-terms/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T20:12:11.000Z'
-updatedAt: '2026-12-01T21:43:39.160Z'
+updatedAt: '2026-12-01T22:11:47.558Z'
 draft: false
 ---
 

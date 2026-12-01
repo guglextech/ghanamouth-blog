@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-explores-job-opportunities-for-ghanaian-engineers-construction-workers-in-barbados/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:35:12.000Z'
-updatedAt: '2026-12-01T21:43:40.551Z'
+updatedAt: '2026-12-01T22:11:50.512Z'
 draft: false
 ---
 

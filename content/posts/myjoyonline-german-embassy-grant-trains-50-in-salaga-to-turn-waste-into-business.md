@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/german-embassy-grant-trains-50-in-salaga-to-turn-waste-into-business-opportunities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:53:38.000Z'
-updatedAt: '2026-12-01T21:43:39.167Z'
+updatedAt: '2026-12-01T22:11:48.018Z'
 draft: false
 ---
 

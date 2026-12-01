@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chief-of-staff-leads-high-level-delegation-to-volta-region-for-duamenefa-grand-durbar/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:57:30.000Z'
-updatedAt: '2026-12-01T21:43:39.162Z'
+updatedAt: '2026-12-01T22:11:47.656Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/russia-strikes-key-ukrainian-bridge-in-major-daytime-attack/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:16:16.000Z'
-updatedAt: '2026-12-01T21:43:39.168Z'
+updatedAt: '2026-12-01T22:11:48.165Z'
 draft: false
 ---
 

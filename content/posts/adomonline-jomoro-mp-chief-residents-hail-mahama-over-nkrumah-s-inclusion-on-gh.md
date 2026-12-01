@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/jomoro-mp-chief-residents-hail-mahama-over-nkrumahs-inclusion-on-gh%c2%a2200-note/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T16:37:13.000Z'
-updatedAt: '2026-12-01T21:43:40.541Z'
+updatedAt: '2026-12-01T22:11:50.451Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-arrest-three-suspected-bank-customer-robbers-operating-in-accra-tema/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:18:57.000Z'
-updatedAt: '2026-12-01T21:43:39.164Z'
+updatedAt: '2026-12-01T22:11:47.825Z'
 draft: false
 ---
 

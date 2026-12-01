@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/third-person-dies-after-police-youth-clash-at-twifo-praso/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T19:39:15.000Z'
-updatedAt: '2026-12-01T21:43:40.536Z'
+updatedAt: '2026-12-01T22:11:50.087Z'
 draft: false
 ---
 

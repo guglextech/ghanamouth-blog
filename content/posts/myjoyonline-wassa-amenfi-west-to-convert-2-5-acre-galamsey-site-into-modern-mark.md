@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wassa-amenfi-west-to-convert-2-5-acre-galamsey-site-into-modern-market/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T20:38:56.000Z'
-updatedAt: '2026-12-01T21:43:39.160Z'
+updatedAt: '2026-12-01T22:11:47.538Z'
 draft: false
 ---
 

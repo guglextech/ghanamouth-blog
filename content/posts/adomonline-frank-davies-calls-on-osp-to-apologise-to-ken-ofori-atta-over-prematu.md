@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/frank-davies-calls-on-osp-to-apologise-to-ken-ofori-atta-over-premature-public-accusations/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T16:00:58.000Z'
-updatedAt: '2026-12-01T21:43:40.541Z'
+updatedAt: '2026-12-01T22:11:50.470Z'
 draft: false
 ---
 

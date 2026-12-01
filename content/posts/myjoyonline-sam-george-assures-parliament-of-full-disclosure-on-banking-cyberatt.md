@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sam-george-assures-parliament-of-full-disclosure-on-banking-cyberattacks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:14:09.000Z'
-updatedAt: '2026-12-01T21:43:39.169Z'
+updatedAt: '2026-12-01T22:11:48.185Z'
 draft: false
 ---
 

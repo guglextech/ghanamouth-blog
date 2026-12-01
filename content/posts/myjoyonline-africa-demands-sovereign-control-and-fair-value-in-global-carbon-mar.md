@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/africa-demands-sovereign-control-and-fair-value-in-global-carbon-markets-ahead-of-cop32/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:28:53.000Z'
-updatedAt: '2026-12-01T21:43:39.167Z'
+updatedAt: '2026-12-01T22:11:48.080Z'
 draft: false
 ---
 

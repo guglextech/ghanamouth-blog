@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/woods-on-the-good-side-as-he-prepares-to-make-comeback/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T21:08:25.000Z'
-updatedAt: '2026-12-01T21:43:39.158Z'
+updatedAt: '2026-12-01T22:11:47.442Z'
 draft: false
 ---
 

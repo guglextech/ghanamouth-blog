@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/govt-launches-operation-unified-shield-strengthen-banking
 sourceName: 3News
 publishedAt: '2026-12-01T17:18:15.000Z'
-updatedAt: '2026-12-01T21:43:43.006Z'
+updatedAt: '2026-12-01T22:11:54.050Z'
 draft: false
 ---
 

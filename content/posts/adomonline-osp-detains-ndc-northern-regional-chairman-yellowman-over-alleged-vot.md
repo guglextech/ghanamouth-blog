@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/osp-detains-ndc-northern-regional-chairman-yellowman-over-alleged-vote-buying-during-party-elections/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T20:10:29.000Z'
-updatedAt: '2026-12-01T21:43:40.535Z'
+updatedAt: '2026-12-01T22:11:50.043Z'
 draft: false
 ---
 

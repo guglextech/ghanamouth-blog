@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2027-wwc-playoff-tournament-black-queens-go-top-with-convincing-win-over-uzbekistan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:26:38.000Z'
-updatedAt: '2026-12-01T21:43:39.163Z'
+updatedAt: '2026-12-01T22:11:47.758Z'
 draft: false
 ---
 

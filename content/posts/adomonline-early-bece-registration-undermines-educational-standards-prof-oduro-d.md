@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/early-bece-registration-undermines-educational-standards-prof-oduro-defends-two-year-ban/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T20:16:41.000Z'
-updatedAt: '2026-12-01T21:43:40.535Z'
+updatedAt: '2026-12-01T22:11:50.019Z'
 draft: false
 ---
 

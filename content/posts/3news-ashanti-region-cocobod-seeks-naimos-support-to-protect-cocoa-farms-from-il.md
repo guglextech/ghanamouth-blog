@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/ashanti-region-cocobod-seeks-naimos-support-protect-cocoa
 sourceName: 3News
 publishedAt: '2026-12-01T16:51:54.000Z'
-updatedAt: '2026-12-01T21:43:43.007Z'
+updatedAt: '2026-12-01T22:11:54.087Z'
 draft: false
 ---
 

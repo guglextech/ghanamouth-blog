@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/man-accused-of-washington-crime-spree-claimed-to-be-gta-character-police-say/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:16:36.000Z'
-updatedAt: '2026-12-01T21:43:39.168Z'
+updatedAt: '2026-12-01T22:11:48.145Z'
 draft: false
 ---
 

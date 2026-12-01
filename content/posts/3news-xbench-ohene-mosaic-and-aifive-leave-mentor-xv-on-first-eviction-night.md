@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mentor-xv-lola-performs-hero-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/radio-tv/mentor-xv-first-eviction-night'
 sourceName: 3News
 publishedAt: '2026-12-01T16:42:07.000Z'
-updatedAt: '2026-12-01T21:43:43.008Z'
+updatedAt: '2026-12-01T22:11:54.144Z'
 draft: false
 ---
 

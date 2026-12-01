@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/boako-gh1-note-2027-date'
 sourceName: 3News
 publishedAt: '2026-12-01T20:10:10.000Z'
-updatedAt: '2026-12-01T21:43:42.994Z'
+updatedAt: '2026-12-01T22:11:53.507Z'
 draft: false
 ---
 

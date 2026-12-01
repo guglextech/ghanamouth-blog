@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/canada-warns-some-public-websites-may-go-offline-after-ai-cyber-threats/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:56:19.000Z'
-updatedAt: '2026-12-01T21:43:39.170Z'
+updatedAt: '2026-12-01T22:11:48.277Z'
 draft: false
 ---
 

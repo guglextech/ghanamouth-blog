@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sam-george-announces-launch-of-operation-unified-shield-after-banking-cyberattacks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:49:38.000Z'
-updatedAt: '2026-12-01T21:43:39.171Z'
+updatedAt: '2026-12-01T22:11:48.304Z'
 draft: false
 ---
 

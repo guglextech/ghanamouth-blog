@@ -6,6 +6,7 @@ import { listArticles } from "@/lib/content/repository";
 import { categoryLabel } from "@/lib/content/categories";
 import { logoutAction } from "@/app/studio/actions";
 import { formatPostDate } from "@/components/TimeAgo";
+import { FetchNewsButton } from "@/components/studio/FetchNewsButton";
 
 export const metadata = {
   title: "Stories · Studio",
@@ -24,6 +25,7 @@ async function StoryList() {
           <h1>Your stories</h1>
         </div>
         <div className="studio-list-actions">
+          <FetchNewsButton />
           <form action={logoutAction}>
             <button type="submit" className="studio-text">
               Sign out

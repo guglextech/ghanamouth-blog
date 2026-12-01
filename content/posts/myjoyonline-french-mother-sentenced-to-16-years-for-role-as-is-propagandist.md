@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/french-mother-sentenced-to-16-years-for-role-as-is-propagandist/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:09:57.000Z'
-updatedAt: '2026-12-01T21:43:39.169Z'
+updatedAt: '2026-12-01T22:11:48.208Z'
 draft: false
 ---
 

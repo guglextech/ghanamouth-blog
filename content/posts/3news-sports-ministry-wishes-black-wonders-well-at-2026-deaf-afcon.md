@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/sports-ministry-wishes-black-wonders-well-2026-deaf'
 sourceName: 3News
 publishedAt: '2026-12-01T17:27:16.000Z'
-updatedAt: '2026-12-01T21:43:43.006Z'
+updatedAt: '2026-12-01T22:11:54.029Z'
 draft: false
 ---
 

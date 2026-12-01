@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/sports/football/sports-ministry-fully-funds-black-wonders-participation-2026
 sourceName: 3News
 publishedAt: '2026-12-01T16:43:52.000Z'
-updatedAt: '2026-12-01T21:43:43.007Z'
+updatedAt: '2026-12-01T22:11:54.118Z'
 draft: false
 ---
 

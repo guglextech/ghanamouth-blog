@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/national-council-for-parent-teacher-associations-warns-against-using-classroom-videos-to-ridicule-learners/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:20:07.000Z'
-updatedAt: '2026-12-01T21:43:39.164Z'
+updatedAt: '2026-12-01T22:11:47.802Z'
 draft: false
 ---
 

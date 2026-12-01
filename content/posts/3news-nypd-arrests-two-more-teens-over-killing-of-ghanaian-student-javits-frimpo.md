@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-11 at 19.27.07-1200x702.w
 sourceUrl: 'https://3news.com/news/diaspora/javits-frimpong-two-more-arrests'
 sourceName: 3News
 publishedAt: '2026-12-01T19:58:10.000Z'
-updatedAt: '2026-12-01T21:43:42.997Z'
+updatedAt: '2026-12-01T22:11:53.666Z'
 draft: false
 ---
 

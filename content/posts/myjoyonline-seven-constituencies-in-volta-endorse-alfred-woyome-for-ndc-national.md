@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/seven-constituencies-in-volta-endorse-alfred-woyome-for-ndc-national-vice-chairmanship/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T20:39:14.000Z'
-updatedAt: '2026-12-01T21:43:39.160Z'
+updatedAt: '2026-12-01T22:11:47.500Z'
 draft: false
 ---
 

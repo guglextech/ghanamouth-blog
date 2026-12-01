@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/global-info-analytics-not-oppose-any-regulation-sanitise
 sourceName: 3News
 publishedAt: '2026-12-01T18:18:43.000Z'
-updatedAt: '2026-12-01T21:43:43.001Z'
+updatedAt: '2026-12-01T22:11:53.820Z'
 draft: false
 ---
 

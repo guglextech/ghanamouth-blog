@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/osp-delay-could-be-a-way-to-let-ofori-atta-off-the-hook-martin-kpebu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:05:02.000Z'
-updatedAt: '2026-12-01T21:43:39.169Z'
+updatedAt: '2026-12-01T22:11:48.228Z'
 draft: false
 ---
 

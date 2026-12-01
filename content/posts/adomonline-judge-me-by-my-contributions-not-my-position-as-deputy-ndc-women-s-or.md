@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/judge-me-by-my-contributions-not-my-position-as-deputy-ndc-womens-organizer-hopeful-urges-delegates/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T21:01:48.000Z'
-updatedAt: '2026-12-01T21:43:40.534Z'
+updatedAt: '2026-12-01T22:11:49.976Z'
 draft: false
 ---
 

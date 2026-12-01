@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/gra-directs-taxpayers-23-designated-banks-amid-digital
 sourceName: 3News
 publishedAt: '2026-12-01T21:27:32.000Z'
-updatedAt: '2026-12-01T21:43:42.991Z'
+updatedAt: '2026-12-01T22:11:53.397Z'
 draft: false
 ---
 

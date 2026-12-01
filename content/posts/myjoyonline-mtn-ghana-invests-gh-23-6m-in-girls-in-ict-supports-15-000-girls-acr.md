@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mtn-ghana-invests-gh%e2%82%b523-6m-in-girls-in-ict-supports-15000-girls-across-13-regions/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T17:40:35.000Z'
-updatedAt: '2026-12-01T21:43:39.165Z'
+updatedAt: '2026-12-01T22:11:47.929Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/FAO-3-800x533.webp'
 sourceUrl: 'https://3news.com/opinion/fao-wfp-analysis-el-nino-adds-new-hunger'
 sourceName: 3News
 publishedAt: '2026-12-01T16:09:46.000Z'
-updatedAt: '2026-12-01T21:43:43.012Z'
+updatedAt: '2026-12-01T22:11:54.452Z'
 draft: false
 ---
 

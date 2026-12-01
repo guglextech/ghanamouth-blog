@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/sky-news-galamsey-documentary-aerial-1200x675.we
 sourceUrl: 'https://3news.com/news/galamsey-pays-ghc45000-month-research'
 sourceName: 3News
 publishedAt: '2026-12-01T16:25:07.000Z'
-updatedAt: '2026-12-01T21:43:43.012Z'
+updatedAt: '2026-12-01T22:11:54.398Z'
 draft: false
 ---
 

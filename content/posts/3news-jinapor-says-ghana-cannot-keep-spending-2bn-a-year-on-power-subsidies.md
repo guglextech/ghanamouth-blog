@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Jinapor-8-1200x752.webp'
 sourceUrl: 'https://3news.com/business/energy/jinapor-2bn-electricity-subsidy'
 sourceName: 3News
 publishedAt: '2026-12-01T17:57:09.000Z'
-updatedAt: '2026-12-01T21:43:43.004Z'
+updatedAt: '2026-12-01T22:11:53.902Z'
 draft: false
 ---
 

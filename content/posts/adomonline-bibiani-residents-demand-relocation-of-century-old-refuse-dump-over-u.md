@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/bibiani-residents-demand-relocation-of-century-old-refuse-dump-over-unbearable-stench/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:58:20.000Z'
-updatedAt: '2026-12-01T21:43:40.618Z'
+updatedAt: '2026-12-01T22:11:50.671Z'
 draft: false
 ---
 

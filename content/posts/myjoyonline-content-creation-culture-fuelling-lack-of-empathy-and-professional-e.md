@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/content-creation-culture-fuelling-lack-of-empathy-and-professional-ethics-maame-de-heer/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:40:21.000Z'
-updatedAt: '2026-12-01T21:43:39.163Z'
+updatedAt: '2026-12-01T22:11:47.739Z'
 draft: false
 ---
 

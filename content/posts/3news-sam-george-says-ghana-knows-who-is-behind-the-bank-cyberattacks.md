@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/yt-C1Lv19rS9aQ-1200x675.webp'
 sourceUrl: 'https://3news.com/news/sam-george-knows-who-behind-bank-cyberattacks'
 sourceName: 3News
 publishedAt: '2026-12-01T19:57:10.000Z'
-updatedAt: '2026-12-01T21:43:42.998Z'
+updatedAt: '2026-12-01T22:11:53.685Z'
 draft: false
 ---
 

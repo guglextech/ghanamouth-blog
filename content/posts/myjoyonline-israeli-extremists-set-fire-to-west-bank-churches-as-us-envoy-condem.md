@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/israeli-extremists-set-fire-to-west-bank-churches-as-us-envoy-condemns-disgusting-acts/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:49:21.000Z'
-updatedAt: '2026-12-01T21:43:39.171Z'
+updatedAt: '2026-12-01T22:11:48.326Z'
 draft: false
 ---
 

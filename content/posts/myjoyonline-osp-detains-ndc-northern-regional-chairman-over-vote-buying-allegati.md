@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/osp-detains-ndc-northern-regional-chairman-over-vote-buying-allegations/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T20:04:56.000Z'
-updatedAt: '2026-12-01T21:43:39.161Z'
+updatedAt: '2026-12-01T22:11:47.596Z'
 draft: false
 ---
 

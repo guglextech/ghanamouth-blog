@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sharing-humiliating-classroom-videos-of-learners-violates-their-rights-hilda-mensah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:41:35.000Z'
-updatedAt: '2026-12-01T21:43:39.162Z'
+updatedAt: '2026-12-01T22:11:47.696Z'
 draft: false
 ---
 

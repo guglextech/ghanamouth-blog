@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/banking-system-remains-robust-despite-coordinated-cyberattacks-sam-george/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T15:57:00.000Z'
-updatedAt: '2026-12-01T21:43:39.170Z'
+updatedAt: '2026-12-01T22:11:48.248Z'
 draft: false
 ---
 

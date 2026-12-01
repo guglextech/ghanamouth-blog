@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cyberattacks-give-govt-task-force-time-to-establish-facts-sissala-east-to-minority/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T20:08:58.000Z'
-updatedAt: '2026-12-01T21:43:39.161Z'
+updatedAt: '2026-12-01T22:11:47.576Z'
 draft: false
 ---
 

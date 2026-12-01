@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-has-identified-suspects-behind-cyberattacks-on-banks-sam-george/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T18:07:08.000Z'
-updatedAt: '2026-12-01T21:43:39.164Z'
+updatedAt: '2026-12-01T22:11:47.845Z'
 draft: false
 ---
 

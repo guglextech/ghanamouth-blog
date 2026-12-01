@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/gh%c2%a21500-daily-earnings-make-galamsey-attractive-to-youth-kaiptc-deputy-commandant/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:18:56.000Z'
-updatedAt: '2026-12-01T21:43:40.571Z'
+updatedAt: '2026-12-01T22:11:50.559Z'
 draft: false
 ---
 

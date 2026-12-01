@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/public-reception-of-heritage-series-banknotes-encouraging-bog/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:39:14.000Z'
-updatedAt: '2026-12-01T21:43:40.668Z'
+updatedAt: '2026-12-01T22:11:50.778Z'
 draft: false
 ---
 

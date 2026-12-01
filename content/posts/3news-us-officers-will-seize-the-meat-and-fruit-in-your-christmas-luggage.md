@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/us-christmas-travel-foods-you-cannot-bring'
 sourceName: 3News
 publishedAt: '2026-12-01T16:28:00.000Z'
-updatedAt: '2026-12-01T21:43:43.011Z'
+updatedAt: '2026-12-01T22:11:54.346Z'
 draft: false
 ---
 

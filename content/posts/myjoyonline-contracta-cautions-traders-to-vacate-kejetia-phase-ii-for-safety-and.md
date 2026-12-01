@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/contracta-cautions-traders-to-vacate-kejetia-phase-ii-for-safety-and-smooth-construction-works/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T16:18:52.000Z'
-updatedAt: '2026-12-01T21:43:39.168Z'
+updatedAt: '2026-12-01T22:11:48.124Z'
 draft: false
 ---
 

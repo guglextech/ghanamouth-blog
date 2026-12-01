@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/parliament-must-independently-investigate-cyberattacks-despite-govt-task-force-minority/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T19:06:25.000Z'
-updatedAt: '2026-12-01T21:43:39.161Z'
+updatedAt: '2026-12-01T22:11:47.615Z'
 draft: false
 ---
 

@@ -2,8 +2,10 @@ import { revalidatePath } from "next/cache";
 import { connection } from "next/server";
 import { NextResponse } from "next/server";
 import { ingestGhanaNews } from "@/lib/ingest/publish";
+import { isStudioAuthed } from "@/lib/studio/auth";
 
-function authorized(request: Request) {
+async function authorized(request: Request) {
+  if (await isStudioAuthed()) return true;
   const secret = process.env.INGEST_SECRET || process.env.CRON_SECRET;
   if (!secret) return process.env.NODE_ENV !== "production";
   const header = request.headers.get("authorization");
@@ -14,7 +16,7 @@ function authorized(request: Request) {
 
 async function run(request: Request) {
   await connection();
-  if (!authorized(request)) {
+  if (!(await authorized(request))) {
     return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
   }
 

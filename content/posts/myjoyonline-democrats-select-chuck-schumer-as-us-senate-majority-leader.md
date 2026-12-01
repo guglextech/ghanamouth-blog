@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/democrats-select-chuck-schumer-as-us-senate-majority-leader/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T21:02:00.000Z'
-updatedAt: '2026-12-01T21:43:39.159Z'
+updatedAt: '2026-12-01T22:11:47.462Z'
 draft: false
 ---
 
