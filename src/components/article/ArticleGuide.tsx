@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { connection } from "next/server";
 import { notFound } from "next/navigation";
@@ -11,6 +10,7 @@ import { formatGuideDate, readingMinutes } from "@/components/TimeAgo";
 import { MarkdownBody } from "@/components/article/MarkdownBody";
 import { AiTools } from "@/components/article/AiTools";
 import { PostListItem } from "@/components/blog/PostListItem";
+import { CoverImage } from "@/components/media/CoverImage";
 
 export async function ArticleGuide({ slug }: { slug: string }) {
   await connection();
@@ -66,14 +66,7 @@ export async function ArticleGuide({ slug }: { slug: string }) {
 
         {article.cover ? (
           <div className="article-hero-media">
-            <Image
-              src={article.cover}
-              alt=""
-              width={1200}
-              height={675}
-              sizes="(max-width: 720px) 100vw, 720px"
-              priority
-            />
+            <CoverImage src={article.cover} alt="" priority />
           </div>
         ) : null}
 

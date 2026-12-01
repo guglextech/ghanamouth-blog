@@ -1,7 +1,13 @@
+import { extractImages, htmlToMarkdown, stripHtml } from "@/lib/ingest/html";
+
 export type RssItem = {
   title: string;
   link: string;
   description: string;
+  contentHtml: string;
+  contentMarkdown: string;
+  image?: string;
+  images: string[];
   publishedAt: string;
 };
 
@@ -22,21 +28,17 @@ function decodeEntities(value: string) {
     .trim();
 }
 
-function stripHtml(value: string) {
-  return decodeEntities(value)
-    .replace(/<script[\s\S]*?<\/script>/gi, " ")
-    .replace(/<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
 function tagValue(block: string, tag: string) {
   const cdata = block.match(
-    new RegExp(`<${tag}[^>]*>\\s*<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>\\s*</${tag}>`, "i"),
+    new RegExp(
+      `<${tag}[^>]*>\\s*<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>\\s*</${tag}>`,
+      "i",
+    ),
   );
   if (cdata?.[1]) return decodeEntities(cdata[1]);
-  const plain = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "i"));
+  const plain = block.match(
+    new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`, "i"),
+  );
   if (plain?.[1]) return decodeEntities(plain[1]);
   return "";
 }
@@ -49,6 +51,19 @@ function linkValue(block: string) {
   const guid = tagValue(block, "guid");
   if (/^https?:\/\//i.test(guid)) return guid.trim();
   return "";
+}
+
+function mediaImage(block: string) {
+  const media =
+    block.match(/<media:content[^>]+url=["']([^"']+)["'][^>]*>/i)?.[1] ||
+    block.match(/<media:thumbnail[^>]+url=["']([^"']+)["'][^>]*>/i)?.[1] ||
+    block.match(
+      /<enclosure[^>]+type=["']image\/[^"']+["'][^>]+url=["']([^"']+)["'][^>]*>/i,
+    )?.[1] ||
+    block.match(
+      /<enclosure[^>]+url=["']([^"']+)["'][^>]+type=["']image\/[^"']+["'][^>]*>/i,
+    )?.[1];
+  return media ? decodeEntities(media) : "";
 }
 
 function toIso(value: string) {
@@ -68,23 +83,37 @@ export function parseRss(xml: string): RssItem[] {
     const title = stripHtml(tagValue(block, "title"));
     const link = linkValue(block);
     if (!title || !link) continue;
-    const description = stripHtml(
+
+    const contentHtml =
+      tagValue(block, "content:encoded") ||
+      tagValue(block, "content") ||
       tagValue(block, "description") ||
-        tagValue(block, "summary") ||
-        tagValue(block, "content:encoded") ||
-        tagValue(block, "content"),
-    );
-    const publishedAt = toIso(
-      tagValue(block, "pubDate") ||
-        tagValue(block, "published") ||
-        tagValue(block, "updated") ||
-        "",
-    );
+      tagValue(block, "summary") ||
+      "";
+
+    const descriptionHtml =
+      tagValue(block, "description") || tagValue(block, "summary") || contentHtml;
+    const description = stripHtml(descriptionHtml);
+    const images = [
+      mediaImage(block),
+      ...extractImages(contentHtml),
+      ...extractImages(descriptionHtml),
+    ].filter((src, index, all) => src && all.indexOf(src) === index);
+
     items.push({
       title,
       link,
-      description: description.slice(0, 600),
-      publishedAt,
+      description,
+      contentHtml,
+      contentMarkdown: htmlToMarkdown(contentHtml || descriptionHtml),
+      image: images[0],
+      images,
+      publishedAt: toIso(
+        tagValue(block, "pubDate") ||
+          tagValue(block, "published") ||
+          tagValue(block, "updated") ||
+          "",
+      ),
     });
   }
   return items;
@@ -93,7 +122,8 @@ export function parseRss(xml: string): RssItem[] {
 export async function fetchRss(feedUrl: string): Promise<RssItem[]> {
   const response = await fetch(feedUrl, {
     headers: {
-      Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml",
+      Accept:
+        "application/rss+xml, application/atom+xml, application/xml, text/xml",
       "User-Agent": "GhanaMouthBot/1.0 (+https://www.ghanamouth.blog)",
     },
     cache: "no-store",

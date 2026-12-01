@@ -1,9 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Article } from "@/lib/content/types";
 import { categoryLabel } from "@/lib/content/categories";
 import { articlePath } from "@/lib/content/paths";
 import { formatGuideDate, readingMinutes } from "@/components/TimeAgo";
+import { CoverImage } from "@/components/media/CoverImage";
 
 export function PostListItem({ article }: { article: Article }) {
   return (
@@ -14,13 +14,7 @@ export function PostListItem({ article }: { article: Article }) {
     >
       {article.cover ? (
         <div className="post-row-media">
-          <Image
-            src={article.cover}
-            alt=""
-            width={220}
-            height={148}
-            sizes="(max-width: 640px) 96px, 140px"
-          />
+          <CoverImage src={article.cover} alt="" />
         </div>
       ) : null}
       <div className="post-row-copy">

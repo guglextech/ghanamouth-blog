@@ -580,6 +580,30 @@ img {
   text-underline-offset: 2px;
 }
 
+.article-md-figure {
+  display: block;
+  margin: 1.1rem 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.article-md-figure img,
+.article-hero-media img,
+.post-row-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.article-md-figure img {
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  background: var(--panel);
+}
+
 .article-md ul,
 .article-md ol {
   padding-left: 1.1rem;

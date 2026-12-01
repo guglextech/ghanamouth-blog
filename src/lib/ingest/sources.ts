@@ -36,6 +36,3 @@ export const NEWS_SOURCES: NewsSource[] = [
     defaultTag: "politics",
   },
 ];
-
-export const INGEST_LIMIT_PER_RUN = 10;
-export const INGEST_LIMIT_PER_SOURCE = 3;
