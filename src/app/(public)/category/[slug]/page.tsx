@@ -23,26 +23,34 @@ export async function generateMetadata({ params }: Props) {
   };
 }
 
-export default async function CategoryPage({ params, searchParams }: Props) {
+function CategoryFallback() {
+  return (
+    <div className="blog-page">
+      <p className="blog-count">Loading…</p>
+    </div>
+  );
+}
+
+async function CategoryContent({ params, searchParams }: Props) {
   const { slug } = await params;
   if (!isCategory(slug)) notFound();
   const category = categoryCatalog.find((item) => item.slug === slug)!;
 
   return (
-    <Suspense
-      fallback={
-        <div className="blog-page">
-          <p className="blog-count">Loading…</p>
-        </div>
-      }
-    >
-      <BlogIndex
-        searchParams={searchParams}
-        eyebrow={category.name}
-        title={category.name}
-        description={category.description}
-        lockedCategory={slug}
-      />
+    <BlogIndex
+      searchParams={searchParams}
+      eyebrow={category.name}
+      title={category.name}
+      description={category.description}
+      lockedCategory={slug}
+    />
+  );
+}
+
+export default function CategoryPage({ params, searchParams }: Props) {
+  return (
+    <Suspense fallback={<CategoryFallback />}>
+      <CategoryContent params={params} searchParams={searchParams} />
     </Suspense>
   );
 }

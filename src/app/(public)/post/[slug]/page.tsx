@@ -50,8 +50,8 @@ export default function PostPage({ params }: Props) {
   return (
     <Suspense
       fallback={
-        <div className="container section">
-          <p className="story-meta">Loading story…</p>
+        <div className="blog-page">
+          <p className="blog-count">Loading story…</p>
         </div>
       }
     >
