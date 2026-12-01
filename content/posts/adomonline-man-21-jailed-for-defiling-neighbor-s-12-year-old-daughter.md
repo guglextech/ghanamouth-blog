@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/man-21-jailed-for-defiling-neighbors-12-year-old-daughter/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:24:39.000Z'
-updatedAt: '2026-12-01T15:50:38.564Z'
+updatedAt: '2026-12-01T21:43:40.681Z'
 draft: false
 ---
 

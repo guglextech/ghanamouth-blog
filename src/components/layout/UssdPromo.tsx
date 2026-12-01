@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { Cancel01Icon } from "@hugeicons/core-free-icons";
+import { UssdQr } from "@/components/layout/UssdQr";
 
 const USSD_CODE = "*714*22#";
 const STORAGE_KEY = "gm-ussd-promo-dismissed";
@@ -49,8 +50,8 @@ export function UssdPromo() {
         <HugeiconsIcon icon={Cancel01Icon} size={14} strokeWidth={1.8} />
       </button>
 
-      <div className="ussd-promo-qr">
-        <img src="/ussd-714.png" alt={`QR code for ${USSD_CODE}`} width={88} height={88} />
+      <div className="ussd-promo-qr" aria-hidden={false}>
+        <UssdQr className="ussd-promo-qr-mark" />
       </div>
 
       <p className="ussd-promo-kicker">Dial</p>

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/minerals-commission-ceo-pushes-investment-across-mining
 sourceName: 3News
 publishedAt: '2026-12-01T15:03:42.000Z'
-updatedAt: '2026-12-01T15:50:40.728Z'
+updatedAt: '2026-12-01T21:43:43.042Z'
 draft: false
 ---
 

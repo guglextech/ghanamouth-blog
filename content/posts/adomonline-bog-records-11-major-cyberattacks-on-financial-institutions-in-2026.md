@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bog-records-11-major-cyberattacks-on-financial-institutions-in-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:30:57.000Z'
-updatedAt: '2026-12-01T15:50:38.560Z'
+updatedAt: '2026-12-01T21:43:40.674Z'
 draft: false
 ---
 

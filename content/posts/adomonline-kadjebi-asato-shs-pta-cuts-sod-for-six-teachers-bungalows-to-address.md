@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/kadjebi-asato-shs-pta-cuts-sod-for-six-teachers-bungalows-to-address-accommodation-shortage/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:07:11.000Z'
-updatedAt: '2026-12-01T15:50:38.519Z'
+updatedAt: '2026-12-01T21:43:40.599Z'
 draft: false
 ---
 

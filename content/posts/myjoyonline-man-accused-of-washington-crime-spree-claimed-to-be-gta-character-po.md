@@ -1,0 +1,56 @@
+---
+title: 'Man accused of Washington crime spree claimed to be GTA character, police say'
+description: >-
+  A man who allegedly referred to himself as a character from the video game
+  Grand Theft Auto (GTA) 6 during a suspected crime spree in Washington DC, has
+  been arrested.
+slug: >-
+  myjoyonline-man-accused-of-washington-crime-spree-claimed-to-be-gta-character-po
+category: news
+tags:
+  - ghana
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-112.png'
+sourceUrl: >-
+  https://www.myjoyonline.com/man-accused-of-washington-crime-spree-claimed-to-be-gta-character-police-say/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-01T16:16:36.000Z'
+updatedAt: '2026-12-01T21:43:39.168Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/man-accused-of-washington-crime-spree-claimed-to-be-gta-character-police-say/). Full feed content with attribution.
+A man who allegedly referred to himself as a character from the video game Grand Theft Auto (GTA) 6 during a suspected crime spree in Washington DC, has been arrested.
+
+Dutch Dowdell, 21, is accused of carrying car theft and home burglaries on Thanksgiving last week, as well as unarmed carjacking and being found in possession of a controlled substance. A judge has ordered he be held without bail.
+
+During one of the alleged home burglaries, court documents show Dowdell referred to himself as Jason Duval, a main character in GTA 6.
+
+His arrest followed warnings from law enforcement around the game’s release last month, telling fans not to bring the game’s violence onto city streets.
+
+According to court documents, Washington’s Metropolitan Police Department was alerted to an alleged carjacking in the early hours of 26 November.
+
+A man told police that a bloody-nosed man, identified as Dowdell, had entered the car after hailing a ride from the car service Lyft.
+
+An argument allegedly led Dowdell to exit the car, punch the driver in the face and “yank” him out of the vehicle before driving off.
+
+While police responded to that incident, they received another call about a home burglary nearby, and after arriving to the house, found the allegedly stolen vehicle out front.
+
+The court documents state that a woman who was sleeping at the time of the break-in said Dowdell introduced himself as Jason Duval and said “he was there to save them”, before he fled on foot.
+
+She told police her ring camera showed him “forcefully kick the front door several times and use his shoulder to ram the door until entry was gained”.
+
+Police then received another call about another suspected burglary at a home just a few minutes’ walk from where they were and arrested Dowdell shortly afterwards.
+
+The woman there told police a loud sound had woken her up and noticed the suspect, who had a bloody nose walking through her room holding a green bottle and smelling of alcohol.
+
+She called police after a brief argument between the two, in which he told her it was his family’s home and instructed her to go back to bed, the court documents show.
+
+During a search of Dowdell, police said they located five small zip log bags with a white powdery substance in his front right pocket and another hidden in his right sock. A drug test later yielded positive results for cocaine.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-112.png)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/man-accused-of-washington-crime-spree-claimed-to-be-gta-character-police-say/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/man-accused-of-washington-crime-spree-claimed-to-be-gta-character-police-say/)

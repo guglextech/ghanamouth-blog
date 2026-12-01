@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mttd-to-crack-down-on-underage-pragya-riders-owners-in-bibiani/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:41:59.000Z'
-updatedAt: '2026-12-01T15:50:38.550Z'
+updatedAt: '2026-12-01T21:43:40.661Z'
 draft: false
 ---
 

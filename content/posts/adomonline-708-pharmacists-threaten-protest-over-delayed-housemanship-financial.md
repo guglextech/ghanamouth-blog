@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/708-pharmacists-threaten-protest-over-delayed-housemanship-financial-clearance/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:45:06.000Z'
-updatedAt: '2026-12-01T15:50:38.546Z'
+updatedAt: '2026-12-01T21:43:40.651Z'
 draft: false
 ---
 

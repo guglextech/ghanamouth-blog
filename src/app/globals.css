@@ -851,17 +851,30 @@ img {
 }
 
 .ussd-promo-qr {
-  width: 88px;
-  height: 88px;
-  margin: 0 auto 0.55rem;
-  padding: 0.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 7.75rem;
+  height: 7.75rem;
+  margin: 0.15rem auto 0.7rem;
+  padding: 0.55rem;
   background: #fff;
-  border-radius: 8px;
+  border: 1px solid rgba(23, 23, 23, 0.07);
+  border-radius: 18px;
+  line-height: 0;
+  overflow: hidden;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.85),
+    0 1px 2px rgba(15, 15, 18, 0.04),
+    0 12px 28px rgba(15, 15, 18, 0.07);
 }
 
-.ussd-promo-qr img {
+.ussd-promo-qr-mark {
+  display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  flex: 0 0 auto;
 }
 
 .ussd-promo-kicker {
