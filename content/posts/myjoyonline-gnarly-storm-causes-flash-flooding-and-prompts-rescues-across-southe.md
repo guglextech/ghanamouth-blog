@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gnarly-storm-causes-flash-flooding-and-prompts-rescues-across-southern-california/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:57:22.000Z'
-updatedAt: '2026-12-02T16:21:46.602Z'
+updatedAt: '2026-12-02T16:29:45.926Z'
 draft: false
 ---
 

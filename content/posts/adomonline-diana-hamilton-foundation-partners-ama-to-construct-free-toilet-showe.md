@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/diana-hamilton-foundation-partners-ama-to-construct-free-toilet-shower-facilities-for-kayayei-market-women-at-tuesday-market/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T14:31:05.000Z'
-updatedAt: '2026-12-02T16:21:48.675Z'
+updatedAt: '2026-12-02T16:29:48.425Z'
 draft: false
 ---
 

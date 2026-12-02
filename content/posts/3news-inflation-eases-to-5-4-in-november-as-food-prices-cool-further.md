@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Dr Iddrisu-4-1200x963.webp'
 sourceUrl: 'https://3news.com/business/economy/november-inflation-eases-5-4-percent'
 sourceName: 3News
 publishedAt: '2026-12-02T12:58:35.000Z'
-updatedAt: '2026-12-02T16:21:53.197Z'
+updatedAt: '2026-12-02T16:29:53.203Z'
 draft: false
 ---
 

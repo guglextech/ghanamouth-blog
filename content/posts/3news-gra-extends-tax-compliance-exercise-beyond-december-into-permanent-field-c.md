@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/economy/gra-extends-tax-compliance-exercise-beyond-december
 sourceName: 3News
 publishedAt: '2026-12-02T15:30:16.000Z'
-updatedAt: '2026-12-02T16:21:52.282Z'
+updatedAt: '2026-12-02T16:29:52.127Z'
 draft: false
 ---
 

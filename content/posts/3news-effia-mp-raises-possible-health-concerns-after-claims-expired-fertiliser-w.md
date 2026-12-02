@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/safeimagekit-Effia MP-1200x675.webp'
 sourceUrl: 'https://3news.com/news/effia-mp-raises-possible-health-concerns-after-claims'
 sourceName: 3News
 publishedAt: '2026-12-02T13:48:10.000Z'
-updatedAt: '2026-12-02T16:21:52.542Z'
+updatedAt: '2026-12-02T16:29:52.526Z'
 draft: false
 ---
 

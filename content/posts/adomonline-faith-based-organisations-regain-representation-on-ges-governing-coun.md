@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/faith-based-organisations-regain-representation-on-ges-governing-council/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T13:14:04.000Z'
-updatedAt: '2026-12-02T16:21:49.060Z'
+updatedAt: '2026-12-02T16:29:48.703Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/neutral-asontem-never-presented-us-testing-cocobod-clarifies
 sourceName: 3News
 publishedAt: '2026-12-02T15:29:50.000Z'
-updatedAt: '2026-12-02T16:21:52.282Z'
+updatedAt: '2026-12-02T16:29:52.167Z'
 draft: false
 ---
 

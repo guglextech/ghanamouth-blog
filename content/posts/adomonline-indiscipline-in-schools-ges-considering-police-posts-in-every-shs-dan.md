@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/indiscipline-in-schools-ges-considering-police-posts-in-every-shs-daniel-fenyi/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:09:17.000Z'
-updatedAt: '2026-12-02T16:21:49.984Z'
+updatedAt: '2026-12-02T16:29:49.606Z'
 draft: false
 ---
 

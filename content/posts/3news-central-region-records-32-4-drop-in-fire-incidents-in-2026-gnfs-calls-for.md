@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Mary Attigah-792x1080.webp'
 sourceUrl: 'https://3news.com/news/central-region-records-32-4-percent-drop-fire'
 sourceName: 3News
 publishedAt: '2026-12-02T14:54:58.000Z'
-updatedAt: '2026-12-02T16:21:52.343Z'
+updatedAt: '2026-12-02T16:29:52.327Z'
 draft: false
 ---
 

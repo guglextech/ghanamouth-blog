@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/obuasi-shts-case-what-we-know-about-ges-report-dna-test-and-docket/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T13:37:57.000Z'
-updatedAt: '2026-12-02T16:21:48.755Z'
+updatedAt: '2026-12-02T16:29:48.507Z'
 draft: false
 ---
 

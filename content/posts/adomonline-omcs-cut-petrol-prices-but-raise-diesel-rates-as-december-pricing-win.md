@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/omcs-cut-petrol-prices-but-raise-diesel-rates-as-december-pricing-window-begins/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T13:41:34.000Z'
-updatedAt: '2026-12-02T16:21:48.714Z'
+updatedAt: '2026-12-02T16:29:48.464Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nya-strengthens-youth-representation-through-ghana-youth-federation-regional-committees/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:39:00.000Z'
-updatedAt: '2026-12-02T16:21:45.941Z'
+updatedAt: '2026-12-02T16:29:45.597Z'
 draft: false
 ---
 

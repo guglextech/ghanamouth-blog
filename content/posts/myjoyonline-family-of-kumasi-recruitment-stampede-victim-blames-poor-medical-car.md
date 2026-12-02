@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/family-of-kumasi-recruitment-stampede-victim-blames-poor-medical-care-for-her-death/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:30:15.000Z'
-updatedAt: '2026-12-02T16:21:44.867Z'
+updatedAt: '2026-12-02T16:29:44.261Z'
 draft: false
 ---
 

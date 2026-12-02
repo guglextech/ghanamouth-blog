@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/osman-ayariga-urges-ministries-to-establish-youth-desks-to-strengthen-participation-in-governance/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:40:00.000Z'
-updatedAt: '2026-12-02T16:21:45.284Z'
+updatedAt: '2026-12-02T16:29:44.879Z'
 draft: false
 ---
 

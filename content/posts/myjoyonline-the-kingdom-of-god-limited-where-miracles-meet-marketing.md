@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-kingdom-of-god-limited-where-miracles-meet-marketing/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:04:56.000Z'
-updatedAt: '2026-12-02T16:21:44.861Z'
+updatedAt: '2026-12-02T16:29:43.990Z'
 draft: false
 ---
 

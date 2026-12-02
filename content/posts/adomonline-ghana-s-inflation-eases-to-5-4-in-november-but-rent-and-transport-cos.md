@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanas-inflation-eases-to-5-4-in-november-but-rent-and-transport-costs-remain-high/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T15:46:55.000Z'
-updatedAt: '2026-12-02T16:21:48.276Z'
+updatedAt: '2026-12-02T16:29:48.060Z'
 draft: false
 ---
 

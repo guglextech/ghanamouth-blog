@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-cyberattacks-expose-security-gaps-in-digital-payment-systems-cybersecurity-consultant/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:13:54.000Z'
-updatedAt: '2026-12-02T16:21:45.653Z'
+updatedAt: '2026-12-02T16:29:45.210Z'
 draft: false
 ---
 
