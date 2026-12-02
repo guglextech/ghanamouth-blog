@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/crime/twifo-praso-deaths-commander-promises-probe'
 sourceName: 3News
 publishedAt: '2026-12-02T05:48:12.000Z'
-updatedAt: '2026-12-02T11:03:35.492Z'
+updatedAt: '2026-12-02T11:04:29.727Z'
 draft: false
 ---
 

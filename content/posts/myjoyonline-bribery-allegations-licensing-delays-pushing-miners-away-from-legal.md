@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bribery-allegations-licensing-delays-pushing-miners-away-from-legal-operations-erastus-asare-donkor/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:54:13.000Z'
-updatedAt: '2026-12-02T11:03:28.189Z'
+updatedAt: '2026-12-02T11:04:22.819Z'
 draft: false
 ---
 

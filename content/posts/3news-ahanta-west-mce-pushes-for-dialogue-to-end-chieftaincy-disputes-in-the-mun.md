@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/ahanta-west-mce-pushes-dialogue-end-chieftaincy-disputes
 sourceName: 3News
 publishedAt: '2026-12-01T20:20:45.000Z'
-updatedAt: '2026-12-02T11:03:35.901Z'
+updatedAt: '2026-12-02T11:04:30.158Z'
 draft: false
 ---
 

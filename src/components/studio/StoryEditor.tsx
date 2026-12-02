@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
 import {
   Bold,
@@ -91,13 +90,13 @@ export function StoryEditor({
     <>
     <form action={saveArticleAction} className="studio">
       <header className="studio-bar">
-        <Link href="/studio" className="studio-back">
-          Stories
-        </Link>
-        <div className="studio-bar-actions">
+        <div className="studio-bar-label">
+          <p className="studio-kicker">{article ? "Editing" : "New story"}</p>
           {mounted && saved ? (
             <span className="studio-saved">Saved</span>
           ) : null}
+        </div>
+        <div className="studio-bar-actions">
           <label className="studio-toggle">
             <input type="checkbox" name="draft" defaultChecked={article?.draft} />
             <span className="studio-toggle-track" aria-hidden />

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/abandoned-ntranoa-community-day-shs-project-lies-overgrown-with-weeds/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:57:30.000Z'
-updatedAt: '2026-12-02T11:03:28.188Z'
+updatedAt: '2026-12-02T11:04:22.786Z'
 draft: false
 ---
 

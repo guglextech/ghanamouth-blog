@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2027-budget-lacks-metric-to-track-job-creation-cps/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:22:13.000Z'
-updatedAt: '2026-12-02T11:03:28.953Z'
+updatedAt: '2026-12-02T11:04:23.651Z'
 draft: false
 ---
 

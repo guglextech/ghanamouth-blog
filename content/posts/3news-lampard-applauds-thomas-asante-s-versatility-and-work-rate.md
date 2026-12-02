@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Screenshot-2026-10-16-044754-800x530.webp'
 sourceUrl: 'https://3news.com/sports/lampard-applauds-thomas-asantes-versatility-work-rate'
 sourceName: 3News
 publishedAt: '2026-12-02T09:53:15.000Z'
-updatedAt: '2026-12-02T11:03:34.596Z'
+updatedAt: '2026-12-02T11:04:28.800Z'
 draft: false
 ---
 

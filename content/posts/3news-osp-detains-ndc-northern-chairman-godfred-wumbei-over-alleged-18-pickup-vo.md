@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/wumbei-osp-collage-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/osp-detains-ndc-northern-chairman-yellowman'
 sourceName: 3News
 publishedAt: '2026-12-01T22:48:15.000Z'
-updatedAt: '2026-12-02T11:03:35.637Z'
+updatedAt: '2026-12-02T11:04:29.946Z'
 draft: false
 ---
 

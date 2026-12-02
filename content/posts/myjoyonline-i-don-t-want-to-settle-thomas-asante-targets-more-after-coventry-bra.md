@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-dont-want-to-settle-thomas-asante-targets-more-after-coventry-brace/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T09:55:51.000Z'
-updatedAt: '2026-12-02T11:03:28.585Z'
+updatedAt: '2026-12-02T11:04:23.292Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-reference-rate-plunges-to-8-77-boosting-prospects-for-cheaper-loans/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:01:00.000Z'
-updatedAt: '2026-12-02T11:03:29.596Z'
+updatedAt: '2026-12-02T11:04:24.275Z'
 draft: false
 ---
 

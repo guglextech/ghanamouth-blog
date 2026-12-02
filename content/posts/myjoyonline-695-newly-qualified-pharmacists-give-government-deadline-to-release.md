@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/695-newly-qualified-pharmacists-give-government-deadline-to-release-funds-for-housemanship/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T09:14:49.000Z'
-updatedAt: '2026-12-02T11:03:28.696Z'
+updatedAt: '2026-12-02T11:04:23.409Z'
 draft: false
 ---
 

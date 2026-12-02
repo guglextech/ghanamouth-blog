@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/minority-rejects-proposed-five-year-presidential-parliamentary-terms/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T19:00:57.000Z'
-updatedAt: '2026-12-02T11:03:32.520Z'
+updatedAt: '2026-12-02T11:04:27.004Z'
 draft: false
 ---
 

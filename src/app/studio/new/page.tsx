@@ -1,6 +1,5 @@
 import { Suspense } from "react";
-import { redirect } from "next/navigation";
-import { isStudioAuthed } from "@/lib/studio/auth";
+import { StudioShell } from "@/components/studio/StudioShell";
 import { StudioEditor } from "@/components/studio/StudioEditor";
 
 export const metadata = {
@@ -9,13 +8,18 @@ export const metadata = {
 };
 
 async function NewStory() {
-  if (!(await isStudioAuthed())) redirect("/studio/login");
-  return <StudioEditor />;
+  return (
+    <StudioShell mode="new">
+      <StudioEditor />
+    </StudioShell>
+  );
 }
 
 export default function NewStoryPage() {
   return (
-    <Suspense fallback={<main className="studio-login">Loading editor…</main>}>
+    <Suspense
+      fallback={<div className="studio-desk studio-desk-loading">Loading editor…</div>}
+    >
       <NewStory />
     </Suspense>
   );

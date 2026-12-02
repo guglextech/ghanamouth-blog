@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/stratcomm-africa-makes-ghana-club-100-list-for-fourth-time-ranks-38th/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:26:00.000Z'
-updatedAt: '2026-12-02T11:03:29.468Z'
+updatedAt: '2026-12-02T11:04:24.117Z'
 draft: false
 ---
 

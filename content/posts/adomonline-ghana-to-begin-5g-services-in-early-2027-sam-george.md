@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-to-begin-5g-services-in-early-2027-sam-george/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:33:04.000Z'
-updatedAt: '2026-12-02T11:03:31.926Z'
+updatedAt: '2026-12-02T11:04:26.430Z'
 draft: false
 ---
 

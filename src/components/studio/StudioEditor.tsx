@@ -7,7 +7,7 @@ const StoryEditor = dynamic(
   () => import("@/components/studio/StoryEditor").then((mod) => mod.StoryEditor),
   {
     ssr: false,
-    loading: () => <main className="studio-login">Loading editor…</main>,
+    loading: () => <div className="studio-empty-stage">Loading editor…</div>,
   },
 );
 

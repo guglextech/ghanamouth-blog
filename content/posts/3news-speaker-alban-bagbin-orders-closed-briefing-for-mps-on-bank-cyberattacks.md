@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/bagbin-orders-closed-briefing-bank-cyberattacks
 sourceName: 3News
 publishedAt: '2026-12-02T05:46:12.000Z'
-updatedAt: '2026-12-02T11:03:35.553Z'
+updatedAt: '2026-12-02T11:04:29.804Z'
 draft: false
 ---
 

@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import { notFound, redirect } from "next/navigation";
 import { isStudioAuthed } from "@/lib/studio/auth";
 import { getArticle } from "@/lib/content/repository";
+import { StudioShell } from "@/components/studio/StudioShell";
 import { StudioEditor } from "@/components/studio/StudioEditor";
 
 export const metadata = {
@@ -21,7 +22,12 @@ async function EditStory({
   const { saved } = await searchParams;
   const article = await getArticle(slug, { includeDrafts: true });
   if (!article) notFound();
-  return <StudioEditor article={article} saved={saved === "1"} />;
+
+  return (
+    <StudioShell mode="edit" activeSlug={article.slug}>
+      <StudioEditor article={article} saved={saved === "1"} />
+    </StudioShell>
+  );
 }
 
 export default function EditStoryPage({
@@ -32,7 +38,9 @@ export default function EditStoryPage({
   searchParams: Promise<{ saved?: string }>;
 }) {
   return (
-    <Suspense fallback={<main className="studio-login">Loading editor…</main>}>
+    <Suspense
+      fallback={<div className="studio-desk studio-desk-loading">Loading editor…</div>}
+    >
       <EditStory params={params} searchParams={searchParams} />
     </Suspense>
   );

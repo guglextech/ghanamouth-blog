@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/anti-lgbtq-bill-sparks-fresh-clash-between-sam-george-and-afenyo-markin-in-parliament/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T06:41:51.000Z'
-updatedAt: '2026-12-02T11:03:32.105Z'
+updatedAt: '2026-12-02T11:04:26.653Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/weak-political-leadership-undermining-ghanas-fight-against-galamsey-a-rocha-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:17:23.000Z'
-updatedAt: '2026-12-02T11:03:28.528Z'
+updatedAt: '2026-12-02T11:04:23.233Z'
 draft: false
 ---
 

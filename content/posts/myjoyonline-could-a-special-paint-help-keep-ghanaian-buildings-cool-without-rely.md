@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/could-a-special-paint-help-keep-ghanaian-buildings-cool-without-relying-heavily-on-air-conditioning/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:24:29.000Z'
-updatedAt: '2026-12-02T11:03:28.445Z'
+updatedAt: '2026-12-02T11:04:23.138Z'
 draft: false
 ---
 

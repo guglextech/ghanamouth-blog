@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/honouring-national-heroes-or-rewriting-history-the-heritage-cedi-controversy-and-a-failure-of-accountability/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:41:07.000Z'
-updatedAt: '2026-12-02T11:03:28.299Z'
+updatedAt: '2026-12-02T11:04:22.985Z'
 draft: false
 ---
 

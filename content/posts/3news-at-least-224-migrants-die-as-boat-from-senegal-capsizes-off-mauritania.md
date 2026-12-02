@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/mauritania-migrant-boat-capsize-224-dead'
 sourceName: 3News
 publishedAt: '2026-12-02T05:51:12.000Z'
-updatedAt: '2026-12-02T11:03:35.407Z'
+updatedAt: '2026-12-02T11:04:29.640Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-earns-billions-from-gold-it-spends-pesewas-on-the-damage/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T09:40:34.000Z'
-updatedAt: '2026-12-02T11:03:28.641Z'
+updatedAt: '2026-12-02T11:04:23.350Z'
 draft: false
 ---
 

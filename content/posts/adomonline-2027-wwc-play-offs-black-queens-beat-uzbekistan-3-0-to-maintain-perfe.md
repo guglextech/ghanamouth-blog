@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-wwc-play-offs-black-queens-beat-uzbekistan-3-0-to-maintain-perfect/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T18:39:47.000Z'
-updatedAt: '2026-12-02T11:03:32.579Z'
+updatedAt: '2026-12-02T11:04:27.065Z'
 draft: false
 ---
 

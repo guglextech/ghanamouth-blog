@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-arrests-nine-students-over-assault-on-adu-gyamfi-shs-teacher/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:09:05.000Z'
-updatedAt: '2026-12-02T11:03:31.987Z'
+updatedAt: '2026-12-02T11:04:26.489Z'
 draft: false
 ---
 
