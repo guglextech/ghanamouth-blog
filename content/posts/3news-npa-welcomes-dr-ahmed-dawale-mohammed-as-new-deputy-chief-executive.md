@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/npa-welcomes-ahmed-dawale-mohammed'
 sourceName: 3News
 publishedAt: '2026-12-02T07:18:12.000Z'
-updatedAt: '2026-12-02T11:04:29.193Z'
+updatedAt: '2026-12-02T11:21:23.491Z'
 draft: false
 ---
 

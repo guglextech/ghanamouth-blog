@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/adu-gyamfi-shs-investigates-assault-on-teacher-after-evening-prep/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T21:17:34.000Z'
-updatedAt: '2026-12-02T11:04:26.714Z'
+updatedAt: '2026-12-02T11:21:19.905Z'
 draft: false
 ---
 

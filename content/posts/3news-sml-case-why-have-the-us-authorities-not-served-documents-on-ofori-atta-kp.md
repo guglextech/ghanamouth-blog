@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/kpebu kpebu-3-640x457.webp'
 sourceUrl: 'https://3news.com/news/sml-case-why-us-authorities-not-served-documents'
 sourceName: 3News
 publishedAt: '2026-12-02T09:36:17.000Z'
-updatedAt: '2026-12-02T11:04:28.927Z'
+updatedAt: '2026-12-02T11:21:23.257Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wontumis-prosecution-appears-politically-motivated-not-driven-by-galamsey-concerns-a-rocha-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:45:41.000Z'
-updatedAt: '2026-12-02T11:04:22.878Z'
+updatedAt: '2026-12-02T11:21:16.096Z'
 draft: false
 ---
 

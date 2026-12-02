@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-arrest-nine-adu-gyamfi-shs-students-as-ges-investigates-teacher-assault/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T07:18:21.000Z'
-updatedAt: '2026-12-02T11:04:23.802Z'
+updatedAt: '2026-12-02T11:21:17.046Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/police-impound-cars-copied-number-plates-traffitech'
 sourceName: 3News
 publishedAt: '2026-12-02T05:49:12.000Z'
-updatedAt: '2026-12-02T11:04:29.698Z'
+updatedAt: '2026-12-02T11:21:24.023Z'
 draft: false
 ---
 

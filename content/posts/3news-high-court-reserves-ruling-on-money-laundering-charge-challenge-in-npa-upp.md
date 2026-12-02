@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/osp-npa-uppf-case-money-laundering-ruling'
 sourceName: 3News
 publishedAt: '2026-12-02T07:19:12.000Z'
-updatedAt: '2026-12-02T11:04:29.145Z'
+updatedAt: '2026-12-02T11:21:23.458Z'
 draft: false
 ---
 

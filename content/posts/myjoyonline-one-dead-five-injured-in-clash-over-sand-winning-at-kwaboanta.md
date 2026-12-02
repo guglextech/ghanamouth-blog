@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/one-dead-five-injured-in-clash-over-sand-winning-at-kwaboanta/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:14:51.000Z'
-updatedAt: '2026-12-02T11:04:23.261Z'
+updatedAt: '2026-12-02T11:21:16.471Z'
 draft: false
 ---
 

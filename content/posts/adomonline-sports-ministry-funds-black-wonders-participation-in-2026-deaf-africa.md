@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/sports-ministry-funds-black-wonders-participation-in-2026-deaf-african-football-cup-of-nations/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T05:28:43.000Z'
-updatedAt: '2026-12-02T11:04:26.682Z'
+updatedAt: '2026-12-02T11:21:19.863Z'
 draft: false
 ---
 

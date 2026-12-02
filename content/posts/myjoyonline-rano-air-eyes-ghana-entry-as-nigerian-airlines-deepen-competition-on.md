@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/rano-air-eyes-ghana-entry-as-nigerian-airlines-deepen-competition-on-accra-route/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:41:28.000Z'
-updatedAt: '2026-12-02T11:04:22.950Z'
+updatedAt: '2026-12-02T11:21:16.125Z'
 draft: false
 ---
 

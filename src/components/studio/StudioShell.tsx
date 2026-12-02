@@ -24,14 +24,23 @@ export async function StudioShell({
   return (
     <div className="studio-desk" data-mode={mode}>
       <header className="studio-topbar">
-        <Link href="/studio" className="studio-brand">
-          GhanaMouth Studio
-        </Link>
+        <div className="studio-topbar-start">
+          {mode !== "list" ? (
+            <Link href="/studio" className="studio-back-link">
+              Stories
+            </Link>
+          ) : null}
+          <Link href="/studio" className="studio-brand">
+            <span className="studio-brand-full">GhanaMouth Studio</span>
+            <span className="studio-brand-short">Studio</span>
+          </Link>
+        </div>
         <div className="studio-topbar-actions">
           <FetchNewsButton />
           <form action={logoutAction}>
             <button type="submit" className="studio-text">
-              Sign out
+              <span className="studio-label-full">Sign out</span>
+              <span className="studio-label-short">Out</span>
             </button>
           </form>
           <Link
@@ -39,7 +48,8 @@ export async function StudioShell({
             className="studio-publish"
             data-active={mode === "new" ? "true" : "false"}
           >
-            New story
+            <span className="studio-label-full">New story</span>
+            <span className="studio-label-short">New</span>
           </Link>
         </div>
       </header>
@@ -47,8 +57,10 @@ export async function StudioShell({
       <div className="studio-split">
         <aside className="studio-rail" aria-label="Stories">
           <div className="studio-rail-head">
-            <h1>Stories</h1>
-            <p>{articles.length} total</p>
+            <div>
+              <h1>Stories</h1>
+              <p>{articles.length} total</p>
+            </div>
           </div>
           <ul className="studio-rail-list">
             {articles.length === 0 ? (

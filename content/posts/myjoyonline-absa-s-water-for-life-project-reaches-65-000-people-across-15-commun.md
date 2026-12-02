@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/absas-water-for-life-project-reaches-65000-people-across-15-communities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:35:00.000Z'
-updatedAt: '2026-12-02T11:04:24.069Z'
+updatedAt: '2026-12-02T11:21:17.327Z'
 draft: false
 ---
 

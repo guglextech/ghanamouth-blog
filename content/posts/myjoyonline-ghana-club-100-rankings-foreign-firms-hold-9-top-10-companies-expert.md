@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-club-100-rankings-foreign-firms-hold-9-top-10-companies-expert-urges-tax-relief-for-local-business/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:35:08.000Z'
-updatedAt: '2026-12-02T11:04:24.040Z'
+updatedAt: '2026-12-02T11:21:17.296Z'
 draft: false
 ---
 

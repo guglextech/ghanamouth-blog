@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/adb-head-of-marketing-mohammed-ali-earns-phd-in-marketing-from-upsa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T06:11:58.000Z'
-updatedAt: '2026-12-02T11:04:23.858Z'
+updatedAt: '2026-12-02T11:21:17.110Z'
 draft: false
 ---
 

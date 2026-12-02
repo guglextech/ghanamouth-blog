@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ofori-attas-lawyer-demands-osp-apology-over-sml-case/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T06:08:56.000Z'
-updatedAt: '2026-12-02T11:04:23.887Z'
+updatedAt: '2026-12-02T11:21:17.140Z'
 draft: false
 ---
 

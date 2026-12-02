@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/jeffrey-nortey-ma-collage-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/celebrities/jeffrey-nortey-upsa-masters-degree'
 sourceName: 3News
 publishedAt: '2026-12-01T22:16:39.000Z'
-updatedAt: '2026-12-02T11:04:30.068Z'
+updatedAt: '2026-12-02T11:21:24.402Z'
 draft: false
 ---
 

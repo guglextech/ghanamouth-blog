@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/from-non-league-to-premier-league-thomas-asante-relishes-fairytale-rise/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T08:36:09.000Z'
-updatedAt: '2026-12-02T11:04:26.170Z'
+updatedAt: '2026-12-02T11:21:19.362Z'
 draft: false
 ---
 

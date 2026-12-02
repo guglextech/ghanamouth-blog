@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/sml-case-osp-owes-ofori-atta-ghanaians-an-apology-frank-davies/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:31:37.000Z'
-updatedAt: '2026-12-02T11:04:26.458Z'
+updatedAt: '2026-12-02T11:21:19.679Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/contracta-cautions-trader-to-vacate-kejetia-phase-2-for-safety-and-smooth-construction-works/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T19:06:02.000Z'
-updatedAt: '2026-12-02T11:04:26.977Z'
+updatedAt: '2026-12-02T11:21:20.229Z'
 draft: false
 ---
 

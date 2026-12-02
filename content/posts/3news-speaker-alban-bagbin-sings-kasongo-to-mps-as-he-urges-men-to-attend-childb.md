@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/bagbin-kasongo-mps-men-attend-childbirth'
 sourceName: 3News
 publishedAt: '2026-12-02T05:47:12.000Z'
-updatedAt: '2026-12-02T11:04:29.756Z'
+updatedAt: '2026-12-02T11:21:24.087Z'
 draft: false
 ---
 

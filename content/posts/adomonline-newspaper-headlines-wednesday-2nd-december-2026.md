@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/newspaper-headlines-wednesday-2nd-december-2026/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:02:28.000Z'
-updatedAt: '2026-12-02T11:04:26.560Z'
+updatedAt: '2026-12-02T11:21:19.773Z'
 draft: false
 ---
 

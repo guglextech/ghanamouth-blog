@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/arsenal-owed-a-lot-by-var-arteta/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T08:25:51.000Z'
-updatedAt: '2026-12-02T11:04:26.225Z'
+updatedAt: '2026-12-02T11:21:19.428Z'
 draft: false
 ---
 

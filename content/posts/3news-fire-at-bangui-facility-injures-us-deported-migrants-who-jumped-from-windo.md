@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/bangui-fire-injures-us-deported-migrants'
 sourceName: 3News
 publishedAt: '2026-12-02T05:53:12.000Z'
-updatedAt: '2026-12-02T11:04:29.578Z'
+updatedAt: '2026-12-02T11:21:23.896Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/honouring-national-heroes-or-rewriting-history-the-heritage-cedi-controversy-and-a-failure-of-accountability/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:41:07.000Z'
-updatedAt: '2026-12-02T11:04:22.985Z'
+updatedAt: '2026-12-02T11:21:16.156Z'
 draft: false
 ---
 
@@ -53,7 +53,7 @@ The Bank of Ghana, its management, the design and production teams as well as th
 
 Ghana deserves a currency that reflects its history accurately and honours its heroes with dignity. National heritage should be approached through careful research, professional competence, consultation and political neutrality. 
 
-The Heritage Series could have been a powerful national symbol. Instead, avoidable controversies have turned it into a lesson in how poor planning and inadequate accountability are undermining even a worthy national initiative. Aurhor: Scott Edward Agyem
+The Heritage Series could have been a powerful national symbol. Instead, avoidable controversies have turned it into a lesson in how poor planning and inadequate accountability are undermining even a worthy national initiative.
 
 
 ![](https://www.myjoyonline.com/wp-content/uploads/2026/11/50_cedi_controversy.jpeg)

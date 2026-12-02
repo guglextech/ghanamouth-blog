@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/dvla-commissions-40th-office-in-jomoro-ends-long-distance-trips/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T09:17:09.000Z'
-updatedAt: '2026-12-02T11:04:26.053Z'
+updatedAt: '2026-12-02T11:21:19.194Z'
 draft: false
 ---
 

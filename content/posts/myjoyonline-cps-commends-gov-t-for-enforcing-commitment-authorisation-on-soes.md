@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cps-commends-govt-for-enforcing-commitment-authorisation-on-soes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T07:31:00.000Z'
-updatedAt: '2026-12-02T11:04:23.767Z'
+updatedAt: '2026-12-02T11:21:17.014Z'
 draft: false
 ---
 

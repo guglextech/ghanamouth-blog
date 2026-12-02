@@ -13,7 +13,7 @@ async function StudioHome() {
       <div className="studio-empty-stage">
         <p className="studio-kicker">Editor</p>
         <h2>Select a story</h2>
-        <p>Pick something from the left, or start a new one.</p>
+        <p>Choose from the list, or create a new draft.</p>
         <Link href="/studio/new" className="studio-publish">
           New story
         </Link>

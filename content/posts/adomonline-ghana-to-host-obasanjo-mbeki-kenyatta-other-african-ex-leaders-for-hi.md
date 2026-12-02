@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-to-host-obasanjo-mbeki-kenyatta-other-african-ex-leaders-for-high-level-dialogue/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T09:16:59.000Z'
-updatedAt: '2026-12-02T11:04:26.084Z'
+updatedAt: '2026-12-02T11:21:19.226Z'
 draft: false
 ---
 

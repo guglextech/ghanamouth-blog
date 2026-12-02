@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/alfred-woyome-godfatherism-ndc-hohoe'
 sourceName: 3News
 publishedAt: '2026-12-02T10:09:13.000Z'
-updatedAt: '2026-12-02T11:04:28.538Z'
+updatedAt: '2026-12-02T11:21:22.833Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/thomas-asante-happy-with-premier-league-breakthrough-after-brace-against-ipswich-town/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:34:56.000Z'
-updatedAt: '2026-12-02T11:04:23.051Z'
+updatedAt: '2026-12-02T11:21:16.254Z'
 draft: false
 ---
 

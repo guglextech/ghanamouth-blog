@@ -100,13 +100,13 @@ export function StoryEditor({
           <label className="studio-toggle">
             <input type="checkbox" name="draft" defaultChecked={article?.draft} />
             <span className="studio-toggle-track" aria-hidden />
-            Draft
+            <span>Draft</span>
           </label>
           {article ? (
             <button
               type="submit"
               form="delete-story"
-              className="studio-text"
+              className="studio-text studio-danger"
             >
               Delete
             </button>

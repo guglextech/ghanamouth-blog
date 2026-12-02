@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/it-will-be-an-honour-to-take-black-queens-to-womens-world-cup-as-captain-portia-boakye/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:59:10.000Z'
-updatedAt: '2026-12-02T11:04:22.750Z'
+updatedAt: '2026-12-02T11:21:16.002Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/diana-hamilton-foundation-ama-to-build-free-toilet-and-shower-facilities-for-kayayei-traders-at-tuesday-market/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:35:19.000Z'
-updatedAt: '2026-12-02T11:04:23.020Z'
+updatedAt: '2026-12-02T11:21:16.211Z'
 draft: false
 ---
 

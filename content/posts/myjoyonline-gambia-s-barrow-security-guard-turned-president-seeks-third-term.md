@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gambias-barrow-security-guard-turned-president-seeks-third-term/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:55:00.000Z'
-updatedAt: '2026-12-02T11:04:23.949Z'
+updatedAt: '2026-12-02T11:21:17.205Z'
 draft: false
 ---
 

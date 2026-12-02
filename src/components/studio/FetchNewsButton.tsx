@@ -54,7 +54,17 @@ export function FetchNewsButton() {
         onClick={fetchNews}
         disabled={busy}
       >
-        {busy ? "Fetching…" : "Fetch news"}
+        {busy ? (
+          <>
+            <span className="studio-label-full">Fetching…</span>
+            <span className="studio-label-short">…</span>
+          </>
+        ) : (
+          <>
+            <span className="studio-label-full">Fetch news</span>
+            <span className="studio-label-short">Fetch</span>
+          </>
+        )}
       </button>
       {message ? <span className="studio-fetch-status">{message}</span> : null}
     </div>

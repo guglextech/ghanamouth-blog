@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-fight-remains-half-hearted-despite-government-interventions-a-rocha-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:23:13.000Z'
-updatedAt: '2026-12-02T11:04:23.171Z'
+updatedAt: '2026-12-02T11:21:16.377Z'
 draft: false
 ---
 

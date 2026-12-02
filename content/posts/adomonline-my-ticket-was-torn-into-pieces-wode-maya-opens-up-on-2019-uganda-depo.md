@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/my-ticket-was-torn-into-pieces-wode-maya-opens-up-on-2019-uganda-deportation/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T21:08:48.000Z'
-updatedAt: '2026-12-02T11:04:26.743Z'
+updatedAt: '2026-12-02T11:21:19.961Z'
 draft: false
 ---
 

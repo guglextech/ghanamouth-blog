@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-will-persist-until-mahama-holds-mmdces-accountable-erastus-asare-donkor-reiterates/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:27:04.000Z'
-updatedAt: '2026-12-02T11:04:23.108Z'
+updatedAt: '2026-12-02T11:21:16.315Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dafcon-2026-ghanas-black-wonders-target-winning-start-against-kenya-in-ethiopia/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:38:16.000Z'
-updatedAt: '2026-12-02T11:04:23.563Z'
+updatedAt: '2026-12-02T11:21:16.752Z'
 draft: false
 ---
 

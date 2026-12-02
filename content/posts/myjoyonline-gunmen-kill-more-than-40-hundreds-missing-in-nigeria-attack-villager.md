@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gunmen-kill-more-than-40-hundreds-missing-in-nigeria-attack-villagers-say/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T06:02:10.000Z'
-updatedAt: '2026-12-02T11:04:23.918Z'
+updatedAt: '2026-12-02T11:21:17.172Z'
 draft: false
 ---
 

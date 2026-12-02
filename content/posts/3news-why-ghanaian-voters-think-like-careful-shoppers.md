@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/UPSA Dr-800x418.webp'
 sourceUrl: 'https://3news.com/opinion/why-ghanaian-voters-think-like-careful-shoppers'
 sourceName: 3News
 publishedAt: '2026-12-01T22:19:08.000Z'
-updatedAt: '2026-12-02T11:04:30.037Z'
+updatedAt: '2026-12-02T11:21:24.368Z'
 draft: false
 ---
 

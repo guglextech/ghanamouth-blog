@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-wwc-play-offs-black-queens-could-have-scored-more-against-uzbekistan-kim-lars-bjorkegren/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T09:43:34.000Z'
-updatedAt: '2026-12-02T11:04:25.920Z'
+updatedAt: '2026-12-02T11:21:19.103Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/springboard-or-strain-ghanas-2027-budget-and-the-fiscal-test-of-investment-led-growth/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:19:19.000Z'
-updatedAt: '2026-12-02T11:04:23.200Z'
+updatedAt: '2026-12-02T11:21:16.410Z'
 draft: false
 ---
 
