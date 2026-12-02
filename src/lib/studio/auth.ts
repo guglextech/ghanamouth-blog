@@ -2,27 +2,26 @@ import { createHash } from "crypto";
 import { cookies } from "next/headers";
 
 const COOKIE = "power_studio";
+const DEFAULT_STUDIO_PASSWORD = "Test@1234567";
 
-function expectedToken(): string | null {
-  const password =
-    process.env.STUDIO_PASSWORD ||
-    (process.env.NODE_ENV === "development" ? "1234567890" : "");
-  if (!password) return null;
-  return createHash("sha256").update(`1234567890:${password}`).digest("hex");
+function studioPassword(): string {
+  return process.env.STUDIO_PASSWORD?.trim() || DEFAULT_STUDIO_PASSWORD;
+}
+
+function expectedToken(): string {
+  return createHash("sha256")
+    .update(`1234567890:${studioPassword()}`)
+    .digest("hex");
 }
 
 export async function isStudioAuthed(): Promise<boolean> {
-  const token = expectedToken();
-  if (!token) return false;
   const jar = await cookies();
-  return jar.get(COOKIE)?.value === token;
+  return jar.get(COOKIE)?.value === expectedToken();
 }
 
 export async function setStudioSession(): Promise<void> {
-  const token = expectedToken();
-  if (!token) return;
   const jar = await cookies();
-  jar.set(COOKIE, token, {
+  jar.set(COOKIE, expectedToken(), {
     httpOnly: true,
     sameSite: "lax",
     secure: process.env.NODE_ENV === "production",
@@ -37,8 +36,5 @@ export async function clearStudioSession(): Promise<void> {
 }
 
 export function checkStudioPassword(password: string): boolean {
-  const expected =
-    process.env.STUDIO_PASSWORD ||
-    (process.env.NODE_ENV === "development" ? "1234567890" : "");
-  return Boolean(expected) && password === expected;
+  return password === studioPassword();
 }
