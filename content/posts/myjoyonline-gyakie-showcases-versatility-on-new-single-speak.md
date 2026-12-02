@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_9977-1024x638
 sourceUrl: 'https://www.myjoyonline.com/gyakie-showcases-versatility-on-new-single-speak/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:43:11.000Z'
-updatedAt: '2026-12-02T14:20:21.418Z'
+updatedAt: '2026-12-02T14:33:10.564Z'
 draft: false
 ---
 

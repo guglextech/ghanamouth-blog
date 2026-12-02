@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sir-michael-caine-blew-the-doors-off-life-royal-family-leads-tributes-to-acting-legend/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:04:44.000Z'
-updatedAt: '2026-12-02T14:20:21.381Z'
+updatedAt: '2026-12-02T14:33:09.602Z'
 draft: false
 ---
 

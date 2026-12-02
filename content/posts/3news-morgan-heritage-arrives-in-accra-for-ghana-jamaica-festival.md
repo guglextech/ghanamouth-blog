@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/morgan-heritage-arrives-accra-ghana-jamaica-festival
 sourceName: 3News
 publishedAt: '2026-12-02T12:33:47.000Z'
-updatedAt: '2026-12-02T14:20:25.607Z'
+updatedAt: '2026-12-02T14:33:16.553Z'
 draft: false
 ---
 

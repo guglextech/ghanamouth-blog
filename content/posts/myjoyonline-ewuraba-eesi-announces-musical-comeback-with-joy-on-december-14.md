@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ewuraba-eesi-announces-musical-comeback-with-joy-on-december-14/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:48:31.000Z'
-updatedAt: '2026-12-02T14:20:21.416Z'
+updatedAt: '2026-12-02T14:33:10.528Z'
 draft: false
 ---
 

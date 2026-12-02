@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/rubber-traders-protest-10-year-ban-on-raw-rubber-export/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:33:41.000Z'
-updatedAt: '2026-12-02T14:20:21.397Z'
+updatedAt: '2026-12-02T14:33:10.202Z'
 draft: false
 ---
 

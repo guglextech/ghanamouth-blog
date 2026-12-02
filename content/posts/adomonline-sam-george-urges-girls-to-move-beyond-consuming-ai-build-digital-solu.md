@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/sam-george-urges-girls-to-move-beyond-consuming-ai-build-digital-solutions/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:52:51.000Z'
-updatedAt: '2026-12-02T11:21:19.521Z'
+updatedAt: '2026-12-02T14:33:13.484Z'
 draft: false
 ---
 

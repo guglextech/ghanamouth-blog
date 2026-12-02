@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gnpc-steps-up-fire-safety-in-tema-donates-43-extinguishers-to-schools-and-markets/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:47:03.000Z'
-updatedAt: '2026-12-02T14:20:21.386Z'
+updatedAt: '2026-12-02T14:33:09.945Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/woyome-vows-to-end-godfatherism-in-ndc-if-elected-vice-chairman/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:33:52.000Z'
-updatedAt: '2026-12-02T11:21:19.613Z'
+updatedAt: '2026-12-02T14:33:13.614Z'
 draft: false
 ---
 

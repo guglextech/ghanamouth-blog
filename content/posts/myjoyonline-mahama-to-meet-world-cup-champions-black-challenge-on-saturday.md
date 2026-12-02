@@ -2,10 +2,10 @@
 title: Mahama to meet World Cup champions Black Challenge on Saturday
 description: >-
   President John Dramani Mahama will meet Ghana’s World Cup-winning Black
-  Challenge at his office in Accra on Saturday, December 5. The team is expected
-  to present the trophy to the President following their historic triumph at the
-  2026 Amputee Football World Cup in Mexico. The Black Challenge defeated
-  Morocco 1-0 in the final to win […]
+  Challenge at his office in Accra on Saturday, December 5 at the Jubilee House.
+  The team is expected to present the trophy to the President following their
+  historic triumph at the 2026 Amputee Football World Cup in Mexico. The Black
+  Challenge defeated Morocco 1-0 in […]
 slug: myjoyonline-mahama-to-meet-world-cup-champions-black-challenge-on-saturday
 category: sports
 tags:
@@ -19,12 +19,12 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-to-meet-world-cup-champions-black-challenge-on-saturday/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:40:46.000Z'
-updatedAt: '2026-12-02T14:20:21.395Z'
+updatedAt: '2026-12-02T14:33:10.131Z'
 draft: false
 ---
 
 > Via [MyJoyOnline](https://www.myjoyonline.com/mahama-to-meet-world-cup-champions-black-challenge-on-saturday/). Full feed content with attribution.
-President John Dramani Mahama will meet Ghana’s World Cup-winning Black Challenge at his office in Accra on Saturday, December 5.
+President John Dramani Mahama will meet Ghana’s World Cup-winning Black Challenge at his office in Accra on Saturday, December 5 at the Jubilee House.
 
 The team is expected to present the trophy to the President following their historic triumph at the 2026 Amputee Football World Cup in Mexico.
 

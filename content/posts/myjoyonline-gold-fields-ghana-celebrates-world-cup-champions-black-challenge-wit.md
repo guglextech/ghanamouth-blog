@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gold-fields-ghana-celebrates-world-cup-champions-black-challenge-with-special-lunch/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:30:38.000Z'
-updatedAt: '2026-12-02T14:20:21.397Z'
+updatedAt: '2026-12-02T14:33:10.238Z'
 draft: false
 ---
 

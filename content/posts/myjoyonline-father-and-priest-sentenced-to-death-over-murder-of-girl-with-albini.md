@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/father-and-priest-sentenced-to-death-over-murder-of-girl-with-albinism-in-tanzania/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:13:26.000Z'
-updatedAt: '2026-12-02T14:20:21.526Z'
+updatedAt: '2026-12-02T14:33:10.745Z'
 draft: false
 ---
 

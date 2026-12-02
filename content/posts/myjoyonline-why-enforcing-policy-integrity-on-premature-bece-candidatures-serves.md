@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/why-enforcing-policy-integrity-on-premature-bece-candidatures-serves-the-nation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:43:17.000Z'
-updatedAt: '2026-12-02T14:20:21.377Z'
+updatedAt: '2026-12-02T14:33:09.416Z'
 draft: false
 ---
 

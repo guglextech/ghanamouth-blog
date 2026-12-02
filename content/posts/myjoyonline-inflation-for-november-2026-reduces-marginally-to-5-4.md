@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/inflation-for-november-2026-reduces-marginally-to-5-4/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:25:38.000Z'
-updatedAt: '2026-12-02T14:20:21.431Z'
+updatedAt: '2026-12-02T14:33:10.673Z'
 draft: false
 ---
 

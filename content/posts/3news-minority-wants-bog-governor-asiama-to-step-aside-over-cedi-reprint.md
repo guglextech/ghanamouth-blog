@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/minority-asiama-step-aside-cedi-reprint'
 sourceName: 3News
 publishedAt: '2026-12-02T13:02:15.000Z'
-updatedAt: '2026-12-02T14:20:25.604Z'
+updatedAt: '2026-12-02T14:33:16.365Z'
 draft: false
 ---
 

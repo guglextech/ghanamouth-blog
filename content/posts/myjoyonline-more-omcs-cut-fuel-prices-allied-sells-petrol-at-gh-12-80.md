@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/more-omcs-cut-fuel-prices-allied-sells-petrol-at-gh%c2%a212-80/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:48:48.000Z'
-updatedAt: '2026-12-02T14:20:21.385Z'
+updatedAt: '2026-12-02T14:33:09.908Z'
 draft: false
 ---
 

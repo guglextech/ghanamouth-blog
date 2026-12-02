@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/bagbin-soes-fund-new-prisons'
 sourceName: 3News
 publishedAt: '2026-12-02T13:24:55.000Z'
-updatedAt: '2026-12-02T14:20:25.595Z'
+updatedAt: '2026-12-02T14:33:15.975Z'
 draft: false
 ---
 

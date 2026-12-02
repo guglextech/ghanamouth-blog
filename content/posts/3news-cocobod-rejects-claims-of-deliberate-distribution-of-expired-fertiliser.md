@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/safeimagekit-Sam Jerome-1200x675.webp'
 sourceUrl: 'https://3news.com/news/cocobod-rejects-claims-deliberate-distribution-expired'
 sourceName: 3News
 publishedAt: '2026-12-02T12:59:35.000Z'
-updatedAt: '2026-12-02T14:20:25.605Z'
+updatedAt: '2026-12-02T14:33:16.406Z'
 draft: false
 ---
 

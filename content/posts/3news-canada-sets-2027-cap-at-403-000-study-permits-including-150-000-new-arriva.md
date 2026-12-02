@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/canada-study-permits-cap-ghanaian-students'
 sourceName: 3News
 publishedAt: '2026-12-02T13:07:17.000Z'
-updatedAt: '2026-12-02T14:20:25.602Z'
+updatedAt: '2026-12-02T14:33:16.122Z'
 draft: false
 ---
 

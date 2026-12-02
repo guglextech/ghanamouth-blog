@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Screenshot 2026-11-23 at 12.14.00 PM-1200x673.
 sourceUrl: 'https://3news.com/news/suame-magazine-spare-parts-meeting-halted'
 sourceName: 3News
 publishedAt: '2026-12-02T07:24:12.000Z'
-updatedAt: '2026-12-02T14:20:26.426Z'
+updatedAt: '2026-12-02T14:33:17.323Z'
 draft: false
 ---
 

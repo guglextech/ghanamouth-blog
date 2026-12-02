@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/asbestos-in-the-air-russian-strikes-spark-fears-of-hidden-health-crisis-in-ukraine/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:34:39.000Z'
-updatedAt: '2026-12-02T14:20:21.395Z'
+updatedAt: '2026-12-02T14:33:10.168Z'
 draft: false
 ---
 

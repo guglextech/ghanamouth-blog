@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-has-failed-to-deliver-results-in-the-galamsey-fight-daryl-bossu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:31:20.000Z'
-updatedAt: '2026-12-02T14:20:21.420Z'
+updatedAt: '2026-12-02T14:33:10.602Z'
 draft: false
 ---
 

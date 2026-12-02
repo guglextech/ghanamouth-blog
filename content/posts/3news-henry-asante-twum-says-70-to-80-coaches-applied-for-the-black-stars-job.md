@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/sports/football/asante-twum-70-80-applications-black-stars-coach
 sourceName: 3News
 publishedAt: '2026-12-02T13:06:16.000Z'
-updatedAt: '2026-12-02T14:20:25.602Z'
+updatedAt: '2026-12-02T14:33:16.192Z'
 draft: false
 ---
 

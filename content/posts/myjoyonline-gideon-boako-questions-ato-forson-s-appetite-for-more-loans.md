@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gideon-boako-questions-ato-forsons-appetite-for-more-loans/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:04:00.000Z'
-updatedAt: '2026-12-02T14:20:21.382Z'
+updatedAt: '2026-12-02T14:33:09.644Z'
 draft: false
 ---
 

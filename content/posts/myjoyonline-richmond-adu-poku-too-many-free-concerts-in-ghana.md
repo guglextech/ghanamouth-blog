@@ -16,7 +16,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_9976-1024x576
 sourceUrl: 'https://www.myjoyonline.com/richmond-adu-poku-too-many-free-concerts-in-ghana/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:30:21.000Z'
-updatedAt: '2026-12-02T14:20:21.422Z'
+updatedAt: '2026-12-02T14:33:10.637Z'
 draft: false
 ---
 

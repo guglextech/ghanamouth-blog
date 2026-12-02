@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/joy-fm-unveils-bumper-christmas-line-up-featuring-egg-sale-carols-night-family-party-in-the-park-90s-jam/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:57:40.000Z'
-updatedAt: '2026-12-02T14:20:21.372Z'
+updatedAt: '2026-12-02T14:33:09.201Z'
 draft: false
 ---
 

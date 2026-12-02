@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/several-injured-in-fire-at-central-african-republic-facility-housing-us-deported-migrants/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:03:30.000Z'
-updatedAt: '2026-12-02T14:20:21.662Z'
+updatedAt: '2026-12-02T14:33:10.886Z'
 draft: false
 ---
 

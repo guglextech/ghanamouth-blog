@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cyberattacks-minority-alleges-customers-have-lost-money-questions-security-of-payment-system/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:15:36.000Z'
-updatedAt: '2026-12-02T14:20:21.368Z'
+updatedAt: '2026-12-02T14:33:09.079Z'
 draft: false
 ---
 

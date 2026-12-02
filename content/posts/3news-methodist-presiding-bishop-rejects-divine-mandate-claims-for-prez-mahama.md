@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/methodist-presiding-bishop-rejects-mahama-divine-mandate
 sourceName: 3News
 publishedAt: '2026-12-02T13:04:16.000Z'
-updatedAt: '2026-12-02T14:20:25.603Z'
+updatedAt: '2026-12-02T14:33:16.291Z'
 draft: false
 ---
 

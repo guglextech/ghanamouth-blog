@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/we-are-determined-to-end-our-long-absence-at-the-womens-world-cup-black-queens-captain-portia-boakye/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T09:28:39.000Z'
-updatedAt: '2026-12-02T11:21:19.132Z'
+updatedAt: '2026-12-02T14:33:12.991Z'
 draft: false
 ---
 

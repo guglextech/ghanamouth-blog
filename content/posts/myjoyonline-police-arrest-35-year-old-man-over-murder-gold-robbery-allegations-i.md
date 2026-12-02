@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-arrest-35-year-old-man-over-murder-gold-robbery-allegations-in-wassa-akropong/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:11:27.000Z'
-updatedAt: '2026-12-02T14:20:21.561Z'
+updatedAt: '2026-12-02T14:33:10.782Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/how-much-more-borrowing-gideon-boako-challenges-ato-forson-over-new-gh%c2%a22-94bn-eib-facility/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:57:00.000Z'
-updatedAt: '2026-12-02T14:20:21.384Z'
+updatedAt: '2026-12-02T14:33:09.754Z'
 draft: false
 ---
 

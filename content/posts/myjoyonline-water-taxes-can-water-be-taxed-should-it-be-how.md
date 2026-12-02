@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/water-taxes-can-water-be-taxed-should-it-be-how/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:20:13.000Z'
-updatedAt: '2026-12-02T14:20:21.493Z'
+updatedAt: '2026-12-02T14:33:10.710Z'
 draft: false
 ---
 
