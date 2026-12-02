@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bagbin-summons-bog-governor-ministers-over-banking-cyberattacks/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T08:11:26.000Z'
-updatedAt: '2026-12-02T14:33:13.442Z'
+updatedAt: '2026-12-02T15:00:11.709Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-wwc-play-offs-we-were-the-better-team-against-uzbekistan-kim-lars-bjorkegren/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T09:20:46.000Z'
-updatedAt: '2026-12-02T14:33:13.028Z'
+updatedAt: '2026-12-02T15:00:11.352Z'
 draft: false
 ---
 

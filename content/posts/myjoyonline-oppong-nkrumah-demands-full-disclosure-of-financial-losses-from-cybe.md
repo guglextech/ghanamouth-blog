@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oppong-nkrumah-demands-full-disclosure-of-financial-losses-from-cyberattacks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:56:42.000Z'
-updatedAt: '2026-12-02T14:33:09.267Z'
+updatedAt: '2026-12-02T15:00:07.190Z'
 draft: false
 ---
 

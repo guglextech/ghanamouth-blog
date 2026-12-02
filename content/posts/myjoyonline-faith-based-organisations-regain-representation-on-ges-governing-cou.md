@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/faith-based-organisations-regain-representation-on-ges-governing-council/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:51:19.000Z'
-updatedAt: '2026-12-02T14:33:09.851Z'
+updatedAt: '2026-12-02T15:00:07.895Z'
 draft: false
 ---
 

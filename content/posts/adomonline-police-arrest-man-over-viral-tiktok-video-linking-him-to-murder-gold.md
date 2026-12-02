@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-arrest-man-over-viral-tiktok-video-linking-him-to-murder-gold-shop-robberies/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T11:23:28.000Z'
-updatedAt: '2026-12-02T14:33:12.380Z'
+updatedAt: '2026-12-02T15:00:10.677Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/more-than-60-coaches-apply-for-vacant-black-stars-job-henry-asante-twum/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:44:57.000Z'
-updatedAt: '2026-12-02T14:33:10.097Z'
+updatedAt: '2026-12-02T15:00:08.138Z'
 draft: false
 ---
 

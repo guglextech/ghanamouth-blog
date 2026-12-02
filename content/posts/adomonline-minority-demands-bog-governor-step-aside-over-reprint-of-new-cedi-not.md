@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/minority-demands-bog-governor-step-aside-over-reprint-of-new-cedi-notes/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T11:08:52.000Z'
-updatedAt: '2026-12-02T14:33:12.492Z'
+updatedAt: '2026-12-02T15:00:10.787Z'
 draft: false
 ---
 

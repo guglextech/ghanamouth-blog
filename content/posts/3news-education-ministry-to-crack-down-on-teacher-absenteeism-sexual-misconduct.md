@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/education-ministry-crack-down-teacher-absenteeism-sexual
 sourceName: 3News
 publishedAt: '2026-12-02T14:23:37.000Z'
-updatedAt: '2026-12-02T14:33:15.638Z'
+updatedAt: '2026-12-02T15:00:13.566Z'
 draft: false
 ---
 

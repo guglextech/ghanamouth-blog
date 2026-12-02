@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/lifestyle/relationships-family/how-to-make-valid-will-ghana'
 sourceName: 3News
 publishedAt: '2026-12-02T13:26:00.000Z'
-updatedAt: '2026-12-02T14:33:15.937Z'
+updatedAt: '2026-12-02T15:00:13.864Z'
 draft: false
 ---
 

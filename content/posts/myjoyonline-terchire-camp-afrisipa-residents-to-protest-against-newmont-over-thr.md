@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/terchire-camp-afrisipa-residents-to-protest-against-newmont-over-three-year-compensation-and-resettlement-delay/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:56:06.000Z'
-updatedAt: '2026-12-02T14:33:09.790Z'
+updatedAt: '2026-12-02T15:00:07.855Z'
 draft: false
 ---
 

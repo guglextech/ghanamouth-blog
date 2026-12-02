@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/ghana-reference-rate-falls-8-77'
 sourceName: 3News
 publishedAt: '2026-12-02T07:12:50.000Z'
-updatedAt: '2026-12-02T14:33:17.657Z'
+updatedAt: '2026-12-02T15:00:15.426Z'
 draft: false
 ---
 

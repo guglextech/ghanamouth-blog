@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-to-meet-world-cup-champions-black-challenge-on-saturday/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:40:46.000Z'
-updatedAt: '2026-12-02T14:33:10.131Z'
+updatedAt: '2026-12-02T15:00:08.177Z'
 draft: false
 ---
 

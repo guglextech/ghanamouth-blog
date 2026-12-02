@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/gh%c2%a2s5-1-million-drain-how-amas-negligence-handed-millions-in-unjustifiable-payment-to-private-contractor/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:44:38.000Z'
-updatedAt: '2026-12-02T14:33:12.640Z'
+updatedAt: '2026-12-02T15:00:10.922Z'
 draft: false
 ---
 

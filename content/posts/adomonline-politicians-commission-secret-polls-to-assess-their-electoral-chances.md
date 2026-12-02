@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/politicians-commission-secret-polls-to-assess-their-electoral-chances-mussa-dankwah/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:47:49.000Z'
-updatedAt: '2026-12-02T14:33:13.573Z'
+updatedAt: '2026-12-02T15:00:11.825Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Nigeria soldiers-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/gunmen-kill-40-nigeria-niger-state'
 sourceName: 3News
 publishedAt: '2026-12-02T10:08:13.000Z'
-updatedAt: '2026-12-02T14:33:16.791Z'
+updatedAt: '2026-12-02T15:00:14.687Z'
 draft: false
 ---
 

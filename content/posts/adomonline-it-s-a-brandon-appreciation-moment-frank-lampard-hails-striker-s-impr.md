@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/its-a-brandon-appreciation-moment-frank-lampard-hails-strikers-impressive-coventry-display/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:27:31.000Z'
-updatedAt: '2026-12-02T14:33:12.757Z'
+updatedAt: '2026-12-02T15:00:11.032Z'
 draft: false
 ---
 
