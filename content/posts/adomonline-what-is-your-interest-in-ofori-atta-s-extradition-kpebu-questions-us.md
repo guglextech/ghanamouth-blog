@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/what-is-your-interest-in-ofori-attas-extradition-kpebu-questions-us/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T07:49:11.000Z'
-updatedAt: '2026-12-02T15:00:11.785Z'
+updatedAt: '2026-12-02T15:05:15.944Z'
 draft: false
 ---
 

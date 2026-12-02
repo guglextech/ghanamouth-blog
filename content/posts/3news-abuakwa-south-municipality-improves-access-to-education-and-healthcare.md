@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-02 at 11.12.52 AM-800x464
 sourceUrl: 'https://3news.com/news/abuakwa-south-municipality-improves-access-education'
 sourceName: 3News
 publishedAt: '2026-12-02T14:37:58.000Z'
-updatedAt: '2026-12-02T15:00:13.507Z'
+updatedAt: '2026-12-02T15:09:15.882Z'
 draft: false
 ---
 

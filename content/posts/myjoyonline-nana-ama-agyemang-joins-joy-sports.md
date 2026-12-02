@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/nana-ama-agyemang-joins-joy-sports/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:49:32.000Z'
-updatedAt: '2026-12-02T15:00:08.508Z'
+updatedAt: '2026-12-02T15:09:11.057Z'
 draft: false
 ---
 

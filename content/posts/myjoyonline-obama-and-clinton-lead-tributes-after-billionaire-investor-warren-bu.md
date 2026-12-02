@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/obama-and-clinton-lead-tributes-after-billionaire-investor-warren-buffett-dies-aged-96/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:46:58.000Z'
-updatedAt: '2026-12-02T15:00:08.019Z'
+updatedAt: '2026-12-02T15:09:10.492Z'
 draft: false
 ---
 

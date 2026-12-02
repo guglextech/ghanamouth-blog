@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/rotary-clubs-in-kumasi-collect-223-units-of-blood-in-two-day-donation-drive/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:21:25.000Z'
-updatedAt: '2026-12-02T15:00:08.360Z'
+updatedAt: '2026-12-02T15:09:10.824Z'
 draft: false
 ---
 

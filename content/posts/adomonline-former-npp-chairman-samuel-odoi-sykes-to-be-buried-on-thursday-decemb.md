@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/former-npp-chairman-samuel-odoi-sykes-to-be-buried-on-thursday-december-3-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T13:14:46.000Z'
-updatedAt: '2026-12-02T15:00:10.335Z'
+updatedAt: '2026-12-02T15:09:12.999Z'
 draft: false
 ---
 

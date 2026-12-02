@@ -3,14 +3,10 @@ import { connection } from "next/server";
 import { categoryCatalog, isCategory } from "@/lib/content/categories";
 import { listArticles } from "@/lib/content/repository";
 import { searchArticles } from "@/lib/content/search";
-import {
-  PAGE_SIZE,
-  pageCount,
-  pageWindow,
-  parsePage,
-} from "@/lib/content/pagination";
+import { PAGE_SIZE, pageCount, parsePage } from "@/lib/content/pagination";
 import { SearchForm } from "@/components/blog/SearchForm";
 import { CategoryFilter } from "@/components/blog/CategoryFilter";
+import { Pagination } from "@/components/blog/Pagination";
 import { PostListItem } from "@/components/blog/PostListItem";
 import Link from "next/link";
 
@@ -49,6 +45,7 @@ export async function BlogIndex({
     category === "all"
       ? null
       : categoryCatalog.find((item) => item.slug === category)?.name;
+  const basePath = lockedCategory ? `/category/${lockedCategory}` : "/";
 
   return (
     <div className="blog-page">
@@ -95,36 +92,15 @@ export async function BlogIndex({
         ) : null}
       </div>
 
-      {pages > 1 ? (
-        <div className="pager">
-          {pageWindow(page, pages).map((item, index) => {
-            if (item === "gap") {
-              return (
-                <span key={`gap-${index}`} className="pager-gap" aria-hidden>
-                  …
-                </span>
-              );
-            }
-
-            const paramsNext = new URLSearchParams();
-            if (query) paramsNext.set("q", query);
-            if (!lockedCategory && category !== "all") {
-              paramsNext.set("category", category);
-            }
-            if (item > 1) paramsNext.set("page", String(item));
-            const base = lockedCategory ? `/category/${lockedCategory}` : "/";
-            const qs = paramsNext.toString();
-            return (
-              <Link
-                key={item}
-                href={qs ? `${base}?${qs}` : base}
-                data-active={page === item}
-              >
-                {item}
-              </Link>
-            );
-          })}
-        </div>
+      {matched.length > 0 ? (
+        <Pagination
+          page={page}
+          pages={pages}
+          total={matched.length}
+          basePath={basePath}
+          query={query}
+          category={lockedCategory ? undefined : category}
+        />
       ) : null}
     </div>
   );

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/california-officials-vote-to-strip-john-waynes-name-from-airport/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:46:55.000Z'
-updatedAt: '2026-12-02T15:00:08.062Z'
+updatedAt: '2026-12-02T15:09:10.530Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/pharmacists-face-fresh-housemanship-backlog-as-over-700-graduates-await-clearance/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:59:25.000Z'
-updatedAt: '2026-12-02T15:00:08.472Z'
+updatedAt: '2026-12-02T15:09:10.997Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:20:49.000Z'
-updatedAt: '2026-12-02T15:00:08.398Z'
+updatedAt: '2026-12-02T15:09:10.881Z'
 draft: false
 ---
 

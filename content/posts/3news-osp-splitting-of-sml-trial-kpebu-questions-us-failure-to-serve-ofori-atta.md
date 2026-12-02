@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/osp-splitting-sml-trial-kpebu-questions-us-failure'
 sourceName: 3News
 publishedAt: '2026-12-02T11:04:33.000Z'
-updatedAt: '2026-12-02T15:00:14.610Z'
+updatedAt: '2026-12-02T15:09:16.928Z'
 draft: false
 ---
 

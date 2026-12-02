@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/coalition-of-natural-rubber-actors-demonstrate-against-10-year-ban/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:38:36.000Z'
-updatedAt: '2026-12-02T15:00:10.958Z'
+updatedAt: '2026-12-02T15:09:13.680Z'
 draft: false
 ---
 

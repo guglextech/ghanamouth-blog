@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/neymar-never-wanted-to-leave-psg-after-mbappe-fallout/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T08:29:36.000Z'
-updatedAt: '2026-12-02T15:00:11.592Z'
+updatedAt: '2026-12-02T15:09:14.221Z'
 draft: false
 ---
 

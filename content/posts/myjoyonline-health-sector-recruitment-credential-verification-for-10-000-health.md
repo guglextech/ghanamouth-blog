@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/health-sector-recruitment-credential-verification-for-10000-health-professionals-begins-december-15-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:40:27.000Z'
-updatedAt: '2026-12-02T15:00:06.716Z'
+updatedAt: '2026-12-02T15:09:09.324Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/NACOC Boss-800x647.webp'
 sourceUrl: 'https://3news.com/news/crime/nacoc-seized-50-million-tramadol-tablets'
 sourceName: 3News
 publishedAt: '2026-12-02T07:15:12.000Z'
-updatedAt: '2026-12-02T15:00:15.391Z'
+updatedAt: '2026-12-02T15:09:17.796Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/prohibition-of-torture-is-absolute-must-be-upheld-under-all-circumstances-muntaka/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:49:31.000Z'
-updatedAt: '2026-12-02T15:00:06.682Z'
+updatedAt: '2026-12-02T15:09:09.292Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/caf-awards-2026-all-you-need-to-know/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T08:53:57.000Z'
-updatedAt: '2026-12-02T15:00:11.474Z'
+updatedAt: '2026-12-02T15:09:14.115Z'
 draft: false
 ---
 

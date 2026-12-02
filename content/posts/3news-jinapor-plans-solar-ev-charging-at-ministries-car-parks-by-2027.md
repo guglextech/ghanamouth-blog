@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/business/energy/jinapor-solar-ev-charging-ministries-car-parks
 sourceName: 3News
 publishedAt: '2026-12-02T07:22:12.000Z'
-updatedAt: '2026-12-02T15:00:15.205Z'
+updatedAt: '2026-12-02T15:09:17.612Z'
 draft: false
 ---
 

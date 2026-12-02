@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/im-not-a-criminal-gumah-explains-dispute-with-fisheries-commission-over-toyota-prados/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T12:40:16.000Z'
-updatedAt: '2026-12-02T15:00:10.489Z'
+updatedAt: '2026-12-02T15:09:13.166Z'
 draft: false
 ---
 

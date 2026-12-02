@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/akwaboah-reveals-how-he-prepared-wife-for-social-media-bullies-before-marriage/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T12:50:31.000Z'
-updatedAt: '2026-12-02T15:00:10.450Z'
+updatedAt: '2026-12-02T15:09:13.125Z'
 draft: false
 ---
 

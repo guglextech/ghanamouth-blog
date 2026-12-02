@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/methodist-church-presiding-bishop-rejects-claims-of-divine-mandate-for-mahama-to-extend-presidency/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:47:39.000Z'
-updatedAt: '2026-12-02T15:00:10.880Z'
+updatedAt: '2026-12-02T15:09:13.610Z'
 draft: false
 ---
 

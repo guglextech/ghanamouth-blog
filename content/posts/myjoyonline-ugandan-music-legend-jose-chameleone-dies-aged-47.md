@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-199-1024x57
 sourceUrl: 'https://www.myjoyonline.com/ugandan-music-legend-jose-chameleone-dies-aged-47/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:27:27.000Z'
-updatedAt: '2026-12-02T15:00:08.324Z'
+updatedAt: '2026-12-02T15:09:10.785Z'
 draft: false
 ---
 

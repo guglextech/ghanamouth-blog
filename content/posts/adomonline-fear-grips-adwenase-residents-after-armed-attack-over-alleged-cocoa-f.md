@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/fear-grips-adwenase-residents-after-armed-attack-over-alleged-cocoa-farm-dispute/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T14:59:14.000Z'
-updatedAt: '2026-12-02T15:00:09.901Z'
+updatedAt: '2026-12-02T15:09:12.555Z'
 draft: false
 ---
 

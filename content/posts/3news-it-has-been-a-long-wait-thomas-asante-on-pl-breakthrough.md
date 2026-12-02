@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/IMG_7771-1200x1065.webp'
 sourceUrl: 'https://3news.com/sports/long-wait-thomas-asante-pl-breakthrough'
 sourceName: 3News
 publishedAt: '2026-12-02T09:40:37.000Z'
-updatedAt: '2026-12-02T15:00:15.021Z'
+updatedAt: '2026-12-02T15:09:17.426Z'
 draft: false
 ---
 

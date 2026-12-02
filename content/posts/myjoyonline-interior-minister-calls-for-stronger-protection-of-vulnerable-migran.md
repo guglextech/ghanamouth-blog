@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/interior-minister-calls-for-stronger-protection-of-vulnerable-migrants-as-eu-backed-project-launches/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:40:07.000Z'
-updatedAt: '2026-12-02T15:00:06.764Z'
+updatedAt: '2026-12-02T15:09:09.359Z'
 draft: false
 ---
 

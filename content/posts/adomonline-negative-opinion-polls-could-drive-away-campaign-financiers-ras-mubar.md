@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/negative-opinion-polls-could-drive-away-campaign-financiers-ras-mubarak/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T12:12:35.000Z'
-updatedAt: '2026-12-02T15:00:10.528Z'
+updatedAt: '2026-12-02T15:09:13.207Z'
 draft: false
 ---
 

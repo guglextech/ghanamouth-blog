@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/teenagers-paid-for-spreading-misleading-claims-about-the-pill/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:21:28.000Z'
-updatedAt: '2026-12-02T15:00:07.376Z'
+updatedAt: '2026-12-02T15:09:10.016Z'
 draft: false
 ---
 

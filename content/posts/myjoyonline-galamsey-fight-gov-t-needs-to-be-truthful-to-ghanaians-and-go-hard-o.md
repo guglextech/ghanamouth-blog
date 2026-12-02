@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-fight-govt-needs-to-be-truthful-to-ghanaians-and-go-hard-on-everyone-daryl-bossu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T12:01:15.000Z'
-updatedAt: '2026-12-02T15:00:08.435Z'
+updatedAt: '2026-12-02T15:09:10.960Z'
 draft: false
 ---
 
