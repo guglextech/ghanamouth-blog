@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/IMG_8871-1200x630.webp'
 sourceUrl: 'https://3news.com/sports/black-wonders-beat-kenya-deaf-afcon'
 sourceName: 3News
 publishedAt: '2026-12-02T13:30:37.000Z'
-updatedAt: '2026-12-02T17:17:34.272Z'
+updatedAt: '2026-12-02T23:53:35.903Z'
 draft: false
 ---
 

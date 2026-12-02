@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/foreign-ministry-un-eca-job-openings'
 sourceName: 3News
 publishedAt: '2026-12-02T15:32:16.000Z'
-updatedAt: '2026-12-02T17:17:33.376Z'
+updatedAt: '2026-12-02T23:53:35.579Z'
 draft: false
 ---
 

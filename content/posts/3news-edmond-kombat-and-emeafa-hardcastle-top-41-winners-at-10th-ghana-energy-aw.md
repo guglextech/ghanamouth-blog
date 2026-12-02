@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/ghana-energy-awards-10th-edition-winners-1200x67
 sourceUrl: 'https://3news.com/business/energy/ghana-energy-awards-10th-edition-winners'
 sourceName: 3News
 publishedAt: '2026-12-02T17:06:15.000Z'
-updatedAt: '2026-12-02T17:17:33.157Z'
+updatedAt: '2026-12-02T23:53:35.483Z'
 draft: false
 ---
 

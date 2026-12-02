@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/life-is-not-a-race-mama-kali-explains-why-she-still-lives-in-fathers-house-owns-no-car/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T14:41:23.000Z'
-updatedAt: '2026-12-02T17:17:28.972Z'
+updatedAt: '2026-12-02T23:53:32.276Z'
 draft: false
 ---
 

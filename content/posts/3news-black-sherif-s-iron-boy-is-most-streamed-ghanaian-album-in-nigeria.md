@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/black-sherifs-iron-boy-most-streamed-ghanaian-album
 sourceName: 3News
 publishedAt: '2026-12-02T13:32:02.000Z'
-updatedAt: '2026-12-02T17:17:34.208Z'
+updatedAt: '2026-12-02T23:53:35.881Z'
 draft: false
 ---
 
