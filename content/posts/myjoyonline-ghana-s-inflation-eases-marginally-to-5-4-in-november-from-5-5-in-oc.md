@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-inflation-eases-marginally-to-5-4-in-november-from-5-5-in-october/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:31:38.000Z'
-updatedAt: '2026-12-02T15:09:09.515Z'
+updatedAt: '2026-12-02T16:21:45.488Z'
 draft: false
 ---
 

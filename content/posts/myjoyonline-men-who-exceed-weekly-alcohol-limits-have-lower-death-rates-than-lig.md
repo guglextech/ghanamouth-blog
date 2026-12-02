@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/men-who-exceed-weekly-alcohol-limits-have-lower-death-rates-than-light-drinkers-research-shows/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:03:48.000Z'
-updatedAt: '2026-12-02T15:09:10.230Z'
+updatedAt: '2026-12-02T16:21:46.543Z'
 draft: false
 ---
 

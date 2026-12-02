@@ -27,7 +27,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/contractors-reject-traders-plea-to-suspend-kejetia-phase-two-works-until-january/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:34:28.000Z'
-updatedAt: '2026-12-02T15:09:09.442Z'
+updatedAt: '2026-12-02T16:21:45.373Z'
 draft: false
 ---
 

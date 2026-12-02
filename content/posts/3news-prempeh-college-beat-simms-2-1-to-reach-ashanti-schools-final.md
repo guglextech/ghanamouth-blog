@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/prempeh-college-simms-ashanti-schools-final'
 sourceName: 3News
 publishedAt: '2026-12-02T07:25:12.000Z'
-updatedAt: '2026-12-02T15:09:17.539Z'
+updatedAt: '2026-12-02T16:21:54.134Z'
 draft: false
 ---
 

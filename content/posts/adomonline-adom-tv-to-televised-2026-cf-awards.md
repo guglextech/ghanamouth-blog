@@ -1,7 +1,7 @@
 ---
 title: Adom TV to televise 2026 CF Awards
 description: >-
-  Adom TV will televised the 2026 CAF Awards is set for Lagos, Nigeria. The
+  Adom TV will televise the 2026 CAF Awards is set for Lagos, Nigeria. The
   ceremony is a celebration of African excellence and a chance to honour those
   who have enriched the game on the continent over the past year. The ceremony
   will take place at the Professor Wole Soyinka Centre for Culture and the
@@ -18,12 +18,12 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/adom-tv-to-televised-2026-cf-awards/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T15:04:48.000Z'
-updatedAt: '2026-12-02T15:09:12.412Z'
+updatedAt: '2026-12-02T16:21:48.426Z'
 draft: false
 ---
 
 > Via [AdomOnline](https://www.adomonline.com/adom-tv-to-televised-2026-cf-awards/). Full feed content with attribution.
-Adom TV will televised the 2026 CAF Awards is set for Lagos, Nigeria.
+Adom TV will televise the 2026 CAF Awards is set for Lagos, Nigeria.
 
 The ceremony is a celebration of African excellence and a chance to honour those who have enriched the game on the continent over the past year.
 

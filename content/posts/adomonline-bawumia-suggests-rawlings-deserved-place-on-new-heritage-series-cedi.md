@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawumia-suggests-rawlings-deserved-place-on-new-heritage-series-cedi-notes/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T13:21:11.000Z'
-updatedAt: '2026-12-02T15:09:12.915Z'
+updatedAt: '2026-12-02T16:21:48.836Z'
 draft: false
 ---
 

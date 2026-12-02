@@ -15,14 +15,16 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/Joy-Prime-852x102
 sourceUrl: 'https://www.myjoyonline.com/joy-prime-to-televise-2026-caf-awards/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:34:20.000Z'
-updatedAt: '2026-12-02T15:09:09.481Z'
+updatedAt: '2026-12-02T16:21:45.419Z'
 draft: false
 ---
 
 > Via [MyJoyOnline](https://www.myjoyonline.com/joy-prime-to-televise-2026-caf-awards/). Full feed content with attribution.
+Joy Prime is set to show the 2026 edition of the Confederation of African Football (CAF) Awards on Wednesday, December 2.
+
 The 2026 CAF Awards is set for Lagos, Nigeria. The ceremony is a celebration of African excellence and a chance to honour those who have enriched the game on the continent over the past year. 
 
-The ceremony will take place at the Professor Wole Soyinka Centre for Culture and the Creative Arts (National Theatre) in Lagos and will be available throughout Africa, allowing fans to join in the festivities.  
+The ceremony will take place at the Professor Wole Soyinka Centre for Culture and the Creative Arts (National Theatre) in Lagos and will be available throughout Africa, allowing fans to join in the festivities.  
 
 The event will be live on Joy Prime with the event set to go live at 17:00 GMT. 
 

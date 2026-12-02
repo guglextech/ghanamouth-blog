@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/we-need-to-pull-the-brakes-ras-mubarak-on-opinion-polling-in-ghana/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T11:24:18.000Z'
-updatedAt: '2026-12-02T15:09:13.382Z'
+updatedAt: '2026-12-02T16:21:49.360Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-2027-budget-opportunities-and-implications-for-smes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:20:41.000Z'
-updatedAt: '2026-12-02T15:09:10.086Z'
+updatedAt: '2026-12-02T16:21:46.220Z'
 draft: false
 ---
 

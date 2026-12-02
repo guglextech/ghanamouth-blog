@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bog-intensifies-heritage-series-education-at-kaneshie-market/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:54:41.000Z'
-updatedAt: '2026-12-02T15:09:09.144Z'
+updatedAt: '2026-12-02T16:21:44.986Z'
 draft: false
 ---
 

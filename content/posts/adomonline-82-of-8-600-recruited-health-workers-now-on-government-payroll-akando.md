@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/82-of-8600-recruited-health-workers-now-on-government-payroll-akandoh/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T15:05:24.000Z'
-updatedAt: '2026-12-02T15:09:12.369Z'
+updatedAt: '2026-12-02T16:21:48.376Z'
 draft: false
 ---
 

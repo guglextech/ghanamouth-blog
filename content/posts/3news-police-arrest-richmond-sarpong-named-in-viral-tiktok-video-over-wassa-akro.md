@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/richmond-sarpong-police-custody-tarkwa-800x1067.
 sourceUrl: 'https://3news.com/news/crime/richmond-sarpong-arrest-tiktok-wassa-akropong'
 sourceName: 3News
 publishedAt: '2026-12-02T11:46:13.000Z'
-updatedAt: '2026-12-02T15:09:16.852Z'
+updatedAt: '2026-12-02T16:21:53.405Z'
 draft: false
 ---
 

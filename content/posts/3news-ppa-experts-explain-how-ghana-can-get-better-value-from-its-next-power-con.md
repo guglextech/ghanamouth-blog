@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Experts-800x474.webp'
 sourceUrl: 'https://3news.com/news/ppa-experts-explain-how-ghana-can-get-better'
 sourceName: 3News
 publishedAt: '2026-12-02T12:38:02.000Z'
-updatedAt: '2026-12-02T15:09:16.732Z'
+updatedAt: '2026-12-02T16:21:53.280Z'
 draft: false
 ---
 

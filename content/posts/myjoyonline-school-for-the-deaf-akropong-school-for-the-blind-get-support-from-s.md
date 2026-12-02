@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/school-for-the-deaf-akropong-school-for-the-blind-get-support-from-shoe-fabriek/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:00:58.000Z'
-updatedAt: '2026-12-02T15:09:09.702Z'
+updatedAt: '2026-12-02T16:21:45.699Z'
 draft: false
 ---
 

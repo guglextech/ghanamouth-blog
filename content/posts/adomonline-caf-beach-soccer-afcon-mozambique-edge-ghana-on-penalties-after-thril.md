@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/caf-beach-soccer-afcon-mozambique-edge-ghana-on-penalties-after-thrilling-eight-goal-encounter-in-saly/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T08:40:15.000Z'
-updatedAt: '2026-12-02T15:09:14.148Z'
+updatedAt: '2026-12-02T16:21:50.394Z'
 draft: false
 ---
 

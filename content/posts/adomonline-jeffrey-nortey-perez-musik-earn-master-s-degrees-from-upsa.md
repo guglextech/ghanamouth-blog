@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/jeffrey-nortey-perez-musik-earn-masters-degrees-from-upsa/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T14:31:33.000Z'
-updatedAt: '2026-12-02T15:09:12.675Z'
+updatedAt: '2026-12-02T16:21:48.634Z'
 draft: false
 ---
 

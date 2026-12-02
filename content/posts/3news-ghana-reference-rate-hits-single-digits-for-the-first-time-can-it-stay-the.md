@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/ghana-reference-rate-single-digit-analysis'
 sourceName: 3News
 publishedAt: '2026-12-02T11:35:29.000Z'
-updatedAt: '2026-12-02T15:09:16.886Z'
+updatedAt: '2026-12-02T16:21:53.442Z'
 draft: false
 ---
 
