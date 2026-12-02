@@ -1,4 +1,4 @@
-const LIVE_SITE_URL = "https://www.ghanamouth.blog";
+const LIVE_SITE_URL = "https://www.ghanamouth.com";
 
 export const SITE_NAME = "GhanaMouth";
 export const SITE_TAGLINE = "Clear stories from Ghana";

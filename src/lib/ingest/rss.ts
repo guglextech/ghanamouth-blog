@@ -124,7 +124,7 @@ export async function fetchRss(feedUrl: string): Promise<RssItem[]> {
     headers: {
       Accept:
         "application/rss+xml, application/atom+xml, application/xml, text/xml",
-      "User-Agent": "GhanaMouthBot/1.0 (+https://www.ghanamouth.blog)",
+      "User-Agent": "GhanaMouthBot/1.0 (+https://www.ghanamouth.com)",
     },
     cache: "no-store",
   });
