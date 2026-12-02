@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/otumfuo-bars-mprimhenes-grandson-from-representing-him-in-chieftaincy-matters/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T17:02:24.000Z'
-updatedAt: '2026-12-02T17:04:14.889Z'
+updatedAt: '2026-12-02T17:17:28.235Z'
 draft: false
 ---
 

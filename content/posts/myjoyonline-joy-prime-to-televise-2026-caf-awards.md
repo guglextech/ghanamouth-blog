@@ -15,7 +15,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/Joy-Prime-852x102
 sourceUrl: 'https://www.myjoyonline.com/joy-prime-to-televise-2026-caf-awards/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:34:20.000Z'
-updatedAt: '2026-12-02T17:04:12.612Z'
+updatedAt: '2026-12-02T17:17:25.843Z'
 draft: false
 ---
 

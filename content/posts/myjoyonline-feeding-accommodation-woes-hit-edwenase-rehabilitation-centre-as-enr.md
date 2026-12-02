@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/feeding-accommodation-woes-hit-edwenase-rehabilitation-centre-as-enrolment-soars-icag-intervenes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:19:32.000Z'
-updatedAt: '2026-12-02T17:04:12.711Z'
+updatedAt: '2026-12-02T17:17:25.973Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-calls-for-harmonised-electrical-standards-to-boost-intra-african-trade/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:17:14.000Z'
-updatedAt: '2026-12-02T17:04:12.761Z'
+updatedAt: '2026-12-02T17:17:26.036Z'
 draft: false
 ---
 

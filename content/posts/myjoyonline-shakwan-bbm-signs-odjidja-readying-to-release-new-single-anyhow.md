@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/shakwan-bbm-signs-odjidja-readying-to-release-new-single-anyhow/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:38:13.000Z'
-updatedAt: '2026-12-02T17:04:11.172Z'
+updatedAt: '2026-12-02T17:17:23.677Z'
 draft: false
 ---
 

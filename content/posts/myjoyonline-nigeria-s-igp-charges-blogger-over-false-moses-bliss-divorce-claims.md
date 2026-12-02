@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nigerias-igp-charges-blogger-over-false-moses-bliss-divorce-claims/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:36:42.000Z'
-updatedAt: '2026-12-02T17:04:11.173Z'
+updatedAt: '2026-12-02T17:17:23.768Z'
 draft: false
 ---
 

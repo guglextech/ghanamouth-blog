@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dr-amoakohene-raises-concern-over-ai-generated-videos-distorting-ghanaian-languages/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:25:58.000Z'
-updatedAt: '2026-12-02T17:04:11.898Z'
+updatedAt: '2026-12-02T17:17:24.840Z'
 draft: false
 ---
 

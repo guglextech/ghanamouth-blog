@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/guinness-ghana-dj-awards-2026-who-owns-the-night/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:48:23.000Z'
-updatedAt: '2026-12-02T17:04:13.211Z'
+updatedAt: '2026-12-02T17:17:26.550Z'
 draft: false
 ---
 

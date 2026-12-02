@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-millionaire-prices-pauper-wages-and-royal-privileges-for-government-officials/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:43:05.000Z'
-updatedAt: '2026-12-02T17:04:11.660Z'
+updatedAt: '2026-12-02T17:17:24.569Z'
 draft: false
 ---
 

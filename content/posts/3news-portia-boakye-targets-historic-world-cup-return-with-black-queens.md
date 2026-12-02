@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Gemini_Generated_Image_r19rhnr19rhnr19r-1200x670
 sourceUrl: 'https://3news.com/sports/portia-boakye-targets-historic-world-cup-return-black'
 sourceName: 3News
 publishedAt: '2026-12-02T09:44:53.000Z'
-updatedAt: '2026-12-02T17:04:22.255Z'
+updatedAt: '2026-12-02T17:17:36.322Z'
 draft: false
 ---
 

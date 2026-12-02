@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-gh%c2%a250-notes-with-revised-portrait-expected-after-q2-2027-bog/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:46:37.000Z'
-updatedAt: '2026-12-02T17:04:11.168Z'
+updatedAt: '2026-12-02T17:17:23.231Z'
 draft: false
 ---
 

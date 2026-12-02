@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/one-dead-five-injured-as-farmers-clash-with-suspected-land-guards-at-kwaboanta/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T11:22:00.000Z'
-updatedAt: '2026-12-02T17:04:16.541Z'
+updatedAt: '2026-12-02T17:17:30.250Z'
 draft: false
 ---
 

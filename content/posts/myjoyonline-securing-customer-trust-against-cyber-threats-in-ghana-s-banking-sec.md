@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/securing-customer-trust-against-cyber-threats-in-ghanas-banking-sector/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:44:02.000Z'
-updatedAt: '2026-12-02T17:04:13.259Z'
+updatedAt: '2026-12-02T17:17:26.612Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/no-nonsensical-prophetic-declarations-can-change-tenure-of-presidential-mandate-methodist-church-presiding-bishop/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:29:19.000Z'
-updatedAt: '2026-12-02T17:04:11.174Z'
+updatedAt: '2026-12-02T17:17:23.945Z'
 draft: false
 ---
 

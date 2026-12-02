@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/jose-chameleone-portrait-640x750.webp'
 sourceUrl: 'https://3news.com/showbiz/music/jose-chameleone-dies-farewell-concert'
 sourceName: 3News
 publishedAt: '2026-12-02T13:10:17.000Z'
-updatedAt: '2026-12-02T17:04:20.893Z'
+updatedAt: '2026-12-02T17:17:34.562Z'
 draft: false
 ---
 

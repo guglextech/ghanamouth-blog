@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/sports/football/president-mahama-host-world-champions-black-challenge
 sourceName: 3News
 publishedAt: '2026-12-02T12:38:07.000Z'
-updatedAt: '2026-12-02T17:04:21.449Z'
+updatedAt: '2026-12-02T17:17:35.225Z'
 draft: false
 ---
 

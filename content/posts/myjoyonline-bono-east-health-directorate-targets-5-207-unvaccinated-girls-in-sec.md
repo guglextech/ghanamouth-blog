@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bono-east-health-directorate-targets-5207-unvaccinated-girls-in-second-round-hpv-campaign/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:56:24.000Z'
-updatedAt: '2026-12-02T17:04:13.159Z'
+updatedAt: '2026-12-02T17:17:26.481Z'
 draft: false
 ---
 

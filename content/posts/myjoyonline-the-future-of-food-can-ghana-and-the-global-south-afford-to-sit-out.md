@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-future-of-food-can-ghana-and-the-global-south-afford-to-sit-out-the-sustainable-protein-revolution/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:24:01.000Z'
-updatedAt: '2026-12-02T17:04:11.950Z'
+updatedAt: '2026-12-02T17:17:24.904Z'
 draft: false
 ---
 

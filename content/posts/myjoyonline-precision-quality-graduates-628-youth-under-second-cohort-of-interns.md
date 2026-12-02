@@ -18,12 +18,12 @@ tags:
   - myjoyonline
 author: MyJoyOnline via GhanaMouth
 cover: >-
-  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-3.58.36-AM-1-1024x768.jpeg
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.35-PM-1024x576.jpeg
 sourceUrl: >-
   https://www.myjoyonline.com/precision-quality-graduates-628-youth-under-second-cohort-of-internship-programme/
 sourceName: MyJoyOnline
-publishedAt: '2026-12-02T14:04:00.000Z'
-updatedAt: '2026-12-02T16:21:45.654Z'
+publishedAt: '2026-12-02T15:09:00.000Z'
+updatedAt: '2026-12-02T17:17:24.969Z'
 draft: false
 ---
 
@@ -38,9 +38,9 @@ Speaking to the media at the Cohort 2 Internship Graduation and Exhibition, Gene
 
 “This programme is very important because it’s targeted at the youth between the ages of 18 to 35 years who are unemployed, who are not in education and are not in any training. We take them for six months, we train them in various trade areas for free, no commitment fees, no payments whatsoever,” she said.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-3.58.46-AM-768x1024-1.jpeg)](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-3.58.46-AM.jpeg)[https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-3.58.46-AM.jpeg](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-3.58.46-AM.jpeg)
-
 Ms Gavor also disclosed that the Design and Technology Institute had signed a Memorandum of Understanding with the Ministry of Youth and Development to facilitate the expansion of the programme across the country.
+
+[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.35-PM-1-1024x576.jpeg)](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.35-PM-1.jpeg)[https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.35-PM-1.jpeg](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.35-PM-1.jpeg)
 
 She said discussions are ongoing to extend the initiative beyond its current reach and provide more young people with opportunities to acquire employable skills.
 
@@ -52,6 +52,8 @@ He said although some institutions had the necessary infrastructure, much of the
 
 Mr Acheampong stressed the need for government to equip training institutions with modern technologies, appropriate tools and consumables to prepare graduates for the demands of the job market.
 
+[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.36-PM-1024x576.jpeg)](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.36-PM.jpeg)[https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.36-PM.jpeg](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.36-PM.jpeg)
+
 He cited the use of outdated mechanical engineering equipment as an example, questioning the relevance of training students on a 1978 Datsun engine when modern vehicles increasingly rely on electronic engine systems.
 
 “Those are the kind of help that we are calling for, the modern technologies, the modern inputs that will help them meet up with what is actually out there,” he added.
@@ -62,9 +64,9 @@ She explained that she joined the programme to gain more industry experience and
 
 “I was already a fashion designer, but I needed more experience in the industry. So I heard of the PQI and I heard they teach based on the industry. Since I’ve joined them, my life has really changed because they teach how to manage your business and everything about just starting a business and going out there,” she said.
 
-Ms Patterson encouraged more young people to enrol in the programme, describing it as an opportunity to gain practical knowledge and improve their prospects.
+Ms Patterson encouraged more young people to enroll in the programme, describing it as an opportunity to gain practical knowledge and improve their prospects.
 
 
-![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-3.58.36-AM-1-1024x768.jpeg)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.20.35-PM-1024x576.jpeg)
 **Source:** [MyJoyOnline](https://www.myjoyonline.com/precision-quality-graduates-628-youth-under-second-cohort-of-internship-programme/)
 [Read on MyJoyOnline](https://www.myjoyonline.com/precision-quality-graduates-628-youth-under-second-cohort-of-internship-programme/)

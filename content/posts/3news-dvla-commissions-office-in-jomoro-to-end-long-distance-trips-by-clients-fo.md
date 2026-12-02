@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 22.26.11-1200x800.w
 sourceUrl: 'https://3news.com/news/dvla-commissions-office-jomoro-end-long-distance-trips'
 sourceName: 3News
 publishedAt: '2026-12-02T17:00:19.000Z'
-updatedAt: '2026-12-02T17:04:19.822Z'
+updatedAt: '2026-12-02T17:17:33.240Z'
 draft: false
 ---
 

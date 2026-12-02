@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-donated-my-very-first-salary-from-acting-to-support-my-church-mama-kali/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T15:05:42.000Z'
-updatedAt: '2026-12-02T17:04:15.241Z'
+updatedAt: '2026-12-02T17:17:28.651Z'
 draft: false
 ---
 

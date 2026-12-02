@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/almost-80-coaches-have-applied-for-black-stars-coaching-job-gfa/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:34:16.000Z'
-updatedAt: '2026-12-02T17:04:16.948Z'
+updatedAt: '2026-12-02T17:17:30.715Z'
 draft: false
 ---
 

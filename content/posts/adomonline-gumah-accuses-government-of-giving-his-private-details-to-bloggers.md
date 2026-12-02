@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/gumah-accuses-government-of-giving-his-private-details-to-bloggers/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T12:10:17.000Z'
-updatedAt: '2026-12-02T17:04:16.390Z'
+updatedAt: '2026-12-02T17:17:30.049Z'
 draft: false
 ---
 

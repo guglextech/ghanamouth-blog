@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-wwc-play-offs-portia-boakye-praises-black-queens-adaptability-after-uzbekistan-win/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:03:26.000Z'
-updatedAt: '2026-12-02T17:04:17.202Z'
+updatedAt: '2026-12-02T17:17:31.036Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/black-sherif-dominates-ghanas-spotify-wrapped-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:46:24.000Z'
-updatedAt: '2026-12-02T17:04:11.169Z'
+updatedAt: '2026-12-02T17:17:23.340Z'
 draft: false
 ---
 

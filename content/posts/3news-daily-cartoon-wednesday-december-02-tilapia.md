@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/end child marriage.jpg-1200x896.webp'
 sourceUrl: 'https://3news.com/opinion/cartoon/daily-cartoon-wednesday-december-02-tilapia'
 sourceName: 3News
 publishedAt: '2026-12-02T14:10:15.000Z'
-updatedAt: '2026-12-02T17:04:20.494Z'
+updatedAt: '2026-12-02T17:17:34.018Z'
 draft: false
 ---
 

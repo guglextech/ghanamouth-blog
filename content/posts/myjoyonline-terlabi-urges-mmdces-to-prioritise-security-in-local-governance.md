@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/terlabi-urges-mmdces-to-prioritise-security-in-local-governance/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:53:18.000Z'
-updatedAt: '2026-12-02T17:04:12.153Z'
+updatedAt: '2026-12-02T17:17:25.226Z'
 draft: false
 ---
 

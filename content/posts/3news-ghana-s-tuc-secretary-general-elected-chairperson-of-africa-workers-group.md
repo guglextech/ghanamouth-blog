@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-07-29 at 11.26.12-1200x900.w
 sourceUrl: 'https://3news.com/news/ghanas-tuc-secretary-general-elected-chairperson-africa'
 sourceName: 3News
 publishedAt: '2026-12-02T16:27:41.000Z'
-updatedAt: '2026-12-02T17:04:19.898Z'
+updatedAt: '2026-12-02T17:17:33.309Z'
 draft: false
 ---
 

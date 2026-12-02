@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/kissi-agyebeng-put-us-quagmire-kpebu-osp-splitting'
 sourceName: 3News
 publishedAt: '2026-12-02T13:05:17.000Z'
-updatedAt: '2026-12-02T17:04:21.095Z'
+updatedAt: '2026-12-02T17:17:34.842Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/Untitled-1-1024x8
 sourceUrl: 'https://www.myjoyonline.com/george-kusi-minkah-2/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:26:49.000Z'
-updatedAt: '2026-12-02T17:04:11.847Z'
+updatedAt: '2026-12-02T17:17:24.773Z'
 draft: false
 ---
 

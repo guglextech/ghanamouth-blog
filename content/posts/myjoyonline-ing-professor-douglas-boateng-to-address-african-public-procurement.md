@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ing-professor-douglas-boateng-to-address-african-public-procurement-leaders-in-freetown/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:45:21.000Z'
-updatedAt: '2026-12-02T17:04:11.171Z'
+updatedAt: '2026-12-02T17:17:23.434Z'
 draft: false
 ---
 

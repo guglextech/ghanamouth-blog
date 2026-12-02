@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/akwaboah-dismisses-social-media-speculation-about-his-health/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T12:11:50.000Z'
-updatedAt: '2026-12-02T17:04:16.342Z'
+updatedAt: '2026-12-02T17:17:29.983Z'
 draft: false
 ---
 

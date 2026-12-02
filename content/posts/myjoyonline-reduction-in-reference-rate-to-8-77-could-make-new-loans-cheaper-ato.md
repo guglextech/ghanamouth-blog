@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/reduction-in-reference-rate-to-8-77-could-make-new-loans-cheaper-ato-forson/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:08:40.000Z'
-updatedAt: '2026-12-02T17:04:11.998Z'
+updatedAt: '2026-12-02T17:17:25.034Z'
 draft: false
 ---
 

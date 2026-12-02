@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/compughana-rewards-customer-with-byd-seal-5-car-in-first-cashback-raffle-draw/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:04:00.000Z'
-updatedAt: '2026-12-02T17:04:12.929Z'
+updatedAt: '2026-12-02T17:17:26.231Z'
 draft: false
 ---
 

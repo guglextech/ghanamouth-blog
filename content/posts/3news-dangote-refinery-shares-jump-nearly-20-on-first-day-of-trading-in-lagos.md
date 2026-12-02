@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/dangote-refinery-shares-start-trading-ngx'
 sourceName: 3News
 publishedAt: '2026-12-02T10:06:13.000Z'
-updatedAt: '2026-12-02T17:04:21.903Z'
+updatedAt: '2026-12-02T17:17:35.800Z'
 draft: false
 ---
 
