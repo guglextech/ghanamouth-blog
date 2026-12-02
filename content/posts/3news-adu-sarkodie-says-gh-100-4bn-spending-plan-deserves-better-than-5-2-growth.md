@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/2027-budget-growth-target-capex'
 sourceName: 3News
 publishedAt: '2026-12-01T18:03:09.000Z'
-updatedAt: '2026-12-01T22:11:53.838Z'
+updatedAt: '2026-12-02T05:56:24.434Z'
 draft: false
 ---
 

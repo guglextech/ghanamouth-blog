@@ -6,9 +6,9 @@ const COOKIE = "power_studio";
 function expectedToken(): string | null {
   const password =
     process.env.STUDIO_PASSWORD ||
-    (process.env.NODE_ENV === "development" ? "power-studio" : "");
+    (process.env.NODE_ENV === "development" ? "1234567890" : "");
   if (!password) return null;
-  return createHash("sha256").update(`power-studio:${password}`).digest("hex");
+  return createHash("sha256").update(`1234567890:${password}`).digest("hex");
 }
 
 export async function isStudioAuthed(): Promise<boolean> {
@@ -39,6 +39,6 @@ export async function clearStudioSession(): Promise<void> {
 export function checkStudioPassword(password: string): boolean {
   const expected =
     process.env.STUDIO_PASSWORD ||
-    (process.env.NODE_ENV === "development" ? "power-studio" : "");
+    (process.env.NODE_ENV === "development" ? "1234567890" : "");
   return Boolean(expected) && password === expected;
 }

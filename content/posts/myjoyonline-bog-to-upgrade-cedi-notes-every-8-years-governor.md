@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/bog-to-upgrade-cedi-notes-every-8-years-governor/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-01T21:46:31.000Z'
-updatedAt: '2026-12-01T22:11:47.338Z'
+updatedAt: '2026-12-02T05:16:07.394Z'
 draft: false
 ---
 

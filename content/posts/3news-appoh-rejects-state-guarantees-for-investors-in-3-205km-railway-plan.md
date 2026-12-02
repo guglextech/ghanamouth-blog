@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-04-24 at 16.55.37-1200x680.w
 sourceUrl: 'https://3news.com/business/grda-no-sovereign-guarantees-railway-investors'
 sourceName: 3News
 publishedAt: '2026-12-01T20:07:10.000Z'
-updatedAt: '2026-12-01T22:11:53.548Z'
+updatedAt: '2026-12-02T05:56:24.072Z'
 draft: false
 ---
 

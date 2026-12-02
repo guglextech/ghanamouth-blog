@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/ghanet-calls-renewed-commitment-end-aids-ghana-marks
 sourceName: 3News
 publishedAt: '2026-12-01T19:15:14.000Z'
-updatedAt: '2026-12-01T22:11:53.722Z'
+updatedAt: '2026-12-02T05:56:24.286Z'
 draft: false
 ---
 

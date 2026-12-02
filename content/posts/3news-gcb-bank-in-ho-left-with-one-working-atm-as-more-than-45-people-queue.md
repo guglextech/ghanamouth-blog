@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/ho-bank-queue-cyberattack-tv3-800x375.webp'
 sourceUrl: 'https://3news.com/business/banking/ho-banks-atm-queues-cyberattack'
 sourceName: 3News
 publishedAt: '2026-12-01T17:55:00.000Z'
-updatedAt: '2026-12-01T22:11:53.932Z'
+updatedAt: '2026-12-02T05:56:24.532Z'
 draft: false
 ---
 

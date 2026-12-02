@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/GETFUND-800x400.webp'
 sourceUrl: 'https://3news.com/news/education/getfund-scholarship-deadline-extended'
 sourceName: 3News
 publishedAt: '2026-12-01T16:34:00.000Z'
-updatedAt: '2026-12-01T22:11:54.233Z'
+updatedAt: '2026-12-02T05:16:12.850Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/oppong-nkrumah-calls-for-parliamentary-probe-into-banking-cyber-attacks/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T17:07:45.000Z'
-updatedAt: '2026-12-01T22:11:50.347Z'
+updatedAt: '2026-12-02T10:25:54.931Z'
 draft: false
 ---
 

@@ -1,0 +1,58 @@
+---
+title: Ford to end car production in Germany after more than 100 years
+description: >-
+  Ford has announced plans to stop building cars at its flagship factory in
+  Cologne, Germany, because it cannot see a way to make the site profitable.
+slug: myjoyonline-ford-to-end-car-production-in-germany-after-more-than-100-years
+category: news
+tags:
+  - ghana
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/05/image-2801-1024x601.png'
+sourceUrl: >-
+  https://www.myjoyonline.com/ford-to-end-car-production-in-germany-after-more-than-100-years/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-01T21:55:00.000Z'
+updatedAt: '2026-12-02T05:16:07.369Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/ford-to-end-car-production-in-germany-after-more-than-100-years/). Full feed content with attribution.
+Ford has announced plans to stop building cars at its flagship factory in Cologne, Germany, because it cannot see a way to make the site profitable.
+
+The plant first opened its doors in the 1930s. It has produced a range of classic models, including the Capri, the Granada and the Fiesta, and now makes electric vehicles.
+
+But the US giant has now decided it costs too much to run, at a time when the European industry is coming under intense pressure from rapidly-growing Chinese brands.
+
+Some 2,300 jobs are affected by the decision, which ends more than a century of carmaking by Ford in Germany. Production is expected to stop in 2028.
+
+The Cologne factory itself was set up on the banks of the Rhine before the Second World War. Henry Ford, the company’s founder, laid the first foundation stone in 1930.
+
+It went on to become a centrepiece of the US giant’s European operations, a role it held for decades.
+
+The cancellation of the once hugely popular Ford Fiesta in 2023 prompted a major change at the plant. Ford spent £1.5bn turning it into a state-of-the-art facility for building electric cars.
+
+At the time, Ford had high ambitions for the factory, which was capable of producing up to 250,000 EVs a year. But an “extensive study”, triggered by persistent losses at the company’s European business, has concluded that it cannot be made profitable.
+
+In a statement, Ford said: “High labour, energy and material costs, along with the cost of meeting regulatory requirements, make Germany a highly expensive place to build vehicles.
+
+“European automakers also face growing competition from Chinese manufacturers that operate at significantly lower cost and receive government support.”
+
+The plant will stop making cars in June 2028, although it will continue to produce parts beyond that date.
+
+[![](https://ichef.bbci.co.uk/news/480/cpsprodpb/872a/live/3ff8b980-ed8e-11f1-97fd-45a1fb62e199.jpg.webp)](https://ichef.bbci.co.uk/news/480/cpsprodpb/872a/live/3ff8b980-ed8e-11f1-97fd-45a1fb62e199.jpg.webp)The move will affect 2,300 jobs at the plant[https://ichef.bbci.co.uk/news/480/cpsprodpb/872a/live/3ff8b980-ed8e-11f1-97fd-45a1fb62e199.jpg.webp](https://ichef.bbci.co.uk/news/480/cpsprodpb/872a/live/3ff8b980-ed8e-11f1-97fd-45a1fb62e199.jpg.webp)
+
+Chinese brands have been expanding rapidly onto the European market, with companies such as BYD and Chery rapidly gaining market share over the past two years. Established manufacturers, meanwhile, have struggled.
+
+In Germany, the pressures have been particularly acute. Volkswagen ended production at Dresden in late 2025 – its first factory closure in Germany in 88 years. Another four plants face an uncertain future.
+
+Ford says it wants to maintain “a strong presence in engineering, parts, sales and marketing” at its Merkenich facility in Cologne, which is close to the main factory.
+
+It is still pushing ahead with plans to make a range of new vehicles for the European market – including a small electric car that is widely tipped to take on the Fiesta name.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/05/image-2801-1024x601.png)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/ford-to-end-car-production-in-germany-after-more-than-100-years/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/ford-to-end-car-production-in-germany-after-more-than-100-years/)

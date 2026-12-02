@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/energy/climate-innovators-must-build-strong-networks-policymakers
 sourceName: 3News
 publishedAt: '2026-12-01T17:41:19.000Z'
-updatedAt: '2026-12-01T22:11:54.005Z'
+updatedAt: '2026-12-02T05:56:24.606Z'
 draft: false
 ---
 

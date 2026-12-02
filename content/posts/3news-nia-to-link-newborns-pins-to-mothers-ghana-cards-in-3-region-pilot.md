@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/nia-birth-pin-mothers-ghana-card'
 sourceName: 3News
 publishedAt: '2026-12-01T16:33:00.000Z'
-updatedAt: '2026-12-01T22:11:54.253Z'
+updatedAt: '2026-12-02T05:16:12.875Z'
 draft: false
 ---
 

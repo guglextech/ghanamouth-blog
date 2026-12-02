@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-30 at 17.25.27 (1)-800x57
 sourceUrl: 'https://3news.com/lifestyle/style/mahama-smock-barbados-honours-parade'
 sourceName: 3News
 publishedAt: '2026-12-01T16:37:00.000Z'
-updatedAt: '2026-12-01T22:11:54.184Z'
+updatedAt: '2026-12-02T05:16:12.804Z'
 draft: false
 ---
 

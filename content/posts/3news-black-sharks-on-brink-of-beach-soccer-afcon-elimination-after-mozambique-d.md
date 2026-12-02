@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 16.54.46-1200x794.w
 sourceUrl: 'https://3news.com/sports/black-sharks-brink-beach-soccer-afcon-elimination'
 sourceName: 3News
 publishedAt: '2026-12-01T17:53:08.000Z'
-updatedAt: '2026-12-01T22:11:53.951Z'
+updatedAt: '2026-12-02T05:56:24.555Z'
 draft: false
 ---
 

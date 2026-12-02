@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/wassa-amenfi-west-to-convert-2-5-acre-galamsey-site-into-modern-market/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:17:00.000Z'
-updatedAt: '2026-12-01T22:11:50.581Z'
+updatedAt: '2026-12-02T05:56:21.394Z'
 draft: false
 ---
 

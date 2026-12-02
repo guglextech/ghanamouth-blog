@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-07-18 at 04.19.55-800x521.we
 sourceUrl: 'https://3news.com/news/politics/bawku-naba-kusaug-region-petition'
 sourceName: 3News
 publishedAt: '2026-12-01T20:06:10.000Z'
-updatedAt: '2026-12-01T22:11:53.569Z'
+updatedAt: '2026-12-02T05:56:24.097Z'
 draft: false
 ---
 

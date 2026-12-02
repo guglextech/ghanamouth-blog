@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-28 at 08.16.18-728x655.we
 sourceUrl: 'https://3news.com/news/crime/asokore-mampong-robbers-jailed-28-years'
 sourceName: 3News
 publishedAt: '2026-12-01T20:09:10.000Z'
-updatedAt: '2026-12-01T22:11:53.531Z'
+updatedAt: '2026-12-02T05:56:24.049Z'
 draft: false
 ---
 

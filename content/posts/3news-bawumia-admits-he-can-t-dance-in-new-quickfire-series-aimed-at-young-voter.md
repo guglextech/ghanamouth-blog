@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/bawumia-quickfire-tz-fufu-first-date-800x450.web
 sourceUrl: 'https://3news.com/news/politics/bawumia-quickfire-tz-fufu-first-date'
 sourceName: 3News
 publishedAt: '2026-12-01T19:53:25.000Z'
-updatedAt: '2026-12-01T22:11:53.704Z'
+updatedAt: '2026-12-02T05:56:24.263Z'
 draft: false
 ---
 

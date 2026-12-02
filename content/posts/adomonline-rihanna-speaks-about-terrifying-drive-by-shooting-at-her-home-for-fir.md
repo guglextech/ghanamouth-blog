@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/rihanna-speaks-about-terrifying-drive-by-shooting-at-her-home-for-first-time/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:19:45.000Z'
-updatedAt: '2026-12-01T22:11:50.839Z'
+updatedAt: '2026-12-02T05:56:21.682Z'
 draft: false
 ---
 

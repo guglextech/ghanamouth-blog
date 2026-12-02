@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/philipa-baafi-recounts-near-death-experience-after-car-somersaults-several-times-in-kumasi/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T16:41:33.000Z'
-updatedAt: '2026-12-01T22:11:50.431Z'
+updatedAt: '2026-12-02T10:25:55.040Z'
 draft: false
 ---
 

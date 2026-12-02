@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/csa-has-established-details-of-recent-banking-cyber-attacks-sam-george/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T16:52:55.000Z'
-updatedAt: '2026-12-01T22:11:50.386Z'
+updatedAt: '2026-12-02T10:25:54.986Z'
 draft: false
 ---
 

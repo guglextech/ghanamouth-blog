@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/gmtf-rallies-ashanti-chiefs-businesses-in-fight-against-financial-burden-of-chronic-diseases/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:05:07.000Z'
-updatedAt: '2026-12-01T22:11:50.924Z'
+updatedAt: '2026-12-02T05:56:21.779Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/minority-slams-govt-bog-over-undisclosed-cost-of-new-cedi-notes/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T17:22:42.000Z'
-updatedAt: '2026-12-01T22:11:50.306Z'
+updatedAt: '2026-12-02T10:25:54.877Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 3.18.26 PM-800x1200
 sourceUrl: 'https://3news.com/news/politics/ndc-nordic-chapter-elects-dr-aziz-nii-lartey'
 sourceName: 3News
 publishedAt: '2026-12-01T18:24:04.000Z'
-updatedAt: '2026-12-01T22:11:53.799Z'
+updatedAt: '2026-12-02T05:56:24.384Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/2-7-million-ghanaian-youth-have-used-alcohol-drugs-or-substances-opare-addo/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:50:42.000Z'
-updatedAt: '2026-12-01T22:11:50.692Z'
+updatedAt: '2026-12-02T05:56:21.513Z'
 draft: false
 ---
 

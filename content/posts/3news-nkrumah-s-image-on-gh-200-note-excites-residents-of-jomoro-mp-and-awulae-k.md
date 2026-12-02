@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/New Heritage cedi note-1-656x641.webp'
 sourceUrl: 'https://3news.com/news/nkrumahs-image-gh200-note-excites-residents-jomoro-mp'
 sourceName: 3News
 publishedAt: '2026-12-01T16:32:00.000Z'
-updatedAt: '2026-12-01T22:11:54.274Z'
+updatedAt: '2026-12-02T05:16:12.897Z'
 draft: false
 ---
 

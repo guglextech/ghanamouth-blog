@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Jinapor-8-1200x752.webp'
 sourceUrl: 'https://3news.com/business/energy/kumasi-power-cuts-end-december-10-jinapor'
 sourceName: 3News
 publishedAt: '2026-12-01T16:27:00.000Z'
-updatedAt: '2026-12-01T22:11:54.370Z'
+updatedAt: '2026-12-02T05:16:12.992Z'
 draft: false
 ---
 

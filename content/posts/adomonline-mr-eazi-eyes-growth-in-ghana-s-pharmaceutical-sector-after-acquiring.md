@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/mr-eazi-eyes-growth-in-ghanas-pharmaceutical-sector-after-acquiring-17-31-stake-in-iil/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T14:12:32.000Z'
-updatedAt: '2026-12-01T22:11:50.859Z'
+updatedAt: '2026-12-02T05:56:21.707Z'
 draft: false
 ---
 

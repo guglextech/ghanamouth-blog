@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-records-38-new-hiv-infections-daily-youth-account-for-27-5-opare-addo/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:31:41.000Z'
-updatedAt: '2026-12-01T22:11:50.538Z'
+updatedAt: '2026-12-02T05:56:21.345Z'
 draft: false
 ---
 

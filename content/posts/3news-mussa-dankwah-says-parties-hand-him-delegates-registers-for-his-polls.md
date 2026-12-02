@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mussa-dankwah-daily-brief-tv3-780x550.webp'
 sourceUrl: 'https://3news.com/news/politics/dankwah-delegates-register-data'
 sourceName: 3News
 publishedAt: '2026-12-01T17:52:32.000Z'
-updatedAt: '2026-12-01T22:11:53.976Z'
+updatedAt: '2026-12-02T05:56:24.580Z'
 draft: false
 ---
 

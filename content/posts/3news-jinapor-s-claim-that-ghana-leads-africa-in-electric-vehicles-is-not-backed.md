@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/energy/fact-check-ghana-most-electric-vehicles-africa
 sourceName: 3News
 publishedAt: '2026-12-01T16:39:07.000Z'
-updatedAt: '2026-12-01T22:11:54.164Z'
+updatedAt: '2026-12-02T05:16:12.779Z'
 draft: false
 ---
 

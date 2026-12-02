@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/acep-oil-revenue-400m-2030'
 sourceName: 3News
 publishedAt: '2026-12-01T18:01:09.000Z'
-updatedAt: '2026-12-01T22:11:53.857Z'
+updatedAt: '2026-12-02T05:56:24.457Z'
 draft: false
 ---
 

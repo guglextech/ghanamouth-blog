@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/wacli-fosters-sustainable-cocoa-production-offers-viable-livelihood-alternative-to-galamsey-in-wassa-amenfi/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:09:34.000Z'
-updatedAt: '2026-12-01T22:11:50.604Z'
+updatedAt: '2026-12-02T05:56:21.417Z'
 draft: false
 ---
 

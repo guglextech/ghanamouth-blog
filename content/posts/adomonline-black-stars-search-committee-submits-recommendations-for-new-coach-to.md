@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/black-stars-search-committee-submits-recommendations-for-new-coach-to-gfa/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T15:52:10.000Z'
-updatedAt: '2026-12-01T22:11:50.489Z'
+updatedAt: '2026-12-02T05:56:21.298Z'
 draft: false
 ---
 

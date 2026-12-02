@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/health/pharmacists-housemanship-clearance-protest'
 sourceName: 3News
 publishedAt: '2026-12-01T16:31:00.000Z'
-updatedAt: '2026-12-01T22:11:54.297Z'
+updatedAt: '2026-12-02T05:16:12.923Z'
 draft: false
 ---
 

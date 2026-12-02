@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/kumasi-inner-ring-road-japan-contract'
 sourceName: 3News
 publishedAt: '2026-12-01T20:04:10.000Z'
-updatedAt: '2026-12-01T22:11:53.588Z'
+updatedAt: '2026-12-02T05:56:24.119Z'
 draft: false
 ---
 

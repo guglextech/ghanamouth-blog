@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/teachers-filming-pupils-social-media-1200x675.we
 sourceUrl: 'https://3news.com/news/education/teachers-filming-pupils-social-media'
 sourceName: 3News
 publishedAt: '2026-12-01T20:03:10.000Z'
-updatedAt: '2026-12-01T22:11:53.607Z'
+updatedAt: '2026-12-02T05:56:24.142Z'
 draft: false
 ---
 

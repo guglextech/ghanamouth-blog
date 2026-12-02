@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/black-queens-uzbekistan-result'
 sourceName: 3News
 publishedAt: '2026-12-01T18:43:28.000Z'
-updatedAt: '2026-12-01T22:11:53.762Z'
+updatedAt: '2026-12-02T05:56:24.335Z'
 draft: false
 ---
 

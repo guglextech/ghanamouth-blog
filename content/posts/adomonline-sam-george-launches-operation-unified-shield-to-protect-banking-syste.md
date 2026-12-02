@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/sam-george-launches-operation-unified-shield-to-protect-banking-system-against-cyber-attacks/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T16:44:27.000Z'
-updatedAt: '2026-12-01T22:11:50.408Z'
+updatedAt: '2026-12-02T10:25:55.016Z'
 draft: false
 ---
 

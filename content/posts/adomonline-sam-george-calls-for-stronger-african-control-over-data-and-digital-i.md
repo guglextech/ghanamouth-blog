@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/sam-george-calls-for-stronger-african-control-over-data-and-digital-infrastructure/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T13:55:43.000Z'
-updatedAt: '2026-12-01T22:11:50.963Z'
+updatedAt: '2026-12-02T05:56:21.831Z'
 draft: false
 ---
 
