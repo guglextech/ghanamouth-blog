@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/michael-caine-bafta-fellowship-stage-1200x675.we
 sourceUrl: 'https://3news.com/showbiz/movies/sir-michael-caine-dies-aged-93'
 sourceName: 3News
 publishedAt: '2026-12-02T06:05:13.000Z'
-updatedAt: '2026-12-02T10:25:56.710Z'
+updatedAt: '2026-12-02T10:54:04.955Z'
 draft: false
 ---
 

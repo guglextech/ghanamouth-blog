@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/seven-southern-volta-constituencies-endorse-woyome-for-ndc-national-vice-chairmanship/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T17:12:59.000Z'
-updatedAt: '2026-12-02T10:25:54.903Z'
+updatedAt: '2026-12-02T10:54:00.578Z'
 draft: false
 ---
 

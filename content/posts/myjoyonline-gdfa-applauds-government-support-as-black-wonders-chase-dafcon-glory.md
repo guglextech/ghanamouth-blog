@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gdfa-applauds-government-support-as-black-wonders-chase-dafcon-glory/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T07:58:12.000Z'
-updatedAt: '2026-12-02T10:25:52.488Z'
+updatedAt: '2026-12-02T10:53:56.603Z'
 draft: false
 ---
 

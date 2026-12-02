@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/TROTRO-MATE.webp'
 sourceUrl: 'https://3news.com/opinion/why-trotro-drivers-must-stop-rejecting-mobile-money'
 sourceName: 3News
 publishedAt: '2026-12-01T20:57:43.000Z'
-updatedAt: '2026-12-02T10:25:57.296Z'
+updatedAt: '2026-12-02T10:54:05.555Z'
 draft: false
 ---
 

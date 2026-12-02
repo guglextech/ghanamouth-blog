@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/banking-cyberattacks-bagbin-summons-bog-governor-ministers-to-face-parliament/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T04:27:42.000Z'
-updatedAt: '2026-12-02T10:25:52.776Z'
+updatedAt: '2026-12-02T10:53:57.254Z'
 draft: false
 ---
 

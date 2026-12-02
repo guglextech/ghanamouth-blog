@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/sports/thomas-asante-double-inspires-coventry-city-crucial-win
 sourceName: 3News
 publishedAt: '2026-12-01T22:33:37.000Z'
-updatedAt: '2026-12-02T10:25:57.133Z'
+updatedAt: '2026-12-02T10:54:05.408Z'
 draft: false
 ---
 

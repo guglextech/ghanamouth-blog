@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T03:51:00.000Z'
-updatedAt: '2026-12-02T10:25:52.883Z'
+updatedAt: '2026-12-02T10:53:57.400Z'
 draft: false
 ---
 

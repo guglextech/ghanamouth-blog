@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npc-ghana-seeks-20-acres-for-proposed-john-mahama-disability-sports-stadium/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:51:29.000Z'
-updatedAt: '2026-12-02T10:25:52.529Z'
+updatedAt: '2026-12-02T10:53:56.874Z'
 draft: false
 ---
 

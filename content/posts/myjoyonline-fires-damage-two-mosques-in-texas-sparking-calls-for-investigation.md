@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fires-damage-two-mosques-in-texas-sparking-calls-for-investigation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T03:58:00.000Z'
-updatedAt: '2026-12-02T10:25:52.855Z'
+updatedAt: '2026-12-02T10:53:57.360Z'
 draft: false
 ---
 

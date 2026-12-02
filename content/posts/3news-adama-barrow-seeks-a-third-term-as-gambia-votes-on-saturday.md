@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/gambia-election-barrow-third-term'
 sourceName: 3News
 publishedAt: '2026-12-02T10:03:13.000Z'
-updatedAt: '2026-12-02T10:25:56.691Z'
+updatedAt: '2026-12-02T10:54:04.244Z'
 draft: false
 ---
 

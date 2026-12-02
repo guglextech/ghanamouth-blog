@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/growth-forecasts-are-not-inline-with-programs-and-policies-in-the-new-economy-cps-on-2027-budget/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:00:00.000Z'
-updatedAt: '2026-12-02T10:25:52.487Z'
+updatedAt: '2026-12-02T10:53:56.574Z'
 draft: false
 ---
 

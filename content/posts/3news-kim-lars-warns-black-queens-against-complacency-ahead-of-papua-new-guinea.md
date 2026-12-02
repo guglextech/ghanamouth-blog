@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/kim-lars-warns-black-queens-against-complacency-ahead'
 sourceName: 3News
 publishedAt: '2026-12-02T09:58:55.000Z'
-updatedAt: '2026-12-02T10:25:56.694Z'
+updatedAt: '2026-12-02T10:54:04.329Z'
 draft: false
 ---
 

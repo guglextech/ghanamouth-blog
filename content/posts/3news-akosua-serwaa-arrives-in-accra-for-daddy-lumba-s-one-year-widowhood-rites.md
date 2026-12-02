@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/showbiz/celebrities/akosua-serwaa-accra-daddy-lumba-widowhood-rites
 sourceName: 3News
 publishedAt: '2026-12-01T23:57:58.000Z'
-updatedAt: '2026-12-02T10:25:57.076Z'
+updatedAt: '2026-12-02T10:54:05.350Z'
 draft: false
 ---
 

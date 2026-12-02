@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mussa-dankwah-explains-why-pollsters-cannot-survive-on-public-surveys-alone/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T04:51:00.000Z'
-updatedAt: '2026-12-02T10:25:52.726Z'
+updatedAt: '2026-12-02T10:53:57.178Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T04:05:00.000Z'
-updatedAt: '2026-12-02T10:25:52.831Z'
+updatedAt: '2026-12-02T10:53:57.325Z'
 draft: false
 ---
 

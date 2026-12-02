@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/health/tamale-cardio-centre-nearing-completion'
 sourceName: 3News
 publishedAt: '2026-12-02T07:16:12.000Z'
-updatedAt: '2026-12-02T10:25:56.705Z'
+updatedAt: '2026-12-02T10:54:04.723Z'
 draft: false
 ---
 

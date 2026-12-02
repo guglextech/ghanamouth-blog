@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/ACP Obeng new-800x488.webp'
 sourceUrl: 'https://3news.com/news/traffitech-175-kmh-police-withhold-monthly-totals'
 sourceName: 3News
 publishedAt: '2026-12-02T05:50:12.000Z'
-updatedAt: '2026-12-02T10:25:56.902Z'
+updatedAt: '2026-12-02T10:54:05.124Z'
 draft: false
 ---
 

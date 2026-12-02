@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/school-feeding-jobs-not-reserved-for-ndc-members-coordinator/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:05:36.000Z'
-updatedAt: '2026-12-02T10:25:52.670Z'
+updatedAt: '2026-12-02T10:53:57.108Z'
 draft: false
 ---
 

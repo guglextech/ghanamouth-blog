@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/former-gambian-minister-jailed-for-life-by-swiss-court-for-crimes-against-humanity/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T04:34:00.000Z'
-updatedAt: '2026-12-02T10:25:52.749Z'
+updatedAt: '2026-12-02T10:53:57.215Z'
 draft: false
 ---
 

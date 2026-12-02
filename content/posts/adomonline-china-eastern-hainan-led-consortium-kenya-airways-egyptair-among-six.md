@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/china-eastern-hainan-led-consortium-kenya-airways-egyptair-among-six-shortlisted-for-ghanas-new-airline-partnership/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T20:22:39.000Z'
-updatedAt: '2026-12-02T10:25:54.543Z'
+updatedAt: '2026-12-02T10:54:00.158Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/ousman-sonko-swiss-life-sentence'
 sourceName: 3News
 publishedAt: '2026-12-02T05:52:12.000Z'
-updatedAt: '2026-12-02T10:25:56.841Z'
+updatedAt: '2026-12-02T10:54:05.070Z'
 draft: false
 ---
 

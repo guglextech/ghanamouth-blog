@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/11th-ghana-beverage-awards-launched-with-focus-on-strengthening-beverage-industry-value-chain/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:18:00.000Z'
-updatedAt: '2026-12-02T10:25:52.615Z'
+updatedAt: '2026-12-02T10:53:57.036Z'
 draft: false
 ---
 

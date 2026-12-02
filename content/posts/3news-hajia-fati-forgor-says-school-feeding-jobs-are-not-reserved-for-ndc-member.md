@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/school-feeding-jobs-not-reserved-ndc'
 sourceName: 3News
 publishedAt: '2026-12-02T07:21:12.000Z'
-updatedAt: '2026-12-02T10:25:56.703Z'
+updatedAt: '2026-12-02T10:54:04.608Z'
 draft: false
 ---
 

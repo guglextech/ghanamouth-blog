@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/one-more-suspect-arrested-over-javits-frimpongs-murder-in-new-york/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T17:26:50.000Z'
-updatedAt: '2026-12-02T10:25:54.851Z'
+updatedAt: '2026-12-02T10:54:00.524Z'
 draft: false
 ---
 

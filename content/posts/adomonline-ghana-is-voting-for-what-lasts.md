@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/ghana-is-voting-for-what-lasts/'
 sourceName: AdomOnline
 publishedAt: '2026-12-01T18:11:09.000Z'
-updatedAt: '2026-12-02T10:25:54.822Z'
+updatedAt: '2026-12-02T10:54:00.484Z'
 draft: false
 ---
 

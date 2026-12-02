@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/chelsea-fans-entitled-to-boo-fofana-says-boss-alonso/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T08:19:32.000Z'
-updatedAt: '2026-12-02T10:25:54.383Z'
+updatedAt: '2026-12-02T10:53:59.567Z'
 draft: false
 ---
 

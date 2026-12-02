@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-black-wonders-get-government-backing-for-2026-dafcon-campaign/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:22:57.000Z'
-updatedAt: '2026-12-02T10:25:52.485Z'
+updatedAt: '2026-12-02T10:53:56.472Z'
 draft: false
 ---
 
