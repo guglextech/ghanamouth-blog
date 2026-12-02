@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chinese-student-to-face-murder-charge-after-pushing-japanese-woman-onto-tokyo-railway-tracks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:01:21.000Z'
-updatedAt: '2026-12-02T11:21:15.956Z'
+updatedAt: '2026-12-02T14:20:21.696Z'
 draft: false
 ---
 

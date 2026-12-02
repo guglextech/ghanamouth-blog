@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/ghana-club-100-top-10-ownership'
 sourceName: 3News
 publishedAt: '2026-12-02T10:05:13.000Z'
-updatedAt: '2026-12-02T11:21:22.989Z'
+updatedAt: '2026-12-02T14:20:25.990Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dafcon-2026-ghanas-black-wonders-go-top-of-group-c-after-victory-over-kenya/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:04:05.000Z'
-updatedAt: '2026-12-02T11:21:15.954Z'
+updatedAt: '2026-12-02T14:20:21.627Z'
 draft: false
 ---
 

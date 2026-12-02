@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/anthropic-says-it-has-found-theoretical-weaknesses-in-encryption-technology/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T11:09:23.000Z'
-updatedAt: '2026-12-02T11:21:15.952Z'
+updatedAt: '2026-12-02T14:20:21.593Z'
 draft: false
 ---
 

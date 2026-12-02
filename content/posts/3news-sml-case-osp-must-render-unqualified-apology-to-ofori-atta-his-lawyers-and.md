@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/sml-case-osp-must-render-unqualified-apology-ofori'
 sourceName: 3News
 publishedAt: '2026-12-02T06:30:49.000Z'
-updatedAt: '2026-12-02T11:21:23.710Z'
+updatedAt: '2026-12-02T14:20:26.798Z'
 draft: false
 ---
 

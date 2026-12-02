@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/yt-C1Lv19rS9aQ-1200x675.webp'
 sourceUrl: 'https://3news.com/news/anti-lgbt-bill-sam-george-rejects-minority-proposal'
 sourceName: 3News
 publishedAt: '2026-12-02T06:10:02.000Z'
-updatedAt: '2026-12-02T11:21:23.741Z'
+updatedAt: '2026-12-02T14:20:26.832Z'
 draft: false
 ---
 

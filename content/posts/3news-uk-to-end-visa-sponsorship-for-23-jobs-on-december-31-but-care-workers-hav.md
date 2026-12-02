@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/uk-visa-sponsorship-23-jobs-december-31'
 sourceName: 3News
 publishedAt: '2026-12-02T10:02:13.000Z'
-updatedAt: '2026-12-02T11:21:23.057Z'
+updatedAt: '2026-12-02T14:20:26.075Z'
 draft: false
 ---
 
