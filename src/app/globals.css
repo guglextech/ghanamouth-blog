@@ -595,73 +595,6 @@ img {
   cursor: not-allowed;
 }
 
-.pager-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.65rem;
-}
-
-.pager-status {
-  margin: 0;
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--muted);
-}
-
-.pager-jump {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-
-.pager-jump-label {
-  font-size: 0.78rem;
-  font-weight: 500;
-  color: var(--muted);
-}
-
-.pager-jump input {
-  width: 3.4rem;
-  height: 2rem;
-  padding: 0 0.45rem;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--paper);
-  color: var(--ink);
-  font: inherit;
-  font-size: 0.8rem;
-  font-weight: 600;
-  text-align: center;
-  outline: none;
-}
-
-.pager-jump input:focus {
-  border-color: var(--ink);
-}
-
-.pager-jump button {
-  height: 2rem;
-  padding: 0 0.7rem;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--paper);
-  color: var(--ink);
-  font-size: 0.78rem;
-  font-weight: 600;
-}
-
-.pager-jump button:hover {
-  border-color: var(--ink);
-}
-
-.pager-jump button:disabled,
-.pager-jump input:disabled {
-  opacity: 0.55;
-  cursor: wait;
-}
-
 @media (max-width: 520px) {
   .pager-row {
     justify-content: center;
@@ -676,11 +609,6 @@ img {
     min-width: 0;
     padding-inline: 0.75rem;
     font-size: 0.74rem;
-  }
-
-  .pager-meta {
-    justify-content: center;
-    text-align: center;
   }
 }
 

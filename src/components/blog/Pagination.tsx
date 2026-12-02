@@ -1,8 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useState, useTransition } from "react";
 import { pageWindow } from "@/lib/content/pagination";
 
 type Props = {
@@ -22,14 +18,6 @@ export function Pagination({
   query = "",
   category,
 }: Props) {
-  const router = useRouter();
-  const [pending, startTransition] = useTransition();
-  const [jump, setJump] = useState(String(page));
-
-  useEffect(() => {
-    setJump(String(page));
-  }, [page]);
-
   function hrefFor(target: number) {
     const next = new URLSearchParams();
     if (query) next.set("q", query);
@@ -39,16 +27,7 @@ export function Pagination({
     return qs ? `${basePath}?${qs}` : basePath;
   }
 
-  function onJump(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const next = Math.min(pages, Math.max(1, Math.floor(Number(jump)) || 1));
-    setJump(String(next));
-    startTransition(() => {
-      router.push(hrefFor(next));
-    });
-  }
-
-  if (total === 0) return null;
+  if (total === 0 || pages <= 1) return null;
 
   return (
     <nav className="pager" aria-label="Pagination">
@@ -96,36 +75,6 @@ export function Pagination({
             Next
           </span>
         )}
-      </div>
-
-      <div className="pager-meta">
-        <p className="pager-status">
-          Page {page} of {pages}
-          <span aria-hidden> · </span>
-          {total} total
-        </p>
-
-        {pages > 1 ? (
-          <form className="pager-jump" onSubmit={onJump}>
-            <label htmlFor="pager-jump-input" className="pager-jump-label">
-              Go to
-            </label>
-            <input
-              id="pager-jump-input"
-              type="number"
-              inputMode="numeric"
-              min={1}
-              max={pages}
-              value={jump}
-              onChange={(event) => setJump(event.target.value)}
-              aria-label="Jump to page"
-              disabled={pending}
-            />
-            <button type="submit" disabled={pending}>
-              Go
-            </button>
-          </form>
-        ) : null}
       </div>
     </nav>
   );
