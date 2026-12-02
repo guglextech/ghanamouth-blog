@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Adu Gyamfi SHS teacher-750x375.webp'
 sourceUrl: 'https://3news.com/news/education/police-arrest-nine-adu-gyamfi-shs-students'
 sourceName: 3News
 publishedAt: '2026-12-02T10:00:22.000Z'
-updatedAt: '2026-12-02T10:54:04.301Z'
+updatedAt: '2026-12-02T11:03:34.530Z'
 draft: false
 ---
 

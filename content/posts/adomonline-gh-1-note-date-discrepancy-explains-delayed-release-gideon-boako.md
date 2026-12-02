@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/gh%c2%a21-note-date-discrepancy-explains-delayed-release-gideon-boako/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T20:02:58.000Z'
-updatedAt: '2026-12-02T10:54:00.249Z'
+updatedAt: '2026-12-02T11:03:32.347Z'
 draft: false
 ---
 

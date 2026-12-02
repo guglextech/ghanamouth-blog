@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/three-arrested-over-attacks-on-banks-at-sakumono/'
 sourceName: AdomOnline
 publishedAt: '2026-12-01T19:00:29.000Z'
-updatedAt: '2026-12-02T10:54:00.416Z'
+updatedAt: '2026-12-02T11:03:32.553Z'
 draft: false
 ---
 

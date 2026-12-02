@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-property-lifestyle-expo-concludes-10th-anniversary-with-landmark-accra-edition/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:33:00.000Z'
-updatedAt: '2026-12-02T10:53:56.442Z'
+updatedAt: '2026-12-02T11:03:28.894Z'
 draft: false
 ---
 

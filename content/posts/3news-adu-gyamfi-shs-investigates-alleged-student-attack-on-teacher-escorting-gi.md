@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/adu-gyamfi-shs-investigates-alleged-student-attack-teacher
 sourceName: 3News
 publishedAt: '2026-12-02T07:01:34.000Z'
-updatedAt: '2026-12-02T10:54:04.833Z'
+updatedAt: '2026-12-02T11:03:35.079Z'
 draft: false
 ---
 

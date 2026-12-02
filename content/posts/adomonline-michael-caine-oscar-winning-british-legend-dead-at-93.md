@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/michael-caine-oscar-winning-british-legend-dead-at-93/
 sourceName: AdomOnline
 publishedAt: '2026-12-01T19:30:15.000Z'
-updatedAt: '2026-12-02T10:54:00.329Z'
+updatedAt: '2026-12-02T11:03:32.453Z'
 draft: false
 ---
 

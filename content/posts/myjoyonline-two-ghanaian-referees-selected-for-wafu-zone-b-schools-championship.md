@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/two-ghanaian-referees-selected-for-wafu-zone-b-schools-championship-in-togo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T09:48:23.000Z'
-updatedAt: '2026-12-02T10:53:56.237Z'
+updatedAt: '2026-12-02T11:03:28.613Z'
 draft: false
 ---
 

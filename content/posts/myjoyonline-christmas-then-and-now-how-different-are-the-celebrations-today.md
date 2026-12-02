@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/christmas-then-and-now-how-different-are-the-celebrations-today/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:45:48.000Z'
-updatedAt: '2026-12-02T10:53:56.385Z'
+updatedAt: '2026-12-02T11:03:28.796Z'
 draft: false
 ---
 

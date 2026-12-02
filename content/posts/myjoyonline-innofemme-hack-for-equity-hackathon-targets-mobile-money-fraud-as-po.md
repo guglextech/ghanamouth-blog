@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/innofemme-hack-for-equity-hackathon-targets-mobile-money-fraud-as-police-caution-against-evolving-scam-tactics/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T09:02:07.000Z'
-updatedAt: '2026-12-02T10:53:56.357Z'
+updatedAt: '2026-12-02T11:03:28.731Z'
 draft: false
 ---
 

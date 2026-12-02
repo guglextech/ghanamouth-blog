@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/095cfa40-82cc-4279-8e0f-fc1fa7394a14-1200x801.we
 sourceUrl: 'https://3news.com/sports/football/black-stars-coach-committee-recommendations'
 sourceName: 3News
 publishedAt: '2026-12-01T20:12:10.000Z'
-updatedAt: '2026-12-02T10:54:05.613Z'
+updatedAt: '2026-12-02T11:03:35.932Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/many-of-you-are-kasongos-bagbin-invokes-viral-kasongo-meme-in-jab-at-mps/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T06:44:23.000Z'
-updatedAt: '2026-12-02T10:53:59.924Z'
+updatedAt: '2026-12-02T11:03:32.076Z'
 draft: false
 ---
 

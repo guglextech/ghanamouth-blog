@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/accra-academy-five-other-schools-declare-zero-tolerance-for-waste-burning/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T07:15:58.000Z'
-updatedAt: '2026-12-02T10:53:56.702Z'
+updatedAt: '2026-12-02T11:03:29.137Z'
 draft: false
 ---
 

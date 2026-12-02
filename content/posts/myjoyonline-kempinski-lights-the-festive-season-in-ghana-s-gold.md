@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kempinski-lights-the-festive-season-in-ghanas-gold/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:10:00.000Z'
-updatedAt: '2026-12-02T10:53:57.070Z'
+updatedAt: '2026-12-02T11:03:29.534Z'
 draft: false
 ---
 

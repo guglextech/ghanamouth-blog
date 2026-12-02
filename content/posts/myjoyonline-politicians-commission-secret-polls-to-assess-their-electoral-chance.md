@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/politicians-commission-secret-polls-to-assess-their-electoral-chances-mussa-dankwah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T04:26:00.000Z'
-updatedAt: '2026-12-02T10:53:57.290Z'
+updatedAt: '2026-12-02T11:03:29.713Z'
 draft: false
 ---
 

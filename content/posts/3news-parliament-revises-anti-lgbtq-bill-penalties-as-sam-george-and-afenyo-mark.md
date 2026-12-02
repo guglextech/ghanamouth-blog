@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/anti-lgbtq-bill-sam-george-afenyo-markin-clash'
 sourceName: 3News
 publishedAt: '2026-12-02T05:38:13.000Z'
-updatedAt: '2026-12-02T10:54:05.294Z'
+updatedAt: '2026-12-02T11:03:35.580Z'
 draft: false
 ---
 

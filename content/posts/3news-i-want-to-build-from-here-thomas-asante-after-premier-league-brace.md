@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Screenshot-2026-10-16-044754-800x530.webp'
 sourceUrl: 'https://3news.com/sports/i-want-build-here-thomas-asante-after-premier'
 sourceName: 3News
 publishedAt: '2026-12-02T09:31:46.000Z'
-updatedAt: '2026-12-02T10:54:04.498Z'
+updatedAt: '2026-12-02T11:03:34.762Z'
 draft: false
 ---
 

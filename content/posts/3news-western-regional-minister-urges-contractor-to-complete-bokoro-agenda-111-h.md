@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/western-regional-minister-urges-contractor-complete-bokoro
 sourceName: 3News
 publishedAt: '2026-12-01T22:31:48.000Z'
-updatedAt: '2026-12-02T10:54:05.442Z'
+updatedAt: '2026-12-02T11:03:35.697Z'
 draft: false
 ---
 

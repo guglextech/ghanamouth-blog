@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/local-government-minister-urges-assemblies-to-raise-own-revenue-to-recruit-staff-and-drive-local-development/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T09:37:10.000Z'
-updatedAt: '2026-12-02T10:53:56.295Z'
+updatedAt: '2026-12-02T11:03:28.670Z'
 draft: false
 ---
 

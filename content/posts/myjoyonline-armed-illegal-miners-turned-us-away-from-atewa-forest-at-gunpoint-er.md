@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/armed-illegal-miners-turned-us-away-from-atewa-forest-at-gunpoint-erastus-asare-donkor/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T10:29:02.000Z'
-updatedAt: '2026-12-02T10:53:55.930Z'
+updatedAt: '2026-12-02T11:03:28.387Z'
 draft: false
 ---
 

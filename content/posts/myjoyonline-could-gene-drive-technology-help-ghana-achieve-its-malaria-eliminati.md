@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/could-gene-drive-technology-help-ghana-achieve-its-malaria-elimination-ambitions/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:21:43.000Z'
-updatedAt: '2026-12-02T10:53:56.537Z'
+updatedAt: '2026-12-02T11:03:28.988Z'
 draft: false
 ---
 

@@ -33,7 +33,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/over-100-services-basic-school-students-receive-books-to-promote-reading-and-digital-wellbeing/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T08:41:43.000Z'
-updatedAt: '2026-12-02T10:53:56.415Z'
+updatedAt: '2026-12-02T11:03:28.837Z'
 draft: false
 ---
 

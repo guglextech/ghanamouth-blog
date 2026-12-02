@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/telecom/data-price-check-mtn-telecel-at-bundles-2-december-2026
 sourceName: 3News
 publishedAt: '2026-12-02T05:58:15.000Z'
-updatedAt: '2026-12-02T10:54:04.985Z'
+updatedAt: '2026-12-02T11:03:35.295Z'
 draft: false
 ---
 

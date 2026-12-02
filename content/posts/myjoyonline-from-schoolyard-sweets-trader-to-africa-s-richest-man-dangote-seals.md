@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/from-schoolyard-sweets-trader-to-africas-richest-man-dangote-seals-biggest-deal-yet/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T05:47:00.000Z'
-updatedAt: '2026-12-02T10:53:56.907Z'
+updatedAt: '2026-12-02T11:03:29.320Z'
 draft: false
 ---
 
