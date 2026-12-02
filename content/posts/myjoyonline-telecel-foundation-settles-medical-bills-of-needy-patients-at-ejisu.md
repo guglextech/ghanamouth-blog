@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/telecel-foundation-settles-medical-bills-of-needy-patients-at-ejisu-government-hospital/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:49:43.000Z'
-updatedAt: '2026-12-02T16:29:44.713Z'
+updatedAt: '2026-12-02T17:04:12.257Z'
 draft: false
 ---
 

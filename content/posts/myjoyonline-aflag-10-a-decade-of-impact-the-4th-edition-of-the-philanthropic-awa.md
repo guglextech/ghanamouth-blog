@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/aflag-10-a-decade-of-impact-the-4th-edition-of-the-philanthropic-awards/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:57:10.000Z'
-updatedAt: '2026-12-02T16:29:44.029Z'
+updatedAt: '2026-12-02T17:04:11.547Z'
 draft: false
 ---
 

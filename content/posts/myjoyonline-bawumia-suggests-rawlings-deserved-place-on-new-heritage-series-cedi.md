@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawumia-suggests-rawlings-deserved-place-on-new-heritage-series-cedi-notes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:34:40.000Z'
-updatedAt: '2026-12-02T16:29:44.918Z'
+updatedAt: '2026-12-02T17:04:12.513Z'
 draft: false
 ---
 

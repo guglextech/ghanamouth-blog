@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/there-is-more-to-do-brandon-thomas-asante-after-ending-premier-league-goal-drought/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:18:26.000Z'
-updatedAt: '2026-12-02T16:29:49.520Z'
+updatedAt: '2026-12-02T17:04:17.052Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/goldbod-silence-on-november-fx-figures-raises-concerns-among-banks-businesses/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:35:50.000Z'
-updatedAt: '2026-12-02T16:29:44.205Z'
+updatedAt: '2026-12-02T17:04:11.730Z'
 draft: false
 ---
 

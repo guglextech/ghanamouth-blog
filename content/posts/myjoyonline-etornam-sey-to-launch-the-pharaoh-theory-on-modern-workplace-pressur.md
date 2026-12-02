@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/etornam-sey-to-launch-the-pharaoh-theory-on-modern-workplace-pressures/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:20:50.000Z'
-updatedAt: '2026-12-02T16:29:45.676Z'
+updatedAt: '2026-12-02T17:04:13.459Z'
 draft: false
 ---
 

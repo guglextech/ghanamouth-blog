@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mahama-denies-viral-syto-schoolboy-uniform-photo'
 sourceName: 3News
 publishedAt: '2026-12-02T15:29:00.000Z'
-updatedAt: '2026-12-02T16:29:52.208Z'
+updatedAt: '2026-12-02T17:04:20.197Z'
 draft: false
 ---
 

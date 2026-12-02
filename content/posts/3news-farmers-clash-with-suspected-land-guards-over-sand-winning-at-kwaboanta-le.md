@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-17 at 12.33.07-1200x683.w
 sourceUrl: 'https://3news.com/news/kwaboanta-farmers-land-guards-sand-winning-clash'
 sourceName: 3News
 publishedAt: '2026-12-02T13:09:17.000Z'
-updatedAt: '2026-12-02T16:29:52.818Z'
+updatedAt: '2026-12-02T17:04:20.945Z'
 draft: false
 ---
 

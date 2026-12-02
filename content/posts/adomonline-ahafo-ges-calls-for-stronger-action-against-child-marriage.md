@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ahafo-ges-calls-for-stronger-action-against-child-marriage/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T16:06:36.000Z'
-updatedAt: '2026-12-02T16:29:47.937Z'
+updatedAt: '2026-12-02T17:04:15.016Z'
 draft: false
 ---
 

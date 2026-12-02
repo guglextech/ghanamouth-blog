@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Adu Gyamfi SHS teacher-750x375.webp'
 sourceUrl: 'https://3news.com/news/ges-suspends-nine-students-over-assault-adu-gyamfi'
 sourceName: 3News
 publishedAt: '2026-12-02T09:48:05.000Z'
-updatedAt: '2026-12-02T16:29:53.843Z'
+updatedAt: '2026-12-02T17:04:22.204Z'
 draft: false
 ---
 

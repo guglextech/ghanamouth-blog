@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mayor-of-accra-leads-local-government-minister-to-inspect-proposed-christmas-market-sites/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T14:32:27.000Z'
-updatedAt: '2026-12-02T16:29:48.347Z'
+updatedAt: '2026-12-02T17:04:15.637Z'
 draft: false
 ---
 

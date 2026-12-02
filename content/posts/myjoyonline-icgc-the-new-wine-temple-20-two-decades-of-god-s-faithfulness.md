@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/icgc-the-new-wine-temple-20-two-decades-of-gods-faithfulness/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T16:25:03.000Z'
-updatedAt: '2026-12-02T16:29:43.849Z'
+updatedAt: '2026-12-02T17:04:11.242Z'
 draft: false
 ---
 

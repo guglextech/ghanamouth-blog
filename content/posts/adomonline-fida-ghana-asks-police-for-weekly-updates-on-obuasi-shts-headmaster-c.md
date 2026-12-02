@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/fida-ghana-asks-police-for-weekly-updates-on-obuasi-shts-headmaster-case/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T13:05:20.000Z'
-updatedAt: '2026-12-02T16:29:48.743Z'
+updatedAt: '2026-12-02T17:04:16.139Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/about-3-7m-ghanaians-do-not-have-access-to-electricity-government-to-add-1400mw-of-power-deputy-energy-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T15:46:31.000Z'
-updatedAt: '2026-12-02T16:29:44.070Z'
+updatedAt: '2026-12-02T17:04:11.606Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/adom-tv-to-televised-2026-cf-awards/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T15:04:48.000Z'
-updatedAt: '2026-12-02T16:29:48.181Z'
+updatedAt: '2026-12-02T17:04:15.352Z'
 draft: false
 ---
 

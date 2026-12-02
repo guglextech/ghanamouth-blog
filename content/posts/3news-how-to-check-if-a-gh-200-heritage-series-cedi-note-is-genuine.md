@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/how-to-check-gh200-heritage-series-note'
 sourceName: 3News
 publishedAt: '2026-12-02T13:12:17.000Z'
-updatedAt: '2026-12-02T16:29:52.730Z'
+updatedAt: '2026-12-02T17:04:20.843Z'
 draft: false
 ---
 

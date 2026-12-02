@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bono-east-records-91-coverage-in-hpv-vaccination-campaign/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T16:18:58.000Z'
-updatedAt: '2026-12-02T16:29:47.879Z'
+updatedAt: '2026-12-02T17:04:14.960Z'
 draft: false
 ---
 

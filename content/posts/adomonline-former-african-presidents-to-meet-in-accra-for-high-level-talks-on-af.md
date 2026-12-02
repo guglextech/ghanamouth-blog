@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/former-african-presidents-to-meet-in-accra-for-high-level-talks-on-africas-future/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T15:50:02.000Z'
-updatedAt: '2026-12-02T16:29:48.021Z'
+updatedAt: '2026-12-02T17:04:15.131Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/odike-vows-to-demand-accountability-from-ablakwa-over-south-africa-evacuation-funds/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T10:15:53.000Z'
-updatedAt: '2026-12-02T16:29:49.562Z'
+updatedAt: '2026-12-02T17:04:17.103Z'
 draft: false
 ---
 

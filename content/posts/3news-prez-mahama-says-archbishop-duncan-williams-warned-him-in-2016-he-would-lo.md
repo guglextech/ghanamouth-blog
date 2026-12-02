@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mahama-duncan-williams-2016-loss-loyalty'
 sourceName: 3News
 publishedAt: '2026-12-02T13:03:16.000Z'
-updatedAt: '2026-12-02T16:29:53.085Z'
+updatedAt: '2026-12-02T17:04:21.235Z'
 draft: false
 ---
 

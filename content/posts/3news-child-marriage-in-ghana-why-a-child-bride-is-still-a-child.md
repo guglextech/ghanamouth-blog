@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-02 at 11.16.54-1200x674.w
 sourceUrl: 'https://3news.com/opinion/child-marriage-ghana-why-child-bride-still-child'
 sourceName: 3News
 publishedAt: '2026-12-02T12:23:42.000Z'
-updatedAt: '2026-12-02T16:29:53.362Z'
+updatedAt: '2026-12-02T17:04:21.597Z'
 draft: false
 ---
 

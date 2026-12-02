@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/obuasi-shts-ges-committee-completes-investigation-report-cid-submits-docket-to-ag/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T13:16:23.000Z'
-updatedAt: '2026-12-02T16:29:45.757Z'
+updatedAt: '2026-12-02T17:04:13.560Z'
 draft: false
 ---
 

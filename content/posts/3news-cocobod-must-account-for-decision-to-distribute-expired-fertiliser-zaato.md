@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/cocobod-must-account-decision-distribute-expired-fertiliser
 sourceName: 3News
 publishedAt: '2026-12-02T14:09:06.000Z'
-updatedAt: '2026-12-02T16:29:52.485Z'
+updatedAt: '2026-12-02T17:04:20.546Z'
 draft: false
 ---
 

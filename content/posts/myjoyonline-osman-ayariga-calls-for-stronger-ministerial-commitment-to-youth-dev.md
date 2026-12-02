@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/osman-ayariga-calls-for-stronger-ministerial-commitment-to-youth-development-and-peacebuilding/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T14:51:00.000Z'
-updatedAt: '2026-12-02T16:29:44.669Z'
+updatedAt: '2026-12-02T17:04:12.204Z'
 draft: false
 ---
 
