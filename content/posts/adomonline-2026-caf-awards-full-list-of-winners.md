@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/2026-caf-awards-full-list-of-winners/'
 sourceName: AdomOnline
 publishedAt: '2026-12-03T00:08:47.000Z'
-updatedAt: '2026-12-03T08:49:50.061Z'
+updatedAt: '2026-12-03T12:57:16.745Z'
 draft: false
 ---
 

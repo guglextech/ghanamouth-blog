@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/achraf-hakimi-retains-caf-mens-player-of-the-year-award/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:58:06.000Z'
-updatedAt: '2026-12-03T08:49:50.087Z'
+updatedAt: '2026-12-03T12:57:16.776Z'
 draft: false
 ---
 

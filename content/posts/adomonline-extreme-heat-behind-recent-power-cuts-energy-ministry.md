@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/extreme-heat-behind-recent-power-cuts-energy-ministry/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T07:25:23.000Z'
-updatedAt: '2026-12-03T08:49:49.707Z'
+updatedAt: '2026-12-03T12:57:16.406Z'
 draft: false
 ---
 

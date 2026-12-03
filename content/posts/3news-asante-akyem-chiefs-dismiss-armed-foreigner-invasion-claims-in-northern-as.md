@@ -14,12 +14,12 @@ tags:
   - wire
   - 3news
 author: 3News via GhanaMouth
-cover: /default_featured.png
+cover: 'https://media.3news.com/daa538a6-de7a-4b72-9497-7b74d254f817-750x375.webp'
 sourceUrl: >-
   https://3news.com/news/asante-akyem-chiefs-dismiss-armed-foreigner-invasion-claims
 sourceName: 3News
 publishedAt: '2026-12-03T08:32:57.000Z'
-updatedAt: '2026-12-03T08:49:52.462Z'
+updatedAt: '2026-12-03T12:57:18.281Z'
 draft: false
 ---
 
@@ -27,6 +27,6 @@ draft: false
 Traditional authorities in Konongo have dismissed social media claims that armed foreign nationals from Mali and Niger have taken over the Northern Ashanti Mines concession in the area
 
 
-![](/default_featured.png)
+![](https://media.3news.com/daa538a6-de7a-4b72-9497-7b74d254f817-750x375.webp)
 **Source:** [3News](https://3news.com/news/asante-akyem-chiefs-dismiss-armed-foreigner-invasion-claims)
 [Read on 3News](https://3news.com/news/asante-akyem-chiefs-dismiss-armed-foreigner-invasion-claims)

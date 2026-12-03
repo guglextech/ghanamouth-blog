@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dont-just-celebrate-farmers-fix-their-problems-pfag-to-government/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T08:18:50.000Z'
-updatedAt: '2026-12-03T08:49:46.141Z'
+updatedAt: '2026-12-03T12:57:13.975Z'
 draft: false
 ---
 

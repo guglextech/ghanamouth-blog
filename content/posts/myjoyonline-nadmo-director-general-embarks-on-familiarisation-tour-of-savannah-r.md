@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nadmo-director-general-embarks-on-familiarisation-tour-of-savannah-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T04:48:00.000Z'
-updatedAt: '2026-12-03T08:49:46.633Z'
+updatedAt: '2026-12-03T12:57:14.470Z'
 draft: false
 ---
 

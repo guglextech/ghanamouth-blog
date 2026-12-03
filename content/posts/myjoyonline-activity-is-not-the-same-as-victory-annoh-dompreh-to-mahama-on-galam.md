@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/activity-is-not-the-same-as-victory-annoh-dompreh-to-mahama-on-galamsey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T04:33:00.000Z'
-updatedAt: '2026-12-03T08:49:46.659Z'
+updatedAt: '2026-12-03T12:57:14.573Z'
 draft: false
 ---
 

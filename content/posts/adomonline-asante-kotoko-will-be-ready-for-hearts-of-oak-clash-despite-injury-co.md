@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/asante-kotoko-will-be-ready-for-hearts-of-oak-clash-despite-injury-concerns-stanley-menzo/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T06:25:26.000Z'
-updatedAt: '2026-12-03T08:49:49.819Z'
+updatedAt: '2026-12-03T12:57:16.533Z'
 draft: false
 ---
 

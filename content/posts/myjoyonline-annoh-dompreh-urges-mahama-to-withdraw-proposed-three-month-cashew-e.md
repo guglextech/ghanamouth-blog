@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/annoh-dompreh-urges-mahama-to-withdraw-proposed-three-month-cashew-export-restriction/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T05:29:00.000Z'
-updatedAt: '2026-12-03T08:49:46.412Z'
+updatedAt: '2026-12-03T12:57:14.253Z'
 draft: false
 ---
 

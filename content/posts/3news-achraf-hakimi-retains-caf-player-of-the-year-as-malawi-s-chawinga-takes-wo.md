@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/caf-awards-winners-list-lagos'
 sourceName: 3News
 publishedAt: '2026-12-02T21:18:19.000Z'
-updatedAt: '2026-12-03T08:49:52.677Z'
+updatedAt: '2026-12-03T12:57:18.528Z'
 draft: false
 ---
 

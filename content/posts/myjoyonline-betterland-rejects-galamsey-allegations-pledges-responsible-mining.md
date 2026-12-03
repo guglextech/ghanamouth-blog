@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/betterland-rejects-galamsey-allegations-pledges-responsible-mining/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T07:50:27.000Z'
-updatedAt: '2026-12-03T08:49:46.170Z'
+updatedAt: '2026-12-03T12:57:14.009Z'
 draft: false
 ---
 

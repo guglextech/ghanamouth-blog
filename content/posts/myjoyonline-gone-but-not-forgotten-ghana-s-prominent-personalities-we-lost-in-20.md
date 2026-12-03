@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gone-but-not-forgotten-ghanas-prominent-personalities-we-lost-in-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T06:13:27.000Z'
-updatedAt: '2026-12-03T08:49:46.337Z'
+updatedAt: '2026-12-03T12:57:14.168Z'
 draft: false
 ---
 

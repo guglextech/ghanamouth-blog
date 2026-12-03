@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/worry-about-school-dropouts-not-early-bece-candidates-adutwum/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T08:00:56.000Z'
-updatedAt: '2026-12-03T08:49:49.586Z'
+updatedAt: '2026-12-03T12:57:16.183Z'
 draft: false
 ---
 

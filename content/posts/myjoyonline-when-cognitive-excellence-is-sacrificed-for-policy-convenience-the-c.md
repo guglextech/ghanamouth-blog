@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/when-cognitive-excellence-is-sacrificed-for-policy-convenience-the-case-of-ghanas-two-year-bece-ban/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T06:35:51.000Z'
-updatedAt: '2026-12-03T08:49:46.275Z'
+updatedAt: '2026-12-03T12:57:14.112Z'
 draft: false
 ---
 

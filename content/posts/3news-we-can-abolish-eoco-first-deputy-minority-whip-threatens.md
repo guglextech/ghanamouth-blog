@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-02 at 21.46.23-1200x693.w
 sourceUrl: 'https://3news.com/news/can-abolish-eoco-first-deputy-minority-whip-threatens'
 sourceName: 3News
 publishedAt: '2026-12-02T21:48:00.000Z'
-updatedAt: '2026-12-03T08:49:52.597Z'
+updatedAt: '2026-12-03T12:57:18.438Z'
 draft: false
 ---
 

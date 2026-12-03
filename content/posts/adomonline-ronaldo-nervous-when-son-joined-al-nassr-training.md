@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/images-1-2.jpeg'
 sourceUrl: 'https://www.adomonline.com/ronaldo-nervous-when-son-joined-al-nassr-training/'
 sourceName: AdomOnline
 publishedAt: '2026-12-03T05:42:45.000Z'
-updatedAt: '2026-12-03T08:49:49.904Z'
+updatedAt: '2026-12-03T12:57:16.628Z'
 draft: false
 ---
 

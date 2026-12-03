@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/economic-organised-crime-office-bill-2025-introduces-more
 sourceName: 3News
 publishedAt: '2026-12-03T06:34:33.000Z'
-updatedAt: '2026-12-03T08:49:52.571Z'
+updatedAt: '2026-12-03T12:57:18.409Z'
 draft: false
 ---
 

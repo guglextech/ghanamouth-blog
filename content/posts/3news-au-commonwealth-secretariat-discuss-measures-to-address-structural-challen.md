@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/AU, woman-1200x806.webp'
 sourceUrl: 'https://3news.com/news/au-commonwealth-secretariat-discuss-measures-address'
 sourceName: 3News
 publishedAt: '2026-12-03T07:20:47.000Z'
-updatedAt: '2026-12-03T08:49:52.515Z'
+updatedAt: '2026-12-03T12:57:18.348Z'
 draft: false
 ---
 

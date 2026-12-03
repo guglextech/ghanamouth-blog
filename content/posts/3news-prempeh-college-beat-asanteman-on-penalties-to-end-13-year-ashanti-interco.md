@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/prempeh-college-win-ashanti-interco-final'
 sourceName: 3News
 publishedAt: '2026-12-02T21:10:19.000Z'
-updatedAt: '2026-12-03T08:49:52.700Z'
+updatedAt: '2026-12-03T12:57:18.560Z'
 draft: false
 ---
 

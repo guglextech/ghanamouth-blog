@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/stephen-amoah-calls-compulsory-teaching-recitation-national
 sourceName: 3News
 publishedAt: '2026-12-03T06:56:33.000Z'
-updatedAt: '2026-12-03T08:49:52.541Z'
+updatedAt: '2026-12-03T12:57:18.379Z'
 draft: false
 ---
 

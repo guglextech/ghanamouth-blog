@@ -19,7 +19,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/1001507874.jpg'
 sourceUrl: 'https://www.adomonline.com/newspaper-headlines-thursday-3rd-december-2026/'
 sourceName: AdomOnline
 publishedAt: '2026-12-03T07:23:35.000Z'
-updatedAt: '2026-12-03T08:49:49.739Z'
+updatedAt: '2026-12-03T12:57:16.443Z'
 draft: false
 ---
 
