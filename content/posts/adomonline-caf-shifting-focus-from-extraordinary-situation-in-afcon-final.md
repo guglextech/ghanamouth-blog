@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/caf-shifting-focus-from-extraordinary-situation-in-afcon-final/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T05:48:02.000Z'
-updatedAt: '2026-12-03T08:46:37.096Z'
+updatedAt: '2026-12-03T08:49:49.876Z'
 draft: false
 ---
 

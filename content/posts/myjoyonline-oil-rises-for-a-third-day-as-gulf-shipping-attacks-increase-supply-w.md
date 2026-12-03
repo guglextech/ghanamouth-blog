@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T03:46:00.000Z'
-updatedAt: '2026-12-03T08:46:35.690Z'
+updatedAt: '2026-12-03T08:49:46.802Z'
 draft: false
 ---
 

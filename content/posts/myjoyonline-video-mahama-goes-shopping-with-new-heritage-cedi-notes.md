@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/video-mahama-goes-shopping-with-new-heritage-cedi-notes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T01:05:00.000Z'
-updatedAt: '2026-12-03T08:46:35.695Z'
+updatedAt: '2026-12-03T08:49:47.301Z'
 draft: false
 ---
 

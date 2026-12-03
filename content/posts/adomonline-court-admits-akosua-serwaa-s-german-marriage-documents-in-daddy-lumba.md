@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/court-admits-akosua-serwaas-german-marriage-documents-in-daddy-lumba-widowhood-dispute/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T20:09:31.000Z'
-updatedAt: '2026-12-03T08:46:37.803Z'
+updatedAt: '2026-12-03T08:49:50.665Z'
 draft: false
 ---
 

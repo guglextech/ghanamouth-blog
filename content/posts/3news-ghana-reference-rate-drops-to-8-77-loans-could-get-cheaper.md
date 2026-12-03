@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/business/economy/ghana-reference-rate-drops-8-77-percent-loans
 sourceName: 3News
 publishedAt: '2026-12-02T15:31:22.000Z'
-updatedAt: '2026-12-03T08:46:41.404Z'
+updatedAt: '2026-12-03T08:49:53.617Z'
 draft: false
 ---
 

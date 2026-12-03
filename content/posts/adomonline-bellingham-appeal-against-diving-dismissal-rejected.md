@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bellingham-appeal-against-diving-dismissal-rejected/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T22:05:00.000Z'
-updatedAt: '2026-12-03T08:46:37.554Z'
+updatedAt: '2026-12-03T08:49:50.472Z'
 draft: false
 ---
 

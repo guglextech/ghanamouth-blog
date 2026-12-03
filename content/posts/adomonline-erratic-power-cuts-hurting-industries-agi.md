@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/erratic-power-cuts-hurting-industries-agi/'
 sourceName: AdomOnline
 publishedAt: '2026-12-03T07:30:42.000Z'
-updatedAt: '2026-12-03T08:46:37.093Z'
+updatedAt: '2026-12-03T08:49:49.663Z'
 draft: false
 ---
 

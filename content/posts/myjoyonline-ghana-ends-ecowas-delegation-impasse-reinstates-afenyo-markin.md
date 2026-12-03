@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-ends-ecowas-delegation-impasse-reinstates-afenyo-markin/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T00:37:43.000Z'
-updatedAt: '2026-12-03T08:46:35.695Z'
+updatedAt: '2026-12-03T08:49:47.353Z'
 draft: false
 ---
 

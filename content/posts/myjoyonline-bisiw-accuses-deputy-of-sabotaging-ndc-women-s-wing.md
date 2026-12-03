@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bisiw-accuses-deputy-of-sabotaging-ndc-womens-wing/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T03:22:48.000Z'
-updatedAt: '2026-12-03T08:46:35.691Z'
+updatedAt: '2026-12-03T08:49:46.884Z'
 draft: false
 ---
 

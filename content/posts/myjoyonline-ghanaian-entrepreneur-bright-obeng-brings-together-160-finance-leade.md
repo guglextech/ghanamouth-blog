@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanaian-entrepreneur-bright-obeng-brings-together-160-finance-leaders-and-guests-at-brussels-cfo-gala/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T06:38:00.000Z'
-updatedAt: '2026-12-03T08:46:35.683Z'
+updatedAt: '2026-12-03T08:49:46.243Z'
 draft: false
 ---
 

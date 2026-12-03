@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/asante-akyem-chiefs-dismiss-armed-foreigner-invasion-claims
 sourceName: 3News
 publishedAt: '2026-12-03T08:32:57.000Z'
-updatedAt: '2026-12-03T08:46:40.242Z'
+updatedAt: '2026-12-03T08:49:52.462Z'
 draft: false
 ---
 

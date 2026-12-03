@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/dumesua-nkosuohene-pushes-for-overhaul-of-ghanas-governance-system-that-favours-politicians-interests-over-citizens/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T08:28:17.000Z'
-updatedAt: '2026-12-03T08:46:37.087Z'
+updatedAt: '2026-12-03T08:49:49.506Z'
 draft: false
 ---
 

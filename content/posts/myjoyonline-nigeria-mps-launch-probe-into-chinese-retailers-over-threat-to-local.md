@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nigeria-mps-launch-probe-into-chinese-retailers-over-threat-to-local-trade-jobs/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T03:38:00.000Z'
-updatedAt: '2026-12-03T08:46:35.691Z'
+updatedAt: '2026-12-03T08:49:46.832Z'
 draft: false
 ---
 

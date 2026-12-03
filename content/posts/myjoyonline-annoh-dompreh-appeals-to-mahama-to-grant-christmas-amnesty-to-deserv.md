@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/annoh-dompreh-appeals-to-mahama-to-grant-christmas-amnesty-to-deserving-prisoners/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T06:17:00.000Z'
-updatedAt: '2026-12-03T08:46:35.684Z'
+updatedAt: '2026-12-03T08:49:46.302Z'
 draft: false
 ---
 

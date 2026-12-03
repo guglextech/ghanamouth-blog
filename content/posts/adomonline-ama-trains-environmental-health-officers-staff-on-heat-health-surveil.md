@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/ama-trains-environmental-health-officers-staff-on-heat-health-surveillance-to-address-extreme-heat-risk/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T08:25:25.000Z'
-updatedAt: '2026-12-03T08:46:37.091Z'
+updatedAt: '2026-12-03T08:49:49.557Z'
 draft: false
 ---
 

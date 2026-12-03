@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/innocent-bellingham-in-prison-after-losing-appeal-mourinho/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T00:31:00.000Z'
-updatedAt: '2026-12-03T08:46:35.695Z'
+updatedAt: '2026-12-03T08:49:47.384Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/amid-surge-in-deaths-at-sea-senegal-asks-tiktok-to-remove-migrant-boat-content/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T03:19:00.000Z'
-updatedAt: '2026-12-03T08:46:35.691Z'
+updatedAt: '2026-12-03T08:49:46.911Z'
 draft: false
 ---
 

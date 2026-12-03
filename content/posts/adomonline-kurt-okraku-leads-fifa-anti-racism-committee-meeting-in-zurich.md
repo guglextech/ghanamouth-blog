@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/kurt-okraku-leads-fifa-anti-racism-committee-meeting-in-zurich/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T07:34:11.000Z'
-updatedAt: '2026-12-03T08:46:37.092Z'
+updatedAt: '2026-12-03T08:49:49.637Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/mahama-goes-shopping-with-new-heritage-cedi-notes/'
 sourceName: AdomOnline
 publishedAt: '2026-12-03T06:54:32.000Z'
-updatedAt: '2026-12-03T08:46:37.094Z'
+updatedAt: '2026-12-03T08:49:49.794Z'
 draft: false
 ---
 

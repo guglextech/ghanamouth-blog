@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sex-toys-in-ghana-illegal-at-port-profitable-on-tiktok/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T23:44:00.000Z'
-updatedAt: '2026-12-03T08:46:35.727Z'
+updatedAt: '2026-12-03T08:49:47.540Z'
 draft: false
 ---
 

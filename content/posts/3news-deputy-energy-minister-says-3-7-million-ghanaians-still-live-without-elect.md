@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Richard Gyan-Mensah-1-1200x800.webp'
 sourceUrl: 'https://3news.com/business/energy/gyan-mensah-3-7m-ghanaians-no-electricity'
 sourceName: 3News
 publishedAt: '2026-12-02T19:58:46.000Z'
-updatedAt: '2026-12-03T08:46:40.778Z'
+updatedAt: '2026-12-03T08:49:53.025Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trump-condemns-decision-to-strip-john-waynes-name-from-california-airport/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T01:43:00.000Z'
-updatedAt: '2026-12-03T08:46:35.694Z'
+updatedAt: '2026-12-03T08:49:47.248Z'
 draft: false
 ---
 

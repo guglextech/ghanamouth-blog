@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-10-29 at 15.26.57 (2)-800x47
 sourceUrl: 'https://3news.com/news/accra-tema-motorway-expansion-54-percent'
 sourceName: 3News
 publishedAt: '2026-12-02T21:26:19.000Z'
-updatedAt: '2026-12-03T08:46:40.311Z'
+updatedAt: '2026-12-03T08:49:52.620Z'
 draft: false
 ---
 

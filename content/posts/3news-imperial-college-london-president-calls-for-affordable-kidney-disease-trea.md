@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/imperial-college-london-president-calls-affordable-kidney
 sourceName: 3News
 publishedAt: '2026-12-02T19:59:48.000Z'
-updatedAt: '2026-12-03T08:46:40.722Z'
+updatedAt: '2026-12-03T08:49:52.967Z'
 draft: false
 ---
 

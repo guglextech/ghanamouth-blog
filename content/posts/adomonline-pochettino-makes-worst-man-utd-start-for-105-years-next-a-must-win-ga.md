@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/pochettino-makes-worst-man-utd-start-for-105-years-next-a-must-win-game/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T05:29:20.000Z'
-updatedAt: '2026-12-03T08:46:37.098Z'
+updatedAt: '2026-12-03T08:49:50.035Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/black-sharks-beat-uganda-beach-soccer-afcon'
 sourceName: 3News
 publishedAt: '2026-12-02T20:46:19.000Z'
-updatedAt: '2026-12-03T08:46:40.488Z'
+updatedAt: '2026-12-03T08:49:52.752Z'
 draft: false
 ---
 

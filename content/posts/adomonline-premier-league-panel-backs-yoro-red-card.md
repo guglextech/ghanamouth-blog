@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/premier-league-panel-backs-yoro-red-card/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T19:00:00.000Z'
-updatedAt: '2026-12-03T08:46:37.896Z'
+updatedAt: '2026-12-03T08:49:50.749Z'
 draft: false
 ---
 

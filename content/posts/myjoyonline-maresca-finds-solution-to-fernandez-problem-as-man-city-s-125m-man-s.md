@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/maresca-finds-solution-to-fernandez-problem-as-man-citys-125m-man-shines/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T00:42:00.000Z'
-updatedAt: '2026-12-03T08:46:35.695Z'
+updatedAt: '2026-12-03T08:49:47.331Z'
 draft: false
 ---
 

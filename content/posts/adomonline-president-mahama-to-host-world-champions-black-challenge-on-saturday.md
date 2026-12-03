@@ -18,8 +18,8 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/09/Mahama-1-1024x683-
 sourceUrl: >-
   https://www.adomonline.com/president-mahama-to-host-world-champions-black-challenge-on-saturday/
 sourceName: AdomOnline
-publishedAt: '2026-12-02T13:36:45.000Z'
-updatedAt: '2026-12-02T17:17:29.352Z'
+publishedAt: '2026-12-03T08:00:00.000Z'
+updatedAt: '2026-12-03T08:49:49.610Z'
 draft: false
 ---
 

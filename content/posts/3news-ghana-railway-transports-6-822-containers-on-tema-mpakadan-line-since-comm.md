@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/business/ghana-railway-transports-6822-containers-tema-mpakadan-line
 sourceName: 3News
 publishedAt: '2026-12-02T20:37:06.000Z'
-updatedAt: '2026-12-03T08:46:40.548Z'
+updatedAt: '2026-12-03T08:49:52.807Z'
 draft: false
 ---
 

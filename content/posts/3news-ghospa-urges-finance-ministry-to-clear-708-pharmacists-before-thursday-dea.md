@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/ghospa-pharmacists-housemanship-clearance-thursday-deadline
 sourceName: 3News
 publishedAt: '2026-12-02T20:06:10.000Z'
-updatedAt: '2026-12-03T08:46:40.606Z'
+updatedAt: '2026-12-03T08:49:52.860Z'
 draft: false
 ---
 

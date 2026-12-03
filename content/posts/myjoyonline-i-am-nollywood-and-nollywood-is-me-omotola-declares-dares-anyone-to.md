@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-am-nollywood-and-nollywood-is-me-omotola-declares-dares-anyone-to-take-it-from-her/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T02:50:00.000Z'
-updatedAt: '2026-12-03T08:46:35.692Z'
+updatedAt: '2026-12-03T08:49:47.046Z'
 draft: false
 ---
 

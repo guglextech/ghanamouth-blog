@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/no-amount-prophetic-declarations-can-change-constitutional
 sourceName: 3News
 publishedAt: '2026-12-03T07:53:32.000Z'
-updatedAt: '2026-12-03T08:46:40.242Z'
+updatedAt: '2026-12-03T08:49:52.489Z'
 draft: false
 ---
 

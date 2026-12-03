@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/estevaos-escape-act-drags-chelsea-manager-alonso-back-from-crisis-point/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T00:23:00.000Z'
-updatedAt: '2026-12-03T08:46:35.696Z'
+updatedAt: '2026-12-03T08:49:47.409Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Prince Minkah-640x457.webp'
 sourceUrl: 'https://3news.com/news/goldbod-clarifies-procurement-system-purchase-gold'
 sourceName: 3News
 publishedAt: '2026-12-02T18:46:12.000Z'
-updatedAt: '2026-12-03T08:46:40.974Z'
+updatedAt: '2026-12-03T08:49:53.259Z'
 draft: false
 ---
 

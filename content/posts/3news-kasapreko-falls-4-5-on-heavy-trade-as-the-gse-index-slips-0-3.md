@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/r33-gs5-ghana-stock-exchange-banner-1200x450.web
 sourceUrl: 'https://3news.com/business/finance/gse-wrap-wednesday-2-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-02T19:25:46.000Z'
-updatedAt: '2026-12-03T08:46:40.917Z'
+updatedAt: '2026-12-03T08:49:53.204Z'
 draft: false
 ---
 

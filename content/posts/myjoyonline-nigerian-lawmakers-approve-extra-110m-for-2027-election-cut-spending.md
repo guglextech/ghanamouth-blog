@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nigerian-lawmakers-approve-extra-110m-for-2027-election-cut-spending-in-revised-budget/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T03:30:00.000Z'
-updatedAt: '2026-12-03T08:46:35.691Z'
+updatedAt: '2026-12-03T08:49:46.856Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/energy-ministry-links-recent-power-disruptions-to-heatwave-and-soaring-demand/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T02:33:00.000Z'
-updatedAt: '2026-12-03T08:46:35.693Z'
+updatedAt: '2026-12-03T08:49:47.131Z'
 draft: false
 ---
 

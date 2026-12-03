@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/radio-tv/tv3-talented-kids-season-18-auditions-accra'
 sourceName: 3News
 publishedAt: '2026-12-02T20:54:19.000Z'
-updatedAt: '2026-12-03T08:46:40.463Z'
+updatedAt: '2026-12-03T08:49:52.726Z'
 draft: false
 ---
 

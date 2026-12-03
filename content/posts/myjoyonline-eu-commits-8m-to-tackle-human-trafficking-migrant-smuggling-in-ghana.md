@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/eu-commits-e8m-to-tackle-human-trafficking-migrant-smuggling-in-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T05:27:00.000Z'
-updatedAt: '2026-12-03T08:46:35.685Z'
+updatedAt: '2026-12-03T08:49:46.438Z'
 draft: false
 ---
 

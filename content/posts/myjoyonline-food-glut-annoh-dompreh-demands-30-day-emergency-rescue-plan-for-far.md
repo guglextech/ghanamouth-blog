@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/food-glut-annoh-dompreh-demands-30-day-emergency-rescue-plan-for-farmers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T05:06:00.000Z'
-updatedAt: '2026-12-03T08:46:35.686Z'
+updatedAt: '2026-12-03T08:49:46.526Z'
 draft: false
 ---
 

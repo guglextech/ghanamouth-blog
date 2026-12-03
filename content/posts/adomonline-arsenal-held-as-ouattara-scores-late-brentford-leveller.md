@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/arsenal-held-as-ouattara-scores-late-brentford-leveller/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T22:52:56.000Z'
-updatedAt: '2026-12-03T08:46:37.471Z'
+updatedAt: '2026-12-03T08:49:50.393Z'
 draft: false
 ---
 

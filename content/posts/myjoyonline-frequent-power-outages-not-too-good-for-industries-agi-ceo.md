@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/frequent-power-outages-not-too-good-for-industries-agi-ceo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T04:22:49.000Z'
-updatedAt: '2026-12-03T08:46:35.688Z'
+updatedAt: '2026-12-03T08:49:46.692Z'
 draft: false
 ---
 

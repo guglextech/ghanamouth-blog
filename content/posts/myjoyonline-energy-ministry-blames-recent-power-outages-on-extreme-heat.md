@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/energy-ministry-blames-recent-power-outages-on-extreme-heat/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T04:04:00.000Z'
-updatedAt: '2026-12-03T08:46:35.689Z'
+updatedAt: '2026-12-03T08:49:46.770Z'
 draft: false
 ---
 

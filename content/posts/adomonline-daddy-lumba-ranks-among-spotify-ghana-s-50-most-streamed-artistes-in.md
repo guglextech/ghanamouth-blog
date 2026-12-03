@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/daddy-lumba-ranks-among-spotify-ghanas-50-most-streamed-artistes-in-2026-check-out-full-list/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T18:59:35.000Z'
-updatedAt: '2026-12-03T08:46:37.924Z'
+updatedAt: '2026-12-03T08:49:50.776Z'
 draft: false
 ---
 

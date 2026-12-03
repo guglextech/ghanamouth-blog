@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/black-sherif-crowned-spotify-ghanas-most-streamed-artist-for-the-fifth-consecutive-year/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T18:47:08.000Z'
-updatedAt: '2026-12-03T08:46:38.012Z'
+updatedAt: '2026-12-03T08:49:50.855Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/music/black-sherif-spotify-wrapped-ghana'
 sourceName: 3News
 publishedAt: '2026-12-02T19:57:19.000Z'
-updatedAt: '2026-12-03T08:46:40.835Z'
+updatedAt: '2026-12-03T08:49:53.088Z'
 draft: false
 ---
 

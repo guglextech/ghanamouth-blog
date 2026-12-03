@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/duke-and-duchess-of-sussex-denied-extra-police-protection/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T01:50:00.000Z'
-updatedAt: '2026-12-03T08:46:35.694Z'
+updatedAt: '2026-12-03T08:49:47.217Z'
 draft: false
 ---
 

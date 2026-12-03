@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/galamsey-poor-cocobod-leadership-threatening-ghanas-cocoa
 sourceName: 3News
 publishedAt: '2026-12-02T18:16:23.000Z'
-updatedAt: '2026-12-03T08:46:41.059Z'
+updatedAt: '2026-12-03T08:49:53.340Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-silence-has-been-loud-long-enough-au-partners-push-for-disability-inclusion-across-africa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T04:22:00.000Z'
-updatedAt: '2026-12-03T08:46:35.689Z'
+updatedAt: '2026-12-03T08:49:46.717Z'
 draft: false
 ---
 

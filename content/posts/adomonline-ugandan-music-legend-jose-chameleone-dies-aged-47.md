@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/ugandan-music-legend-jose-chameleone-dies-aged-47/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T18:49:24.000Z'
-updatedAt: '2026-12-03T08:46:37.983Z'
+updatedAt: '2026-12-03T08:49:50.827Z'
 draft: false
 ---
 

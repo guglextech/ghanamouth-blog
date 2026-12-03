@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/viral-nigerian-police-clip-filmed-ghana'
 sourceName: 3News
 publishedAt: '2026-12-02T20:22:18.000Z'
-updatedAt: '2026-12-03T08:46:40.582Z'
+updatedAt: '2026-12-03T08:49:52.833Z'
 draft: false
 ---
 

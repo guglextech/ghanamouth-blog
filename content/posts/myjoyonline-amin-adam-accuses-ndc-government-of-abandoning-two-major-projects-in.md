@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/amin-adam-accuses-ndc-government-of-abandoning-two-major-projects-in-karaga/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T04:58:00.000Z'
-updatedAt: '2026-12-03T08:46:35.687Z'
+updatedAt: '2026-12-03T08:49:46.581Z'
 draft: false
 ---
 

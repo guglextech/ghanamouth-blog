@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sandvik-ghana-clinches-top-spot-for-mine-supplies-and-support-services-at-12th-gmia/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T04:11:00.000Z'
-updatedAt: '2026-12-03T08:46:35.689Z'
+updatedAt: '2026-12-03T08:49:46.746Z'
 draft: false
 ---
 

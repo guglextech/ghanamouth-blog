@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/barcola-scores-stoppage-time-winner-as-liverpool-beat-sunderland/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T00:05:00.000Z'
-updatedAt: '2026-12-03T08:46:35.696Z'
+updatedAt: '2026-12-03T08:49:47.463Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-announces-toll-free-lines-to-report-cyber-fraud-loss-of-funds/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T05:34:00.000Z'
-updatedAt: '2026-12-03T08:46:35.685Z'
+updatedAt: '2026-12-03T08:49:46.388Z'
 draft: false
 ---
 

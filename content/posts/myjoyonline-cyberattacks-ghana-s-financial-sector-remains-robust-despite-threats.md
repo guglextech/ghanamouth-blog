@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cyberattacks-ghanas-financial-sector-remains-robust-despite-threats-sam-george/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T05:20:00.000Z'
-updatedAt: '2026-12-03T08:46:35.686Z'
+updatedAt: '2026-12-03T08:49:46.468Z'
 draft: false
 ---
 

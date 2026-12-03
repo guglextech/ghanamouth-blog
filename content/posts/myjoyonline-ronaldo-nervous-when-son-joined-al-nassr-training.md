@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2024/05/image-742.png'
 sourceUrl: 'https://www.myjoyonline.com/ronaldo-nervous-when-son-joined-al-nassr-training/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T00:14:00.000Z'
-updatedAt: '2026-12-03T08:46:35.696Z'
+updatedAt: '2026-12-03T08:49:47.436Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/samuel-etoo-brands-fifa-rankings-rigged-and-calls-for-reform/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T06:05:39.000Z'
-updatedAt: '2026-12-03T08:46:37.096Z'
+updatedAt: '2026-12-03T08:49:49.846Z'
 draft: false
 ---
 

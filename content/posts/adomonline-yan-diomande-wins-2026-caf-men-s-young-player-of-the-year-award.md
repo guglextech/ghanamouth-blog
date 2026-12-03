@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/yan-diomande-wins-2026-caf-mens-young-player-of-the-year-award/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:13:27.000Z'
-updatedAt: '2026-12-03T08:46:37.353Z'
+updatedAt: '2026-12-03T08:49:50.282Z'
 draft: false
 ---
 

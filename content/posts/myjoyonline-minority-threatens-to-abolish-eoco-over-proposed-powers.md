@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/minority-threatens-to-abolish-eoco-over-proposed-powers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T02:19:53.000Z'
-updatedAt: '2026-12-03T08:46:35.693Z'
+updatedAt: '2026-12-03T08:49:47.158Z'
 draft: false
 ---
 

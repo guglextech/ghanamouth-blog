@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/estevaos-escape-act-drags-chelsea-manager-alonso-back-from-crisis-point/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T05:39:24.000Z'
-updatedAt: '2026-12-03T08:46:37.097Z'
+updatedAt: '2026-12-03T08:49:49.929Z'
 draft: false
 ---
 

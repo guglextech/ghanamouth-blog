@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/he-told-me-i-would-lose-mahama-recalls-duncan-williams-2016-warning/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T01:21:00.000Z'
-updatedAt: '2026-12-03T08:46:35.694Z'
+updatedAt: '2026-12-03T08:49:47.274Z'
 draft: false
 ---
 

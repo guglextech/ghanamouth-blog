@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/mahama-shops-new-heritage-cedi-notes'
 sourceName: 3News
 publishedAt: '2026-12-02T21:20:37.000Z'
-updatedAt: '2026-12-03T08:46:40.342Z'
+updatedAt: '2026-12-03T08:49:52.650Z'
 draft: false
 ---
 

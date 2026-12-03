@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/education-expands-but-jobs-fail-to-keep-pace-mustapha-ussif/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T03:17:57.000Z'
-updatedAt: '2026-12-03T08:46:35.692Z'
+updatedAt: '2026-12-03T08:49:46.940Z'
 draft: false
 ---
 

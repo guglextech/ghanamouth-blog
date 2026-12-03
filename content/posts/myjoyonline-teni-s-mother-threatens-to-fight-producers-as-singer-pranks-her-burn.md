@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tenis-mother-threatens-to-fight-producers-as-singer-pranks-her-burna-boy-in-hilarious-video/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T03:10:00.000Z'
-updatedAt: '2026-12-03T08:46:35.692Z'
+updatedAt: '2026-12-03T08:49:46.962Z'
 draft: false
 ---
 

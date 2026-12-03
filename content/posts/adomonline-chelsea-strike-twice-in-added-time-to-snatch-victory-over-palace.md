@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/chelsea-strike-twice-in-added-time-to-snatch-victory-over-palace/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T22:55:31.000Z'
-updatedAt: '2026-12-03T08:46:37.439Z'
+updatedAt: '2026-12-03T08:49:50.369Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-297.png'
 sourceUrl: 'https://www.myjoyonline.com/barcelona-beat-atletico-to-restore-six-point-lead/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T23:51:00.000Z'
-updatedAt: '2026-12-03T08:46:35.726Z'
+updatedAt: '2026-12-03T08:49:47.514Z'
 draft: false
 ---
 

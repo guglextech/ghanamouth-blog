@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/don-little-opens-up-on-fear-of-offering-strangers-free-car-lifts/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T21:26:12.000Z'
-updatedAt: '2026-12-03T08:46:37.580Z'
+updatedAt: '2026-12-03T08:49:50.500Z'
 draft: false
 ---
 

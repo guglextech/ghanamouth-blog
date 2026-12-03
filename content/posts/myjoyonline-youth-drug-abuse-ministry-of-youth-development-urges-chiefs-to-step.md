@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/youth-drug-abuse-ministry-of-youth-development-urges-chiefs-to-step-up-prevention-efforts/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T07:43:59.000Z'
-updatedAt: '2026-12-03T08:46:35.683Z'
+updatedAt: '2026-12-03T08:49:46.211Z'
 draft: false
 ---
 

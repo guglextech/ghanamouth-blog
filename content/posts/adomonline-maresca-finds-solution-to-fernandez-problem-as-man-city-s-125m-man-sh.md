@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/maresca-finds-solution-to-fernandez-problem-as-man-citys-125m-man-shines/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T05:34:56.000Z'
-updatedAt: '2026-12-03T08:46:37.098Z'
+updatedAt: '2026-12-03T08:49:49.959Z'
 draft: false
 ---
 

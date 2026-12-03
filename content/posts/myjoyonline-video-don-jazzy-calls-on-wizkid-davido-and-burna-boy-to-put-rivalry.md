@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/video-don-jazzy-calls-on-wizkid-davido-and-burna-boy-to-put-rivalry-aside/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T02:59:00.000Z'
-updatedAt: '2026-12-03T08:46:35.692Z'
+updatedAt: '2026-12-03T08:49:47.021Z'
 draft: false
 ---
 

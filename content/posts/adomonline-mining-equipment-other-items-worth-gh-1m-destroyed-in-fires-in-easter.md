@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/mining-equipment-other-items-worth-gh%c2%a21m-destroyed-in-fires-in-eastern-region/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T21:04:08.000Z'
-updatedAt: '2026-12-03T08:46:37.676Z'
+updatedAt: '2026-12-03T08:49:50.554Z'
 draft: false
 ---
 

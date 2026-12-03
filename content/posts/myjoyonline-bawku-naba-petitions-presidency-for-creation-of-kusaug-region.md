@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawku-naba-petitions-presidency-for-creation-of-kusaug-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T05:48:00.000Z'
-updatedAt: '2026-12-03T08:46:35.684Z'
+updatedAt: '2026-12-03T08:49:46.362Z'
 draft: false
 ---
 

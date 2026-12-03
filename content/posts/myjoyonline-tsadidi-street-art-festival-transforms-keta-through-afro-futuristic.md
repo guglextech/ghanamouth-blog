@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tsadidi-street-art-festival-transforms-keta-through-afro-futuristic-art-and-storytelling/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T02:42:50.000Z'
-updatedAt: '2026-12-03T08:46:35.693Z'
+updatedAt: '2026-12-03T08:49:47.078Z'
 draft: false
 ---
 

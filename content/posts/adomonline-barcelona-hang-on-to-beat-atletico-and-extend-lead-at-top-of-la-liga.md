@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/barcelona-hang-on-to-beat-atletico-and-extend-lead-at-top-of-la-liga/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:05:13.000Z'
-updatedAt: '2026-12-03T08:46:37.380Z'
+updatedAt: '2026-12-03T08:49:50.314Z'
 draft: false
 ---
 

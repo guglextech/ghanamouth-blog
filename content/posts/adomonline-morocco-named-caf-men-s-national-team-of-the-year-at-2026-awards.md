@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/morocco-named-caf-mens-national-team-of-the-year-at-2026-awards/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:23:39.000Z'
-updatedAt: '2026-12-03T08:46:37.296Z'
+updatedAt: '2026-12-03T08:49:50.225Z'
 draft: false
 ---
 

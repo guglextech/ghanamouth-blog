@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/Bawumia and  Rawlings-750x375.webp'
 sourceUrl: 'https://3news.com/news/mahama-should-honoured-rawlings-new-heritage-cedi-notes'
 sourceName: 3News
 publishedAt: '2026-12-02T15:14:39.000Z'
-updatedAt: '2026-12-03T08:46:41.579Z'
+updatedAt: '2026-12-03T08:49:53.748Z'
 draft: false
 ---
 

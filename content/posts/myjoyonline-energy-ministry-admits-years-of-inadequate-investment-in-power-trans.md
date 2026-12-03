@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/energy-ministry-admits-years-of-inadequate-investment-in-power-transmission/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T02:12:00.000Z'
-updatedAt: '2026-12-03T08:46:35.694Z'
+updatedAt: '2026-12-03T08:49:47.192Z'
 draft: false
 ---
 

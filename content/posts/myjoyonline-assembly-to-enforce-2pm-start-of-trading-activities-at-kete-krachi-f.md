@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/assembly-to-enforce-2pm-start-of-trading-activities-at-kete-krachi-fish-market/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T23:55:00.000Z'
-updatedAt: '2026-12-03T08:46:35.696Z'
+updatedAt: '2026-12-03T08:49:47.490Z'
 draft: false
 ---
 
