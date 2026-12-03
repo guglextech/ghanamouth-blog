@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/guinness-ghana-dj-awards-2026-who-owns-the-night/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T18:52:48.000Z'
-updatedAt: '2026-12-02T23:53:31.899Z'
+updatedAt: '2026-12-03T08:46:37.954Z'
 draft: false
 ---
 

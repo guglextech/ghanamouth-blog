@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/ai-driven-fraud-rises-as-attacks-on-third-party-payment-providers-surge-62-visa/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T21:02:56.000Z'
-updatedAt: '2026-12-02T23:53:31.895Z'
+updatedAt: '2026-12-03T08:46:37.710Z'
 draft: false
 ---
 

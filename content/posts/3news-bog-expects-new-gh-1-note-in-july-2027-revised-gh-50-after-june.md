@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/cedi-5-1200x859.webp'
 sourceUrl: 'https://3news.com/business/banking/bog-gh1-note-july-2027-revised-gh50'
 sourceName: 3News
 publishedAt: '2026-12-02T20:00:46.000Z'
-updatedAt: '2026-12-02T23:53:35.448Z'
+updatedAt: '2026-12-03T08:46:40.640Z'
 draft: false
 ---
 

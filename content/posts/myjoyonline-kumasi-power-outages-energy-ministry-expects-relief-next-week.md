@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kumasi-power-outages-energy-ministry-expects-relief-next-week/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:58:00.000Z'
-updatedAt: '2026-12-02T23:53:30.310Z'
+updatedAt: '2026-12-02T23:58:37.824Z'
 draft: false
 ---
 

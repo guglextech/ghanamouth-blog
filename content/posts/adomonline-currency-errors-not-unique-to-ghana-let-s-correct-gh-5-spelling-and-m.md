@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/currency-errors-not-unique-to-ghana-lets-correct-gh%c2%a25-spelling-and-move-on-sissala-east-mp/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T21:12:05.000Z'
-updatedAt: '2026-12-02T23:53:31.895Z'
+updatedAt: '2026-12-03T08:46:37.647Z'
 draft: false
 ---
 

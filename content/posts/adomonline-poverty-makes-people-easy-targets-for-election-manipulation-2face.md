@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/poverty-makes-people-easy-targets-for-election-manipulation-2face/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T17:10:28.000Z'
-updatedAt: '2026-12-02T23:53:32.025Z'
+updatedAt: '2026-12-02T23:58:40.977Z'
 draft: false
 ---
 

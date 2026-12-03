@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/barcola-scores-stoppage-time-winner-as-liverpool-beat-sunderland/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T22:27:42.000Z'
-updatedAt: '2026-12-02T23:53:31.893Z'
+updatedAt: '2026-12-03T08:46:37.499Z'
 draft: false
 ---
 

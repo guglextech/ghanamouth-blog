@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-20 at 16.30.06-800x554.we
 sourceUrl: 'https://3news.com/business/opoku-agyemang-launches-500-mtn-cell-sites'
 sourceName: 3News
 publishedAt: '2026-12-02T19:59:30.000Z'
-updatedAt: '2026-12-02T23:53:35.450Z'
+updatedAt: '2026-12-03T08:46:40.751Z'
 draft: false
 ---
 

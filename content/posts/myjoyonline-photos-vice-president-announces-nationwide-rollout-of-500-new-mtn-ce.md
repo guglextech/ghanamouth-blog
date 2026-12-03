@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/photos-vice-president-announces-nationwide-rollout-of-500-new-mtn-cell-sites/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T17:52:57.000Z'
-updatedAt: '2026-12-02T23:53:30.318Z'
+updatedAt: '2026-12-02T23:58:38.742Z'
 draft: false
 ---
 

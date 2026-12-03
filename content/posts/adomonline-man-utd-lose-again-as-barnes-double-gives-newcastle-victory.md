@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/man-utd-lose-again-as-barnes-double-gives-newcastle-victory/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T22:59:18.000Z'
-updatedAt: '2026-12-02T23:53:31.892Z'
+updatedAt: '2026-12-03T08:46:37.411Z'
 draft: false
 ---
 

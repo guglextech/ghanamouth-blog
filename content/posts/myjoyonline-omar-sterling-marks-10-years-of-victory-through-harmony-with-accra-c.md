@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/omar-sterling-marks-10-years-of-victory-through-harmony-with-accra-concert/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T20:12:12.000Z'
-updatedAt: '2026-12-02T23:53:30.312Z'
+updatedAt: '2026-12-02T23:58:38.126Z'
 draft: false
 ---
 

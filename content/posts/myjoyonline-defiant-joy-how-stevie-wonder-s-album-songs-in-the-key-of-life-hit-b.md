@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/defiant-joy-how-stevie-wonders-album-songs-in-the-key-of-life-hit-back-against-1970s-political-despair/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:04:00.000Z'
-updatedAt: '2026-12-02T23:53:30.312Z'
+updatedAt: '2026-12-02T23:58:38.040Z'
 draft: false
 ---
 

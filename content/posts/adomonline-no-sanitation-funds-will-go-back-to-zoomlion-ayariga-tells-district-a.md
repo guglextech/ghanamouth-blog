@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/no-sanitation-funds-will-go-back-to-zoomlion-ayariga-tells-district-assemblies/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T19:03:57.000Z'
-updatedAt: '2026-12-02T23:53:31.897Z'
+updatedAt: '2026-12-03T08:46:37.861Z'
 draft: false
 ---
 

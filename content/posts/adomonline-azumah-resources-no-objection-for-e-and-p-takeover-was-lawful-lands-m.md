@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/azumah-resources-no-objection-for-ep-takeover-was-lawful-lands-minister/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T17:13:37.000Z'
-updatedAt: '2026-12-02T23:53:32.003Z'
+updatedAt: '2026-12-02T23:58:40.956Z'
 draft: false
 ---
 

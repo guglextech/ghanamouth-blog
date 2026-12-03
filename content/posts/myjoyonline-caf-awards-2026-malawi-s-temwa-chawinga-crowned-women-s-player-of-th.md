@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/caf-awards-2026-malawis-temwa-chawinga-crowned-womens-player-of-the-year/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:12:01.000Z'
-updatedAt: '2026-12-02T23:53:30.311Z'
+updatedAt: '2026-12-02T23:58:37.988Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/un-tells-bbc-its-ending-support-for-third-country-migrants-deported-from-us-to-cameroon-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:43:28.000Z'
-updatedAt: '2026-12-02T23:53:30.316Z'
+updatedAt: '2026-12-02T23:58:38.547Z'
 draft: false
 ---
 

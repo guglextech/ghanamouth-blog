@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/temwa-chawinga-wins-2026-caf-womens-player-of-the-year-award/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:46:55.000Z'
-updatedAt: '2026-12-02T23:53:31.887Z'
+updatedAt: '2026-12-03T08:46:37.174Z'
 draft: false
 ---
 

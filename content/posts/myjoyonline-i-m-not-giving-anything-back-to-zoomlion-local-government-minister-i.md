@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/im-not-giving-anything-back-to-zoomlion-local-government-minister-insists/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:12:30.000Z'
-updatedAt: '2026-12-02T23:53:30.317Z'
+updatedAt: '2026-12-02T23:58:38.640Z'
 draft: false
 ---
 

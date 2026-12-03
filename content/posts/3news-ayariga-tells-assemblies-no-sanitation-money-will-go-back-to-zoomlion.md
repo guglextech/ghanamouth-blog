@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-25 at 22.12.05-1200x854.w
 sourceUrl: 'https://3news.com/news/ayariga-sanitation-funds-zoomlion-assemblies'
 sourceName: 3News
 publishedAt: '2026-12-02T19:58:05.000Z'
-updatedAt: '2026-12-02T23:53:35.450Z'
+updatedAt: '2026-12-03T08:46:40.803Z'
 draft: false
 ---
 

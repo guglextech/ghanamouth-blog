@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/infantino-commends-okraku-for-commitment-to-ghana-football-development/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:31:36.000Z'
-updatedAt: '2026-12-02T23:53:30.316Z'
+updatedAt: '2026-12-02T23:58:38.569Z'
 draft: false
 ---
 

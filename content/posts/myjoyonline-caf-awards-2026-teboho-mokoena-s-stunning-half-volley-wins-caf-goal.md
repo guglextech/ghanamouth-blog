@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/caf-awards-2026-teboho-mokoenas-stunning-half-volley-wins-caf-goal-of-the-year-award/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:55:53.000Z'
-updatedAt: '2026-12-02T23:53:30.313Z'
+updatedAt: '2026-12-02T23:58:38.265Z'
 draft: false
 ---
 

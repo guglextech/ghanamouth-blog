@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/miracles-aboagye-backs-bawumias-call-for-big-six-to-feature-on-ghanas-heritage-currency/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:59:56.000Z'
-updatedAt: '2026-12-02T23:53:30.316Z'
+updatedAt: '2026-12-02T23:58:38.523Z'
 draft: false
 ---
 

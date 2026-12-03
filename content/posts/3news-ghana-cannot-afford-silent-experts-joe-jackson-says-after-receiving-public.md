@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/UPSA Award-1200x675.webp'
 sourceUrl: 'https://3news.com/business/ghana-cannot-afford-silent-experts-joe-jackson'
 sourceName: 3News
 publishedAt: '2026-12-02T17:43:56.000Z'
-updatedAt: '2026-12-02T23:53:35.455Z'
+updatedAt: '2026-12-03T08:46:41.161Z'
 draft: false
 ---
 

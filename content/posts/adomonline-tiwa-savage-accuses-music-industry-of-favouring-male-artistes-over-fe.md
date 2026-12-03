@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/tiwa-savage-accuses-music-industry-of-favouring-male-artistes-over-females/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T17:14:10.000Z'
-updatedAt: '2026-12-02T23:53:31.966Z'
+updatedAt: '2026-12-02T23:58:40.927Z'
 draft: false
 ---
 

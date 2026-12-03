@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/two-children-and-police-officer-killed-by-man-in-new-jersey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T17:52:27.000Z'
-updatedAt: '2026-12-02T23:53:30.318Z'
+updatedAt: '2026-12-02T23:58:38.763Z'
 draft: false
 ---
 

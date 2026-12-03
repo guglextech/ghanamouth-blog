@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/hammer-added-nothing-to-me-obrafour-finally-breaks-silence-on-saga/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T18:39:13.000Z'
-updatedAt: '2026-12-02T23:53:31.900Z'
+updatedAt: '2026-12-03T08:46:38.040Z'
 draft: false
 ---
 

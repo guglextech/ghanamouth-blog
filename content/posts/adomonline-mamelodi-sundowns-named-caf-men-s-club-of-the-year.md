@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/HYjzwyWXIAAI1yK.jp
 sourceUrl: 'https://www.adomonline.com/mamelodi-sundowns-named-caf-mens-club-of-the-year/'
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:43:21.000Z'
-updatedAt: '2026-12-02T23:53:31.888Z'
+updatedAt: '2026-12-03T08:46:37.203Z'
 draft: false
 ---
 

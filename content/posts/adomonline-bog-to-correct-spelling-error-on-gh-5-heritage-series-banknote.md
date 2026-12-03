@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bog-to-correct-spelling-error-on-gh%c2%a25-heritage-series-banknote/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T18:06:13.000Z'
-updatedAt: '2026-12-02T23:53:31.901Z'
+updatedAt: '2026-12-03T08:46:38.106Z'
 draft: false
 ---
 

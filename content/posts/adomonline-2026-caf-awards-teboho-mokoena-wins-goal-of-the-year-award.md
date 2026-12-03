@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/2026-caf-awards-teboho-mokoena-wins-goal-of-the-year-award/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:18:04.000Z'
-updatedAt: '2026-12-02T23:53:31.891Z'
+updatedAt: '2026-12-03T08:46:37.324Z'
 draft: false
 ---
 

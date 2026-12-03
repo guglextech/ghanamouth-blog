@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/miracles-aboagye-defends-bawumias-proposal-to-feature-big-six-on-single-currency-denomination/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T19:41:40.000Z'
-updatedAt: '2026-12-02T23:53:31.897Z'
+updatedAt: '2026-12-03T08:46:37.832Z'
 draft: false
 ---
 

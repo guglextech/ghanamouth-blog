@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/caf-awards-2026-ivorian-sensation-yan-diomande-named-mens-young-player-of-the-year/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:48:47.000Z'
-updatedAt: '2026-12-02T23:53:30.314Z'
+updatedAt: '2026-12-02T23:58:38.297Z'
 draft: false
 ---
 

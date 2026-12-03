@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/apaak-urges-government-to-equip-tvet-institutions-with-practical-tools/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T17:29:35.000Z'
-updatedAt: '2026-12-02T23:53:31.901Z'
+updatedAt: '2026-12-02T23:58:40.857Z'
 draft: false
 ---
 

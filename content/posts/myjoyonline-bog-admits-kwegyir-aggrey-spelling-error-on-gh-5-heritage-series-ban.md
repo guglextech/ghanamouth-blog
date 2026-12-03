@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bog-admits-kwegyir-aggrey-spelling-error-on-gh%c2%a25-heritage-series-banknote/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:00:03.000Z'
-updatedAt: '2026-12-02T23:53:30.317Z'
+updatedAt: '2026-12-02T23:58:38.714Z'
 draft: false
 ---
 

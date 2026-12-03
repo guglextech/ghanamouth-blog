@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-give-you-gh%c2%a22m-and-you-give-the-women-gh%c2%a2200-local-govt-minister-questions-sanitation-expenditure/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:05:00.000Z'
-updatedAt: '2026-12-02T23:53:30.317Z'
+updatedAt: '2026-12-02T23:58:38.668Z'
 draft: false
 ---
 

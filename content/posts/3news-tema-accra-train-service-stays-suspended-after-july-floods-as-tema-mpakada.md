@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/economy/tema-mpakadan-containers-tema-accra-trains-suspended
 sourceName: 3News
 publishedAt: '2026-12-02T20:38:19.000Z'
-updatedAt: '2026-12-02T23:53:35.447Z'
+updatedAt: '2026-12-03T08:46:40.519Z'
 draft: false
 ---
 

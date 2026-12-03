@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ncce-calls-for-stronger-collaboration-to-prevent-violent-extremism/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:04:34.000Z'
-updatedAt: '2026-12-02T23:53:30.317Z'
+updatedAt: '2026-12-02T23:58:38.692Z'
 draft: false
 ---
 

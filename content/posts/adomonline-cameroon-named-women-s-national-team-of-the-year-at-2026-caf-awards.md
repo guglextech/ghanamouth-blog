@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/cameroon-named-womens-national-team-of-the-year-at-2026-caf-awards/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:29:30.000Z'
-updatedAt: '2026-12-02T23:53:31.890Z'
+updatedAt: '2026-12-03T08:46:37.265Z'
 draft: false
 ---
 

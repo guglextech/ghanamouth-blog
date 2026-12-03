@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/bank-ghana-correct-misspelling-kwegyir-aggreys-name-ghc5
 sourceName: 3News
 publishedAt: '2026-12-02T18:21:29.000Z'
-updatedAt: '2026-12-02T23:53:35.453Z'
+updatedAt: '2026-12-03T08:46:41.028Z'
 draft: false
 ---
 

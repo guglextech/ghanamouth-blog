@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gh%c2%a25-spelling-error-calling-for-bog-governors-head-is-unnecessary-ndc-mp/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:01:46.000Z'
-updatedAt: '2026-12-02T23:53:30.316Z'
+updatedAt: '2026-12-02T23:58:38.498Z'
 draft: false
 ---
 

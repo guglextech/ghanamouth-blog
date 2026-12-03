@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/banks-online-platforms-to-be-restored-after-security-assessment-csa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T17:47:33.000Z'
-updatedAt: '2026-12-02T23:53:30.318Z'
+updatedAt: '2026-12-02T23:58:38.812Z'
 draft: false
 ---
 

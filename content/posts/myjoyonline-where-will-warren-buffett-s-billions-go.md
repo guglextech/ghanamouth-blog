@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/where-will-warren-buffetts-billions-go/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:15:29.000Z'
-updatedAt: '2026-12-02T23:53:30.311Z'
+updatedAt: '2026-12-02T23:58:37.967Z'
 draft: false
 ---
 

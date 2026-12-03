@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ford-recalls-more-than-700000-cars-due-to-potential-carbon-monoxide-leaks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T23:12:00.000Z'
-updatedAt: '2026-12-02T23:53:30.308Z'
+updatedAt: '2026-12-02T23:58:37.649Z'
 draft: false
 ---
 

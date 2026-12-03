@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/opinion/gh50-note-controversy-wake-up-call-ghanas-archives'
 sourceName: 3News
 publishedAt: '2026-12-02T18:12:10.000Z'
-updatedAt: '2026-12-02T23:53:35.454Z'
+updatedAt: '2026-12-03T08:46:41.089Z'
 draft: false
 ---
 

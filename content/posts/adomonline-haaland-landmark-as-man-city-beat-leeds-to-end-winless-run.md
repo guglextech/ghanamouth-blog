@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/haaland-landmark-as-man-city-beat-leeds-to-end-winless-run/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T22:23:55.000Z'
-updatedAt: '2026-12-02T23:53:31.894Z'
+updatedAt: '2026-12-03T08:46:37.526Z'
 draft: false
 ---
 

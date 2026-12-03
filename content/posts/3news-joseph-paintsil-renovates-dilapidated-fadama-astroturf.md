@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/sports/joseph-paintsil-renovates-dilapidated-fadama-astroturf
 sourceName: 3News
 publishedAt: '2026-12-02T20:00:08.000Z'
-updatedAt: '2026-12-02T23:53:35.449Z'
+updatedAt: '2026-12-03T08:46:40.692Z'
 draft: false
 ---
 

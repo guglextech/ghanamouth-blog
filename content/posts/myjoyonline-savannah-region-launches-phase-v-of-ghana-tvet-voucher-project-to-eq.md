@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/savannah-region-launches-phase-v-of-ghana-tvet-voucher-project-to-equip-youth-with-employable-skills/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:36:35.000Z'
-updatedAt: '2026-12-02T23:53:30.314Z'
+updatedAt: '2026-12-02T23:58:38.345Z'
 draft: false
 ---
 

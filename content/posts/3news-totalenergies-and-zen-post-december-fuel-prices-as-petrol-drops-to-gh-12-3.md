@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/energy/december-fuel-prices-totalenergies-zen-star-oil
 sourceName: 3News
 publishedAt: '2026-12-02T15:28:05.000Z'
-updatedAt: '2026-12-02T23:53:35.695Z'
+updatedAt: '2026-12-03T08:46:41.535Z'
 draft: false
 ---
 

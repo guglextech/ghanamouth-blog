@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-upstream-petroleum-policy-the-john-jinapor-effect/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:24:29.000Z'
-updatedAt: '2026-12-02T23:53:30.315Z'
+updatedAt: '2026-12-02T23:58:38.397Z'
 draft: false
 ---
 

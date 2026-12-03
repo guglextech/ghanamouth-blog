@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-police-dubai-police-forge-alliance-against-transnational-crime/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T22:50:34.000Z'
-updatedAt: '2026-12-02T23:53:30.308Z'
+updatedAt: '2026-12-02T23:58:37.719Z'
 draft: false
 ---
 

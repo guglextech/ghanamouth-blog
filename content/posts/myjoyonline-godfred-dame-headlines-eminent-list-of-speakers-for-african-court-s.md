@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/godfred-dame-headlines-eminent-list-of-speakers-for-african-courts-20th-anniversary-in-south-africa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T22:31:00.000Z'
-updatedAt: '2026-12-02T23:53:30.309Z'
+updatedAt: '2026-12-02T23:58:37.774Z'
 draft: false
 ---
 

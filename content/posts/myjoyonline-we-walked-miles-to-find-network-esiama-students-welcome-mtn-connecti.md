@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/we-walked-miles-to-find-network-esiama-students-welcome-mtn-connectivity-boost/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:01:48.000Z'
-updatedAt: '2026-12-02T23:53:30.315Z'
+updatedAt: '2026-12-02T23:58:38.474Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-must-incentivize-investors-to-establish-lithium-refineries-when-mining-begins-nrgi/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:23:03.000Z'
-updatedAt: '2026-12-02T23:53:30.316Z'
+updatedAt: '2026-12-02T23:58:38.593Z'
 draft: false
 ---
 

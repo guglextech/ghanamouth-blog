@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/thunderstorms-to-hit-parts-of-coastal-ghana-this-afternoon-check-out-affected-areas/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T14:59:31.000Z'
-updatedAt: '2026-12-02T23:53:32.237Z'
+updatedAt: '2026-12-02T23:58:41.226Z'
 draft: false
 ---
 

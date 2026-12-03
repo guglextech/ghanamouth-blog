@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/mohamed-ouahbi-and-valentine-nguele-named-2026-caf-coaches-of-the-year/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T23:39:33.000Z'
-updatedAt: '2026-12-02T23:53:31.889Z'
+updatedAt: '2026-12-03T08:46:37.231Z'
 draft: false
 ---
 

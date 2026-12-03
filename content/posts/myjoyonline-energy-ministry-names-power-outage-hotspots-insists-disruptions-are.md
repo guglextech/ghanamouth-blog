@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/energy-ministry-names-power-outage-hotspots-insists-disruptions-are-not-nationwide/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:40:00.000Z'
-updatedAt: '2026-12-02T23:53:30.310Z'
+updatedAt: '2026-12-02T23:58:37.852Z'
 draft: false
 ---
 

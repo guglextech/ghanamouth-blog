@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/foreign-currency-errors-no-excuse-for-ghanas-mistakes-john-darko/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:40:35.000Z'
-updatedAt: '2026-12-02T23:53:30.314Z'
+updatedAt: '2026-12-02T23:58:38.319Z'
 draft: false
 ---
 

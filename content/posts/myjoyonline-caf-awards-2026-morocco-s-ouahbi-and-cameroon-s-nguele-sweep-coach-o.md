@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/caf-awards-2026-moroccos-ouahbi-and-cameroons-nguele-sweep-coach-of-the-year-honours/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T20:46:14.000Z'
-updatedAt: '2026-12-02T23:53:30.312Z'
+updatedAt: '2026-12-02T23:58:38.070Z'
 draft: false
 ---
 

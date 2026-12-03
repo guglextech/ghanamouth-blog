@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/rubio-warns-ukraine-war-risks-spreading-into-other-countries/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T17:47:00.000Z'
-updatedAt: '2026-12-02T23:53:30.318Z'
+updatedAt: '2026-12-02T23:58:38.838Z'
 draft: false
 ---
 

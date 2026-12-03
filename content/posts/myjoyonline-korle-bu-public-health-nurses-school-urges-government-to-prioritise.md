@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/korle-bu-public-health-nurses-school-urges-government-to-prioritise-recruitment/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T17:42:18.000Z'
-updatedAt: '2026-12-02T23:53:30.319Z'
+updatedAt: '2026-12-02T23:58:38.863Z'
 draft: false
 ---
 

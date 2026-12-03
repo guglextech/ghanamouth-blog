@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-defends-approval-for-engineers-and-planners-to-take-over-azumah-resources/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:10:12.000Z'
-updatedAt: '2026-12-02T23:53:30.315Z'
+updatedAt: '2026-12-02T23:58:38.448Z'
 draft: false
 ---
 

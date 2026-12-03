@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/edwenase-rehabilitation-centre-struggles-with-food-accommodation-and-training-materials-as-enrolment-rises/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T18:25:01.000Z'
-updatedAt: '2026-12-02T23:53:31.900Z'
+updatedAt: '2026-12-03T08:46:38.080Z'
 draft: false
 ---
 

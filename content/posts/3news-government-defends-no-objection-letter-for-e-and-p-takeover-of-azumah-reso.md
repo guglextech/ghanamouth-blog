@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Ibrahim Mahama E&P-640x457.webp'
 sourceUrl: 'https://3news.com/news/government-defends-no-objection-letter-e-p-takeover'
 sourceName: 3News
 publishedAt: '2026-12-02T18:04:18.000Z'
-updatedAt: '2026-12-02T23:53:35.454Z'
+updatedAt: '2026-12-03T08:46:41.121Z'
 draft: false
 ---
 

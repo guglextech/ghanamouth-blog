@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/hannah-bissiws-support-for-my-opponent-wont-derail-my-campaign-national-womens-organizer-hopeful/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T20:27:09.000Z'
-updatedAt: '2026-12-02T23:53:31.896Z'
+updatedAt: '2026-12-03T08:46:37.774Z'
 draft: false
 ---
 

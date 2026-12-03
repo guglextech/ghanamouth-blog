@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/google-defends-plans-for-major-data-centre-amid-objections/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T23:33:00.000Z'
-updatedAt: '2026-12-02T23:53:30.306Z'
+updatedAt: '2026-12-02T23:58:37.595Z'
 draft: false
 ---
 

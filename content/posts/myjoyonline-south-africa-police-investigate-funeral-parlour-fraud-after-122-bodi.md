@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/south-africa-police-investigate-funeral-parlour-fraud-after-122-bodies-found-in-cape-town-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:21:00.000Z'
-updatedAt: '2026-12-02T23:53:30.310Z'
+updatedAt: '2026-12-02T23:58:37.874Z'
 draft: false
 ---
 

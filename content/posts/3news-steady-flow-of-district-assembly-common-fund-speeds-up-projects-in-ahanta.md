@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-02 at 12.13.25-800x600.we
 sourceUrl: 'https://3news.com/news/steady-flow-district-assembly-common-fund-speeds-up'
 sourceName: 3News
 publishedAt: '2026-12-02T18:26:39.000Z'
-updatedAt: '2026-12-02T23:53:35.453Z'
+updatedAt: '2026-12-03T08:46:41.003Z'
 draft: false
 ---
 

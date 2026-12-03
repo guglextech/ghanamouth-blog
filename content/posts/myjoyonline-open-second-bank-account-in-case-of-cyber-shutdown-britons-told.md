@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/open-second-bank-account-in-case-of-cyber-shutdown-britons-told/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T23:23:00.000Z'
-updatedAt: '2026-12-02T23:53:30.307Z'
+updatedAt: '2026-12-02T23:58:37.623Z'
 draft: false
 ---
 

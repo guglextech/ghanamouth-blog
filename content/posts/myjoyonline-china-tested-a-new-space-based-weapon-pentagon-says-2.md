@@ -14,7 +14,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/china-tested-a-new-space-based-weapon-pentagon-says-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:09:49.000Z'
-updatedAt: '2026-12-02T23:53:30.311Z'
+updatedAt: '2026-12-02T23:58:38.017Z'
 draft: false
 ---
 

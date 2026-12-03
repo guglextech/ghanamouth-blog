@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/currency-errors-not-unique-to-ghana-lets-correct-gh%c2%a25-spelling-and-move-on-sissala-east-mp/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:59:36.000Z'
-updatedAt: '2026-12-02T23:53:30.313Z'
+updatedAt: '2026-12-02T23:58:38.177Z'
 draft: false
 ---
 

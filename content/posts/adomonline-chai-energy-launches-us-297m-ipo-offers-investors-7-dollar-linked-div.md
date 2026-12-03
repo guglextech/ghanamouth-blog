@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/chai-energy-launches-us297m-ipo-offers-investors-7-dollar-linked-dividend/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T20:35:21.000Z'
-updatedAt: '2026-12-02T23:53:31.896Z'
+updatedAt: '2026-12-03T08:46:37.744Z'
 draft: false
 ---
 

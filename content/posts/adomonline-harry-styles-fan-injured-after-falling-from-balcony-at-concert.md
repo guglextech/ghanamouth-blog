@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/harry-styles-fan-injured-after-falling-from-balcony-at-concert/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T17:16:13.000Z'
-updatedAt: '2026-12-02T23:53:31.931Z'
+updatedAt: '2026-12-02T23:58:40.906Z'
 draft: false
 ---
 

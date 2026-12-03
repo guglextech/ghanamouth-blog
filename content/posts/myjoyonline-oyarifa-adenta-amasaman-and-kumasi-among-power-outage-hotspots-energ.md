@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oyarifa-adenta-amasaman-and-kumasi-among-power-outage-hotspots-energy-ministry/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T22:19:00.000Z'
-updatedAt: '2026-12-02T23:53:30.309Z'
+updatedAt: '2026-12-02T23:58:37.799Z'
 draft: false
 ---
 

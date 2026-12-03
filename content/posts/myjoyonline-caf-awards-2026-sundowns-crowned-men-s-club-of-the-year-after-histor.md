@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/caf-awards-2026-sundowns-crowned-mens-club-of-the-year-after-historic-continental-triumph/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T20:13:46.000Z'
-updatedAt: '2026-12-02T23:53:30.312Z'
+updatedAt: '2026-12-02T23:58:38.092Z'
 draft: false
 ---
 

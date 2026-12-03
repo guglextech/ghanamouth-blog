@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mosthigh-studios-celebrates-10-years-of-photography-creativity-and-captured-memories/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T22:40:00.000Z'
-updatedAt: '2026-12-02T23:53:30.309Z'
+updatedAt: '2026-12-02T23:58:37.753Z'
 draft: false
 ---
 

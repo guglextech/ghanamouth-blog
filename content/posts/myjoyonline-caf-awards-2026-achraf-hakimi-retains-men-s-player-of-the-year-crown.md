@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/caf-awards-2026-achraf-hakimi-retains-mens-player-of-the-year-crown-in-lagos/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T21:16:43.000Z'
-updatedAt: '2026-12-02T23:53:30.311Z'
+updatedAt: '2026-12-02T23:58:37.939Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/about-3-7m-ghanaians-do-not-have-access-to-electricity-deputy-energy-minister/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T16:06:00.000Z'
-updatedAt: '2026-12-02T23:53:32.113Z'
+updatedAt: '2026-12-02T23:58:41.077Z'
 draft: false
 ---
 

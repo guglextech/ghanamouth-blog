@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npa-draft-bill-remains-open-to-revision-energy-minister-says/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:16:20.000Z'
-updatedAt: '2026-12-02T23:53:30.315Z'
+updatedAt: '2026-12-02T23:58:38.424Z'
 draft: false
 ---
 

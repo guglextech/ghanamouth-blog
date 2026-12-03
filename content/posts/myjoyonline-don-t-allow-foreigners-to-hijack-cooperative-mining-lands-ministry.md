@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dont-allow-foreigners-to-hijack-cooperative-mining-lands-ministry/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T19:27:59.000Z'
-updatedAt: '2026-12-02T23:53:30.315Z'
+updatedAt: '2026-12-02T23:58:38.373Z'
 draft: false
 ---
 

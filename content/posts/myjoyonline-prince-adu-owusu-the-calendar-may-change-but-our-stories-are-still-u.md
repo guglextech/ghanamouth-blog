@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/prince-adu-owusu-the-calendar-may-change-but-our-stories-are-still-unfolding/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-02T18:18:27.000Z'
-updatedAt: '2026-12-02T23:53:30.317Z'
+updatedAt: '2026-12-02T23:58:38.615Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/national-service-must-lead-to-jobs-not-become-an-end-in-itself-mustapha-ussif/
 sourceName: AdomOnline
 publishedAt: '2026-12-02T17:23:17.000Z'
-updatedAt: '2026-12-02T23:53:31.901Z'
+updatedAt: '2026-12-02T23:58:40.880Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/wumbei-osp-collage-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/ndc-wumbei-not-detained-osp'
 sourceName: 3News
 publishedAt: '2026-12-02T17:05:37.000Z'
-updatedAt: '2026-12-02T23:53:35.509Z'
+updatedAt: '2026-12-03T08:46:41.275Z'
 draft: false
 ---
 
