@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/Dr Wisdom Dogbey.JPG (2)-800x610.webp'
 sourceUrl: 'https://3news.com/opinion/farmers-food-future-celebrating-hands-sustain-nation'
 sourceName: 3News
 publishedAt: '2026-12-04T05:30:07.000Z'
-updatedAt: '2026-12-04T07:02:51.748Z'
+updatedAt: '2026-12-04T11:26:15.100Z'
 draft: false
 ---
 

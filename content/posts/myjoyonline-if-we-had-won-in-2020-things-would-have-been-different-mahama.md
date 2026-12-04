@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/if-we-had-won-in-2020-things-would-have-been-different-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:34:00.000Z'
-updatedAt: '2026-12-04T07:02:45.448Z'
+updatedAt: '2026-12-04T11:26:09.162Z'
 draft: false
 ---
 

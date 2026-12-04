@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/woman-who-flew-to-italy-on-husbands-passport-by-mistake-couldnt-believe-it/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T05:27:00.000Z'
-updatedAt: '2026-12-04T07:02:45.443Z'
+updatedAt: '2026-12-04T11:26:08.454Z'
 draft: false
 ---
 

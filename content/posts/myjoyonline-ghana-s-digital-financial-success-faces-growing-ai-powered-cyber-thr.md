@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-digital-financial-success-faces-growing-ai-powered-cyber-threats-says-mojo-payments-ceo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:59:00.000Z'
-updatedAt: '2026-12-04T07:02:45.448Z'
+updatedAt: '2026-12-04T11:26:09.072Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/central-banks-face-world-higher-inflation-mounting-public
 sourceName: 3News
 publishedAt: '2026-12-04T06:46:41.000Z'
-updatedAt: '2026-12-04T07:02:51.747Z'
+updatedAt: '2026-12-04T11:26:15.013Z'
 draft: false
 ---
 

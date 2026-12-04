@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/afrobeats-gospel-top-kojo-oppong-nkrumahs-2026-spotify-wrapped/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T19:26:47.000Z'
-updatedAt: '2026-12-04T07:02:47.578Z'
+updatedAt: '2026-12-04T11:26:11.349Z'
 draft: false
 ---
 

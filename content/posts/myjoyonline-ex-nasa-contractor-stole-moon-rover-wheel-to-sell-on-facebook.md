@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ex-nasa-contractor-stole-moon-rover-wheel-to-sell-on-facebook/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:04:00.000Z'
-updatedAt: '2026-12-04T07:02:45.497Z'
+updatedAt: '2026-12-04T11:26:09.403Z'
 draft: false
 ---
 

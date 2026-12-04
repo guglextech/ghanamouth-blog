@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-next-cyberattack-is-smarter-than-the-last-one-mojo-payments-ceo-warns/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:39:00.000Z'
-updatedAt: '2026-12-04T07:02:45.448Z'
+updatedAt: '2026-12-04T11:26:09.121Z'
 draft: false
 ---
 

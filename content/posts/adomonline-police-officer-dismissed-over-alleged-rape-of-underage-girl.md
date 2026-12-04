@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-officer-dismissed-over-alleged-rape-of-underage-girl/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T17:46:01.000Z'
-updatedAt: '2026-12-04T07:02:47.809Z'
+updatedAt: '2026-12-04T11:26:11.590Z'
 draft: false
 ---
 

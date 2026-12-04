@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/king-charles-and-idris-elba-to-appear-as-double-act-for-charity-film-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:21:00.000Z'
-updatedAt: '2026-12-04T07:02:45.449Z'
+updatedAt: '2026-12-04T11:26:09.265Z'
 draft: false
 ---
 

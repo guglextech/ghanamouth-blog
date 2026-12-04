@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/sam-george-dig-once-fibre-policy-final-approval'
 sourceName: 3News
 publishedAt: '2026-12-04T06:55:08.000Z'
-updatedAt: '2026-12-04T07:02:51.743Z'
+updatedAt: '2026-12-04T11:26:14.769Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/in-memoriam-2026-collage-v2-1200x675.webp'
 sourceUrl: 'https://3news.com/news/prominent-ghanaians-died-2026'
 sourceName: 3News
 publishedAt: '2026-12-04T06:00:07.000Z'
-updatedAt: '2026-12-04T07:02:51.747Z'
+updatedAt: '2026-12-04T11:26:15.060Z'
 draft: false
 ---
 

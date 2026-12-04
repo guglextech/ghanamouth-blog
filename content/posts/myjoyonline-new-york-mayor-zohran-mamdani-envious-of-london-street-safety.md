@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-york-mayor-zohran-mamdani-envious-of-london-street-safety/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T05:19:00.000Z'
-updatedAt: '2026-12-04T07:02:45.444Z'
+updatedAt: '2026-12-04T11:26:08.492Z'
 draft: false
 ---
 

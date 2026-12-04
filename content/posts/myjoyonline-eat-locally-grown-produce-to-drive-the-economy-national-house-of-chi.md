@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/eat-locally-grown-produce-to-drive-the-economy-national-house-of-chiefs-urges-ghanaians/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:22:00.000Z'
-updatedAt: '2026-12-04T07:02:45.440Z'
+updatedAt: '2026-12-04T11:26:08.117Z'
 draft: false
 ---
 

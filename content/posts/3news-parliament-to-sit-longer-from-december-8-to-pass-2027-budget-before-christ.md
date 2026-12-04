@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/parliament-extends-sittings-pass-budget-christmas
 sourceName: 3News
 publishedAt: '2026-12-04T05:06:07.000Z'
-updatedAt: '2026-12-04T07:02:51.748Z'
+updatedAt: '2026-12-04T11:26:15.181Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/getting-the-ghana-sovereign-wealth-fund-right-lessons-for-the-miif-giif-merger/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:17:50.000Z'
-updatedAt: '2026-12-04T07:02:45.497Z'
+updatedAt: '2026-12-04T11:26:09.312Z'
 draft: false
 ---
 

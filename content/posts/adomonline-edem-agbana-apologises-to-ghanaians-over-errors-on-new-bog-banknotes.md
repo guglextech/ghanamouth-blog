@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/edem-agbana-apologises-to-ghanaians-over-errors-on-new-bog-banknotes/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T18:22:04.000Z'
-updatedAt: '2026-12-04T07:02:47.617Z'
+updatedAt: '2026-12-04T11:26:11.392Z'
 draft: false
 ---
 

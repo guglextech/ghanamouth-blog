@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/thousands-of-ai-agents-are-constantly-trying-to-breach-financial-systems-saqib-nasir/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T03:17:00.000Z'
-updatedAt: '2026-12-04T07:02:45.448Z'
+updatedAt: '2026-12-04T11:26:08.998Z'
 draft: false
 ---
 

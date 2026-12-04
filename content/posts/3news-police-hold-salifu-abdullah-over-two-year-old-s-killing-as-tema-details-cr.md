@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/crime/police-remand-toddler-killing-suspect-tema-robbery-convictions
 sourceName: 3News
 publishedAt: '2026-12-04T06:58:08.000Z'
-updatedAt: '2026-12-04T07:02:51.742Z'
+updatedAt: '2026-12-04T11:26:14.684Z'
 draft: false
 ---
 

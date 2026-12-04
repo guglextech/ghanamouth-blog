@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bog-says-containing-ai-powered-cyberattacks-remains-the-immediate-priority/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T03:58:00.000Z'
-updatedAt: '2026-12-04T07:02:45.446Z'
+updatedAt: '2026-12-04T11:26:08.799Z'
 draft: false
 ---
 

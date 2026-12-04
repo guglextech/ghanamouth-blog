@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-cannot-reset-ghana-alone-mahama-calls-for-collective-effort/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T03:29:00.000Z'
-updatedAt: '2026-12-04T07:02:45.447Z'
+updatedAt: '2026-12-04T11:26:08.909Z'
 draft: false
 ---
 

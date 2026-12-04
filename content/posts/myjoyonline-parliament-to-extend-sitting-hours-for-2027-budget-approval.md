@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/parliament-to-extend-sitting-hours-for-2027-budget-approval/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:25:49.000Z'
-updatedAt: '2026-12-04T07:02:45.439Z'
+updatedAt: '2026-12-04T11:26:08.078Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/politics/bagbin-names-collins-dauda-chair-parliament-sittings
 sourceName: 3News
 publishedAt: '2026-12-04T05:08:07.000Z'
-updatedAt: '2026-12-04T07:02:51.748Z'
+updatedAt: '2026-12-04T11:26:15.142Z'
 draft: false
 ---
 

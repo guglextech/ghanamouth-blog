@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/western-railway-corridor-military-to-demolish-encroaching-structures-without-compensation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:10:42.000Z'
-updatedAt: '2026-12-04T07:02:45.442Z'
+updatedAt: '2026-12-04T11:26:08.262Z'
 draft: false
 ---
 

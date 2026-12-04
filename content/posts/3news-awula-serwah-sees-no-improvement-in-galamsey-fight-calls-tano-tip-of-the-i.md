@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/awula-serwah-galamsey-fight-same-direction-tano
 sourceName: 3News
 publishedAt: '2026-12-04T05:04:07.000Z'
-updatedAt: '2026-12-04T07:02:51.749Z'
+updatedAt: '2026-12-04T11:26:15.223Z'
 draft: false
 ---
 

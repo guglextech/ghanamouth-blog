@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/defence-minister-memorial-day-fallen-soldiers'
 sourceName: 3News
 publishedAt: '2026-12-04T06:57:08.000Z'
-updatedAt: '2026-12-04T07:02:51.743Z'
+updatedAt: '2026-12-04T11:26:14.727Z'
 draft: false
 ---
 

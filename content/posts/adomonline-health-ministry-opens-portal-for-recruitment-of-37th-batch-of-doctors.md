@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/health-ministry-opens-portal-for-recruitment-of-37th-batch-of-doctors-dentists/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T19:47:48.000Z'
-updatedAt: '2026-12-04T07:02:47.499Z'
+updatedAt: '2026-12-04T11:26:11.271Z'
 draft: false
 ---
 

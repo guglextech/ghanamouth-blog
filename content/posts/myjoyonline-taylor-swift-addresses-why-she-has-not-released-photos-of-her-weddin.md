@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/taylor-swift-addresses-why-she-has-not-released-photos-of-her-wedding-dress/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:13:00.000Z'
-updatedAt: '2026-12-04T07:02:45.497Z'
+updatedAt: '2026-12-04T11:26:09.357Z'
 draft: false
 ---
 

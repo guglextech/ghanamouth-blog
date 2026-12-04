@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/kpandai-youth-to-benefit-from-youth-arise-conference-on-life-after-school/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T17:54:54.000Z'
-updatedAt: '2026-12-04T07:02:47.732Z'
+updatedAt: '2026-12-04T11:26:11.509Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/crime/spintex-road-suspected-national-security-motorist-assault
 sourceName: 3News
 publishedAt: '2026-12-04T06:54:08.000Z'
-updatedAt: '2026-12-04T07:02:51.744Z'
+updatedAt: '2026-12-04T11:26:14.806Z'
 draft: false
 ---
 

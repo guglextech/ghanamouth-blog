@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/mahama-poverty-no-party-accra-memoranda-au'
 sourceName: 3News
 publishedAt: '2026-12-04T06:48:08.000Z'
-updatedAt: '2026-12-04T07:02:51.746Z'
+updatedAt: '2026-12-04T11:26:14.970Z'
 draft: false
 ---
 

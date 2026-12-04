@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T04:27:00.000Z'
-updatedAt: '2026-12-04T07:02:45.446Z'
+updatedAt: '2026-12-04T11:26:08.720Z'
 draft: false
 ---
 

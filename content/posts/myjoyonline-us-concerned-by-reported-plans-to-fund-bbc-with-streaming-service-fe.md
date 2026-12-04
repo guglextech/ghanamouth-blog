@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-concerned-by-reported-plans-to-fund-bbc-with-streaming-service-fee/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T05:01:00.000Z'
-updatedAt: '2026-12-04T07:02:45.444Z'
+updatedAt: '2026-12-04T11:26:08.569Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/feed-ghana-initiative-designed-to-boost-local-food-production-eric-opoku/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T20:51:00.000Z'
-updatedAt: '2026-12-04T07:02:47.279Z'
+updatedAt: '2026-12-04T11:26:11.072Z'
 draft: false
 ---
 

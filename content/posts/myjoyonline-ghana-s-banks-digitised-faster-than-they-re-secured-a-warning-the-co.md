@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-banks-digitised-faster-than-theyre-secured-a-warning-the-country-must-heed/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T02:03:47.000Z'
-updatedAt: '2026-12-04T07:02:45.545Z'
+updatedAt: '2026-12-04T11:26:09.443Z'
 draft: false
 ---
 

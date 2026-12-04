@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-jokes-about-commissioning-duncan-williams-to-build-national-cathedral/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:04:53.000Z'
-updatedAt: '2026-12-04T07:02:45.442Z'
+updatedAt: '2026-12-04T11:26:08.299Z'
 draft: false
 ---
 

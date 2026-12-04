@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/iaa-ghana-deepfakes-mahama-fake-investments'
 sourceName: 3News
 publishedAt: '2026-12-04T06:52:08.000Z'
-updatedAt: '2026-12-04T07:02:51.744Z'
+updatedAt: '2026-12-04T11:26:14.846Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T03:25:00.000Z'
-updatedAt: '2026-12-04T07:02:45.447Z'
+updatedAt: '2026-12-04T11:26:08.952Z'
 draft: false
 ---
 
