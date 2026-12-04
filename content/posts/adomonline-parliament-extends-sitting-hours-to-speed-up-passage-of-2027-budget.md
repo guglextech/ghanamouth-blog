@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/parliament-extends-sitting-hours-to-speed-up-passage-of-2027-budget/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T19:35:10.000Z'
-updatedAt: '2026-12-04T02:58:12.339Z'
+updatedAt: '2026-12-04T07:02:47.538Z'
 draft: false
 ---
 

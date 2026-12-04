@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/m-mo13-court-gavel-1200x800.webp'
 sourceUrl: 'https://3news.com/news/crime/john-allister-houseboy-life-sentence-kumasi'
 sourceName: 3News
 publishedAt: '2026-12-03T19:53:26.000Z'
-updatedAt: '2026-12-04T02:58:15.336Z'
+updatedAt: '2026-12-04T07:02:52.633Z'
 draft: false
 ---
 

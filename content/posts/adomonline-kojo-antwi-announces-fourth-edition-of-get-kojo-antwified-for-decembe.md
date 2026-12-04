@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/kojo-antwi-announces-fourth-edition-of-get-kojo-antwified-for-december-24/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T16:29:12.000Z'
-updatedAt: '2026-12-04T02:58:12.528Z'
+updatedAt: '2026-12-04T07:02:48.086Z'
 draft: false
 ---
 

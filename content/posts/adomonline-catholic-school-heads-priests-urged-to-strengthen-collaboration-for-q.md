@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/catholic-school-heads-priests-urged-to-strengthen-collaboration-for-quality-education-in-ahafo/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T14:44:06.000Z'
-updatedAt: '2026-12-04T02:58:13.076Z'
+updatedAt: '2026-12-04T07:02:48.530Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/banking/bank-of-ghana-no-date-limits-eight-banks-offline
 sourceName: 3News
 publishedAt: '2026-12-04T01:12:13.000Z'
-updatedAt: '2026-12-04T02:58:15.328Z'
+updatedAt: '2026-12-04T07:02:52.014Z'
 draft: false
 ---
 

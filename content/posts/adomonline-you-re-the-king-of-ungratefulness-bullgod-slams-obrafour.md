@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/youre-the-king-of-ungratefulness-bullgod-slams-obrafour/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T17:33:04.000Z'
-updatedAt: '2026-12-04T02:58:12.343Z'
+updatedAt: '2026-12-04T07:02:47.894Z'
 draft: false
 ---
 

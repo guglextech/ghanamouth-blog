@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 11.06.06-1200x475.w
 sourceUrl: 'https://3news.com/opinion/power-priced-pyrex-bowl-not-shiny-trophy'
 sourceName: 3News
 publishedAt: '2026-12-03T19:49:16.000Z'
-updatedAt: '2026-12-04T02:58:15.337Z'
+updatedAt: '2026-12-04T07:02:52.781Z'
 draft: false
 ---
 

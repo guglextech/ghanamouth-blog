@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/bank-of-ghana-200000-break-in-attempts'
 sourceName: 3News
 publishedAt: '2026-12-04T01:22:13.000Z'
-updatedAt: '2026-12-04T02:58:15.325Z'
+updatedAt: '2026-12-04T07:02:51.804Z'
 draft: false
 ---
 

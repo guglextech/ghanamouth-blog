@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/university-of-ghana-contains-cyberattack-on-mis-self-service-portal/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T20:55:01.000Z'
-updatedAt: '2026-12-04T02:58:12.337Z'
+updatedAt: '2026-12-04T07:02:47.230Z'
 draft: false
 ---
 

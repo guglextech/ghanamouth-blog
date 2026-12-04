@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/IMG_7516-1200x674.webp'
 sourceUrl: 'https://3news.com/news/jomoro-mp-commissions-dvla-centre-tikobo-no-1'
 sourceName: 3News
 publishedAt: '2026-12-03T18:55:45.000Z'
-updatedAt: '2026-12-04T02:58:15.339Z'
+updatedAt: '2026-12-04T07:02:53.075Z'
 draft: false
 ---
 

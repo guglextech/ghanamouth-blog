@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/dr-amoakohene-raises-concern-over-ai-generated-videos-distorting-ghanaian-languages/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T16:16:30.000Z'
-updatedAt: '2026-12-04T02:58:12.684Z'
+updatedAt: '2026-12-04T07:02:48.194Z'
 draft: false
 ---
 

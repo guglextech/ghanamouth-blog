@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chamber-of-mines-calls-for-national-exploration-incentives-programme/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T00:14:39.000Z'
-updatedAt: '2026-12-04T02:58:10.084Z'
+updatedAt: '2026-12-04T07:02:45.738Z'
 draft: false
 ---
 

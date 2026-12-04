@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-pays-medical-bills-of-manso-keniago-niamos-shooting-victims/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T16:10:43.000Z'
-updatedAt: '2026-12-04T02:58:12.730Z'
+updatedAt: '2026-12-04T07:02:48.230Z'
 draft: false
 ---
 

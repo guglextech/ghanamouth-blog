@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/gncci-asks-banks-run-24-hours-cyberattack-outages'
 sourceName: 3News
 publishedAt: '2026-12-04T01:14:13.000Z'
-updatedAt: '2026-12-04T02:58:15.328Z'
+updatedAt: '2026-12-04T07:02:51.969Z'
 draft: false
 ---
 

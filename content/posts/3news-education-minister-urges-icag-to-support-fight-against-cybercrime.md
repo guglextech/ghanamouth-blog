@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 19.02.08-1200x900.w
 sourceUrl: 'https://3news.com/tech/education-minister-urges-icag-support-fight-against'
 sourceName: 3News
 publishedAt: '2026-12-03T19:08:46.000Z'
-updatedAt: '2026-12-04T02:58:15.339Z'
+updatedAt: '2026-12-04T07:02:52.964Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/bog-dominic-owusu-ghc5-heritage-note-1200x675.we
 sourceUrl: 'https://3news.com/business/banking/bog-corrected-ghc5-notes-june-2027'
 sourceName: 3News
 publishedAt: '2026-12-03T19:42:28.000Z'
-updatedAt: '2026-12-04T02:58:15.338Z'
+updatedAt: '2026-12-04T07:02:52.890Z'
 draft: false
 ---
 

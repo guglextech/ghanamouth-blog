@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/nana-kwasi-gyetuah-honoured-for-outstanding-contribution-to-private-education-development/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T13:11:45.000Z'
-updatedAt: '2026-12-04T02:58:13.304Z'
+updatedAt: '2026-12-04T07:02:48.766Z'
 draft: false
 ---
 

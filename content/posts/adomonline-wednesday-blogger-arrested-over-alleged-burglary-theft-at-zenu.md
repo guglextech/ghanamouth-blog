@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/wednesday-blogger-arrested-over-alleged-burglary-theft-at-zenu/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T16:00:03.000Z'
-updatedAt: '2026-12-04T02:58:12.784Z'
+updatedAt: '2026-12-04T07:02:48.270Z'
 draft: false
 ---
 

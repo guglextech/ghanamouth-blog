@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/nmc-names-caesar-abagali-gna-alleah-graphic'
 sourceName: 3News
 publishedAt: '2026-12-03T19:52:26.000Z'
-updatedAt: '2026-12-04T02:58:15.337Z'
+updatedAt: '2026-12-04T07:02:52.670Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/idikoko-augustine-abbey-showbiz-360-1200x675.web
 sourceUrl: 'https://3news.com/showbiz/movies/idikoko-ghana-movie-industry-nose-dive'
 sourceName: 3News
 publishedAt: '2026-12-03T20:02:06.000Z'
-updatedAt: '2026-12-04T02:58:15.333Z'
+updatedAt: '2026-12-04T07:02:52.369Z'
 draft: false
 ---
 

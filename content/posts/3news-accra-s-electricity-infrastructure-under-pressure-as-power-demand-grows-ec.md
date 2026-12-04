@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/energy/accras-electricity-infrastructure-under-pressure-power
 sourceName: 3News
 publishedAt: '2026-12-03T23:07:43.000Z'
-updatedAt: '2026-12-04T02:58:15.331Z'
+updatedAt: '2026-12-04T07:02:52.215Z'
 draft: false
 ---
 

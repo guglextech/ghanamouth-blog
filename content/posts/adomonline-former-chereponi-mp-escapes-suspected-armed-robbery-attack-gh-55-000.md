@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/former-chereponi-mp-escapes-suspected-armed-robbery-attack-gh%c2%a255000-stolen/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T15:05:43.000Z'
-updatedAt: '2026-12-04T02:58:12.917Z'
+updatedAt: '2026-12-04T07:02:48.386Z'
 draft: false
 ---
 

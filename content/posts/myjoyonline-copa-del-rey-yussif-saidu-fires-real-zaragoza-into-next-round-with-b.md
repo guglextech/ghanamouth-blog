@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/copa-del-rey-yussif-saidu-fires-real-zaragoza-into-next-round-with-brace-against-burgos/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T23:37:09.000Z'
-updatedAt: '2026-12-04T02:58:10.088Z'
+updatedAt: '2026-12-04T07:02:45.812Z'
 draft: false
 ---
 

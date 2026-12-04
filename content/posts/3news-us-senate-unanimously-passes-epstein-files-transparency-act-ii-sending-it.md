@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/world/us-senate-passes-epstein-files-transparency-act-ii
 sourceName: 3News
 publishedAt: '2026-12-03T19:49:26.000Z'
-updatedAt: '2026-12-04T02:58:15.337Z'
+updatedAt: '2026-12-04T07:02:52.745Z'
 draft: false
 ---
 

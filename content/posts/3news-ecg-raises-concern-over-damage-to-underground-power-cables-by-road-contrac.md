@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/energy/ecg-raises-concern-over-damage-underground-power-cables
 sourceName: 3News
 publishedAt: '2026-12-03T19:57:16.000Z'
-updatedAt: '2026-12-04T02:58:15.335Z'
+updatedAt: '2026-12-04T07:02:52.520Z'
 draft: false
 ---
 

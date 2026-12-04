@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ecg-apologises-for-prepayment-system-glitch-begins-refunds/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T13:47:29.000Z'
-updatedAt: '2026-12-04T02:58:13.263Z'
+updatedAt: '2026-12-04T07:02:48.729Z'
 draft: false
 ---
 

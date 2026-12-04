@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/eoco-uk-crime-agency-sensitise-shs-students-on-cybercrime/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T15:39:17.000Z'
-updatedAt: '2026-12-04T02:58:12.823Z'
+updatedAt: '2026-12-04T07:02:48.304Z'
 draft: false
 ---
 

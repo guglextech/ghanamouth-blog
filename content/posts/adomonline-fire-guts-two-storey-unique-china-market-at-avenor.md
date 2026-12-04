@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/fire-guts-two-storey-unique-china-market-at-avenor/'
 sourceName: AdomOnline
 publishedAt: '2026-12-03T11:38:34.000Z'
-updatedAt: '2026-12-04T02:58:13.562Z'
+updatedAt: '2026-12-04T07:02:49.023Z'
 draft: false
 ---
 

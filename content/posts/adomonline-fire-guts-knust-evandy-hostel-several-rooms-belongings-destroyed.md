@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/fire-guts-knust-evandy-hostel-several-rooms-belongings-destroyed/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T17:47:00.000Z'
-updatedAt: '2026-12-04T02:58:12.342Z'
+updatedAt: '2026-12-04T07:02:47.771Z'
 draft: false
 ---
 

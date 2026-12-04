@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/policy-certainty-critical-to-attracting-mining-investment-chamber-of-mines/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T00:25:20.000Z'
-updatedAt: '2026-12-04T02:58:10.083Z'
+updatedAt: '2026-12-04T07:02:45.702Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/women-with-disabilities-in-nkwanta-south-appeal-for-laws-to-protect-them-from-exploitation-and-abuse/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T14:09:54.000Z'
-updatedAt: '2026-12-04T02:58:13.186Z'
+updatedAt: '2026-12-04T07:02:48.652Z'
 draft: false
 ---
 

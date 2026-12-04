@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 20.01.44-732x424.we
 sourceUrl: 'https://3news.com/news/portion-evandy-hostel-near-knust-burnt'
 sourceName: 3News
 publishedAt: '2026-12-03T21:07:33.000Z'
-updatedAt: '2026-12-04T02:58:15.332Z'
+updatedAt: '2026-12-04T07:02:52.254Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/enam-open-to-having-two-husbands-if-it-is-gods-will/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T14:44:21.000Z'
-updatedAt: '2026-12-04T02:58:13.032Z'
+updatedAt: '2026-12-04T07:02:48.496Z'
 draft: false
 ---
 

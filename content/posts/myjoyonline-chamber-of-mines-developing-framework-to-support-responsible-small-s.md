@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chamber-of-mines-developing-framework-to-support-responsible-small-scale-mining/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T00:43:33.000Z'
-updatedAt: '2026-12-04T02:58:10.079Z'
+updatedAt: '2026-12-04T07:02:45.583Z'
 draft: false
 ---
 

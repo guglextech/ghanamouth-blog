@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 15.55.53-1200x900.w
 sourceUrl: 'https://3news.com/news/north-east-gonja-district-assembly-disburses-gh600000'
 sourceName: 3News
 publishedAt: '2026-12-04T00:09:00.000Z'
-updatedAt: '2026-12-04T02:58:15.329Z'
+updatedAt: '2026-12-04T07:02:52.094Z'
 draft: false
 ---
 

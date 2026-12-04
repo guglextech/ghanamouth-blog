@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghana-disability-act-715-reform-bill'
 sourceName: 3News
 publishedAt: '2026-12-03T19:00:09.000Z'
-updatedAt: '2026-12-04T02:58:15.339Z'
+updatedAt: '2026-12-04T07:02:53.002Z'
 draft: false
 ---
 

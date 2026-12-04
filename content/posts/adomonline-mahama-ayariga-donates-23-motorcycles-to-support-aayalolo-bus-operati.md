@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-ayariga-donates-23-motorcycles-to-support-aayalolo-bus-operations-during-festive-season/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T14:43:04.000Z'
-updatedAt: '2026-12-04T02:58:13.113Z'
+updatedAt: '2026-12-04T07:02:48.568Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sustaining-large-scale-mining-is-a-national-imperative-attakumah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T00:38:47.000Z'
-updatedAt: '2026-12-04T02:58:10.080Z'
+updatedAt: '2026-12-04T07:02:45.627Z'
 draft: false
 ---
 

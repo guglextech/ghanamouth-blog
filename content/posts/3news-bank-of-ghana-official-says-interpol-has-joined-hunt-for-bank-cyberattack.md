@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/crime/bank-of-ghana-interpol-cyberattack-suspects'
 sourceName: 3News
 publishedAt: '2026-12-04T01:20:13.000Z'
-updatedAt: '2026-12-04T02:58:15.326Z'
+updatedAt: '2026-12-04T07:02:51.845Z'
 draft: false
 ---
 

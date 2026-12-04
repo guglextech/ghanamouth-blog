@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/ghana-december-evisa-driving-rules'
 sourceName: 3News
 publishedAt: '2026-12-03T19:58:26.000Z'
-updatedAt: '2026-12-04T02:58:15.335Z'
+updatedAt: '2026-12-04T07:02:52.484Z'
 draft: false
 ---
 

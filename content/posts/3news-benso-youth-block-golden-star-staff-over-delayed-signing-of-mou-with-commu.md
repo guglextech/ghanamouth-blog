@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 13.03.48-800x443.we
 sourceUrl: 'https://3news.com/business/benso-youth-block-golden-star-staff-over-delayed'
 sourceName: 3News
 publishedAt: '2026-12-03T19:22:16.000Z'
-updatedAt: '2026-12-04T02:58:15.339Z'
+updatedAt: '2026-12-04T07:02:52.927Z'
 draft: false
 ---
 

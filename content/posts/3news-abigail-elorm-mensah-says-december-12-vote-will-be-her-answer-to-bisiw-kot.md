@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/abigail-elorm-mensah-answer-bisiw-kotei-december-12
 sourceName: 3News
 publishedAt: '2026-12-03T19:50:26.000Z'
-updatedAt: '2026-12-04T02:58:15.337Z'
+updatedAt: '2026-12-04T07:02:52.709Z'
 draft: false
 ---
 

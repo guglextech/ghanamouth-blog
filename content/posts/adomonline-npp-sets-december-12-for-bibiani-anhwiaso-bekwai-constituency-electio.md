@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/npp-sets-december-12-for-bibiani-anhwiaso-bekwai-constituency-elections/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T15:29:12.000Z'
-updatedAt: '2026-12-04T02:58:12.870Z'
+updatedAt: '2026-12-04T07:02:48.342Z'
 draft: false
 ---
 

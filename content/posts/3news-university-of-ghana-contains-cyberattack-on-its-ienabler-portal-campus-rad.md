@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/UG-2-1200x534.webp'
 sourceUrl: 'https://3news.com/tech/university-of-ghana-cyberattack-ienabler-portal'
 sourceName: 3News
 publishedAt: '2026-12-03T18:57:08.000Z'
-updatedAt: '2026-12-04T02:58:15.339Z'
+updatedAt: '2026-12-04T07:02:53.042Z'
 draft: false
 ---
 

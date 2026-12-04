@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/suspected-national-security-operatives-assault-motorist-after-spintex-road-crash/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T23:49:42.000Z'
-updatedAt: '2026-12-04T02:58:10.087Z'
+updatedAt: '2026-12-04T07:02:45.778Z'
 draft: false
 ---
 

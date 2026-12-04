@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-am-nollywood-and-nollywood-is-me-omotola-declares-dares-anyone-to-take-it-from-her/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T16:22:45.000Z'
-updatedAt: '2026-12-04T02:58:12.646Z'
+updatedAt: '2026-12-04T07:02:48.157Z'
 draft: false
 ---
 

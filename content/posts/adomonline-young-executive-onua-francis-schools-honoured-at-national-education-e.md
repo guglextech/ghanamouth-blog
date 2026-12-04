@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/young-executive-onua-francis-schools-honoured-at-national-education-excellence-awards/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T14:06:44.000Z'
-updatedAt: '2026-12-04T02:58:13.225Z'
+updatedAt: '2026-12-04T07:02:48.693Z'
 draft: false
 ---
 

@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/osps-maiden-yac-summit-draws-hundreds-as-young-people-public-figures-rally-behind-integrity/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T14:24:11.000Z'
-updatedAt: '2026-12-04T02:58:13.150Z'
+updatedAt: '2026-12-04T07:02:48.619Z'
 draft: false
 ---
 

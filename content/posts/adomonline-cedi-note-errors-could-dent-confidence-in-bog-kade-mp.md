@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/cedi-note-errors-could-dent-confidence-in-bog-kade-mp/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T14:57:06.000Z'
-updatedAt: '2026-12-04T02:58:12.956Z'
+updatedAt: '2026-12-04T07:02:48.420Z'
 draft: false
 ---
 

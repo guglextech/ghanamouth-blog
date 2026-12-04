@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/krachi-east-assembly-distributes-start-up-kits-to-96-persons-with-disabilities-to-promote-self-reliance/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T16:27:02.000Z'
-updatedAt: '2026-12-04T02:58:12.584Z'
+updatedAt: '2026-12-04T07:02:48.122Z'
 draft: false
 ---
 

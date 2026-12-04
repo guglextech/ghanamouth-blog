@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/we-are-happy-with-antoine-semenyos-return-from-injury-manchester-city-coach-enzo-maresca/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T12:57:21.000Z'
-updatedAt: '2026-12-04T02:58:13.340Z'
+updatedAt: '2026-12-04T07:02:48.802Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/npp-accuses-parliament-of-double-standards-over-kpandai-asante-akyem-north-seats/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T18:05:49.000Z'
-updatedAt: '2026-12-04T02:58:12.341Z'
+updatedAt: '2026-12-04T07:02:47.696Z'
 draft: false
 ---
 

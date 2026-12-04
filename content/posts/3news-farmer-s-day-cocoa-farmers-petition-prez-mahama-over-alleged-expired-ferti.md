@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/farmers-day-cocoa-farmers-petition-prez-mahama
 sourceName: 3News
 publishedAt: '2026-12-03T23:55:44.000Z'
-updatedAt: '2026-12-04T02:58:15.330Z'
+updatedAt: '2026-12-04T07:02:52.132Z'
 draft: false
 ---
 

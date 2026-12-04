@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/business/banking/dalex-finance-joe-jackson-cyberattack-limits-salaries
 sourceName: 3News
 publishedAt: '2026-12-04T01:18:13.000Z'
-updatedAt: '2026-12-04T02:58:15.327Z'
+updatedAt: '2026-12-04T07:02:51.877Z'
 draft: false
 ---
 

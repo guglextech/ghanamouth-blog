@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/asante-akyem-chiefs-dismiss-reports-of-armed-malian-nigerien-nationals-invading-northern-ashanti-mines-concession/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T16:29:20.000Z'
-updatedAt: '2026-12-04T02:58:12.443Z'
+updatedAt: '2026-12-04T07:02:48.012Z'
 draft: false
 ---
 

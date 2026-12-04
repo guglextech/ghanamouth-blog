@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/presbyterian-church-moderator-pays-courtesy-visit-to-otumfuo/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T20:40:02.000Z'
-updatedAt: '2026-12-04T02:58:12.338Z'
+updatedAt: '2026-12-04T07:02:47.372Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/banking/bank-of-ghana-stablecoin-dealers-cyberattack
 sourceName: 3News
 publishedAt: '2026-12-04T01:16:13.000Z'
-updatedAt: '2026-12-04T02:58:15.328Z'
+updatedAt: '2026-12-04T07:02:51.915Z'
 draft: false
 ---
 

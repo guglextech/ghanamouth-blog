@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/ghana-embassy-disowns-mahama-netherlands-flyers
 sourceName: 3News
 publishedAt: '2026-12-03T19:47:26.000Z'
-updatedAt: '2026-12-04T02:58:15.338Z'
+updatedAt: '2026-12-04T07:02:52.817Z'
 draft: false
 ---
 

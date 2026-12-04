@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/home-living/keep-home-cool-protect-appliances-power-cuts-ghana
 sourceName: 3News
 publishedAt: '2026-12-03T20:01:26.000Z'
-updatedAt: '2026-12-04T02:58:15.334Z'
+updatedAt: '2026-12-04T07:02:52.409Z'
 draft: false
 ---
 
