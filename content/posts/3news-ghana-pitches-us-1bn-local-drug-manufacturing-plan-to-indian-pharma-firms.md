@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/ghana-india-pharmaceutical-ties-local-drug-production
 sourceName: 3News
 publishedAt: '2026-12-04T07:43:09.000Z'
-updatedAt: '2026-12-04T11:26:14.626Z'
+updatedAt: '2026-12-04T13:34:49.919Z'
 draft: false
 ---
 

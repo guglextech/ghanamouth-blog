@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/goaso-queen-mother-urges-government-to-increase-support-for-ahafo-cocoa-farmers/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:10:06.000Z'
-updatedAt: '2026-12-04T11:26:10.891Z'
+updatedAt: '2026-12-04T13:34:46.020Z'
 draft: false
 ---
 

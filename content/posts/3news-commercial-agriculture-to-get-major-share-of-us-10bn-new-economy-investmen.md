@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/commercial-agriculture-get-major-share-us10bn-new-economy
 sourceName: 3News
 publishedAt: '2026-12-04T09:34:21.000Z'
-updatedAt: '2026-12-04T11:26:14.619Z'
+updatedAt: '2026-12-04T13:34:49.190Z'
 draft: false
 ---
 

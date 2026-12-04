@@ -1,0 +1,48 @@
+---
+title: Ghana needs more Julius Debrahs to grow local businesses – Kwame Pianim
+description: >-
+  Senior economist and statesman Kwame Pianim has lavished praise on the Chief
+  of Staff, Julius Debrah, describing him as a “uniquely gifted man” whose
+  support for and commitment to indigenous Ghanaian companies and entrepreneurs
+  is beyond comprehension.
+slug: >-
+  myjoyonline-ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-piani
+category: news
+tags:
+  - ghana
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: >-
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.25.35-PM-1024x683.jpeg
+sourceUrl: >-
+  https://www.myjoyonline.com/ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-pianim/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-04T12:33:59.000Z'
+updatedAt: '2026-12-04T13:34:41.971Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-pianim/). Full feed content with attribution.
+Senior economist and statesman Kwame Pianim has lavished praise on the Chief of Staff, Julius Debrah, describing him as a “uniquely gifted man” whose support for and commitment to indigenous Ghanaian companies and entrepreneurs are beyond comprehension.
+
+Delivering a speech at the 20th anniversary celebration of Fidelity Bank on Thursday, December 3, 2026, Kwame Pianim recounted incidents that typify Julius Debrah’s dedication to advancing the interests of Ghanaian entrepreneurs.
+
+He narrated an incident in which Julius Debrah took a personal interest in his bid to venture into farming and ensured that he secured approval for a loan facility from the EXIM Bank.
+
+He further cited other instances in which the Chief of Staff provided valuable support and counsel to him, and paid glowing tribute to him for being an exemplary leader and individual.
+
+“Julius Debrah is unique. When I wanted to do fish farming, I approached EXIM Bank for a loan. They wouldn’t mind me, so I went to him and he made sure I got the loan. Before it could be disbursed, my own government came to power and they didn’t give me the loan. I struggled and struggled.
+
+“We need more Julius Debrahs in this country who will support business people irrespective of their political and social affiliations.”
+
+The venerable Kwame Pianim also advocated for a nationalistic and deliberate plan by successive governments to protect and provide opportunities for Ghanaian businesses and entrepreneurs to thrive.
+
+He surmised that raising local champions in the business sector is integral to achieving economic independence and ending the over-reliance on external agencies.
+
+“We need to make a deliberate effort to see entrepreneurs as national assets and protect them. All governments should do that,” he said.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-12.25.35-PM-1024x683.jpeg)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-pianim/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-pianim/)

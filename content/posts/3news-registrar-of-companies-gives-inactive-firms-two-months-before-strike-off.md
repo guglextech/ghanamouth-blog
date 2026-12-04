@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/registrar-of-companies-inactive-firms-two-months'
 sourceName: 3News
 publishedAt: '2026-12-04T07:40:09.000Z'
-updatedAt: '2026-12-04T11:26:14.626Z'
+updatedAt: '2026-12-04T13:34:49.998Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/crime/asawase-woman-arrested-alleged-womens-development-bank-loan-scam
 sourceName: 3News
 publishedAt: '2026-12-04T07:42:09.000Z'
-updatedAt: '2026-12-04T11:26:14.626Z'
+updatedAt: '2026-12-04T13:34:49.958Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/yoncof-urges-young-people-to-embrace-cocoa-farming-as-a-business/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:30:00.000Z'
-updatedAt: '2026-12-04T11:26:10.891Z'
+updatedAt: '2026-12-04T13:34:45.942Z'
 draft: false
 ---
 

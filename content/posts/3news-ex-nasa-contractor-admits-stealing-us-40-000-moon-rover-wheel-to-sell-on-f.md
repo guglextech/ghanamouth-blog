@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/odd-but-true/nasa-moon-rover-wheel-facebook-odd-friday'
 sourceName: 3News
 publishedAt: '2026-12-04T07:56:09.000Z'
-updatedAt: '2026-12-04T11:26:14.623Z'
+updatedAt: '2026-12-04T13:34:49.594Z'
 draft: false
 ---
 

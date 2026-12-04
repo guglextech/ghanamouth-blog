@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/uncle-niece-face-court-over-alleged-cannabis-distribution-in-somanya/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:50:00.000Z'
-updatedAt: '2026-12-04T11:26:10.889Z'
+updatedAt: '2026-12-04T13:34:45.778Z'
 draft: false
 ---
 

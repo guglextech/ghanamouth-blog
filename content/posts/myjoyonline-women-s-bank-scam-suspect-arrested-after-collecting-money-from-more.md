@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/womens-bank-scam-suspect-arrested-after-collecting-money-from-more-than-50-traders/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:19:50.000Z'
-updatedAt: '2026-12-04T11:26:08.159Z'
+updatedAt: '2026-12-04T13:34:42.813Z'
 draft: false
 ---
 

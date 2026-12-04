@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chakali-chiefs-and-wa-east-dce-call-for-action-against-drug-abuse-demand-completion-of-bulenga-wa-road/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T07:31:41.000Z'
-updatedAt: '2026-12-04T11:26:07.965Z'
+updatedAt: '2026-12-04T13:34:42.613Z'
 draft: false
 ---
 

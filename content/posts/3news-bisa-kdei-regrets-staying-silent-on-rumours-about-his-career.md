@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/music/bisa-kdei-regrets-silence-career-rumours'
 sourceName: 3News
 publishedAt: '2026-12-04T07:52:09.000Z'
-updatedAt: '2026-12-04T11:26:14.624Z'
+updatedAt: '2026-12-04T13:34:49.673Z'
 draft: false
 ---
 

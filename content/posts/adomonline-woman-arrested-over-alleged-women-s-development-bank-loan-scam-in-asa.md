@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/woman-arrested-over-alleged-womens-development-bank-loan-scam-in-asawase/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T06:48:53.000Z'
-updatedAt: '2026-12-04T11:26:10.985Z'
+updatedAt: '2026-12-04T13:34:46.229Z'
 draft: false
 ---
 

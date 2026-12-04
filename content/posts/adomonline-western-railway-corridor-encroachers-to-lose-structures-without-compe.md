@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/western-railway-corridor-encroachers-to-lose-structures-without-compensation/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T07:00:19.000Z'
-updatedAt: '2026-12-04T11:26:10.946Z'
+updatedAt: '2026-12-04T13:34:46.139Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/buy-ghanaian-produce-to-boost-economy-and-create-jobs-house-of-chiefs/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:35:00.000Z'
-updatedAt: '2026-12-04T11:26:10.890Z'
+updatedAt: '2026-12-04T13:34:45.900Z'
 draft: false
 ---
 

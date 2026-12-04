@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/celebrities/lilwin-manage-shatta-wale-medikal'
 sourceName: 3News
 publishedAt: '2026-12-04T08:26:09.000Z'
-updatedAt: '2026-12-04T11:26:14.620Z'
+updatedAt: '2026-12-04T13:34:49.312Z'
 draft: false
 ---
 

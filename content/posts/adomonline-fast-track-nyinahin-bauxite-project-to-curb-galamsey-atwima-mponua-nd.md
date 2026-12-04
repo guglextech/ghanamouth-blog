@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-mponua-ndc-executives/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T10:01:09.000Z'
-updatedAt: '2026-12-04T11:26:10.881Z'
+updatedAt: '2026-12-04T13:34:45.192Z'
 draft: false
 ---
 

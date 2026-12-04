@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/IMG_9429-1200x675.webp'
 sourceUrl: 'https://3news.com/news/anas-aremeyaw-anas-wins-inaugural-2026-stringer-award'
 sourceName: 3News
 publishedAt: '2026-12-04T08:04:51.000Z'
-updatedAt: '2026-12-04T11:26:14.621Z'
+updatedAt: '2026-12-04T13:34:49.432Z'
 draft: false
 ---
 

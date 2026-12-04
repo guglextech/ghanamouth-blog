@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/yussif-saidu-real-zaragoza-copa-del-rey'
 sourceName: 3News
 publishedAt: '2026-12-04T07:51:09.000Z'
-updatedAt: '2026-12-04T11:26:14.624Z'
+updatedAt: '2026-12-04T13:34:49.714Z'
 draft: false
 ---
 

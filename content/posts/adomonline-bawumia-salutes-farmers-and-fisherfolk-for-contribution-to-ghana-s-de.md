@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawumia-salutes-farmers-and-fisherfolk-for-contribution-to-ghanas-development/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:00:00.000Z'
-updatedAt: '2026-12-04T11:26:10.888Z'
+updatedAt: '2026-12-04T13:34:45.644Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/super-clash-hearts-of-oak-mentally-ready-for-asante-kotoko-nebojsa-kapor/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:43:49.000Z'
-updatedAt: '2026-12-04T11:26:10.884Z'
+updatedAt: '2026-12-04T13:34:45.399Z'
 draft: false
 ---
 

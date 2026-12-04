@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/education/knust-relocates-nearly-90-students-after-evandy-hostel
 sourceName: 3News
 publishedAt: '2026-12-04T09:00:16.000Z'
-updatedAt: '2026-12-04T11:26:14.620Z'
+updatedAt: '2026-12-04T13:34:49.271Z'
 draft: false
 ---
 

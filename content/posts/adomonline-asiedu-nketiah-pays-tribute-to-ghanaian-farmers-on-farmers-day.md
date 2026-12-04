@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/asiedu-nketiah-pays-tribute-to-ghanaian-farmers-on-farmers-day/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:57:13.000Z'
-updatedAt: '2026-12-04T11:26:10.883Z'
+updatedAt: '2026-12-04T13:34:45.273Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/telecel-ghana-to-unveil-third-mahitti-promo-millionaire/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:03:00.000Z'
-updatedAt: '2026-12-04T11:26:08.336Z'
+updatedAt: '2026-12-04T13:34:42.976Z'
 draft: false
 ---
 

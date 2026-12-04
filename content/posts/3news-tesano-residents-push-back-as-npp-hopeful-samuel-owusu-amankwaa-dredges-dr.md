@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/tesano-railway-drain-dredging-row-owusu-amankwaa
 sourceName: 3News
 publishedAt: '2026-12-04T07:46:09.000Z'
-updatedAt: '2026-12-04T11:26:14.625Z'
+updatedAt: '2026-12-04T13:34:49.836Z'
 draft: false
 ---
 

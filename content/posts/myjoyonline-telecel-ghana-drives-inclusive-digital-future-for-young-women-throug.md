@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/telecel-ghana-drives-inclusive-digital-future-for-young-women-through-cyberher-initiative/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:12:00.000Z'
-updatedAt: '2026-12-04T11:26:08.217Z'
+updatedAt: '2026-12-04T13:34:42.851Z'
 draft: false
 ---
 

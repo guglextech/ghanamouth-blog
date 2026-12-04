@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/akosua-serwaa-breaks-down-in-tears-during-visit-to-late-lawyer-kusis-family/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T20:46:40.000Z'
-updatedAt: '2026-12-04T11:26:11.111Z'
+updatedAt: '2026-12-04T13:34:46.481Z'
 draft: false
 ---
 

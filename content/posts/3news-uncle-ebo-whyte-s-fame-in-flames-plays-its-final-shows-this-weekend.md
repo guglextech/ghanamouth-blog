@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/med86-mv20-uncle-ebo-whyte-606x484.webp'
 sourceUrl: 'https://3news.com/showbiz/fame-in-flames-final-shows-national-theatre'
 sourceName: 3News
 publishedAt: '2026-12-04T08:00:09.000Z'
-updatedAt: '2026-12-04T11:26:14.622Z'
+updatedAt: '2026-12-04T13:34:49.513Z'
 draft: false
 ---
 

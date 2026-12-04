@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/bagbin-gives-18-mps-december-deadline-to-complete-biometric-registration/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T10:35:00.000Z'
-updatedAt: '2026-12-04T11:26:10.878Z'
+updatedAt: '2026-12-04T13:34:44.991Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/portia-boakye-targets-world-cup-and-olympic-games-qualification-with-black-queens/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:23:36.000Z'
-updatedAt: '2026-12-04T11:26:10.887Z'
+updatedAt: '2026-12-04T13:34:45.601Z'
 draft: false
 ---
 

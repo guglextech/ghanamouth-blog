@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/court-watch-4-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-04T07:58:09.000Z'
-updatedAt: '2026-12-04T11:26:14.622Z'
+updatedAt: '2026-12-04T13:34:49.554Z'
 draft: false
 ---
 

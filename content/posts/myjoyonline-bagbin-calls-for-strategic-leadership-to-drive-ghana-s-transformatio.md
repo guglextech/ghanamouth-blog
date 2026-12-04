@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bagbin-calls-for-strategic-leadership-to-drive-ghanas-transformation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T08:15:34.000Z'
-updatedAt: '2026-12-04T11:26:07.961Z'
+updatedAt: '2026-12-04T13:34:42.376Z'
 draft: false
 ---
 

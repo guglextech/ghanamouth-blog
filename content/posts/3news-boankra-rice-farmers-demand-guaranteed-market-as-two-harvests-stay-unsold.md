@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/boankra-rice-farmers-unsold-rice'
 sourceName: 3News
 publishedAt: '2026-12-04T07:54:09.000Z'
-updatedAt: '2026-12-04T11:26:14.623Z'
+updatedAt: '2026-12-04T13:34:49.635Z'
 draft: false
 ---
 

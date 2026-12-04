@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/images-1-3.jpeg'
 sourceUrl: 'https://www.adomonline.com/lamine-yamal-out-for-a-month-with-hamstring-injury/'
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:47:43.000Z'
-updatedAt: '2026-12-04T11:26:10.889Z'
+updatedAt: '2026-12-04T13:34:45.821Z'
 draft: false
 ---
 

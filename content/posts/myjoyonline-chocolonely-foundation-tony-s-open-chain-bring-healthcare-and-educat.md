@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chocolonely-foundation-tonys-open-chain-bring-healthcare-and-education-to-cocoa-farming-communities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T04:53:00.000Z'
-updatedAt: '2026-12-04T11:26:08.607Z'
+updatedAt: '2026-12-04T13:34:43.248Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/cocoa-smuggling-ivory-coast-ghana'
 sourceName: 3News
 publishedAt: '2026-12-04T07:37:09.000Z'
-updatedAt: '2026-12-04T11:26:14.627Z'
+updatedAt: '2026-12-04T13:34:50.086Z'
 draft: false
 ---
 

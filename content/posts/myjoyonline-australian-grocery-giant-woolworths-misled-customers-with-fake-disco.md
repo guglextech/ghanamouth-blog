@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/australian-grocery-giant-woolworths-misled-customers-with-fake-discounts-court-rules/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T05:36:00.000Z'
-updatedAt: '2026-12-04T11:26:08.415Z'
+updatedAt: '2026-12-04T13:34:43.055Z'
 draft: false
 ---
 

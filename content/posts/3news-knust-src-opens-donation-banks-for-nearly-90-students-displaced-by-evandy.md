@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 20.01.44-732x424.we
 sourceUrl: 'https://3news.com/news/education/knust-src-donation-banks-evandy-hostel-fire'
 sourceName: 3News
 publishedAt: '2026-12-04T07:48:09.000Z'
-updatedAt: '2026-12-04T11:26:14.625Z'
+updatedAt: '2026-12-04T13:34:49.796Z'
 draft: false
 ---
 

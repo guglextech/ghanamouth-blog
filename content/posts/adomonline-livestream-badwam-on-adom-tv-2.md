@@ -15,7 +15,7 @@ cover: 'https://www.youtube.com/embed/BaMqn-JRUCw'
 sourceUrl: 'https://www.adomonline.com/livestream-badwam-on-adom-tv-8/'
 sourceName: AdomOnline
 publishedAt: '2026-12-04T07:00:00.000Z'
-updatedAt: '2026-12-04T11:26:10.946Z'
+updatedAt: '2026-12-04T13:34:46.180Z'
 draft: false
 ---
 

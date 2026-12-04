@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/poverty-does-not-know-party-colours-mahama-warns-political-opponents-wishing-government-failure/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T04:31:13.000Z'
-updatedAt: '2026-12-04T11:26:08.682Z'
+updatedAt: '2026-12-04T13:34:43.325Z'
 draft: false
 ---
 

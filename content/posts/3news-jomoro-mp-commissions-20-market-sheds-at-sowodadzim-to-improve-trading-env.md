@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/jomoro-mp-commissions-20-market-sheds-sowodadzim-improve
 sourceName: 3News
 publishedAt: '2026-12-04T11:00:28.000Z'
-updatedAt: '2026-12-04T11:26:14.616Z'
+updatedAt: '2026-12-04T13:34:48.907Z'
 draft: false
 ---
 

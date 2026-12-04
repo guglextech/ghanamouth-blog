@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/education/nagrat-ashanti-chairman-teachers-weapons-student-attacks
 sourceName: 3News
 publishedAt: '2026-12-04T08:03:09.000Z'
-updatedAt: '2026-12-04T11:26:14.622Z'
+updatedAt: '2026-12-04T13:34:49.475Z'
 draft: false
 ---
 

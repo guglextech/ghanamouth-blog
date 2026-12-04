@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/images-2-1.jpeg'
 sourceUrl: 'https://www.adomonline.com/players-call-for-voting-rights-on-fifa-council/'
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:50:21.000Z'
-updatedAt: '2026-12-04T11:26:10.889Z'
+updatedAt: '2026-12-04T13:34:45.739Z'
 draft: false
 ---
 

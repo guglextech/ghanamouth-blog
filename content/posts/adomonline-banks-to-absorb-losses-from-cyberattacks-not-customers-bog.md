@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/banks-to-absorb-losses-from-cyberattacks-not-customers-bog/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:10:23.000Z'
-updatedAt: '2026-12-04T11:26:10.891Z'
+updatedAt: '2026-12-04T13:34:45.980Z'
 draft: false
 ---
 

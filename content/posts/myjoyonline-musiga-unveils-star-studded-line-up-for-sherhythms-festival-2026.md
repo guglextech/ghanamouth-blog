@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/musiga-unveils-star-studded-line-up-for-sherhythms-festival-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T06:26:58.000Z'
-updatedAt: '2026-12-04T11:26:08.029Z'
+updatedAt: '2026-12-04T13:34:42.698Z'
 draft: false
 ---
 

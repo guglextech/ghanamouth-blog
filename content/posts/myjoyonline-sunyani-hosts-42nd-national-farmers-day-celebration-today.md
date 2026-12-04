@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sunyani-hosts-42nd-national-farmers-day-celebration-today/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T07:09:50.000Z'
-updatedAt: '2026-12-04T11:26:07.966Z'
+updatedAt: '2026-12-04T13:34:42.658Z'
 draft: false
 ---
 

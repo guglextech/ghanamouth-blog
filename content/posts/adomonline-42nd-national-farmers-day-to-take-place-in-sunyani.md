@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/42nd-national-farmers-day-to-take-place-in-sunyani/'
 sourceName: AdomOnline
 publishedAt: '2026-12-04T07:17:20.000Z'
-updatedAt: '2026-12-04T11:26:10.896Z'
+updatedAt: '2026-12-04T13:34:46.059Z'
 draft: false
 ---
 

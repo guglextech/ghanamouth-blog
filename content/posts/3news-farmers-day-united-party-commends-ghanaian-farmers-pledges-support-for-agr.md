@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/farmers-day-united-party-commends-ghanaian-farmers-pledges
 sourceName: 3News
 publishedAt: '2026-12-04T10:35:05.000Z'
-updatedAt: '2026-12-04T11:26:14.618Z'
+updatedAt: '2026-12-04T13:34:49.067Z'
 draft: false
 ---
 

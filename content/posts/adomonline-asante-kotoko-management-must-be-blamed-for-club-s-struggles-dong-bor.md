@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/asante-kotoko-management-must-be-blamed-for-clubs-struggles-dong-bortey/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:31:24.000Z'
-updatedAt: '2026-12-04T11:26:10.886Z'
+updatedAt: '2026-12-04T13:34:45.562Z'
 draft: false
 ---
 

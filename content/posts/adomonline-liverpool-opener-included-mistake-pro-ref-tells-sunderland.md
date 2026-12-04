@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/liverpool-opener-included-mistake-pro-ref-tells-sunderland/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:53:35.000Z'
-updatedAt: '2026-12-04T11:26:10.888Z'
+updatedAt: '2026-12-04T13:34:45.698Z'
 draft: false
 ---
 

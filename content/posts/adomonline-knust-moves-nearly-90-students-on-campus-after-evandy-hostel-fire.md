@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/knust-moves-nearly-90-students-on-campus-after-evandy-hostel-fire/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T07:08:02.000Z'
-updatedAt: '2026-12-04T11:26:10.896Z'
+updatedAt: '2026-12-04T13:34:46.099Z'
 draft: false
 ---
 

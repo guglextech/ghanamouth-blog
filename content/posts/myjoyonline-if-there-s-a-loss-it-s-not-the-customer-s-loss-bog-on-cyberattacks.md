@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/if-theres-a-loss-its-not-the-customers-loss-bog-on-cyberattacks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T05:54:00.000Z'
-updatedAt: '2026-12-04T11:26:08.376Z'
+updatedAt: '2026-12-04T13:34:43.013Z'
 draft: false
 ---
 

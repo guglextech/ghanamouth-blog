@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/don-jazzy-tackles-fans-over-body-shaming-unfair-treatment-of-female-artistes/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T20:17:31.000Z'
-updatedAt: '2026-12-04T11:26:11.193Z'
+updatedAt: '2026-12-04T13:34:46.573Z'
 draft: false
 ---
 

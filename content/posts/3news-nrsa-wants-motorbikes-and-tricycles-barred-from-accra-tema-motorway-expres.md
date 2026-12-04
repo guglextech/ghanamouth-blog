@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/nrsa-motorbikes-barred-accra-tema-motorway-express-lanes
 sourceName: 3News
 publishedAt: '2026-12-04T07:39:09.000Z'
-updatedAt: '2026-12-04T11:26:14.627Z'
+updatedAt: '2026-12-04T13:34:50.041Z'
 draft: false
 ---
 

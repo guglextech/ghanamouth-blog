@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/pro-ref-admits-var-error-over-gyokeres-handball/'
 sourceName: AdomOnline
 publishedAt: '2026-12-04T08:44:46.000Z'
-updatedAt: '2026-12-04T11:26:10.889Z'
+updatedAt: '2026-12-04T13:34:45.860Z'
 draft: false
 ---
 

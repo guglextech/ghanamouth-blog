@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-institute-of-architects-envisions-new-tourism-experience-at-mount-gemi/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T08:14:26.000Z'
-updatedAt: '2026-12-04T11:26:07.962Z'
+updatedAt: '2026-12-04T13:34:42.415Z'
 draft: false
 ---
 
