@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/one-god-family-donates-ghc-20k-to-konadu-and-tony-loco/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:51:31.000Z'
-updatedAt: '2026-12-04T16:32:30.069Z'
+updatedAt: '2026-12-04T17:53:29.543Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sankofa-must-guide-africas-development-and-future-theologian-gilbert-bouhairie/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T12:29:30.000Z'
-updatedAt: '2026-12-04T16:32:30.582Z'
+updatedAt: '2026-12-04T17:53:31.575Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-york-city-to-ban-fast-e-bikes-after-fatal-crashes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T14:19:41.000Z'
-updatedAt: '2026-12-04T16:32:30.066Z'
+updatedAt: '2026-12-04T17:53:28.740Z'
 draft: false
 ---
 

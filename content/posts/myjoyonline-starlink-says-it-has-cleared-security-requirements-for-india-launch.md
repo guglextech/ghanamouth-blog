@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/starlink-says-it-has-cleared-security-requirements-for-india-launch/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T14:23:09.000Z'
-updatedAt: '2026-12-04T16:32:30.065Z'
+updatedAt: '2026-12-04T17:53:28.487Z'
 draft: false
 ---
 

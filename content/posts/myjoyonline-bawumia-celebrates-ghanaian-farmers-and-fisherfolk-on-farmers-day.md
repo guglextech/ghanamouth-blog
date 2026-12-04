@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawumia-celebrates-ghanaian-farmers-and-fisherfolk-on-farmers-day/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T08:19:19.000Z'
-updatedAt: '2026-12-04T16:32:31.046Z'
+updatedAt: '2026-12-04T17:53:33.151Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/de3-3d3-celebrates-farmers-showcases-ghanaian-delicacies-at-joy-fm-car-park/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T10:53:49.000Z'
-updatedAt: '2026-12-04T16:32:30.758Z'
+updatedAt: '2026-12-04T17:53:32.247Z'
 draft: false
 ---
 

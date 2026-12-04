@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/mahama-naval-patrol-vessels-pirates-fishermen
 sourceName: 3News
 publishedAt: '2026-12-04T13:59:00.000Z'
-updatedAt: '2026-12-04T16:32:35.498Z'
+updatedAt: '2026-12-04T17:53:44.023Z'
 draft: false
 ---
 

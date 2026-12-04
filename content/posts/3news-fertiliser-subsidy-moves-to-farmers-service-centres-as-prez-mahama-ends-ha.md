@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/fertiliser-farmers-service-centres-registration
 sourceName: 3News
 publishedAt: '2026-12-04T16:26:14.000Z'
-updatedAt: '2026-12-04T16:32:35.496Z'
+updatedAt: '2026-12-04T17:53:42.438Z'
 draft: false
 ---
 

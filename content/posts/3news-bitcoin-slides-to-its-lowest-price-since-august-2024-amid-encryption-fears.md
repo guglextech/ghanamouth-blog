@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/bitcoin-two-year-low-ai-encryption-fears'
 sourceName: 3News
 publishedAt: '2026-12-04T13:31:13.000Z'
-updatedAt: '2026-12-04T16:32:35.596Z'
+updatedAt: '2026-12-04T17:53:44.555Z'
 draft: false
 ---
 

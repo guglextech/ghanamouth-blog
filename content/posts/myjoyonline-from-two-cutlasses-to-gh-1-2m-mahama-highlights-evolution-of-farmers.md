@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/from-two-cutlasses-to-gh%c2%a21-2m-mahama-highlights-evolution-of-farmers-day-awards/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T14:49:16.000Z'
-updatedAt: '2026-12-04T16:32:30.063Z'
+updatedAt: '2026-12-04T17:53:27.941Z'
 draft: false
 ---
 

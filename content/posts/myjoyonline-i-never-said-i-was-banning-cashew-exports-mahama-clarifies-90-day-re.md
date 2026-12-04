@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-never-said-i-was-banning-cashew-exports-mahama-clarifies-90-day-restriction/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:48:46.000Z'
-updatedAt: '2026-12-04T16:32:30.069Z'
+updatedAt: '2026-12-04T17:53:29.670Z'
 draft: false
 ---
 

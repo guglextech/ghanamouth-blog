@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fisheries-sector-to-honour-national-best-fisher-with-gh%c2%a2200000-and-truck-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:27:18.000Z'
-updatedAt: '2026-12-04T16:32:30.239Z'
+updatedAt: '2026-12-04T17:53:30.475Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T15:40:21.000Z'
-updatedAt: '2026-12-04T16:32:30.062Z'
+updatedAt: '2026-12-04T17:53:27.809Z'
 draft: false
 ---
 
@@ -27,13 +27,13 @@ Dr David Kwabena Mensah from the Bole District in the Savannah Region has been n
 
 His recognition follows his extensive agricultural enterprise, which spans crop production, poultry, livestock and other farming activities, and employs hundreds of people.
 
-According to his profile presented at the ceremony on Friday, December 4, Dr Mensah cultivates 1,500 acres of maize, 1,000 acres each of soybean and cashew, 500 acres each of mango, groundnuts, rice and cassava, as well as 50 acres each of plantain, mahogany and watermelon, and 20 acres of dawadawa.
+According to his profile presented at the ceremony on Friday, December 4, Dr Mensah cultivates 1,500 acres of maize, 1,000 acres each of soybean and cashew, 500 acres each of mango, groundnuts, rice and cassava, as well as 50 acres each of plantain, mahogany and watermelon, and 20 acres of ‘dawadawa’.
 
 His livestock and poultry operations include 22,000 birds, 1,200 cattle, 1,200 guinea fowls, 600 sheep, 600 pigeons, 500 pigs and 442 goats.
 
 The farming enterprise employs more than 400 people, with the profile also indicating 600 full-time employees.
 
-As the overall winner, Dr Mensah will receive GH¢1.2 million from ADB bank, a 90-horsepower tractor with implements from HIFarm Agro and Machinery Ghana Limited, and a double-cabin pickup from Easy Trading Company Limited.
+As the overall winner, Dr Mensah will receive GH¢1.2 million from ADB Bank, a 90-horsepower tractor with implements from HIFarm Agro and Machinery Ghana Limited, and a double-cabin pickup from Easy Trading Company Limited.
 
 He will also embark on a seven-day educational trip to India sponsored by Mehak Company Limited and Covenant Farms.
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/two-arrested-for-looting-students-belonging-as-fire-guts-evandy-hostel-near-knust/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:33:15.000Z'
-updatedAt: '2026-12-04T16:32:33.838Z'
+updatedAt: '2026-12-04T17:53:39.641Z'
 draft: false
 ---
 

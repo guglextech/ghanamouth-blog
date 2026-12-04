@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/china-ai-companion-rules-emotional-dependence'
 sourceName: 3News
 publishedAt: '2026-12-04T13:32:13.000Z'
-updatedAt: '2026-12-04T16:32:35.555Z'
+updatedAt: '2026-12-04T17:53:44.426Z'
 draft: false
 ---
 

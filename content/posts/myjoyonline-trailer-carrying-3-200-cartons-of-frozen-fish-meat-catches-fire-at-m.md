@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trailer-carrying-3200-cartons-of-frozen-fish-meat-catches-fire-at-medie-samsam-junction/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T16:23:58.000Z'
-updatedAt: '2026-12-04T16:32:30.059Z'
+updatedAt: '2026-12-04T17:53:27.552Z'
 draft: false
 ---
 

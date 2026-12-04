@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gapfa-christmas-egg-sale-opens-at-joy-fm-car-park-public-urged-to-patronise/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T12:59:21.000Z'
-updatedAt: '2026-12-04T16:32:32.841Z'
+updatedAt: '2026-12-04T17:53:36.720Z'
 draft: false
 ---
 

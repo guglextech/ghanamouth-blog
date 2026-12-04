@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/dormaahene-urges-youth-to-abandon-galamsey-warns-against-confronting-security-personnel/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T16:00:02.000Z'
-updatedAt: '2026-12-04T16:32:32.646Z'
+updatedAt: '2026-12-04T17:53:33.978Z'
 draft: false
 ---
 

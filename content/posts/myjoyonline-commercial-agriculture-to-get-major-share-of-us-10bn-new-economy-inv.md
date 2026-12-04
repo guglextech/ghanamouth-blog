@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/commercial-agriculture-to-get-major-share-of-us10bn-new-economy-investment/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T10:44:53.000Z'
-updatedAt: '2026-12-04T16:32:30.842Z'
+updatedAt: '2026-12-04T17:53:32.510Z'
 draft: false
 ---
 

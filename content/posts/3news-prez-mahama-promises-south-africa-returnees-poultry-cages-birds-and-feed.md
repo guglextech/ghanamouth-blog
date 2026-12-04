@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/mahama-south-africa-returnees-poultry-farming'
 sourceName: 3News
 publishedAt: '2026-12-04T14:06:00.000Z'
-updatedAt: '2026-12-04T16:32:35.498Z'
+updatedAt: '2026-12-04T17:53:43.771Z'
 draft: false
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: 'Eggs, poultry birds sell out at Joy FM Christmas Egg Sale'
+title: 'Eggs, poultry birds sell out on Day 1 of Joy FM Christmas Egg Sale'
 description: >-
   Eggs and poultry birds sold by Ireco Royal Farms and the Greater Accra Poultry
   Farmers Association (GAPFA) were sold out during a two-day Christmas Egg Sale
@@ -11,12 +11,12 @@ tags:
   - wire
   - myjoyonline
 author: MyJoyOnline via GhanaMouth
-cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-460-1024x768.png'
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-437-1024x768.png'
 sourceUrl: >-
   https://www.myjoyonline.com/eggs-poultry-birds-sell-out-at-joy-fm-christmas-egg-sale/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T16:26:08.000Z'
-updatedAt: '2026-12-04T16:32:30.053Z'
+updatedAt: '2026-12-04T17:53:27.406Z'
 draft: false
 ---
 
@@ -46,5 +46,8 @@ The strong demand and eventual sell-out underscored the public’s interest in l
 [![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-458-1024x768.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-458.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-458.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-458.png)
 
 The two-day initiative also highlighted the importance of supporting Ghana’s poultry industry and encouraging the consumption of locally produced eggs and chicken.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-437-1024x768.png)
 **Source:** [MyJoyOnline](https://www.myjoyonline.com/eggs-poultry-birds-sell-out-at-joy-fm-christmas-egg-sale/)
 [Read on MyJoyOnline](https://www.myjoyonline.com/eggs-poultry-birds-sell-out-at-joy-fm-christmas-egg-sale/)

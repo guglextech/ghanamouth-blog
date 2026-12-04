@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gnfs-warns-of-arrest-prosecution-over-false-claims-of-ignored-fire-call-at-nangbagu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T11:37:55.000Z'
-updatedAt: '2026-12-04T16:32:30.713Z'
+updatedAt: '2026-12-04T17:53:31.977Z'
 draft: false
 ---
 

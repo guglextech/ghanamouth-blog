@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/research-innovation-key-to-modernising-ghanas-agriculture-eric-opoku/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:28:58.000Z'
-updatedAt: '2026-12-04T16:32:30.119Z'
+updatedAt: '2026-12-04T17:53:30.074Z'
 draft: false
 ---
 

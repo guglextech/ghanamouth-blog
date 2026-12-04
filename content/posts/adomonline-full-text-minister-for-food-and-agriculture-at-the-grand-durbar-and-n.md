@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/full-text-minister-for-food-and-agriculture-at-the-grand-durbar-and-national-awards-ceremony-of-the-42nd-national-farmers-day-celebration/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T14:34:36.000Z'
-updatedAt: '2026-12-04T16:32:32.653Z'
+updatedAt: '2026-12-04T17:53:35.677Z'
 draft: false
 ---
 

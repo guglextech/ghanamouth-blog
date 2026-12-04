@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bitcoin-drops-over-10-as-ai-encryption-threat-sparks-market-concerns/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T10:34:44.000Z'
-updatedAt: '2026-12-04T16:32:33.381Z'
+updatedAt: '2026-12-04T17:53:38.272Z'
 draft: false
 ---
 

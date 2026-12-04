@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-needs-more-julius-debrahs-to-grow-local-businesses-kwame-pianim/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T12:33:59.000Z'
-updatedAt: '2026-12-04T16:32:30.538Z'
+updatedAt: '2026-12-04T17:53:31.435Z'
 draft: false
 ---
 

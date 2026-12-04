@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-brought-me-back-to-life-after-injury-struggles-boye-hlorkah/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T10:33:10.000Z'
-updatedAt: '2026-12-04T16:32:33.417Z'
+updatedAt: '2026-12-04T17:53:38.399Z'
 draft: false
 ---
 

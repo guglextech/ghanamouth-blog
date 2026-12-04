@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/dormaahene-calls-for-investment-in-storage-processing-facilities-to-reduce-post-harvest-losses/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:01:47.000Z'
-updatedAt: '2026-12-04T16:32:32.651Z'
+updatedAt: '2026-12-04T17:53:35.039Z'
 draft: false
 ---
 

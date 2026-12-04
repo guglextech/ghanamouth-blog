@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/eric-opoku-acknowledges-development-partners-chiefs-for-supporting-agricultural-transformation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:26:58.000Z'
-updatedAt: '2026-12-04T16:32:30.282Z'
+updatedAt: '2026-12-04T17:53:30.611Z'
 draft: false
 ---
 

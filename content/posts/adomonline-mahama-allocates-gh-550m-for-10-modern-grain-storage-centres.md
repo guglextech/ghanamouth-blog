@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-allocates-gh%c2%a2550m-for-10-modern-grain-storage-centres/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T14:36:30.000Z'
-updatedAt: '2026-12-04T16:32:32.652Z'
+updatedAt: '2026-12-04T17:53:35.424Z'
 draft: false
 ---
 

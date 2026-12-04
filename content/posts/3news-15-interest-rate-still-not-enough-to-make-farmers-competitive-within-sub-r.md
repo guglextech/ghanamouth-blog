@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/15-percent-interest-rate-still-not-enough-make'
 sourceName: 3News
 publishedAt: '2026-12-04T15:18:41.000Z'
-updatedAt: '2026-12-04T16:32:35.496Z'
+updatedAt: '2026-12-04T17:53:42.699Z'
 draft: false
 ---
 

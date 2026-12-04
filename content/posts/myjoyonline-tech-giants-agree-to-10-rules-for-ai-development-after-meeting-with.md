@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tech-giants-agree-to-10-rules-for-ai-development-after-meeting-with-the-king/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T14:27:39.000Z'
-updatedAt: '2026-12-04T16:32:30.064Z'
+updatedAt: '2026-12-04T17:53:28.194Z'
 draft: false
 ---
 

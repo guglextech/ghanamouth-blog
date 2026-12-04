@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/mahama-gh550m-ten-grain-storage-centres-silos
 sourceName: 3News
 publishedAt: '2026-12-04T16:28:14.000Z'
-updatedAt: '2026-12-04T16:32:35.495Z'
+updatedAt: '2026-12-04T17:53:42.302Z'
 draft: false
 ---
 

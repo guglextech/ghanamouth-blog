@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/adu-gyamfi-shs-nine-students-remanded-over-alleged-attack-on-teacher/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:56:18.000Z'
-updatedAt: '2026-12-04T16:32:32.649Z'
+updatedAt: '2026-12-04T17:53:34.509Z'
 draft: false
 ---
 

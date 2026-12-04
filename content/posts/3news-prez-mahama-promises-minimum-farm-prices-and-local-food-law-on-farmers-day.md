@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/mahama-farmers-day-2026-speech'
 sourceName: 3News
 publishedAt: '2026-12-04T14:01:00.000Z'
-updatedAt: '2026-12-04T16:32:35.498Z'
+updatedAt: '2026-12-04T17:53:43.896Z'
 draft: false
 ---
 

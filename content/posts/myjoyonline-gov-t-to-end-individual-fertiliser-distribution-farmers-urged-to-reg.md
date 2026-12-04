@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-to-end-individual-fertiliser-distribution-farmers-urged-to-register-at-service-centres/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T14:48:27.000Z'
-updatedAt: '2026-12-04T16:32:30.063Z'
+updatedAt: '2026-12-04T17:53:28.067Z'
 draft: false
 ---
 

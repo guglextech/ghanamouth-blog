@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ireco-royal-farms-sells-nearly-half-of-egg-stock-on-day-1-of-christmas-egg-sale/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T16:08:15.000Z'
-updatedAt: '2026-12-04T16:32:30.060Z'
+updatedAt: '2026-12-04T17:53:27.679Z'
 draft: false
 ---
 

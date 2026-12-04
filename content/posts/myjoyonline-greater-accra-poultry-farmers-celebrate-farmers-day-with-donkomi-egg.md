@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/greater-accra-poultry-farmers-celebrate-farmers-day-with-donkomi-egg-sale/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T10:54:19.000Z'
-updatedAt: '2026-12-04T16:32:30.713Z'
+updatedAt: '2026-12-04T17:53:32.116Z'
 draft: false
 ---
 

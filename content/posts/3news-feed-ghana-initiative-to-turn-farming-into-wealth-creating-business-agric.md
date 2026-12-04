@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/feed-ghana-initiative-turn-farming-wealth-creating-business
 sourceName: 3News
 publishedAt: '2026-12-04T14:19:36.000Z'
-updatedAt: '2026-12-04T16:32:35.497Z'
+updatedAt: '2026-12-04T17:53:43.371Z'
 draft: false
 ---
 

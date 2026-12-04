@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/national-farmers-day-techiman-north-on-course-to-become-ghanas-agro-processing-capital-trade-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T09:36:17.000Z'
-updatedAt: '2026-12-04T16:32:30.881Z'
+updatedAt: '2026-12-04T17:53:32.639Z'
 draft: false
 ---
 

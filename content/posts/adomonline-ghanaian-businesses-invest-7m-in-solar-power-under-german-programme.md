@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanaian-businesses-invest-e7m-in-solar-power-under-german-programme/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T13:15:01.000Z'
-updatedAt: '2026-12-04T16:32:32.794Z'
+updatedAt: '2026-12-04T17:53:36.590Z'
 draft: false
 ---
 

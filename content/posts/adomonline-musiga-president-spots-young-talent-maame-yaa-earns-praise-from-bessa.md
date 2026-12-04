@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/musiga-president-spots-young-talent-maame-yaa-earns-praise-from-bessa-simons/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T16:04:34.000Z'
-updatedAt: '2026-12-04T16:32:32.645Z'
+updatedAt: '2026-12-04T17:53:33.844Z'
 draft: false
 ---
 

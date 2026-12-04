@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/two-arrested-for-looting-students-belongings-as-fire-guts-evandy-hostel-near-knust/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T12:45:36.000Z'
-updatedAt: '2026-12-04T16:32:30.446Z'
+updatedAt: '2026-12-04T17:53:31.149Z'
 draft: false
 ---
 

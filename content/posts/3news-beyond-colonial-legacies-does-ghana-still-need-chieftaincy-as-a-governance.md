@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/opinion/beyond-colonial-legacies-ghana-still-need-chieftaincy
 sourceName: 3News
 publishedAt: '2026-12-04T15:38:51.000Z'
-updatedAt: '2026-12-04T16:32:35.496Z'
+updatedAt: '2026-12-04T17:53:42.567Z'
 draft: false
 ---
 

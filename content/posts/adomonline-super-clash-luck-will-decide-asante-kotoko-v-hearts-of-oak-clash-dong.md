@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/super-clash-luck-will-decide-asante-kotoko-v-hearts-of-oak-clash-dong-bortey/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:50:01.000Z'
-updatedAt: '2026-12-04T16:32:33.710Z'
+updatedAt: '2026-12-04T17:53:39.262Z'
 draft: false
 ---
 
