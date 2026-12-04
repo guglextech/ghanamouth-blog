@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/annoh-dompreh-seeks-90-day-galamsey-review-emergency-food-purchases-in-five-point-appeal-to-mahama/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T09:53:19.000Z'
-updatedAt: '2026-12-03T12:57:16.016Z'
+updatedAt: '2026-12-03T17:14:36.181Z'
 draft: false
 ---
 

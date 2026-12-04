@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/spelling-error-gh5-note-not-affect-validity-tanko'
 sourceName: 3News
 publishedAt: '2026-12-03T12:23:32.000Z'
-updatedAt: '2026-12-03T12:57:18.237Z'
+updatedAt: '2026-12-03T17:14:38.621Z'
 draft: false
 ---
 

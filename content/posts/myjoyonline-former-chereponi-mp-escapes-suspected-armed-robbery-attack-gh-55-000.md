@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/former-chereponi-mp-escapes-suspected-armed-robbery-attack-gh%c2%a255000-stolen/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T12:47:50.000Z'
-updatedAt: '2026-12-03T12:57:13.925Z'
+updatedAt: '2026-12-03T17:14:33.862Z'
 draft: false
 ---
 

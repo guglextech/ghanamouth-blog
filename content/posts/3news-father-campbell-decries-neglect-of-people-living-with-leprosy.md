@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 10.59.48-1200x870.w
 sourceUrl: 'https://3news.com/news/father-campbell-decries-neglect-people-living-leprosy'
 sourceName: 3News
 publishedAt: '2026-12-03T12:39:34.000Z'
-updatedAt: '2026-12-03T12:57:18.237Z'
+updatedAt: '2026-12-03T17:14:38.535Z'
 draft: false
 ---
 

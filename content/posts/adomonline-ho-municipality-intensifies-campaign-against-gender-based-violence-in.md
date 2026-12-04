@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ho-municipality-intensifies-campaign-against-gender-based-violence-in-schools/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T12:01:49.000Z'
-updatedAt: '2026-12-03T12:57:16.000Z'
+updatedAt: '2026-12-04T02:58:13.451Z'
 draft: false
 ---
 

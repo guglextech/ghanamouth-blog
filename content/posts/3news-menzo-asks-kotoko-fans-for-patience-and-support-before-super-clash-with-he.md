@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/menzo-appeals-kotoko-fans-patience-club-battles-poor'
 sourceName: 3News
 publishedAt: '2026-12-03T12:09:07.000Z'
-updatedAt: '2026-12-03T12:57:18.237Z'
+updatedAt: '2026-12-03T17:14:38.662Z'
 draft: false
 ---
 

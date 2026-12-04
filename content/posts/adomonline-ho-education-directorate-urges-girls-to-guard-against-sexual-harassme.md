@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ho-education-directorate-urges-girls-to-guard-against-sexual-harassment/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T12:03:15.000Z'
-updatedAt: '2026-12-03T12:57:15.991Z'
+updatedAt: '2026-12-04T02:58:13.377Z'
 draft: false
 ---
 

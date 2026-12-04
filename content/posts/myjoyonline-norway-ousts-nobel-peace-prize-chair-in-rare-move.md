@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-337-1024x57
 sourceUrl: 'https://www.myjoyonline.com/norway-ousts-nobel-peace-prize-chair-in-rare-move/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T12:28:43.000Z'
-updatedAt: '2026-12-03T12:57:13.933Z'
+updatedAt: '2026-12-03T17:14:34.043Z'
 draft: false
 ---
 

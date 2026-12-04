@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/nasia-survey-exposes-major-gaps-in-ghanas-basic-schools-as-64-of-kg-teachers-lack-specialised-training/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T11:54:38.000Z'
-updatedAt: '2026-12-03T12:57:16.000Z'
+updatedAt: '2026-12-04T02:58:13.489Z'
 draft: false
 ---
 

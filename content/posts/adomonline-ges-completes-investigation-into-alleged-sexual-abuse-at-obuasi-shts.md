@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ges-completes-investigation-into-alleged-sexual-abuse-at-obuasi-shts/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T12:02:16.000Z'
-updatedAt: '2026-12-03T12:57:15.999Z'
+updatedAt: '2026-12-04T02:58:13.414Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/hanna-bisiw-endorses-betty-crosby-mensah-for-ndc-womens-organiser/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T09:26:53.000Z'
-updatedAt: '2026-12-03T12:57:16.016Z'
+updatedAt: '2026-12-03T17:14:36.256Z'
 draft: false
 ---
 

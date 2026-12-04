@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/bog-says-it-would-have-released-gh%c2%a25-notes-with-misspelling-informed-the-public-and-corrected-it-later/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T10:09:09.000Z'
-updatedAt: '2026-12-03T12:57:16.011Z'
+updatedAt: '2026-12-03T17:14:35.983Z'
 draft: false
 ---
 

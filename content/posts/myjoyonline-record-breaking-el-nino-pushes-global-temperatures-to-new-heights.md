@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/record-breaking-el-nino-pushes-global-temperatures-to-new-heights/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T12:47:48.000Z'
-updatedAt: '2026-12-03T12:57:13.930Z'
+updatedAt: '2026-12-03T17:14:33.905Z'
 draft: false
 ---
 

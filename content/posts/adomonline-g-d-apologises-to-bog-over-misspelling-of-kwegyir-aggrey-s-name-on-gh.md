@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/gd-apologises-to-bog-over-misspelling-of-kwegyir-aggreys-name-on-gh%c2%a25-note-promises-correction-in-next-production/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T10:24:38.000Z'
-updatedAt: '2026-12-03T12:57:16.010Z'
+updatedAt: '2026-12-03T17:14:35.888Z'
 draft: false
 ---
 

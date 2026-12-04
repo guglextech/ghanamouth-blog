@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/a-wrong-letter-a-disputed-face-and-a-missing-gh%c2%a21-the-new-cedis-rocky-start/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T09:58:19.000Z'
-updatedAt: '2026-12-03T12:57:16.015Z'
+updatedAt: '2026-12-03T17:14:36.147Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/suspected-china-spy-alice-huang-asked-jensen-huang-for-nvidia-job-says-lawmaker/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T12:29:45.000Z'
-updatedAt: '2026-12-03T12:57:13.932Z'
+updatedAt: '2026-12-03T17:14:34.011Z'
 draft: false
 ---
 

@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-sand-winning-threaten-ghanas-food-production-capacity-pfag/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-03T12:32:45.000Z'
-updatedAt: '2026-12-03T12:57:13.931Z'
+updatedAt: '2026-12-03T17:14:33.978Z'
 draft: false
 ---
 

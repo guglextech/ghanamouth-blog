@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/obra-show-father-vows-spiritual-justice-over-alleged-police-assault-in-child-theft-case/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T11:28:37.000Z'
-updatedAt: '2026-12-03T12:57:16.007Z'
+updatedAt: '2026-12-04T02:58:13.601Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/tensions-rise-at-sefwi-juaboso-as-naimos-takes-over-mining-shaft/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T11:25:00.000Z'
-updatedAt: '2026-12-03T12:57:16.008Z'
+updatedAt: '2026-12-04T02:58:13.674Z'
 draft: false
 ---
 

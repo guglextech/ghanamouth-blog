@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ampofo-adjeis-musical-legacy-takes-centre-stage-at-bayview-village-tonight/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T09:33:36.000Z'
-updatedAt: '2026-12-03T12:57:16.016Z'
+updatedAt: '2026-12-03T17:14:36.215Z'
 draft: false
 ---
 

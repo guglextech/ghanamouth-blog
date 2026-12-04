@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ablakwa-begins-talks-with-libya-to-secure-release-of-73-detained-ghanaians/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T09:24:32.000Z'
-updatedAt: '2026-12-03T12:57:16.017Z'
+updatedAt: '2026-12-03T17:14:36.320Z'
 draft: false
 ---
 

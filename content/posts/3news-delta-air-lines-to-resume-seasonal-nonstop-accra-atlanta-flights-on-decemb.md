@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/delta-resumes-seasonal-accra-atlanta-flights'
 sourceName: 3News
 publishedAt: '2026-12-03T12:00:23.000Z'
-updatedAt: '2026-12-03T12:57:18.238Z'
+updatedAt: '2026-12-03T17:14:38.701Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/affo-toffey-secures-dvla-ultra-centre-for-jomoro-urges-residents-to-prioritise-road-safety/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T10:02:51.000Z'
-updatedAt: '2026-12-03T12:57:16.014Z'
+updatedAt: '2026-12-03T17:14:36.115Z'
 draft: false
 ---
 

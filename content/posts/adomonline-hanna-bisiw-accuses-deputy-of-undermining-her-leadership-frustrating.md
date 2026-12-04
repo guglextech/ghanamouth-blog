@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/hanna-bisiw-accuses-deputy-of-undermining-her-leadership-frustrating-ndc-womens-wing/
 sourceName: AdomOnline
 publishedAt: '2026-12-03T10:05:13.000Z'
-updatedAt: '2026-12-03T12:57:16.012Z'
+updatedAt: '2026-12-03T17:14:36.048Z'
 draft: false
 ---
 
