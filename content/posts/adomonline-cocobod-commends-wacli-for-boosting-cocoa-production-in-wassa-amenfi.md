@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/cocobod-commends-wacli-for-boosting-cocoa-production-in-wassa-amenfi-districts/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:32:42.000Z'
-updatedAt: '2026-12-04T13:34:45.520Z'
+updatedAt: '2026-12-04T16:32:33.876Z'
 draft: false
 ---
 

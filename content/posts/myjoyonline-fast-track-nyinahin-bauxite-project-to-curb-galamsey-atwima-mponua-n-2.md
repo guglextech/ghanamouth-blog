@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fast-track-nyinahin-bauxite-project-to-curb-galamsey-atwima-mponua-ndc-executives-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T11:48:14.000Z'
-updatedAt: '2026-12-04T13:34:41.973Z'
+updatedAt: '2026-12-04T16:32:30.669Z'
 draft: false
 ---
 

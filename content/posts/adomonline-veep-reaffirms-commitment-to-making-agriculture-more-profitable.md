@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/veep-reaffirms-commitment-to-making-agriculture-more-profitable/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T13:17:00.000Z'
-updatedAt: '2026-12-04T13:34:44.703Z'
+updatedAt: '2026-12-04T16:32:32.757Z'
 draft: false
 ---
 

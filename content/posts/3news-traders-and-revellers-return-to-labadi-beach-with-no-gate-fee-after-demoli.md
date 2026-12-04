@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/travel-leisure/labadi-beach-traders-return-no-gate-fee
 sourceName: 3News
 publishedAt: '2026-12-04T13:01:13.000Z'
-updatedAt: '2026-12-04T13:34:48.713Z'
+updatedAt: '2026-12-04T16:32:35.769Z'
 draft: false
 ---
 

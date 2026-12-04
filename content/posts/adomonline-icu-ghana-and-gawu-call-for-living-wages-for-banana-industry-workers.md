@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/icu-ghana-and-gawu-call-for-living-wages-for-banana-industry-workers/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T11:55:10.000Z'
-updatedAt: '2026-12-04T13:34:44.708Z'
+updatedAt: '2026-12-04T16:32:33.023Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/mahama-au-import-levy-donor-dependence'
 sourceName: 3News
 publishedAt: '2026-12-04T12:54:12.000Z'
-updatedAt: '2026-12-04T13:34:48.716Z'
+updatedAt: '2026-12-04T16:32:36.119Z'
 draft: false
 ---
 

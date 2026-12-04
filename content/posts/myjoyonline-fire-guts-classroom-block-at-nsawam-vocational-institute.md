@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fire-guts-classroom-block-at-nsawam-vocational-institute/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T12:45:30.000Z'
-updatedAt: '2026-12-04T13:34:41.971Z'
+updatedAt: '2026-12-04T16:32:30.493Z'
 draft: false
 ---
 

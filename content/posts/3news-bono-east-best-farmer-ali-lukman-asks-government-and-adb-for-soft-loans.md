@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/ali-lukman-bono-east-best-farmer-loans'
 sourceName: 3News
 publishedAt: '2026-12-04T13:00:00.000Z'
-updatedAt: '2026-12-04T13:34:48.713Z'
+updatedAt: '2026-12-04T16:32:35.814Z'
 draft: false
 ---
 

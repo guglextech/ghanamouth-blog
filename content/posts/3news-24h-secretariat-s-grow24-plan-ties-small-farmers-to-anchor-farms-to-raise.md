@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/grow24-24h-secretariat-farmers-incomes'
 sourceName: 3News
 publishedAt: '2026-12-04T12:59:12.000Z'
-updatedAt: '2026-12-04T13:34:48.714Z'
+updatedAt: '2026-12-04T16:32:35.865Z'
 draft: false
 ---
 

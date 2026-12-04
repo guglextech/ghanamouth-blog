@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/fishers-pension-fish-deficit-emelia-arthur-farmers-day
 sourceName: 3News
 publishedAt: '2026-12-04T12:42:00.000Z'
-updatedAt: '2026-12-04T13:34:48.716Z'
+updatedAt: '2026-12-04T16:32:36.219Z'
 draft: false
 ---
 

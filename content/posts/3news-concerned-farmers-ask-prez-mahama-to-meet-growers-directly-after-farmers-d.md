@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/farmers-groups-demands-farmers-day-pfag-cfag
 sourceName: 3News
 publishedAt: '2026-12-04T11:02:11.000Z'
-updatedAt: '2026-12-04T13:34:48.823Z'
+updatedAt: '2026-12-04T16:32:36.428Z'
 draft: false
 ---
 

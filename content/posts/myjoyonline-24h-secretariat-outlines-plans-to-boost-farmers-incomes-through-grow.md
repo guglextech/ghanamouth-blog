@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/24h-secretariat-outlines-plans-to-boost-farmers-incomes-through-grow24-programme/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T11:51:58.000Z'
-updatedAt: '2026-12-04T13:34:41.972Z'
+updatedAt: '2026-12-04T16:32:30.621Z'
 draft: false
 ---
 

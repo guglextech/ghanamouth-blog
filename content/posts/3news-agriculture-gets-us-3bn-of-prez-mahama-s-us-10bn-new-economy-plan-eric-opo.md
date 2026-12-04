@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/eric-opoku-farmers-day-2026-speech'
 sourceName: 3News
 publishedAt: '2026-12-04T13:09:13.000Z'
-updatedAt: '2026-12-04T13:34:48.712Z'
+updatedAt: '2026-12-04T16:32:35.682Z'
 draft: false
 ---
 

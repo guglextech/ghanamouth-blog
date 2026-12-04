@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/heritage-cedi-errors-amin-adam-demands-dismissal-of-bog-officials/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T12:47:54.000Z'
-updatedAt: '2026-12-04T13:34:41.969Z'
+updatedAt: '2026-12-04T16:32:30.404Z'
 draft: false
 ---
 

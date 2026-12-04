@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Kojo Antwi Photo 1.jpg-1200x1500.webp'
 sourceUrl: 'https://3news.com/showbiz/all-set-another-maestro-kojo-antwis-24th-night'
 sourceName: 3News
 publishedAt: '2026-12-04T10:52:21.000Z'
-updatedAt: '2026-12-04T13:34:49.030Z'
+updatedAt: '2026-12-04T16:32:36.667Z'
 draft: false
 ---
 

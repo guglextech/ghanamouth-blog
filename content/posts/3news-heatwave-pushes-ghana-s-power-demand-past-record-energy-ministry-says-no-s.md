@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Richmond-Rockson-1-800x415.webp'
 sourceUrl: 'https://3news.com/business/energy/heatwave-peak-power-demand-energy-ministry'
 sourceName: 3News
 publishedAt: '2026-12-04T12:55:12.000Z'
-updatedAt: '2026-12-04T13:34:48.715Z'
+updatedAt: '2026-12-04T16:32:36.064Z'
 draft: false
 ---
 

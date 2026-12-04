@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/opoku-farmers-forum-burkina-food-imports-feed-ghana
 sourceName: 3News
 publishedAt: '2026-12-04T11:01:11.000Z'
-updatedAt: '2026-12-04T13:34:48.866Z'
+updatedAt: '2026-12-04T16:32:36.477Z'
 draft: false
 ---
 

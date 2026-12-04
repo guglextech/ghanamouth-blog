@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Dr. Frederick Appoh-800x431.webp'
 sourceUrl: 'https://3news.com/news/grda-military-demolish-western-railway-corridor'
 sourceName: 3News
 publishedAt: '2026-12-04T12:56:12.000Z'
-updatedAt: '2026-12-04T13:34:48.715Z'
+updatedAt: '2026-12-04T16:32:36.014Z'
 draft: false
 ---
 

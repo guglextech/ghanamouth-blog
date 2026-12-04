@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/bagbin-proposes-parliamentary-committee-for-the-future-to-drive-national-transformation/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:35:29.000Z'
-updatedAt: '2026-12-04T13:34:45.439Z'
+updatedAt: '2026-12-04T16:32:33.795Z'
 draft: false
 ---
 

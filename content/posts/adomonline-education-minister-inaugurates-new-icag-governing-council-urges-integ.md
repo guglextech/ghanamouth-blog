@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/education-minister-inaugurates-new-icag-governing-council-urges-integrity-and-accountability/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:59:41.000Z'
-updatedAt: '2026-12-04T13:34:45.231Z'
+updatedAt: '2026-12-04T16:32:33.585Z'
 draft: false
 ---
 

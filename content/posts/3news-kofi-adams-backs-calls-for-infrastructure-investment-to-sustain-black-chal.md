@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/sports/football/kofi-adams-calls-infrastructure-investment-sustain-black
 sourceName: 3News
 publishedAt: '2026-12-04T09:21:12.000Z'
-updatedAt: '2026-12-04T13:34:49.232Z'
+updatedAt: '2026-12-04T16:32:36.917Z'
 draft: false
 ---
 

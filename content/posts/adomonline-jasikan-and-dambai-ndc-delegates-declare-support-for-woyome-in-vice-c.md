@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/jasikan-and-dambai-ndc-delegates-declare-support-for-woyome-in-vice-chairman-race/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T10:11:31.000Z'
-updatedAt: '2026-12-04T13:34:45.110Z'
+updatedAt: '2026-12-04T16:32:33.463Z'
 draft: false
 ---
 

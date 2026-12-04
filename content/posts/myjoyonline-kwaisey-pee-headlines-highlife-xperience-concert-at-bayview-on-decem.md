@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kwaisey-pee-headlines-highlife-xperience-concert-at-bayview-on-december-26/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T08:09:54.000Z'
-updatedAt: '2026-12-04T13:34:42.574Z'
+updatedAt: '2026-12-04T16:32:31.312Z'
 draft: false
 ---
 

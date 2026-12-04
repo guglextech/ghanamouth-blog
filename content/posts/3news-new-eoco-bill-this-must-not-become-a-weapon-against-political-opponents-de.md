@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/images-25-696x354.webp'
 sourceUrl: 'https://3news.com/news/new-eoco-bill-must-not-become-weapon-against'
 sourceName: 3News
 publishedAt: '2026-12-04T12:06:13.000Z'
-updatedAt: '2026-12-04T13:34:48.717Z'
+updatedAt: '2026-12-04T16:32:36.264Z'
 draft: false
 ---
 

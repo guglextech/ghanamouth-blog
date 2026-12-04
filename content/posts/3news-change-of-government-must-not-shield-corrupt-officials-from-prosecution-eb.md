@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/change-government-must-not-shield-corrupt-officials'
 sourceName: 3News
 publishedAt: '2026-12-04T11:08:55.000Z'
-updatedAt: '2026-12-04T13:34:48.781Z'
+updatedAt: '2026-12-04T16:32:36.365Z'
 draft: false
 ---
 

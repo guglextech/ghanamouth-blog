@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/education/national-apprenticeship-programme-500000-youth
 sourceName: 3News
 publishedAt: '2026-12-04T12:58:12.000Z'
-updatedAt: '2026-12-04T13:34:48.714Z'
+updatedAt: '2026-12-04T16:32:35.915Z'
 draft: false
 ---
 

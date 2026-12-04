@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/farmers-day-2026-live'
 sourceName: 3News
 publishedAt: '2026-12-04T09:41:45.000Z'
-updatedAt: '2026-12-04T13:34:49.149Z'
+updatedAt: '2026-12-04T16:32:36.812Z'
 draft: false
 ---
 

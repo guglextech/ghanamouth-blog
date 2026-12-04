@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/health/health-ministry-37th-batch-medical-officers-recruitment
 sourceName: 3News
 publishedAt: '2026-12-04T08:21:09.000Z'
-updatedAt: '2026-12-04T13:34:49.395Z'
+updatedAt: '2026-12-04T16:32:37.111Z'
 draft: false
 ---
 

@@ -13,7 +13,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/china-seeks-to-regulate-relationships-between-humans-and-robots-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T09:02:13.000Z'
-updatedAt: '2026-12-04T13:34:42.197Z'
+updatedAt: '2026-12-04T16:32:30.926Z'
 draft: false
 ---
 

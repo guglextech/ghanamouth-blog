@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/penile-implant-surgery-is-not-new-to-ghana-what-the-records-show/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T08:12:48.000Z'
-updatedAt: '2026-12-04T13:34:42.457Z'
+updatedAt: '2026-12-04T16:32:31.178Z'
 draft: false
 ---
 

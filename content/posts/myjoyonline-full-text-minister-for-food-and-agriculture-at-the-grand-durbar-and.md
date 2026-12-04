@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/full-text-minister-for-food-and-agriculture-at-the-grand-durbar-and-national-awards-ceremony-of-the-42nd-national-farmers-day-celebration/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:27:49.000Z'
-updatedAt: '2026-12-04T13:34:41.965Z'
+updatedAt: '2026-12-04T16:32:30.197Z'
 draft: false
 ---
 

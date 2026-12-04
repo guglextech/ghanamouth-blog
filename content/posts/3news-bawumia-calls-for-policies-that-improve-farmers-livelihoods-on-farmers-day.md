@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/bawumia-asiedu-nketiah-farmers-day-messages'
 sourceName: 3News
 publishedAt: '2026-12-04T10:59:11.000Z'
-updatedAt: '2026-12-04T13:34:48.988Z'
+updatedAt: '2026-12-04T16:32:36.619Z'
 draft: false
 ---
 

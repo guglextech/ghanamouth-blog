@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/farmers-day-techiman-north-on-course-to-become-ghanas-agribusiness-capital-trade-minister/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:56:42.000Z'
-updatedAt: '2026-12-04T13:34:45.315Z'
+updatedAt: '2026-12-04T16:32:33.670Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/chai-energy-preference-share-offer'
 sourceName: 3News
 publishedAt: '2026-12-04T08:23:09.000Z'
-updatedAt: '2026-12-04T13:34:49.350Z'
+updatedAt: '2026-12-04T16:32:37.064Z'
 draft: false
 ---
 

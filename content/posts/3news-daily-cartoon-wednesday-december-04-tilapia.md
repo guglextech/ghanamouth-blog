@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Farmers'
 sourceUrl: 'https://3news.com/opinion/cartoon/daily-cartoon-wednesday-december-04-tilapia'
 sourceName: 3News
 publishedAt: '2026-12-04T10:34:29.000Z'
-updatedAt: '2026-12-04T13:34:49.109Z'
+updatedAt: '2026-12-04T16:32:36.762Z'
 draft: false
 ---
 

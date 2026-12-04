@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/icu-banana-workers-living-wage'
 sourceName: 3News
 publishedAt: '2026-12-04T13:02:13.000Z'
-updatedAt: '2026-12-04T13:34:48.712Z'
+updatedAt: '2026-12-04T16:32:35.727Z'
 draft: false
 ---
 

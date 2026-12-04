@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/president-mahama-gives-accra-reset-signatories-60-days-to-agree-on-implementation-plan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T08:11:01.000Z'
-updatedAt: '2026-12-04T13:34:42.494Z'
+updatedAt: '2026-12-04T16:32:31.219Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bitcoin-hits-two-year-low-over-ai-encryption-fears-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T08:51:30.000Z'
-updatedAt: '2026-12-04T13:34:42.243Z'
+updatedAt: '2026-12-04T16:32:30.965Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/uae-visa-on-arrival-ghana-2026'
 sourceName: 3News
 publishedAt: '2026-12-04T13:30:13.000Z'
-updatedAt: '2026-12-04T13:34:48.712Z'
+updatedAt: '2026-12-04T16:32:35.643Z'
 draft: false
 ---
 

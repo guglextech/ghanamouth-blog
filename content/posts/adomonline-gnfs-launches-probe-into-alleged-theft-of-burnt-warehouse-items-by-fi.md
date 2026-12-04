@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/gnfs-launches-probe-into-alleged-theft-of-burnt-warehouse-items-by-firefighters/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T13:17:32.000Z'
-updatedAt: '2026-12-04T13:34:44.701Z'
+updatedAt: '2026-12-04T16:32:32.708Z'
 draft: false
 ---
 

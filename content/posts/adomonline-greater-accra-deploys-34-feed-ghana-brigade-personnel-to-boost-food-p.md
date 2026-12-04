@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/greater-accra-deploys-34-feed-ghana-brigade-personnel-to-boost-food-production/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T12:39:16.000Z'
-updatedAt: '2026-12-04T13:34:44.706Z'
+updatedAt: '2026-12-04T16:32:32.926Z'
 draft: false
 ---
 

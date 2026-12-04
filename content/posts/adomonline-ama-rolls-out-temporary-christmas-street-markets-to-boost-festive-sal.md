@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/ama-rolls-out-temporary-christmas-street-markets-to-boost-festive-sales-ease-traffic-congestion/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T11:26:41.000Z'
-updatedAt: '2026-12-04T13:34:44.709Z'
+updatedAt: '2026-12-04T16:32:33.119Z'
 draft: false
 ---
 

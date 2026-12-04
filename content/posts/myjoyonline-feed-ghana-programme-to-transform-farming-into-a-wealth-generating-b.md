@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/feed-ghana-programme-to-transform-farming-into-a-wealth-generating-business-eric-opoku/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:26:54.000Z'
-updatedAt: '2026-12-04T13:34:41.967Z'
+updatedAt: '2026-12-04T16:32:30.321Z'
 draft: false
 ---
 

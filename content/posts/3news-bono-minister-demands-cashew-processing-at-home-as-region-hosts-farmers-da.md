@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/bono-cashew-68-percent-processing-farmers-day
 sourceName: 3News
 publishedAt: '2026-12-04T12:00:00.000Z'
-updatedAt: '2026-12-04T13:34:48.717Z'
+updatedAt: '2026-12-04T16:32:36.313Z'
 draft: false
 ---
 

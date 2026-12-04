@@ -13,12 +13,13 @@ tags:
   - wire
   - adomonline
 author: AdomOnline via GhanaMouth
-cover: 'https://www.adomonline.com/wp-content/uploads/2024/09/DEMO-1024x683.jpg'
+cover: >-
+  https://www.adomonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-15.21.19-832x1024.jpeg
 sourceUrl: >-
   https://www.adomonline.com/asiedu-nketiah-pays-tribute-to-ghanaian-farmers-on-farmers-day/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T09:57:13.000Z'
-updatedAt: '2026-12-04T13:34:45.273Z'
+updatedAt: '2026-12-04T16:32:33.628Z'
 draft: false
 ---
 
@@ -38,6 +39,6 @@ He said his years of involvement in farming and service to Ghana’s agricultura
 Mr Asiedu Nketiah used the occasion to acknowledge the dedication of farmers whose work sustains agricultural production, supplies markets and supports communities across the country.
 
 
-![](https://www.adomonline.com/wp-content/uploads/2024/09/DEMO-1024x683.jpg)
+![](https://www.adomonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-15.21.19-832x1024.jpeg)
 **Source:** [AdomOnline](https://www.adomonline.com/asiedu-nketiah-pays-tribute-to-ghanaian-farmers-on-farmers-day/)
 [Read on AdomOnline](https://www.adomonline.com/asiedu-nketiah-pays-tribute-to-ghanaian-farmers-on-farmers-day/)

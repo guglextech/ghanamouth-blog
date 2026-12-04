@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/bagbin-18-mps-biometric-registration-deadline'
 sourceName: 3News
 publishedAt: '2026-12-04T12:57:12.000Z'
-updatedAt: '2026-12-04T13:34:48.715Z'
+updatedAt: '2026-12-04T16:32:35.965Z'
 draft: false
 ---
 
