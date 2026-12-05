@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/2026-27-ghpl-md13-preview-asante-kotoko-clash-with-hearts-of-oak-as-aduana-host-dreams-fc/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T11:21:04.000Z'
-updatedAt: '2026-12-04T17:53:37.622Z'
+updatedAt: '2026-12-05T00:43:14.554Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-must-embrace-research-and-technology-to-transform-agriculture-eric-opoku/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:54:19.000Z'
-updatedAt: '2026-12-04T17:53:29.149Z'
+updatedAt: '2026-12-05T00:43:06.828Z'
 draft: false
 ---
 

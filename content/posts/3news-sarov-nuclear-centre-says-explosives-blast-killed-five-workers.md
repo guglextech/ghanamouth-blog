@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/world/russia-nuclear-centre-explosives-accident-five-killed
 sourceName: 3News
 publishedAt: '2026-12-04T16:51:14.000Z'
-updatedAt: '2026-12-04T17:53:42.041Z'
+updatedAt: '2026-12-05T00:43:19.285Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-produced-723000-metric-tonnes-of-fish-in-2025-fisheries-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T17:25:53.000Z'
-updatedAt: '2026-12-04T17:53:27.256Z'
+updatedAt: '2026-12-05T00:43:03.983Z'
 draft: false
 ---
 

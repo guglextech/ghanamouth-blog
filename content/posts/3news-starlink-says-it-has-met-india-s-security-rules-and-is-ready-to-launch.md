@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/starlink-india-launch-security-clearance'
 sourceName: 3News
 publishedAt: '2026-12-04T16:46:14.000Z'
-updatedAt: '2026-12-04T17:53:42.042Z'
+updatedAt: '2026-12-05T00:43:19.807Z'
 draft: false
 ---
 

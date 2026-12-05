@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/ethiopia-abiy-president-constitutional-amendment'
 sourceName: 3News
 publishedAt: '2026-12-04T16:57:15.000Z'
-updatedAt: '2026-12-04T17:53:42.040Z'
+updatedAt: '2026-12-05T00:43:18.580Z'
 draft: false
 ---
 

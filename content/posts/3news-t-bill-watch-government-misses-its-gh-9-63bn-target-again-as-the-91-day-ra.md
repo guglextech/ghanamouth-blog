@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/t-bill-watch-tender-2036-3-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-04T17:39:15.000Z'
-updatedAt: '2026-12-04T17:53:42.037Z'
+updatedAt: '2026-12-05T00:43:16.857Z'
 draft: false
 ---
 

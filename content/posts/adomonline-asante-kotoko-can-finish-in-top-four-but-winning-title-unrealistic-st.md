@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/asante-kotoko-can-finish-in-top-four-but-winning-title-unrealistic-stanley-menzo/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T10:06:15.000Z'
-updatedAt: '2026-12-04T17:53:38.639Z'
+updatedAt: '2026-12-05T00:43:15.932Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/fisherman-2024-car-handover-three-winners-waiting
 sourceName: 3News
 publishedAt: '2026-12-04T14:12:00.000Z'
-updatedAt: '2026-12-04T17:53:43.643Z'
+updatedAt: '2026-12-05T00:43:22.523Z'
 draft: false
 ---
 

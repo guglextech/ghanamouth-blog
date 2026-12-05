@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/politics/bawumia-democracy-must-deliver-freedom-economic-growth
 sourceName: 3News
 publishedAt: '2026-12-04T16:40:14.000Z'
-updatedAt: '2026-12-04T17:53:42.043Z'
+updatedAt: '2026-12-05T00:43:20.472Z'
 draft: false
 ---
 

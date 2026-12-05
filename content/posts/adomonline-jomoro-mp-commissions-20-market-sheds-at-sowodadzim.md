@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/jomoro-mp-commissions-20-market-sheds-at-sowodadzim/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T11:18:33.000Z'
-updatedAt: '2026-12-04T17:53:37.884Z'
+updatedAt: '2026-12-05T00:43:14.877Z'
 draft: false
 ---
 

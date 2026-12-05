@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/chamber-of-agribusiness-10-percent-budget-agriculture-2030
 sourceName: 3News
 publishedAt: '2026-12-04T16:49:14.000Z'
-updatedAt: '2026-12-04T17:53:42.042Z'
+updatedAt: '2026-12-05T00:43:19.455Z'
 draft: false
 ---
 

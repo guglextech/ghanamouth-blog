@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/poland-30-day-work-without-permit-foreigners'
 sourceName: 3News
 publishedAt: '2026-12-04T14:47:00.000Z'
-updatedAt: '2026-12-04T17:53:43.102Z'
+updatedAt: '2026-12-05T00:43:21.798Z'
 draft: false
 ---
 

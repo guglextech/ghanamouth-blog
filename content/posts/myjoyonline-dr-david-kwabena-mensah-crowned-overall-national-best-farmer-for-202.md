@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T15:40:21.000Z'
-updatedAt: '2026-12-04T17:53:27.809Z'
+updatedAt: '2026-12-05T00:43:05.196Z'
 draft: false
 ---
 

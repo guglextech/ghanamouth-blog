@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/farmers-day-awards-recognise-excellence-across-agricultural-value-chain-eric-opoku/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:28:32.000Z'
-updatedAt: '2026-12-04T17:53:30.198Z'
+updatedAt: '2026-12-05T00:43:08.208Z'
 draft: false
 ---
 

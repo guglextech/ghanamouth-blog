@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/anglogold-ashanti-obuasi-mine-donates-gh%c2%a2600000-worth-of-items-to-support-farmers-day-celebrations-in-ashanti-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T17:23:05.000Z'
-updatedAt: '2026-12-04T17:53:27.260Z'
+updatedAt: '2026-12-05T00:43:04.169Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ireco-royal-farms-sells-nearly-half-of-egg-stock-on-day-1-of-christmas-egg-sale/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T16:08:15.000Z'
-updatedAt: '2026-12-04T17:53:27.679Z'
+updatedAt: '2026-12-05T00:43:05.037Z'
 draft: false
 ---
 
@@ -32,7 +32,7 @@ A sales representative of the farm said customer turnout had been impressive, wi
 
 Describing the day’s performance as successful, the representative expressed optimism that sales would remain strong on the second day, with the farm hoping to sell all its remaining stock.
 
-“The sales turned out great. It was so good. We had customers coming in and out, and the sales were massive today. We brought a number of crates for sale and, looking at it so far, we have sold almost half of our eggs. We are expecting to sell everything we bring tomorrow,” the representative said.
+“The sales turned out great. It was so good. We had customers coming in and out, and the sales were massive today. We brought a number of crates for sale and, looking at it so far, we have sold almost half of our eggs. We are expecting to sell everything we bring tomorrow,” the representative said. 
 
 [![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-451-1024x768.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-451.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-451.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-451.png)
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-records-500000-tonne-annual-fish-supply-deficit-despite-723000-tonne-output-emelia-arthur/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:56:40.000Z'
-updatedAt: '2026-12-04T17:53:34.385Z'
+updatedAt: '2026-12-05T00:43:10.268Z'
 draft: false
 ---
 

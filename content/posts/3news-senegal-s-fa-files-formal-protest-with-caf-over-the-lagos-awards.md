@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/CAF PRESIDENT-612x408.webp'
 sourceUrl: 'https://3news.com/sports/football/senegal-fa-protest-caf-awards-2026'
 sourceName: 3News
 publishedAt: '2026-12-04T16:54:15.000Z'
-updatedAt: '2026-12-04T17:53:42.041Z'
+updatedAt: '2026-12-05T00:43:18.948Z'
 draft: false
 ---
 

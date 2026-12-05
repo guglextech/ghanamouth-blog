@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/gnaff-welcomes-bold-commitment-complete-long-delayed-pwalugu
 sourceName: 3News
 publishedAt: '2026-12-04T16:58:44.000Z'
-updatedAt: '2026-12-04T17:53:42.039Z'
+updatedAt: '2026-12-05T00:43:18.416Z'
 draft: false
 ---
 

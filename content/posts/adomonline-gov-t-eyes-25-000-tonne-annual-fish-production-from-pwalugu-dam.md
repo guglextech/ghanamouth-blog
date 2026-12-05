@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/govt-eyes-25000-tonne-annual-fish-production-from-pwalugu-dam/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:02:27.000Z'
-updatedAt: '2026-12-04T17:53:34.902Z'
+updatedAt: '2026-12-05T00:43:10.981Z'
 draft: false
 ---
 

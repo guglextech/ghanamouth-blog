@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/art-design/afestacc-arts-festival-accra'
 sourceName: 3News
 publishedAt: '2026-12-04T17:21:15.000Z'
-updatedAt: '2026-12-04T17:53:42.038Z'
+updatedAt: '2026-12-05T00:43:17.567Z'
 draft: false
 ---
 

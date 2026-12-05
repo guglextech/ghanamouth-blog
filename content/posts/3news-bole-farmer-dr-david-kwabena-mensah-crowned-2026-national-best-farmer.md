@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/david-kwabena-mensah-2026-national-best-farmer
 sourceName: 3News
 publishedAt: '2026-12-04T15:06:00.000Z'
-updatedAt: '2026-12-04T17:53:42.963Z'
+updatedAt: '2026-12-05T00:43:21.635Z'
 draft: false
 ---
 

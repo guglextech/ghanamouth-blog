@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-allocates-gh%e2%82%b5550m-to-build-10-modern-storage-centers-to-manage-excess-grain-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:53:48.000Z'
-updatedAt: '2026-12-04T17:53:29.406Z'
+updatedAt: '2026-12-05T00:43:07.182Z'
 draft: false
 ---
 

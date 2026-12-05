@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/new-york-city-ban-fast-e-bikes-fatal-crashes'
 sourceName: 3News
 publishedAt: '2026-12-04T16:52:15.000Z'
-updatedAt: '2026-12-04T17:53:42.041Z'
+updatedAt: '2026-12-05T00:43:19.125Z'
 draft: false
 ---
 

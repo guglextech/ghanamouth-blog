@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/haruna-mohammed-800x533.webp'
 sourceUrl: 'https://3news.com/news/42nd-farmers-day-prez-mahama-should-apologise-farmers'
 sourceName: 3News
 publishedAt: '2026-12-04T14:43:38.000Z'
-updatedAt: '2026-12-04T17:53:43.238Z'
+updatedAt: '2026-12-05T00:43:21.972Z'
 draft: false
 ---
 

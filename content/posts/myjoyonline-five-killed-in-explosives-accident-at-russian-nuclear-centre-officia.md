@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/five-killed-in-explosives-accident-at-russian-nuclear-centre-officials-say/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T14:09:20.000Z'
-updatedAt: '2026-12-04T17:53:28.874Z'
+updatedAt: '2026-12-05T00:43:06.502Z'
 draft: false
 ---
 

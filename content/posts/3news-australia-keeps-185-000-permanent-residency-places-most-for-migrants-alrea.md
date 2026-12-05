@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/australia-185000-permanent-residency-places-2026
 sourceName: 3News
 publishedAt: '2026-12-04T16:31:14.000Z'
-updatedAt: '2026-12-04T17:53:42.170Z'
+updatedAt: '2026-12-05T00:43:20.638Z'
 draft: false
 ---
 

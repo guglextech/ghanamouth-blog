@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/farmers-day-analyst-machinery-money-smallholders-adb
 sourceName: 3News
 publishedAt: '2026-12-04T17:23:15.000Z'
-updatedAt: '2026-12-04T17:53:42.038Z'
+updatedAt: '2026-12-05T00:43:17.388Z'
 draft: false
 ---
 

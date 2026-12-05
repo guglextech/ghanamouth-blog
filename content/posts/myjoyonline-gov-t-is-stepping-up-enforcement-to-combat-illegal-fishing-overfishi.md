@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-is-stepping-up-enforcement-to-combat-illegal-fishing-overfishing-emelia-arthur/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:31:02.000Z'
-updatedAt: '2026-12-04T17:53:29.940Z'
+updatedAt: '2026-12-05T00:43:07.865Z'
 draft: false
 ---
 

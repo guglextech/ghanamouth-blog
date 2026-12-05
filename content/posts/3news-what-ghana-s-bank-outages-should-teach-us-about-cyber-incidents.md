@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/opinion/what-ghanas-bank-outages-should-teach-us-cyber'
 sourceName: 3News
 publishedAt: '2026-12-04T17:26:10.000Z'
-updatedAt: '2026-12-04T17:53:42.037Z'
+updatedAt: '2026-12-05T00:43:17.214Z'
 draft: false
 ---
 

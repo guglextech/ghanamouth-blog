@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawa-rock-ltd-donates-gh%c2%a250000-worth-of-items-to-support-best-farmer-awards-in-adansi-akrofuom/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T17:13:44.000Z'
-updatedAt: '2026-12-04T17:53:27.261Z'
+updatedAt: '2026-12-05T00:43:04.358Z'
 draft: false
 ---
 

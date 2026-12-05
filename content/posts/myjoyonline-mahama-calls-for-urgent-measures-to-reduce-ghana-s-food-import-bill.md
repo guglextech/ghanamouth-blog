@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-calls-for-urgent-measures-to-reduce-ghanas-food-import-bill/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T13:54:14.000Z'
-updatedAt: '2026-12-04T17:53:29.277Z'
+updatedAt: '2026-12-05T00:43:07.001Z'
 draft: false
 ---
 

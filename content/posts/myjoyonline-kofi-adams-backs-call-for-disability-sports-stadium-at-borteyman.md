@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kofi-adams-backs-call-for-disability-sports-stadium-at-borteyman/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T14:20:41.000Z'
-updatedAt: '2026-12-04T17:53:28.609Z'
+updatedAt: '2026-12-05T00:43:06.165Z'
 draft: false
 ---
 

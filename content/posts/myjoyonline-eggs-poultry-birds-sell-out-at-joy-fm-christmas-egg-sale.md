@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/eggs-poultry-birds-sell-out-at-joy-fm-christmas-egg-sale/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T16:26:08.000Z'
-updatedAt: '2026-12-04T17:53:27.406Z'
+updatedAt: '2026-12-05T00:43:04.690Z'
 draft: false
 ---
 

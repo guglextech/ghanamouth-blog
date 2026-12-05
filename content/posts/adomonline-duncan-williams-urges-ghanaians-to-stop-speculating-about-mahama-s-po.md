@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/duncan-williams-urges-ghanaians-to-stop-speculating-about-mahamas-political-future/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T11:17:29.000Z'
-updatedAt: '2026-12-04T17:53:38.011Z'
+updatedAt: '2026-12-05T00:43:15.045Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/musiga-president-spots-young-talent-maame-yaa-earns-praise-from-bessa-simons/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T16:04:34.000Z'
-updatedAt: '2026-12-04T17:53:33.844Z'
+updatedAt: '2026-12-05T00:43:09.616Z'
 draft: false
 ---
 
@@ -29,7 +29,7 @@ Ten-year-old Ghanaian music sensation Maame Yaa Wells is earning recognition for
 
 The young singer, dancer, acrobat and content creator, accompanied by her father, Befit, and a delegation of media personalities and entertainment industry stakeholders, was warmly received by the MUSIGA President at his recording studio.
 
-The delegation included Central Regional MUSIGA President King Pee, media personality Sister Sandy, Sion Felix and other bloggers.
+The delegation included Central Regional MUSIGA President King Pee, media personality Sister Sandy, Zion Felix and other bloggers.
 
 During the visit, Bessa Simons took Maame Yaa and her entourage on a tour of his recording facility, offering the young artiste an opportunity to interact with one of Ghana’s respected music industry figures.
 
