@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/kpebu kpebu-4-640x457.webp'
 sourceUrl: 'https://3news.com/news/need-scale-up-modernisation-agriculture-kpebu'
 sourceName: 3News
 publishedAt: '2026-12-05T07:42:49.000Z'
-updatedAt: '2026-12-05T08:50:36.033Z'
+updatedAt: '2026-12-05T17:48:46.972Z'
 draft: false
 ---
 

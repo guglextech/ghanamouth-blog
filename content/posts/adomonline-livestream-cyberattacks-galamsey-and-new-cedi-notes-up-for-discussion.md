@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/livestream-cyberattacks-galamsey-and-new-cedi-notes-up-for-discussion-on-nnawotwe-yi/
 sourceName: AdomOnline
 publishedAt: '2026-12-05T08:09:31.000Z'
-updatedAt: '2026-12-05T08:50:24.043Z'
+updatedAt: '2026-12-05T17:48:42.221Z'
 draft: false
 ---
 

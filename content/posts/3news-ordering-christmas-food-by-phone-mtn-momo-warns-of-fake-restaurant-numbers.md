@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/mtn-mobile-money-stand-accra-1200x900.webp'
 sourceUrl: 'https://3news.com/business/telecom/momo-festive-fraud-warning'
 sourceName: 3News
 publishedAt: '2026-12-05T07:27:00.000Z'
-updatedAt: '2026-12-05T08:50:36.036Z'
+updatedAt: '2026-12-05T17:48:47.750Z'
 draft: false
 ---
 

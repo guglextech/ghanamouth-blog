@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/stearns-refugee-detention-policy'
 sourceName: 3News
 publishedAt: '2026-12-05T06:48:00.000Z'
-updatedAt: '2026-12-05T08:50:36.038Z'
+updatedAt: '2026-12-05T17:48:48.554Z'
 draft: false
 ---
 

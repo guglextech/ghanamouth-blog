@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/opinion/ghanas-chiefs-deserve-respect-ghanas-land-deserves'
 sourceName: 3News
 publishedAt: '2026-12-05T07:35:30.000Z'
-updatedAt: '2026-12-05T08:50:36.034Z'
+updatedAt: '2026-12-05T17:48:47.220Z'
 draft: false
 ---
 

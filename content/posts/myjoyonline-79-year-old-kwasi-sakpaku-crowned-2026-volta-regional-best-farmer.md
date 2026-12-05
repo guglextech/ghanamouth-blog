@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/79-year-old-kwasi-sakpaku-crowned-2026-volta-regional-best-farmer/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T08:15:46.000Z'
-updatedAt: '2026-12-05T08:50:17.971Z'
+updatedAt: '2026-12-05T17:48:40.112Z'
 draft: false
 ---
 

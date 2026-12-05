@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/senyo-721x502.webp'
 sourceUrl: 'https://3news.com/news/policy-framework-not-support-rice-production-senyo-hosi'
 sourceName: 3News
 publishedAt: '2026-12-05T07:31:42.000Z'
-updatedAt: '2026-12-05T08:50:36.034Z'
+updatedAt: '2026-12-05T17:48:47.475Z'
 draft: false
 ---
 

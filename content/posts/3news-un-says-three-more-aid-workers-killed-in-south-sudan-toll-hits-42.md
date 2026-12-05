@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/south-sudan-aid-workers-killed'
 sourceName: 3News
 publishedAt: '2026-12-05T06:43:21.000Z'
-updatedAt: '2026-12-05T08:50:36.040Z'
+updatedAt: '2026-12-05T17:48:49.086Z'
 draft: false
 ---
 

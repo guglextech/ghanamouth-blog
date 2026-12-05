@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/agra-supports-2026-farmers-day-award-winners-with-cash-prizes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T07:00:00.000Z'
-updatedAt: '2026-12-05T08:50:17.975Z'
+updatedAt: '2026-12-05T17:48:41.085Z'
 draft: false
 ---
 

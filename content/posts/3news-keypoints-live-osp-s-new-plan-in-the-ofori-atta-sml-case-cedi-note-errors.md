@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/keypoints-cedi-errors-osps-new-strategy-cyberattacks'
 sourceName: 3News
 publishedAt: '2026-12-05T07:11:30.000Z'
-updatedAt: '2026-12-05T08:50:36.037Z'
+updatedAt: '2026-12-05T17:48:47.997Z'
 draft: false
 ---
 

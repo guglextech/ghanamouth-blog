@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/one-arrested-as-police-probe-maamobi-murder/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T08:26:02.000Z'
-updatedAt: '2026-12-05T08:50:17.969Z'
+updatedAt: '2026-12-05T17:48:39.598Z'
 draft: false
 ---
 

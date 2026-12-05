@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/politics/npp-haruna-mohammed-mahama-behind-third-term-push
 sourceName: 3News
 publishedAt: '2026-12-05T08:31:54.000Z'
-updatedAt: '2026-12-05T08:50:36.032Z'
+updatedAt: '2026-12-05T17:48:46.168Z'
 draft: false
 ---
 

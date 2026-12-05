@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/burkina-faso-withdraws-eiti'
 sourceName: 3News
 publishedAt: '2026-12-05T06:42:00.000Z'
-updatedAt: '2026-12-05T08:50:36.041Z'
+updatedAt: '2026-12-05T17:48:49.603Z'
 draft: false
 ---
 

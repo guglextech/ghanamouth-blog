@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/senegal-lodge-protest-against-annual-caf-awards/'
 sourceName: AdomOnline
 publishedAt: '2026-12-05T04:16:04.000Z'
-updatedAt: '2026-12-05T08:50:24.045Z'
+updatedAt: '2026-12-05T17:48:43.233Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/celebrating-our-farmers-the-backbone-of-ghanas-food-security-and-agricultural-transformation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T07:14:42.000Z'
-updatedAt: '2026-12-05T08:50:17.974Z'
+updatedAt: '2026-12-05T17:48:40.846Z'
 draft: false
 ---
 

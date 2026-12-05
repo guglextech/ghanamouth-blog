@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/government-turns-to-technology-to-modernise-ghanas-transport-sector-affo-toffey/
 sourceName: AdomOnline
 publishedAt: '2026-12-05T08:47:38.000Z'
-updatedAt: '2026-12-05T08:50:24.042Z'
+updatedAt: '2026-12-05T17:48:41.711Z'
 draft: false
 ---
 

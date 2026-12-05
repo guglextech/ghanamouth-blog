@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Hamza-800x431.webp'
 sourceUrl: 'https://3news.com/news/i-not-problem-third-term-possibility-hamza-suhuyini'
 sourceName: 3News
 publishedAt: '2026-12-05T08:21:13.000Z'
-updatedAt: '2026-12-05T08:50:36.032Z'
+updatedAt: '2026-12-05T17:48:46.446Z'
 draft: false
 ---
 

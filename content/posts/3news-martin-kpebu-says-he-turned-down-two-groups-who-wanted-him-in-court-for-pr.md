@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/kpebu kpebu-4-640x457.webp'
 sourceUrl: 'https://3news.com/news/politics/kpebu-third-term-court-approaches-refused'
 sourceName: 3News
 publishedAt: '2026-12-05T08:42:20.000Z'
-updatedAt: '2026-12-05T08:50:36.031Z'
+updatedAt: '2026-12-05T17:48:45.659Z'
 draft: false
 ---
 

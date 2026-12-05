@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wanted-by-the-fbi-nigerian-esther-ajbonna-sought-over-kidnapping-and-fraud-in-accra/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T08:39:49.000Z'
-updatedAt: '2026-12-05T08:50:17.961Z'
+updatedAt: '2026-12-05T17:48:39.342Z'
 draft: false
 ---
 

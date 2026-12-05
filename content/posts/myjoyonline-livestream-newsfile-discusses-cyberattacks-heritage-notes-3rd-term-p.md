@@ -1,7 +1,5 @@
 ---
-title: >-
-  Livestream: Newsfile discusses cyberattacks, heritage notes, 3rd term
-  prophecies
+title: 'Playback: Newsfile discussed cyberattacks, heritage notes, 3rd term prophecies'
 description: >-
   Livestream: Newsfile discusses cyberattacks on finance institutions, heritage
   bank notes series mistakes and presidential 3rd term prophecies
@@ -18,12 +16,12 @@ sourceUrl: >-
   https://www.myjoyonline.com/livestream-newsfile-discusses-cyberattacks-heritage-notes-3rd-term-prophecies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T08:21:36.000Z'
-updatedAt: '2026-12-05T08:50:17.971Z'
+updatedAt: '2026-12-05T17:48:39.874Z'
 draft: false
 ---
 
 > Via [MyJoyOnline](https://www.myjoyonline.com/livestream-newsfile-discusses-cyberattacks-heritage-notes-3rd-term-prophecies/). Full feed content with attribution.
-Livestream: Newsfile discusses cyberattacks on finance institutions, heritage bank notes series mistakes and presidential 3rd term prophecies
+Livestream: Newsfile discusses cyberattacks on finance institutions, heritage bank notes series mistakes and presidential 3rd term prophecies.
 
 Watch Newsfile here:
 

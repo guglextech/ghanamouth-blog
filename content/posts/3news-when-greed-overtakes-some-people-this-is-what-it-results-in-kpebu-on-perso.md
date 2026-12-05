@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/kpebu-750x375-9-750x375.webp'
 sourceUrl: 'https://3news.com/news/when-greed-overtakes-some-people-what-happens-kpebu'
 sourceName: 3News
 publishedAt: '2026-12-05T08:41:41.000Z'
-updatedAt: '2026-12-05T08:50:36.031Z'
+updatedAt: '2026-12-05T17:48:45.905Z'
 draft: false
 ---
 

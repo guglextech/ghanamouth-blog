@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/iom-keeps-aid-cameroon-deportees'
 sourceName: 3News
 publishedAt: '2026-12-05T06:44:00.000Z'
-updatedAt: '2026-12-05T08:50:36.039Z'
+updatedAt: '2026-12-05T17:48:48.809Z'
 draft: false
 ---
 

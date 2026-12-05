@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/fbi-declares-ghana-based-esther-ajbonna-wanted-over-alleged-kidnapping-romance-scam/
 sourceName: AdomOnline
 publishedAt: '2026-12-05T08:40:16.000Z'
-updatedAt: '2026-12-05T08:50:24.043Z'
+updatedAt: '2026-12-05T17:48:41.957Z'
 draft: false
 ---
 

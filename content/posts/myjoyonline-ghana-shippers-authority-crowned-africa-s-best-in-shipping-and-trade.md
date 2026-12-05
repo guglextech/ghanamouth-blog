@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-shippers-authority-crowned-africas-best-in-shipping-and-trade-facilitation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T07:22:47.000Z'
-updatedAt: '2026-12-05T08:50:17.973Z'
+updatedAt: '2026-12-05T17:48:40.605Z'
 draft: false
 ---
 

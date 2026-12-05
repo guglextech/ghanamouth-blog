@@ -1,7 +1,5 @@
 ---
-title: >-
-  Stop wasting time, third term for President Mahama will not happen - Senyo
-  Hosi
+title: '''The President has been clear'' – Senyo Hosi dismisses Mahama third-term calls'
 description: >-
   Methodist Church Ghana Presiding Bishop Kwabena Asamoah-Gyadu has dismissed
   assertions that President John Dramani Mahama holds a divine mandate for a
@@ -18,7 +16,7 @@ cover: 'https://media.3news.com/Senyo Senyo-640x457.webp'
 sourceUrl: 'https://3news.com/news/stop-wasting-time-third-term-president-mahama-will'
 sourceName: 3News
 publishedAt: '2026-12-05T07:57:07.000Z'
-updatedAt: '2026-12-05T08:50:36.033Z'
+updatedAt: '2026-12-05T17:48:46.717Z'
 draft: false
 ---
 

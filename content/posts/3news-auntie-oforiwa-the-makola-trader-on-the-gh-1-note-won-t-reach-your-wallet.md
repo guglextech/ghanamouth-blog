@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/art-design/gh1-note-agnes-oforiwa-tagoe-quarcoopome'
 sourceName: 3News
 publishedAt: '2026-12-05T07:11:00.000Z'
-updatedAt: '2026-12-05T08:50:36.037Z'
+updatedAt: '2026-12-05T17:48:48.268Z'
 draft: false
 ---
 

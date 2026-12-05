@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dunkwa-area-teachers-co-operative-credit-union-earns-continental-recognition-in-kigali/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T07:42:11.000Z'
-updatedAt: '2026-12-05T08:50:17.972Z'
+updatedAt: '2026-12-05T17:48:40.356Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/mahama-announces-national-school-farm-initiative/'
 sourceName: AdomOnline
 publishedAt: '2026-12-05T08:00:46.000Z'
-updatedAt: '2026-12-05T08:50:24.044Z'
+updatedAt: '2026-12-05T17:48:42.467Z'
 draft: false
 ---
 
