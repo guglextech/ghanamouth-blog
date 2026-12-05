@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/eric-opoku-calls-for-science-driven-approach-to-transform-agriculture/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T13:53:34.000Z'
-updatedAt: '2026-12-05T00:43:12.156Z'
+updatedAt: '2026-12-05T08:50:31.271Z'
 draft: false
 ---
 

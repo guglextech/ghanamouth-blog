@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T20:58:51.000Z'
-updatedAt: '2026-12-05T00:43:09.105Z'
+updatedAt: '2026-12-05T08:50:25.082Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/amin-adam-demands-dismissal-of-bog-officials-over-heritage-series-banknote-errors/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T13:52:17.000Z'
-updatedAt: '2026-12-05T00:43:12.313Z'
+updatedAt: '2026-12-05T08:50:31.522Z'
 draft: false
 ---
 

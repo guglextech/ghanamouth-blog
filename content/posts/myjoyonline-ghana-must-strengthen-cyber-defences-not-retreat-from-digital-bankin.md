@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-must-strengthen-cyber-defences-not-retreat-from-digital-banking-expert/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T16:33:52.000Z'
-updatedAt: '2026-12-05T00:43:04.520Z'
+updatedAt: '2026-12-05T08:50:23.894Z'
 draft: false
 ---
 

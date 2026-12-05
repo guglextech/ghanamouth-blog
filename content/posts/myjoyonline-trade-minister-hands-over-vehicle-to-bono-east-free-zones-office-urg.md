@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trade-minister-hands-over-vehicle-to-bono-east-free-zones-office-urges-factories-to-relocate-to-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T19:05:35.000Z'
-updatedAt: '2026-12-05T00:43:03.780Z'
+updatedAt: '2026-12-05T08:50:21.183Z'
 draft: false
 ---
 

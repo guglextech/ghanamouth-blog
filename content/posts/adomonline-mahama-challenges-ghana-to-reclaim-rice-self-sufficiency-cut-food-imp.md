@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-challenges-ghana-to-reclaim-rice-self-sufficiency-cut-food-imports/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T14:40:05.000Z'
-updatedAt: '2026-12-05T00:43:11.468Z'
+updatedAt: '2026-12-05T08:50:30.271Z'
 draft: false
 ---
 

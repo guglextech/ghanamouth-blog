@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/fisheries-minister-calls-for-stronger-enforcement-to-protect-ghanas-fish-stocks/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T14:34:49.000Z'
-updatedAt: '2026-12-05T00:43:11.827Z'
+updatedAt: '2026-12-05T08:50:30.777Z'
 draft: false
 ---
 

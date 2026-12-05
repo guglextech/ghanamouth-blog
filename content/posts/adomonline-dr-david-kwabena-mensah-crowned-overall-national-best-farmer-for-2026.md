@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T16:11:58.000Z'
-updatedAt: '2026-12-05T00:43:09.438Z'
+updatedAt: '2026-12-05T08:50:27.180Z'
 draft: false
 ---
 

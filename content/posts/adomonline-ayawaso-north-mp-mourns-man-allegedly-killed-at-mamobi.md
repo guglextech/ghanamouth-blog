@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/ayawaso-north-mp-mourns-man-allegedly-killed-at-mamobi/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T21:00:31.000Z'
-updatedAt: '2026-12-05T00:43:09.104Z'
+updatedAt: '2026-12-05T08:50:24.830Z'
 draft: false
 ---
 

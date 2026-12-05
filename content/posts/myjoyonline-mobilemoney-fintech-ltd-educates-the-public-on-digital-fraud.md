@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mobilemoney-fintech-ltd-educates-the-public-on-digital-fraud/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T22:36:37.000Z'
-updatedAt: '2026-12-05T00:43:03.768Z'
+updatedAt: '2026-12-05T08:50:18.287Z'
 draft: false
 ---
 

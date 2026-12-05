@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/giz-ghana-boresah-royal-foundation-deepen-collaboration-on-womens-empowerment-in-savannah-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T18:43:37.000Z'
-updatedAt: '2026-12-05T00:43:03.780Z'
+updatedAt: '2026-12-05T08:50:21.442Z'
 draft: false
 ---
 

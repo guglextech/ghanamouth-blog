@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/42nd-farmers-day-oforikrom-best-farmer-raises-concern-over-conversion-of-farmlands-into-residential-buildings-in-oforikrom-municipality/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T17:56:43.000Z'
-updatedAt: '2026-12-05T00:43:09.107Z'
+updatedAt: '2026-12-05T08:50:26.682Z'
 draft: false
 ---
 

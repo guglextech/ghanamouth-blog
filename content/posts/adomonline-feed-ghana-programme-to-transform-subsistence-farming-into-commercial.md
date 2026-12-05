@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/feed-ghana-programme-to-transform-subsistence-farming-into-commercial-agriculture-eric-opoku/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:03:39.000Z'
-updatedAt: '2026-12-05T00:43:10.798Z'
+updatedAt: '2026-12-05T08:50:29.258Z'
 draft: false
 ---
 

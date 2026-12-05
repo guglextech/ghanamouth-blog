@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/south-africa-in-talks-with-ghana-to-return-two-asante-stools-ramaphosa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T21:09:16.000Z'
-updatedAt: '2026-12-05T00:43:03.773Z'
+updatedAt: '2026-12-05T08:50:18.840Z'
 draft: false
 ---
 

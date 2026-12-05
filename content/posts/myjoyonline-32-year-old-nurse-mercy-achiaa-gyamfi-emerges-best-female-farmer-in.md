@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/32-year-old-nurse-mercy-achiaa-gyamfi-emerges-best-female-farmer-in-kintampo-south-district/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T20:05:10.000Z'
-updatedAt: '2026-12-05T00:43:03.778Z'
+updatedAt: '2026-12-05T08:50:20.389Z'
 draft: false
 ---
 

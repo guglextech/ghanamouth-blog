@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/assin-nsuta-methodist-basic-school-renamed-in-honour-of-professor-sedegahs-parents/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T16:39:03.000Z'
-updatedAt: '2026-12-05T00:43:09.274Z'
+updatedAt: '2026-12-05T08:50:26.923Z'
 draft: false
 ---
 

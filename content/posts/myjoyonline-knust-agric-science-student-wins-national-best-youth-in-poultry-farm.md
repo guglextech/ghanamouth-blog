@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/knust-agric-science-student-wins-national-best-youth-in-poultry-farming/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T20:21:44.000Z'
-updatedAt: '2026-12-05T00:43:03.776Z'
+updatedAt: '2026-12-05T08:50:19.874Z'
 draft: false
 ---
 

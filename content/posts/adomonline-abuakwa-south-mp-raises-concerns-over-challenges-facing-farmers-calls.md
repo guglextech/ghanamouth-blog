@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/abuakwa-south-mp-raises-concerns-over-challenges-facing-farmers-calls-for-government-intervention/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T13:48:19.000Z'
-updatedAt: '2026-12-05T00:43:12.474Z'
+updatedAt: '2026-12-05T08:50:31.799Z'
 draft: false
 ---
 

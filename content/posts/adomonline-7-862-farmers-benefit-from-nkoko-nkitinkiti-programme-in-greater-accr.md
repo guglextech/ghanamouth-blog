@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/7862-farmers-benefit-from-nkoko-nkitinkiti-programme-in-greater-accra-ocloo/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:59:06.000Z'
-updatedAt: '2026-12-05T00:43:09.947Z'
+updatedAt: '2026-12-05T08:50:27.945Z'
 draft: false
 ---
 

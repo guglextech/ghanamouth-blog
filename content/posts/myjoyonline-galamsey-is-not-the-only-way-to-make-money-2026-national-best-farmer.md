@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-is-not-the-only-way-to-make-money-2026-national-best-farmer/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T20:00:59.000Z'
-updatedAt: '2026-12-05T00:43:03.778Z'
+updatedAt: '2026-12-05T08:50:20.651Z'
 draft: false
 ---
 

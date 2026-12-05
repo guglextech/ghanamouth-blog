@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npp-celebrates-farmers-urges-government-to-prioritise-agriculture/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T20:44:04.000Z'
-updatedAt: '2026-12-05T00:43:03.775Z'
+updatedAt: '2026-12-05T08:50:19.358Z'
 draft: false
 ---
 

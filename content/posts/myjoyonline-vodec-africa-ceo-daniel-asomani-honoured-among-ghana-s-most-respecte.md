@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vodec-africa-ceo-daniel-asomani-honoured-among-ghanas-most-respected-ceos-at-2026-industry-awards/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T17:56:02.000Z'
-updatedAt: '2026-12-05T00:43:03.784Z'
+updatedAt: '2026-12-05T08:50:22.936Z'
 draft: false
 ---
 

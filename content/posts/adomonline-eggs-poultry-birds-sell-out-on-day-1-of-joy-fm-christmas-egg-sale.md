@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/eggs-poultry-birds-sell-out-on-day-1-of-joy-fm-christmas-egg-sale/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T18:31:43.000Z'
-updatedAt: '2026-12-05T00:43:09.106Z'
+updatedAt: '2026-12-05T08:50:26.145Z'
 draft: false
 ---
 

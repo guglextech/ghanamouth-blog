@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-should-choose-service-constitutional-fidelity-and-a-dignified-transition/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T18:23:21.000Z'
-updatedAt: '2026-12-05T00:43:03.782Z'
+updatedAt: '2026-12-05T08:50:22.216Z'
 draft: false
 ---
 

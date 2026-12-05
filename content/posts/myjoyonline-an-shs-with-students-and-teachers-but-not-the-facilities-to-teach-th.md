@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/a-shs-with-students-and-teachers-but-not-the-facilities-to-teach-them/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T20:11:22.000Z'
-updatedAt: '2026-12-05T00:43:03.777Z'
+updatedAt: '2026-12-05T08:50:20.107Z'
 draft: false
 ---
 

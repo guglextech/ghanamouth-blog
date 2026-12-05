@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanaian-institutions-sweep-top-honours-at-pan-african-financial-inclusion-awards-in-kigali/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T20:29:00.000Z'
-updatedAt: '2026-12-05T00:43:03.775Z'
+updatedAt: '2026-12-05T08:50:19.613Z'
 draft: false
 ---
 

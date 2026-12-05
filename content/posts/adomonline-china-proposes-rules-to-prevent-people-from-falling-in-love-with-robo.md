@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/china-proposes-rules-to-prevent-people-from-falling-in-love-with-robots/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T11:19:15.000Z'
-updatedAt: '2026-12-05T00:43:14.718Z'
+updatedAt: '2026-12-05T08:50:35.219Z'
 draft: false
 ---
 

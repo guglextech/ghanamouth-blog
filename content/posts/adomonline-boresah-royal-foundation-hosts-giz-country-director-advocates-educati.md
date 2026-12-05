@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/boresah-royal-foundation-hosts-giz-country-director-advocates-education-and-end-to-gbv/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:04:46.000Z'
-updatedAt: '2026-12-05T00:43:10.613Z'
+updatedAt: '2026-12-05T08:50:29.006Z'
 draft: false
 ---
 

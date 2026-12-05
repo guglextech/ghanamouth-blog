@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/24h-secretariat-outlines-plans-to-boost-farmers-incomes-through-grow24-programme/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T12:09:45.000Z'
-updatedAt: '2026-12-05T00:43:13.894Z'
+updatedAt: '2026-12-05T08:50:33.860Z'
 draft: false
 ---
 

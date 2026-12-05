@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bridging-the-digital-divide-kintampo-south-mp-felicia-adjei-provides-free-wi-fi-to-communities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T18:41:58.000Z'
-updatedAt: '2026-12-05T00:43:03.781Z'
+updatedAt: '2026-12-05T08:50:21.705Z'
 draft: false
 ---
 

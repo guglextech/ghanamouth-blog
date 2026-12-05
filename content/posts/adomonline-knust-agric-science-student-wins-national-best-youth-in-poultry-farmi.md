@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/knust-agric-science-student-wins-national-best-youth-in-poultry-farming/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T21:04:32.000Z'
-updatedAt: '2026-12-05T00:43:09.104Z'
+updatedAt: '2026-12-05T08:50:24.566Z'
 draft: false
 ---
 

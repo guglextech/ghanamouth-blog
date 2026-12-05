@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/no-cashew-export-ban-only-90-day-delay-mahama-clarifies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T22:32:04.000Z'
-updatedAt: '2026-12-05T00:43:03.773Z'
+updatedAt: '2026-12-05T08:50:18.599Z'
 draft: false
 ---
 

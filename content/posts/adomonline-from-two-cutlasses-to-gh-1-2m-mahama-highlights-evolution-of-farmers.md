@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/from-two-cutlasses-to-gh%c2%a21-2m-mahama-highlights-evolution-of-farmers-day-awards/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T15:57:17.000Z'
-updatedAt: '2026-12-05T00:43:10.108Z'
+updatedAt: '2026-12-05T08:50:28.228Z'
 draft: false
 ---
 

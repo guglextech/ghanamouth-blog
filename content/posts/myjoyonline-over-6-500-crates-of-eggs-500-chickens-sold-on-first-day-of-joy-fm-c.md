@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/over-6500-crates-of-eggs-500-chickens-sold-on-first-day-of-joy-fm-christmas-sale/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T20:45:17.000Z'
-updatedAt: '2026-12-05T00:43:03.774Z'
+updatedAt: '2026-12-05T08:50:19.094Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-to-amend-procurement-law-to-promote-made-in-ghana-food-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T18:01:26.000Z'
-updatedAt: '2026-12-05T00:43:03.783Z'
+updatedAt: '2026-12-05T08:50:22.704Z'
 draft: false
 ---
 

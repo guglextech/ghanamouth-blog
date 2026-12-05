@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/npp-celebrates-farmers-urges-government-to-prioritise-agriculture/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T18:03:44.000Z'
-updatedAt: '2026-12-05T00:43:09.106Z'
+updatedAt: '2026-12-05T08:50:26.402Z'
 draft: false
 ---
 

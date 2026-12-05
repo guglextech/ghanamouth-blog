@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/musiga-president-bessa-simons-backs-rising-10-year-old-singer-maame-yaa-wells/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-04T18:37:29.000Z'
-updatedAt: '2026-12-05T00:43:03.781Z'
+updatedAt: '2026-12-05T08:50:21.945Z'
 draft: false
 ---
 

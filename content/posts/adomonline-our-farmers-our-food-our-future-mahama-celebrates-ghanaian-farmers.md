@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/our-farmers-our-food-our-future-mahama-celebrates-ghanaian-farmers/
 sourceName: AdomOnline
 publishedAt: '2026-12-04T11:54:11.000Z'
-updatedAt: '2026-12-05T00:43:14.230Z'
+updatedAt: '2026-12-05T08:50:34.408Z'
 draft: false
 ---
 
