@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kintampos-first-ever-trade-connect-fair-sparks-economic-hope-excitement/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T19:32:33.000Z'
-updatedAt: '2026-12-06T10:32:35.883Z'
+updatedAt: '2026-12-06T13:45:46.479Z'
 draft: false
 ---
 

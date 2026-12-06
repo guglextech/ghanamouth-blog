@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/president-mahama-celebrates-black-challenge-at-jubilee-house/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T19:50:53.000Z'
-updatedAt: '2026-12-06T10:32:35.882Z'
+updatedAt: '2026-12-06T13:45:46.429Z'
 draft: false
 ---
 

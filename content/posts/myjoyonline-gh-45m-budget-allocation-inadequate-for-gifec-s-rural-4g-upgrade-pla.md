@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gh%c2%a245m-budget-allocation-inadequate-for-gifecs-rural-4g-upgrade-plan-rashid-tanko-computer/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T06:26:30.000Z'
-updatedAt: '2026-12-06T10:32:35.877Z'
+updatedAt: '2026-12-06T13:45:45.465Z'
 draft: false
 ---
 

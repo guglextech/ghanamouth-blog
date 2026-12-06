@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-single-handedly-empowered-ghanas-black-challenge-to-win-world-cup-stonebwoy/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T20:31:39.000Z'
-updatedAt: '2026-12-06T10:32:35.881Z'
+updatedAt: '2026-12-06T13:45:46.162Z'
 draft: false
 ---
 

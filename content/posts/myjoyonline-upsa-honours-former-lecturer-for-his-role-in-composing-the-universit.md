@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/upsa-honours-former-lecturer-for-his-role-in-composing-the-university-anthem/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T21:06:54.000Z'
-updatedAt: '2026-12-06T10:32:35.880Z'
+updatedAt: '2026-12-06T13:45:45.832Z'
 draft: false
 ---
 

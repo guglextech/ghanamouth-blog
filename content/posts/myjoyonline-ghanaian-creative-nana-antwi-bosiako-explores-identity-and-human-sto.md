@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanaian-creative-nana-antwi-bosiako-explores-identity-and-human-stories-through-photography-exhibition/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T07:22:43.000Z'
-updatedAt: '2026-12-06T10:32:35.875Z'
+updatedAt: '2026-12-06T13:45:45.085Z'
 draft: false
 ---
 

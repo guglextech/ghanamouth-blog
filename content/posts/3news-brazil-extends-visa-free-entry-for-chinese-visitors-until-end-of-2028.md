@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/brazil-visa-free-chinese-visitors-2028-1200x723.
 sourceUrl: 'https://3news.com/news/world/brazil-visa-free-chinese-visitors-2028'
 sourceName: 3News
 publishedAt: '2026-12-06T06:43:09.000Z'
-updatedAt: '2026-12-06T10:32:39.281Z'
+updatedAt: '2026-12-06T13:45:53.608Z'
 draft: false
 ---
 

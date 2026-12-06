@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/radio-tv/ananse-house-of-lies-bz-vision-reality-show'
 sourceName: 3News
 publishedAt: '2026-12-06T08:20:39.000Z'
-updatedAt: '2026-12-06T10:32:39.276Z'
+updatedAt: '2026-12-06T13:45:52.882Z'
 draft: false
 ---
 

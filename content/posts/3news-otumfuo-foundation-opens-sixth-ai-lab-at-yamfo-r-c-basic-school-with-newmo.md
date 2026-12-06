@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/otumfuo-foundation-ai-lab-yamfo-1200x799.webp'
 sourceUrl: 'https://3news.com/tech/otumfuo-foundation-sixth-ai-lab-yamfo'
 sourceName: 3News
 publishedAt: '2026-12-06T05:59:08.000Z'
-updatedAt: '2026-12-06T10:32:39.286Z'
+updatedAt: '2026-12-06T13:45:54.145Z'
 draft: false
 ---
 

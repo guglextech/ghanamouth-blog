@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/barcelona-celta-vigo-la-liga-1200x675.webp'
 sourceUrl: 'https://3news.com/sports/football/barcelona-celta-vigo-la-liga'
 sourceName: 3News
 publishedAt: '2026-12-06T05:52:08.000Z'
-updatedAt: '2026-12-06T10:32:39.286Z'
+updatedAt: '2026-12-06T13:45:54.201Z'
 draft: false
 ---
 

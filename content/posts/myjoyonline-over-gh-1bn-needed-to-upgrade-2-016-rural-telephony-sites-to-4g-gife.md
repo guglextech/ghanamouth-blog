@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/over-gh%c2%a21bn-needed-to-upgrade-2016-rural-telephony-sites-to-4g-gifec/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T20:41:54.000Z'
-updatedAt: '2026-12-06T10:32:35.881Z'
+updatedAt: '2026-12-06T13:45:46.000Z'
 draft: false
 ---
 

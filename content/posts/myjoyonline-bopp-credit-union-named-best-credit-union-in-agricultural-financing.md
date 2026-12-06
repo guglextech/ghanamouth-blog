@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T06:35:19.000Z'
-updatedAt: '2026-12-06T10:32:35.876Z'
+updatedAt: '2026-12-06T13:45:45.250Z'
 draft: false
 ---
 

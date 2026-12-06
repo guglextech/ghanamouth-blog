@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/r90m3-en03-a-judge-s-gavel-800x534.webp'
 sourceUrl: 'https://3news.com/news/high-court-dismisses-suit-over-la-pleasure-beach'
 sourceName: 3News
 publishedAt: '2026-12-06T09:16:53.000Z'
-updatedAt: '2026-12-06T10:32:39.275Z'
+updatedAt: '2026-12-06T13:45:52.717Z'
 draft: false
 ---
 

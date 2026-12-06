@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/radio-tv/ananse-house-of-lies-lynne-kikie-evicted'
 sourceName: 3News
 publishedAt: '2026-12-06T08:21:37.000Z'
-updatedAt: '2026-12-06T10:32:39.275Z'
+updatedAt: '2026-12-06T13:45:52.828Z'
 draft: false
 ---
 

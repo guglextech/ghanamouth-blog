@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/edwamu-ruthy-best-performer-1200x574.webp'
 sourceUrl: 'https://3news.com/showbiz/radio-tv/edwamu-ahuofe-season-4-weekly-honours-ruthy'
 sourceName: 3News
 publishedAt: '2026-12-06T06:40:08.000Z'
-updatedAt: '2026-12-06T10:32:39.281Z'
+updatedAt: '2026-12-06T13:45:53.712Z'
 draft: false
 ---
 

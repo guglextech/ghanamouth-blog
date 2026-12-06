@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/trump-invites-tinubu-g20-summit'
 sourceName: 3News
 publishedAt: '2026-12-06T06:38:08.000Z'
-updatedAt: '2026-12-06T10:32:39.282Z'
+updatedAt: '2026-12-06T13:45:53.763Z'
 draft: false
 ---
 

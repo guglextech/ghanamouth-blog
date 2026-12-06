@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/gambia-presidential-election-barrow-results'
 sourceName: 3News
 publishedAt: '2026-12-06T07:02:09.000Z'
-updatedAt: '2026-12-06T10:32:39.279Z'
+updatedAt: '2026-12-06T13:45:53.394Z'
 draft: false
 ---
 

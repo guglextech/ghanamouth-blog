@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wontumi-urges-npp-executives-to-unite-behind-bawumia-intensify-grassroots-mobilisation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T20:16:11.000Z'
-updatedAt: '2026-12-06T10:32:35.882Z'
+updatedAt: '2026-12-06T13:45:46.270Z'
 draft: false
 ---
 

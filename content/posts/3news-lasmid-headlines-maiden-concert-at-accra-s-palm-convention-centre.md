@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/music/lasmid-live-in-concert-palm-convention-centre'
 sourceName: 3News
 publishedAt: '2026-12-06T07:58:19.000Z'
-updatedAt: '2026-12-06T10:32:39.277Z'
+updatedAt: '2026-12-06T13:45:53.114Z'
 draft: false
 ---
 

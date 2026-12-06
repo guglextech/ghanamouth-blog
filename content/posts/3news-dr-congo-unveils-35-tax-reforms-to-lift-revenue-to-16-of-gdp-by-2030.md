@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/dr-congo-tax-overhaul-domestic-revenue-1200x800.
 sourceUrl: 'https://3news.com/news/world/dr-congo-tax-overhaul-domestic-revenue'
 sourceName: 3News
 publishedAt: '2026-12-06T06:13:08.000Z'
-updatedAt: '2026-12-06T10:32:39.285Z'
+updatedAt: '2026-12-06T13:45:54.087Z'
 draft: false
 ---
 

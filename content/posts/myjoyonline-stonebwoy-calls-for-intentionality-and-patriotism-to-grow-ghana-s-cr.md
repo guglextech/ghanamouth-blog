@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/stonebwoy-calls-for-intentionality-and-patriotism-to-grow-ghanas-creative-industry/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T20:36:18.000Z'
-updatedAt: '2026-12-06T10:32:35.881Z'
+updatedAt: '2026-12-06T13:45:46.054Z'
 draft: false
 ---
 

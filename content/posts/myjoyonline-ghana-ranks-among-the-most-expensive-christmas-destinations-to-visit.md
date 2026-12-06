@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-ranks-among-the-most-expensive-christmas-destinations-to-visit/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T23:51:21.000Z'
-updatedAt: '2026-12-06T10:32:35.879Z'
+updatedAt: '2026-12-06T13:45:45.624Z'
 draft: false
 ---
 

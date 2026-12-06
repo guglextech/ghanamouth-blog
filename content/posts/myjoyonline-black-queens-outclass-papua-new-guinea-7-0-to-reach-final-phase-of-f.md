@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/black-queens-outclass-papua-new-guinea-7-0-to-reach-final-phase-of-fifa-womens-world-cup-playoffs/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T19:52:13.000Z'
-updatedAt: '2026-12-06T10:32:35.882Z'
+updatedAt: '2026-12-06T13:45:46.378Z'
 draft: false
 ---
 

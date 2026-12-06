@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/actionaid-ghana-leads-stakeholders-in-jirapa-to-sign-commitment-to-end-child-marriage/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T09:50:06.000Z'
-updatedAt: '2026-12-06T10:32:35.873Z'
+updatedAt: '2026-12-06T13:45:44.924Z'
 draft: false
 ---
 

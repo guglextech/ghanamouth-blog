@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T21:24:19.000Z'
-updatedAt: '2026-12-06T10:32:35.879Z'
+updatedAt: '2026-12-06T13:45:45.729Z'
 draft: false
 ---
 

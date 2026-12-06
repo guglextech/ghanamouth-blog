@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/world/west-africa-regional-electricity-market-2027-erera
 sourceName: 3News
 publishedAt: '2026-12-06T07:30:09.000Z'
-updatedAt: '2026-12-06T10:32:39.278Z'
+updatedAt: '2026-12-06T13:45:53.169Z'
 draft: false
 ---
 

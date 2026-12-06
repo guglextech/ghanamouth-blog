@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/education/navrongo-college-fire-240-students-lecture-halls
 sourceName: 3News
 publishedAt: '2026-12-06T06:41:08.000Z'
-updatedAt: '2026-12-06T10:32:39.281Z'
+updatedAt: '2026-12-06T13:45:53.659Z'
 draft: false
 ---
 

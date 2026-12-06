@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/minority-six-point-plan-five-year-term'
 sourceName: 3News
 publishedAt: '2026-12-06T06:20:08.000Z'
-updatedAt: '2026-12-06T10:32:39.285Z'
+updatedAt: '2026-12-06T13:45:54.021Z'
 draft: false
 ---
 

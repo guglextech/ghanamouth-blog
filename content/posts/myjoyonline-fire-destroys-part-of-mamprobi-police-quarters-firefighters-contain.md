@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fire-destroys-part-of-mamprobi-police-quarters-firefighters-contain-blaze/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T18:10:00.000Z'
-updatedAt: '2026-12-06T10:32:35.884Z'
+updatedAt: '2026-12-06T13:45:46.787Z'
 draft: false
 ---
 

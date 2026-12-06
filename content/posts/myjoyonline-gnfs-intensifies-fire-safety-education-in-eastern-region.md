@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gnfs-intensifies-fire-safety-education-in-eastern-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T18:09:23.000Z'
-updatedAt: '2026-12-06T10:32:35.884Z'
+updatedAt: '2026-12-06T13:45:46.838Z'
 draft: false
 ---
 

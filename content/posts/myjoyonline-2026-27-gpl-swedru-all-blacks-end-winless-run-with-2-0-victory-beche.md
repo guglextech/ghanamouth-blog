@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2026-27-gpl-swedru-all-blacks-end-winless-run-with-2-0-victory-bechem-united/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T18:31:09.000Z'
-updatedAt: '2026-12-06T10:32:35.883Z'
+updatedAt: '2026-12-06T13:45:46.634Z'
 draft: false
 ---
 

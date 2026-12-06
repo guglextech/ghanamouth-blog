@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mamprobi-police-quarters-fire'
 sourceName: 3News
 publishedAt: '2026-12-06T06:48:09.000Z'
-updatedAt: '2026-12-06T10:32:39.280Z'
+updatedAt: '2026-12-06T13:45:53.553Z'
 draft: false
 ---
 

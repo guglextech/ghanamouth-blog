@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/west-africa-targets-competitive-regional-electricity-market-by-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T16:59:35.000Z'
-updatedAt: '2026-12-06T10:32:35.884Z'
+updatedAt: '2026-12-06T13:45:46.989Z'
 draft: false
 ---
 

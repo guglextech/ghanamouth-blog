@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-23 at 11.05.04-1200x676.w
 sourceUrl: 'https://3news.com/showbiz/movies/weekend-box-office-6-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-06T06:51:09.000Z'
-updatedAt: '2026-12-06T10:32:39.280Z'
+updatedAt: '2026-12-06T13:45:53.500Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/banking/standard-chartered-digital-banking-outage-asia-africa
 sourceName: 3News
 publishedAt: '2026-12-06T08:05:24.000Z'
-updatedAt: '2026-12-06T10:32:39.277Z'
+updatedAt: '2026-12-06T13:45:53.060Z'
 draft: false
 ---
 

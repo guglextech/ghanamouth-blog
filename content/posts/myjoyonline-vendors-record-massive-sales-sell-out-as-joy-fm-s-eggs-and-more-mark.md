@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vendors-record-massive-sales-sell-out-as-joy-fms-eggs-and-more-market-ends/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T18:27:22.000Z'
-updatedAt: '2026-12-06T10:32:35.883Z'
+updatedAt: '2026-12-06T13:45:46.685Z'
 draft: false
 ---
 

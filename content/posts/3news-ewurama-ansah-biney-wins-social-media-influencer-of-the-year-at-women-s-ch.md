@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/showbiz/celebrities/ewurama-ansah-biney-social-media-influencer-womens-choice-awards
 sourceName: 3News
 publishedAt: '2026-12-06T08:06:22.000Z'
-updatedAt: '2026-12-06T10:32:39.277Z'
+updatedAt: '2026-12-06T13:45:53.002Z'
 draft: false
 ---
 

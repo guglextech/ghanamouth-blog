@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/showbiz/celebrities/jackie-appiah-birthday-foundation-children
 sourceName: 3News
 publishedAt: '2026-12-06T08:07:09.000Z'
-updatedAt: '2026-12-06T10:32:39.276Z'
+updatedAt: '2026-12-06T13:45:52.946Z'
 draft: false
 ---
 

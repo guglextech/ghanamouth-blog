@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/18-year-old-arrested-in-takoradi-over-alleged-theft-of-two-month-old-baby-at-kasoa-opeikuma/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T20:00:42.000Z'
-updatedAt: '2026-12-06T10:32:35.882Z'
+updatedAt: '2026-12-06T13:45:46.325Z'
 draft: false
 ---
 

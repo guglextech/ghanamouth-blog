@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/from-aburi-girls-to-the-global-stage-dr-sylvia-anie-honoured-for-distinguished-service/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T06:29:00.000Z'
-updatedAt: '2026-12-06T10:32:35.877Z'
+updatedAt: '2026-12-06T13:45:45.356Z'
 draft: false
 ---
 

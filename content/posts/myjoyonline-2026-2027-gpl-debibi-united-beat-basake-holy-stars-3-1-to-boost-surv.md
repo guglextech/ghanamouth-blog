@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2026-2027-gpl-debibi-united-beat-basake-holy-stars-3-1-to-boost-survival-hopes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T17:26:38.000Z'
-updatedAt: '2026-12-06T10:32:35.884Z'
+updatedAt: '2026-12-06T13:45:46.940Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/ananse-house-of-lies-villagers-lounge-1200x675.w
 sourceUrl: 'https://3news.com/showbiz/radio-tv/ananse-house-of-lies-contestants'
 sourceName: 3News
 publishedAt: '2026-12-06T08:23:09.000Z'
-updatedAt: '2026-12-06T10:32:39.275Z'
+updatedAt: '2026-12-06T13:45:52.772Z'
 draft: false
 ---
 

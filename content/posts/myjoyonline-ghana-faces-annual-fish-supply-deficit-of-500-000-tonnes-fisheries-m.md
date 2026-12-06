@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-faces-annual-fish-supply-deficit-of-500000-tonnes-fisheries-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T06:30:34.000Z'
-updatedAt: '2026-12-06T10:32:35.877Z'
+updatedAt: '2026-12-06T13:45:45.304Z'
 draft: false
 ---
 

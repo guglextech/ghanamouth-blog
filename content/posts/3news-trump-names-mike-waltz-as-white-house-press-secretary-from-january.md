@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mike-waltz-white-house-press-secretary-1200x1157
 sourceUrl: 'https://3news.com/news/world/mike-waltz-white-house-press-secretary'
 sourceName: 3News
 publishedAt: '2026-12-06T06:55:09.000Z'
-updatedAt: '2026-12-06T10:32:39.280Z'
+updatedAt: '2026-12-06T13:45:53.448Z'
 draft: false
 ---
 

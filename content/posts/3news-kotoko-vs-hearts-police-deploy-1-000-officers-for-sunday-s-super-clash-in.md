@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/kotoko-hearts-super-clash-police-baba-yara'
 sourceName: 3News
 publishedAt: '2026-12-06T05:45:07.000Z'
-updatedAt: '2026-12-06T10:32:39.286Z'
+updatedAt: '2026-12-06T13:45:54.256Z'
 draft: false
 ---
 

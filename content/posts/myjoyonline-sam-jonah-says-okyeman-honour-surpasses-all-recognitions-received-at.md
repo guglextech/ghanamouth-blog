@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sam-jonah-says-okyeman-honour-surpasses-all-recognitions-received-at-home-and-abroad/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T06:28:01.000Z'
-updatedAt: '2026-12-06T10:32:35.877Z'
+updatedAt: '2026-12-06T13:45:45.409Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/stonebwoy-ghanaian-artistes-enmity-king-ayisoba-grammy
 sourceName: 3News
 publishedAt: '2026-12-06T07:23:09.000Z'
-updatedAt: '2026-12-06T10:32:39.278Z'
+updatedAt: '2026-12-06T13:45:53.222Z'
 draft: false
 ---
 

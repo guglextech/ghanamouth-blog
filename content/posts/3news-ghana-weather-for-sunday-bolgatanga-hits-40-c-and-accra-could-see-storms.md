@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghana-weather-forecast-sunday-6-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-06T06:21:55.000Z'
-updatedAt: '2026-12-06T10:32:39.284Z'
+updatedAt: '2026-12-06T13:45:53.972Z'
 draft: false
 ---
 

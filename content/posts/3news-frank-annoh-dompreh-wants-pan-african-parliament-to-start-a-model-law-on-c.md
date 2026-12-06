@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/annoh-dompreh-pan-african-parliament-cancer-model-law
 sourceName: 3News
 publishedAt: '2026-12-06T06:36:08.000Z'
-updatedAt: '2026-12-06T10:32:39.282Z'
+updatedAt: '2026-12-06T13:45:53.817Z'
 draft: false
 ---
 

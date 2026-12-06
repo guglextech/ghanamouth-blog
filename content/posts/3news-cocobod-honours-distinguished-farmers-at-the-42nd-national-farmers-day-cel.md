@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/cocobod-honours-distinguished-farmers-42nd-national-farmers
 sourceName: 3News
 publishedAt: '2026-12-06T09:29:58.000Z'
-updatedAt: '2026-12-06T10:32:39.274Z'
+updatedAt: '2026-12-06T13:45:52.650Z'
 draft: false
 ---
 

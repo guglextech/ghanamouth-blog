@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/my-ewe-kinsmen-have-finally-found-scientific-vindication/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T04:45:37.000Z'
-updatedAt: '2026-12-06T10:32:35.878Z'
+updatedAt: '2026-12-06T13:45:45.571Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/we-have-so-much-enmity-stonebwoy-criticises-apathy-among-ghanaian-artistes-over-king-ayisoba-grammy-feat/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T20:24:03.000Z'
-updatedAt: '2026-12-06T10:32:35.882Z'
+updatedAt: '2026-12-06T13:45:46.214Z'
 draft: false
 ---
 

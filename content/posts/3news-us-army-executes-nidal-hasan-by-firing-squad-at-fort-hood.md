@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/nidal-hasan-executed-firing-squad-fort-hood'
 sourceName: 3News
 publishedAt: '2026-12-06T06:27:08.000Z'
-updatedAt: '2026-12-06T10:32:39.284Z'
+updatedAt: '2026-12-06T13:45:53.919Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/safeimagekit-La-Pleasure-beach-1-1-1200x675.webp
 sourceUrl: 'https://3news.com/news/la-pleasure-beach-nunoo-appeals-high-court-dismissal'
 sourceName: 3News
 publishedAt: '2026-12-06T09:52:12.000Z'
-updatedAt: '2026-12-06T10:32:39.273Z'
+updatedAt: '2026-12-06T13:45:52.595Z'
 draft: false
 ---
 

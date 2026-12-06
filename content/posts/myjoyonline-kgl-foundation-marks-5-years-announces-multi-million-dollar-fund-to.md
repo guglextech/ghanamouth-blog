@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kgl-foundation-marks-5-years-announces-multi-million-dollar-fund-to-sustain-its-projects/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T09:38:52.000Z'
-updatedAt: '2026-12-06T10:32:35.874Z'
+updatedAt: '2026-12-06T13:45:44.975Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bole-bamboi-mp-credits-mahama-relationship-for-easier-access-to-development-projects/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T07:51:53.000Z'
-updatedAt: '2026-12-06T10:32:35.875Z'
+updatedAt: '2026-12-06T13:45:45.030Z'
 draft: false
 ---
 

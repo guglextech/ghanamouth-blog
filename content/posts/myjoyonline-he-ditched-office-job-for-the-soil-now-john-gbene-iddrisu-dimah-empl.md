@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/he-ditched-office-job-for-the-soil-now-john-gbene-iddrisu-dimah-employs-400-people/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T06:50:55.000Z'
-updatedAt: '2026-12-06T10:32:35.876Z'
+updatedAt: '2026-12-06T13:45:45.200Z'
 draft: false
 ---
 

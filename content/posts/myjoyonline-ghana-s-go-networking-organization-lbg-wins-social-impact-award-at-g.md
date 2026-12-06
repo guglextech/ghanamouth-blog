@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-go-networking-organization-lbg-wins-social-impact-award-at-global-entrepreneurs-festival-in-cairo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T23:34:46.000Z'
-updatedAt: '2026-12-06T10:32:35.879Z'
+updatedAt: '2026-12-06T13:45:45.675Z'
 draft: false
 ---
 

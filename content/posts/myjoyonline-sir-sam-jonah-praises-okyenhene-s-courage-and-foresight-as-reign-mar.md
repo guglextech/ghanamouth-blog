@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sir-sam-jonah-praises-okyenhenes-courage-and-foresight-as-reign-marks-27-years/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T21:11:55.000Z'
-updatedAt: '2026-12-06T10:32:35.880Z'
+updatedAt: '2026-12-06T13:45:45.781Z'
 draft: false
 ---
 

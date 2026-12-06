@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sam-jonah-becomes-first-recipient-of-elevated-okyeman-kanea-kese%ce%b5-honour/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T20:58:18.000Z'
-updatedAt: '2026-12-06T10:32:35.881Z'
+updatedAt: '2026-12-06T13:45:45.947Z'
 draft: false
 ---
 

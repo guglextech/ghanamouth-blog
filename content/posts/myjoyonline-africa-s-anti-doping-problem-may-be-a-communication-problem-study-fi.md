@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/africas-anti-doping-problem-may-be-a-communication-problem-study-finds/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T06:56:36.000Z'
-updatedAt: '2026-12-06T10:32:35.876Z'
+updatedAt: '2026-12-06T13:45:45.144Z'
 draft: false
 ---
 

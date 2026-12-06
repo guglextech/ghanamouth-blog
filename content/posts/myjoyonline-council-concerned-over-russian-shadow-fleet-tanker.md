@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/council-concerned-over-russian-shadow-fleet-tanker/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T18:26:42.000Z'
-updatedAt: '2026-12-06T10:32:35.884Z'
+updatedAt: '2026-12-06T13:45:46.736Z'
 draft: false
 ---
 

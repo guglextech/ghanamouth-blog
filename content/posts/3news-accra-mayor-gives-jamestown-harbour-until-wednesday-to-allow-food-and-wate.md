@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/accra-mayor-jamestown-harbour-800x421.webp'
 sourceUrl: 'https://3news.com/news/accra-mayor-jamestown-harbour-vendors-deadline'
 sourceName: 3News
 publishedAt: '2026-12-06T07:09:09.000Z'
-updatedAt: '2026-12-06T10:32:39.279Z'
+updatedAt: '2026-12-06T13:45:53.337Z'
 draft: false
 ---
 

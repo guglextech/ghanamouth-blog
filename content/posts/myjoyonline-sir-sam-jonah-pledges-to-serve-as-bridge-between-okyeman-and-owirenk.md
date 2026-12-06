@@ -27,7 +27,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sir-sam-jonah-pledges-to-serve-as-bridge-between-okyeman-and-owirenkyi-traditional-areas/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T21:06:48.000Z'
-updatedAt: '2026-12-06T10:32:35.880Z'
+updatedAt: '2026-12-06T13:45:45.894Z'
 draft: false
 ---
 

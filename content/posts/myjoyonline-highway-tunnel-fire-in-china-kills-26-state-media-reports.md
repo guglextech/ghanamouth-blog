@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/highway-tunnel-fire-in-china-kills-26-state-media-reports/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T18:32:35.000Z'
-updatedAt: '2026-12-06T10:32:35.883Z'
+updatedAt: '2026-12-06T13:45:46.583Z'
 draft: false
 ---
 

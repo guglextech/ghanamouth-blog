@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cocobod-calls-for-collective-effort-to-implement-new-cocoa-law-at-sefwi-wiawso-symposium/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T17:27:51.000Z'
-updatedAt: '2026-12-06T10:32:35.884Z'
+updatedAt: '2026-12-06T13:45:46.890Z'
 draft: false
 ---
 

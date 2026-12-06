@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/tech/sightsavers-digital-economy-programme-youth-disabilities
 sourceName: 3News
 publishedAt: '2026-12-06T07:16:09.000Z'
-updatedAt: '2026-12-06T10:32:39.278Z'
+updatedAt: '2026-12-06T13:45:53.279Z'
 draft: false
 ---
 

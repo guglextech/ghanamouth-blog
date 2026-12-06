@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/la-pleasure-beach-chairman-challenges-high-court-dismissal-of-management-suit/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-06T05:53:22.000Z'
-updatedAt: '2026-12-06T10:32:35.878Z'
+updatedAt: '2026-12-06T13:45:45.518Z'
 draft: false
 ---
 

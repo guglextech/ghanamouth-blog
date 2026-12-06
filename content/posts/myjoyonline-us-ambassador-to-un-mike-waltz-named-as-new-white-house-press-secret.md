@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-ambassador-to-un-mike-waltz-named-as-new-white-house-press-secretary/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-05T18:39:26.000Z'
-updatedAt: '2026-12-06T10:32:35.883Z'
+updatedAt: '2026-12-06T13:45:46.534Z'
 draft: false
 ---
 
