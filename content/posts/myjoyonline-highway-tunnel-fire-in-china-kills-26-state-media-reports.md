@@ -1,0 +1,46 @@
+---
+title: 'Highway tunnel fire in China kills 26, state media reports'
+description: >-
+  At least 26 ​people have died after a lorry caught fire inside a highway
+  tunnel in a southern province of China, according to state media.
+slug: myjoyonline-highway-tunnel-fire-in-china-kills-26-state-media-reports
+category: news
+tags:
+  - world
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-531.png'
+sourceUrl: >-
+  https://www.myjoyonline.com/highway-tunnel-fire-in-china-kills-26-state-media-reports/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-05T18:32:35.000Z'
+updatedAt: '2026-12-06T10:32:35.883Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/highway-tunnel-fire-in-china-kills-26-state-media-reports/). Full feed content with attribution.
+At least 26 ​people have died after a lorry caught fire inside a highway tunnel in a southern province of China, according to state media.
+
+The fire generated thick smoke, trapping vehicles and people behind the lorry inside the Jikeng Tunnel in Fujian province.
+
+Officials confirmed 22 people dead at the scene. Four others who were taken to hospital later died.
+
+Local authorities near Fuding city in Fujian province are investigating the cause of the incident. State media reports that a truck driver in China has been taken into custody.
+
+When tyres of the trailer caught fire about 600m from the exit of the Jikeng Tunnel in the southern Fujian province, the driver detached it and drove off, leaving behind the burning trailer, according to state media reports.
+
+Most of the dead were passengers on a bus behind the semi-trailer, Chinese state media CCTV said.
+
+Flames spread to the lorry’s cargo, which included woven bags and other plastic products, it added.
+
+The driver “quickly detached the front of the vehicle from the trailer… leaving the burning trailer in the tunnel”, the report said.
+
+Sections of the expressway near the tunnel were still closed at midday Saturday, according to AFP, which cited Baidu Maps showing “traffic control measures” were in place.
+
+“Currently, the fire has been extinguished, and aftermath work – including road traffic control, treatment of the injured, and accident investigation – is proceeding in an orderly manner,” the Fuding Municipal Emergency Management Bureau said in a statement.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-531.png)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/highway-tunnel-fire-in-china-kills-26-state-media-reports/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/highway-tunnel-fire-in-china-kills-26-state-media-reports/)
