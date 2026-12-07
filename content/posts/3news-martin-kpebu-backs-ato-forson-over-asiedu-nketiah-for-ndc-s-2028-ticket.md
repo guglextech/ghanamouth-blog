@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/martin-kpebu-keypoints-5-dec-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/martin-kpebu-backs-ato-forson-ndc-flagbearer'
 sourceName: 3News
 publishedAt: '2026-12-06T12:56:11.000Z'
-updatedAt: '2026-12-06T13:45:52.509Z'
+updatedAt: '2026-12-07T08:03:24.499Z'
 draft: false
 ---
 

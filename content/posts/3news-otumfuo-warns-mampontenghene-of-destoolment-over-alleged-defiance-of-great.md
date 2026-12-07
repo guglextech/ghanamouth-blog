@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/mampontenghene-party-manhyia-palace-1206-1200x80
 sourceUrl: 'https://3news.com/news/otumfuo-warns-mampontenghene-destoolment'
 sourceName: 3News
 publishedAt: '2026-12-06T13:30:11.000Z'
-updatedAt: '2026-12-06T13:45:52.508Z'
+updatedAt: '2026-12-07T08:03:24.332Z'
 draft: false
 ---
 

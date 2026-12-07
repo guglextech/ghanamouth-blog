@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/quelea-birds-rice-north-east-3823-acres
 sourceName: 3News
 publishedAt: '2026-12-06T13:10:11.000Z'
-updatedAt: '2026-12-06T13:45:52.508Z'
+updatedAt: '2026-12-07T08:03:24.387Z'
 draft: false
 ---
 

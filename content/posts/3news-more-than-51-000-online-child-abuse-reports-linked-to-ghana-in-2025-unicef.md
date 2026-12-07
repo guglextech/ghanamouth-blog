@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/aseda-mensah-pda-child-protection-1200x660.webp'
 sourceUrl: 'https://3news.com/tech/pda-child-protection-digital-identity-unicef-51000'
 sourceName: 3News
 publishedAt: '2026-12-06T13:40:11.000Z'
-updatedAt: '2026-12-06T13:45:52.506Z'
+updatedAt: '2026-12-07T08:03:24.273Z'
 draft: false
 ---
 

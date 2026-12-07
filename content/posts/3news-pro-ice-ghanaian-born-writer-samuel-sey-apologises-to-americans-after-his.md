@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/samuel-kojo-annan-sey-1200x791.webp'
 sourceUrl: 'https://3news.com/news/diaspora/kojo-sey-pastor-apology-deportation'
 sourceName: 3News
 publishedAt: '2026-12-06T12:58:11.000Z'
-updatedAt: '2026-12-06T13:45:52.509Z'
+updatedAt: '2026-12-07T08:03:24.441Z'
 draft: false
 ---
 
