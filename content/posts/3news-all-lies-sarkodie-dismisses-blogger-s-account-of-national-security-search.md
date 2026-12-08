@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/showbiz/celebrities/sarkodie-all-lies-blogger-national-security-search
 sourceName: 3News
 publishedAt: '2026-12-08T08:19:16.000Z'
-updatedAt: '2026-12-08T09:01:04.632Z'
+updatedAt: '2026-12-08T10:09:53.428Z'
 draft: false
 ---
 

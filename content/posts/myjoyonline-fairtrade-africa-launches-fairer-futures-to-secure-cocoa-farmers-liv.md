@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fairtrade-africa-launches-fairer-futures-to-secure-cocoa-farmers-livelihoods/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T04:05:00.000Z'
-updatedAt: '2026-12-08T09:00:57.758Z'
+updatedAt: '2026-12-08T10:09:46.728Z'
 draft: false
 ---
 

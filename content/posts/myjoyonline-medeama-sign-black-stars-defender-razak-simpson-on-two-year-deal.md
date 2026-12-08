@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/medeama-sign-black-stars-defender-razak-simpson-on-two-year-deal/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T07:36:19.000Z'
-updatedAt: '2026-12-08T09:00:56.590Z'
+updatedAt: '2026-12-08T10:09:45.230Z'
 draft: false
 ---
 

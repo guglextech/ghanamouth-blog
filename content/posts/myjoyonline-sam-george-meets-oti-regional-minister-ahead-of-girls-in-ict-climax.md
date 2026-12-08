@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sam-george-meets-oti-regional-minister-ahead-of-girls-in-ict-climax/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T08:14:17.000Z'
-updatedAt: '2026-12-08T09:00:56.589Z'
+updatedAt: '2026-12-08T10:09:45.104Z'
 draft: false
 ---
 

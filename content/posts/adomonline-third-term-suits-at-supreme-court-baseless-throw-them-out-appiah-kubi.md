@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/third-term-suits-at-supreme-court-baseless-throw-them-out-appiah-kubi-videos/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T06:54:01.000Z'
-updatedAt: '2026-12-08T09:01:00.810Z'
+updatedAt: '2026-12-08T10:09:49.917Z'
 draft: false
 ---
 

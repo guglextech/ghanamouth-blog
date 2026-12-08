@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/village-of-hope-30-years-government-funding'
 sourceName: 3News
 publishedAt: '2026-12-08T05:41:04.000Z'
-updatedAt: '2026-12-08T09:01:06.255Z'
+updatedAt: '2026-12-08T10:09:55.006Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/verstappen-wins-abu-dhabi-grand-prix-2026'
 sourceName: 3News
 publishedAt: '2026-12-08T05:45:25.000Z'
-updatedAt: '2026-12-08T09:01:05.988Z'
+updatedAt: '2026-12-08T10:09:54.818Z'
 draft: false
 ---
 

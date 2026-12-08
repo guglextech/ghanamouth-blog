@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/ghana-russia-gold-for-oil-ato-forson-bog'
 sourceName: 3News
 publishedAt: '2026-12-08T04:59:56.000Z'
-updatedAt: '2026-12-08T09:01:06.652Z'
+updatedAt: '2026-12-08T10:09:55.377Z'
 draft: false
 ---
 

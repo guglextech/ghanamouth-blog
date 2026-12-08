@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/lawyer-asks-chief-justice-to-televise-supreme-court-hearings-on-presidential-term-limits/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T06:00:00.000Z'
-updatedAt: '2026-12-08T09:00:56.816Z'
+updatedAt: '2026-12-08T10:09:45.769Z'
 draft: false
 ---
 

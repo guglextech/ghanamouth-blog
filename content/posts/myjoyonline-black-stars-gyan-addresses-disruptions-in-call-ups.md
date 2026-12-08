@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/black-stars-gyan-addresses-disruptions-in-call-ups/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T08:41:09.000Z'
-updatedAt: '2026-12-08T09:00:56.587Z'
+updatedAt: '2026-12-08T10:09:44.848Z'
 draft: false
 ---
 

@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/anglican-bishops-caution-clergy-against-prophecies-suggesting-mahama-could-serve-beyond-2028/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:36:35.000Z'
-updatedAt: '2026-12-08T09:01:00.606Z'
+updatedAt: '2026-12-08T10:09:49.600Z'
 draft: false
 ---
 

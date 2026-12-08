@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/drc-makes-history-with-landmark-identity-programme-selects-ghanas-margins-id-group-as-strategic-partner/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:49:03.000Z'
-updatedAt: '2026-12-08T09:00:56.941Z'
+updatedAt: '2026-12-08T10:09:45.898Z'
 draft: false
 ---
 

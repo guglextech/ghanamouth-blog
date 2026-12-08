@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gmtf-rallies-ashanti-chiefs-businesses-in-fight-against-financial-burden-of-chronic-diseases/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T04:25:00.000Z'
-updatedAt: '2026-12-08T09:00:57.632Z'
+updatedAt: '2026-12-08T10:09:46.601Z'
 draft: false
 ---
 

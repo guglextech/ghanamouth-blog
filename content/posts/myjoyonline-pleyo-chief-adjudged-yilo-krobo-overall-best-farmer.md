@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/pleyo-chief-adjudged-yilo-krobo-overall-best-farmer/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:54:00.000Z'
-updatedAt: '2026-12-08T09:00:56.873Z'
+updatedAt: '2026-12-08T10:09:45.833Z'
 draft: false
 ---
 

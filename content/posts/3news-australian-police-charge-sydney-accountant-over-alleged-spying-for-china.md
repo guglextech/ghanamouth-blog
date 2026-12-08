@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/australia-accountant-charged-spying-china'
 sourceName: 3News
 publishedAt: '2026-12-08T06:07:25.000Z'
-updatedAt: '2026-12-08T09:01:05.476Z'
+updatedAt: '2026-12-08T10:09:54.299Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/music/rema-calm-down-2-billion-spotify-streams'
 sourceName: 3News
 publishedAt: '2026-12-08T06:16:25.000Z'
-updatedAt: '2026-12-08T09:01:04.993Z'
+updatedAt: '2026-12-08T10:09:53.822Z'
 draft: false
 ---
 

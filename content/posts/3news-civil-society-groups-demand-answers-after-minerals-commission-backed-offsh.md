@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/lands-640x436.webp'
 sourceUrl: 'https://3news.com/news/civil-society-groups-demand-answers-after-minerals'
 sourceName: 3News
 publishedAt: '2026-12-07T23:01:07.000Z'
-updatedAt: '2026-12-08T09:01:07.043Z'
+updatedAt: '2026-12-08T10:09:55.757Z'
 draft: false
 ---
 

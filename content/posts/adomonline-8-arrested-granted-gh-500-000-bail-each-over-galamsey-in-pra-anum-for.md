@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/8-arrested-granted-gh%c2%a2500000-bail-each-over-galamsey-in-pra-anum-forest/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T19:55:09.000Z'
-updatedAt: '2026-12-08T09:01:01.248Z'
+updatedAt: '2026-12-08T10:09:50.336Z'
 draft: false
 ---
 

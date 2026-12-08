@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/education/tvet-service-cutlass-attack-st-john-technical'
 sourceName: 3News
 publishedAt: '2026-12-08T05:46:25.000Z'
-updatedAt: '2026-12-08T09:01:05.922Z'
+updatedAt: '2026-12-08T10:09:54.755Z'
 draft: false
 ---
 

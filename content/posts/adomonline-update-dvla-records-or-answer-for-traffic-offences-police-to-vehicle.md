@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/update-dvla-records-or-answer-for-traffic-offences-police-to-vehicle-sellers/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:35:00.000Z'
-updatedAt: '2026-12-08T09:01:00.606Z'
+updatedAt: '2026-12-08T10:09:49.659Z'
 draft: false
 ---
 

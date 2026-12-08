@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/kylian-mbappe-2611-g-1920-1200x675.webp'
 sourceUrl: 'https://3news.com/sports/football/mbappe-kidnap-plot-teenagers-arrested'
 sourceName: 3News
 publishedAt: '2026-12-08T06:10:25.000Z'
-updatedAt: '2026-12-08T09:01:05.284Z'
+updatedAt: '2026-12-08T10:09:54.109Z'
 draft: false
 ---
 

@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ahmed-ibrahim-leads-ghanas-delegation-to-un-water-conference/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T07:29:10.000Z'
-updatedAt: '2026-12-08T09:00:56.590Z'
+updatedAt: '2026-12-08T10:09:45.298Z'
 draft: false
 ---
 

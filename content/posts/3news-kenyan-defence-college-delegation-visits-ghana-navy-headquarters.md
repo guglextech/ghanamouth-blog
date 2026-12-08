@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/kenya-defence-college-delegation-visits-ghana-navy'
 sourceName: 3News
 publishedAt: '2026-12-07T20:38:35.000Z'
-updatedAt: '2026-12-08T09:01:07.503Z'
+updatedAt: '2026-12-08T10:09:56.195Z'
 draft: false
 ---
 

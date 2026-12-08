@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sold-your-car-update-dvla-records-or-pay-for-another-drivers-offence/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T06:40:14.000Z'
-updatedAt: '2026-12-08T09:00:56.760Z'
+updatedAt: '2026-12-08T10:09:45.705Z'
 draft: false
 ---
 

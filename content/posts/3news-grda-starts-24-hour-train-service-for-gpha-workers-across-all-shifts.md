@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/grda-24-hour-rail-service-gpha-workers'
 sourceName: 3News
 publishedAt: '2026-12-08T05:48:25.000Z'
-updatedAt: '2026-12-08T09:01:05.798Z'
+updatedAt: '2026-12-08T10:09:54.626Z'
 draft: false
 ---
 

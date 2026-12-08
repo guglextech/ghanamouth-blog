@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-warn-motorists-against-fake-traffitech-gh-traffic-tickets/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:39:01.000Z'
-updatedAt: '2026-12-08T09:00:57.125Z'
+updatedAt: '2026-12-08T10:09:46.106Z'
 draft: false
 ---
 

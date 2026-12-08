@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghana-weather-forecast-tuesday-8-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-08T07:24:17.000Z'
-updatedAt: '2026-12-08T09:01:04.632Z'
+updatedAt: '2026-12-08T10:09:53.493Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/draman-speaker-hands-tied-asante-akim-north-mp'
 sourceName: 3News
 publishedAt: '2026-12-08T06:03:02.000Z'
-updatedAt: '2026-12-08T09:01:05.671Z'
+updatedAt: '2026-12-08T10:09:54.497Z'
 draft: false
 ---
 

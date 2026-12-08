@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-to-hold-bilateral-talks-with-dutch-prime-minister-rob-jetten/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T16:11:05.000Z'
-updatedAt: '2026-12-08T09:01:02.211Z'
+updatedAt: '2026-12-08T10:09:51.286Z'
 draft: false
 ---
 

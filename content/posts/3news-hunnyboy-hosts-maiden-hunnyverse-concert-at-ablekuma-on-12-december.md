@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/music/hunnyboy-hunnyverse-concert-ablekuma'
 sourceName: 3News
 publishedAt: '2026-12-08T06:18:25.000Z'
-updatedAt: '2026-12-08T09:01:04.847Z'
+updatedAt: '2026-12-08T10:09:53.689Z'
 draft: false
 ---
 

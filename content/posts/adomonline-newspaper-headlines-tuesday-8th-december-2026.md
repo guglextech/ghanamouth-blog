@@ -19,7 +19,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/image-17-1-812x102
 sourceUrl: 'https://www.adomonline.com/newspaper-headlines-tuesday-8th-december-2026/'
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:45:58.000Z'
-updatedAt: '2026-12-08T09:01:00.605Z'
+updatedAt: '2026-12-08T10:09:49.476Z'
 draft: false
 ---
 

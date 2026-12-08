@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/banking/bog-investigates-heritage-cedi-note-errors-sanctions
 sourceName: 3News
 publishedAt: '2026-12-08T06:15:25.000Z'
-updatedAt: '2026-12-08T09:01:05.076Z'
+updatedAt: '2026-12-08T10:09:53.915Z'
 draft: false
 ---
 

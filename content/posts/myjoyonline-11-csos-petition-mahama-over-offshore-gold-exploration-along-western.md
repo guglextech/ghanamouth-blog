@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/11-csos-petition-mahama-over-offshore-gold-exploration-along-western-coast/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T07:21:01.000Z'
-updatedAt: '2026-12-08T09:00:56.591Z'
+updatedAt: '2026-12-08T10:09:45.441Z'
 draft: false
 ---
 

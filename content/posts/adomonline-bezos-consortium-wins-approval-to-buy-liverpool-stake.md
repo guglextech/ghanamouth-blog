@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bezos-consortium-wins-approval-to-buy-liverpool-stake/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:54:48.000Z'
-updatedAt: '2026-12-08T09:01:00.605Z'
+updatedAt: '2026-12-08T10:09:49.281Z'
 draft: false
 ---
 

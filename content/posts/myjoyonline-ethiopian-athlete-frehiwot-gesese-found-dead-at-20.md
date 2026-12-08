@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ethiopian-athlete-frehiwot-gesese-found-dead-at-20/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T07:21:12.000Z'
-updatedAt: '2026-12-08T09:00:56.591Z'
+updatedAt: '2026-12-08T10:09:45.372Z'
 draft: false
 ---
 

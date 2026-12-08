@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/okada-aboboyaa-and-taxis-are-not-exempted-fromtraffitech-gh/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T04:02:27.000Z'
-updatedAt: '2026-12-08T09:00:57.822Z'
+updatedAt: '2026-12-08T10:06:21.131Z'
 draft: false
 ---
 

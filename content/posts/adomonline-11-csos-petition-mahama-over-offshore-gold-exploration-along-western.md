@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/11-csos-petition-mahama-over-offshore-gold-exploration-along-western-coast/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:25:37.000Z'
-updatedAt: '2026-12-08T09:01:00.603Z'
+updatedAt: '2026-12-08T10:09:48.884Z'
 draft: false
 ---
 

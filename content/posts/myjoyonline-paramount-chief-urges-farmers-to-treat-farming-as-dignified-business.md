@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/paramount-chief-urges-farmers-to-treat-farming-as-dignified-business/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:21:00.000Z'
-updatedAt: '2026-12-08T09:00:57.309Z'
+updatedAt: '2026-12-08T10:09:46.288Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ama-opens-recruitment-for-600-revenue-collectors-painters-ahead-of-christmas/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:47:07.000Z'
-updatedAt: '2026-12-08T09:01:00.605Z'
+updatedAt: '2026-12-08T10:09:49.409Z'
 draft: false
 ---
 

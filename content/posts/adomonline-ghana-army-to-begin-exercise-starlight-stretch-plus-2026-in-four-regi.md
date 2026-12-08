@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-army-to-begin-exercise-starlight-stretch-plus-2026-in-four-regions/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T17:00:03.000Z'
-updatedAt: '2026-12-08T09:01:01.965Z'
+updatedAt: '2026-12-08T10:09:51.035Z'
 draft: false
 ---
 

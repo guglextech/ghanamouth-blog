@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bog-celebrates-ghanas-arts-and-entertainment-heritage-on-new-gh%c2%a220-note/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T16:23:47.000Z'
-updatedAt: '2026-12-08T09:01:02.148Z'
+updatedAt: '2026-12-08T10:09:51.221Z'
 draft: false
 ---
 

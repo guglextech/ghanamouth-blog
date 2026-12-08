@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/kapor-sorry-hearts-super-clash-loss'
 sourceName: 3News
 publishedAt: '2026-12-08T05:42:00.000Z'
-updatedAt: '2026-12-08T09:01:06.187Z'
+updatedAt: '2026-12-08T10:09:54.944Z'
 draft: false
 ---
 

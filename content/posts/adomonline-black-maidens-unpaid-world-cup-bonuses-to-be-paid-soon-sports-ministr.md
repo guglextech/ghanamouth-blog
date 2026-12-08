@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/black-maidens-unpaid-world-cup-bonuses-to-be-paid-soon-sports-ministry-assures/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:53:13.000Z'
-updatedAt: '2026-12-08T09:01:00.602Z'
+updatedAt: '2026-12-08T10:09:48.560Z'
 draft: false
 ---
 

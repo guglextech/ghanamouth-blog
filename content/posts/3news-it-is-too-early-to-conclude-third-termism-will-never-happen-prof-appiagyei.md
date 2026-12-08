@@ -14,11 +14,11 @@ tags:
   - wire
   - 3news
 author: 3News via GhanaMouth
-cover: 'https://media.3news.com/safeimagekit-Prof. Kwadwo Appiagyei-Atua-1200x675.webp'
+cover: 'https://media.3news.com/Prof. Kwadwo Appiagyei Atua-1200x800.webp'
 sourceUrl: 'https://3news.com/news/too-early-conclude-third-termism-will-never-happen'
 sourceName: 3News
 publishedAt: '2026-12-08T06:59:00.000Z'
-updatedAt: '2026-12-08T09:01:04.707Z'
+updatedAt: '2026-12-08T10:09:53.560Z'
 draft: false
 ---
 
@@ -26,6 +26,6 @@ draft: false
 He argued that although President Mahama may have no personal interest in seeking another term beyond 2028, pressure from groups and individuals could potentially influence his position in the future.
 
 
-![](https://media.3news.com/safeimagekit-Prof. Kwadwo Appiagyei-Atua-1200x675.webp)
+![](https://media.3news.com/Prof. Kwadwo Appiagyei Atua-1200x800.webp)
 **Source:** [3News](https://3news.com/news/too-early-conclude-third-termism-will-never-happen)
 [Read on 3News](https://3news.com/news/too-early-conclude-third-termism-will-never-happen)

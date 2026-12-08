@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/arrested-galamsey-miner-forced-to-reclaim-over-200-football-fields-of-land-at-ntobroso/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:42:23.000Z'
-updatedAt: '2026-12-08T09:01:00.605Z'
+updatedAt: '2026-12-08T10:09:49.538Z'
 draft: false
 ---
 

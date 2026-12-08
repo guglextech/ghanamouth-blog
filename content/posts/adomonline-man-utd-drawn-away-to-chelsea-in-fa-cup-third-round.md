@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/man-utd-drawn-away-to-chelsea-in-fa-cup-third-round/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:09:42.000Z'
-updatedAt: '2026-12-08T09:01:00.604Z'
+updatedAt: '2026-12-08T10:09:49.084Z'
 draft: false
 ---
 

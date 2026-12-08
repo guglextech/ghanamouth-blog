@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/health/auditor-general-unclaimed-bodies-hospitals'
 sourceName: 3News
 publishedAt: '2026-12-08T04:34:12.000Z'
-updatedAt: '2026-12-08T09:01:06.916Z'
+updatedAt: '2026-12-08T10:09:55.627Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mahama-publicly-rejected-third-term-calls-least-three'
 sourceName: 3News
 publishedAt: '2026-12-08T06:21:38.000Z'
-updatedAt: '2026-12-08T09:01:04.777Z'
+updatedAt: '2026-12-08T10:09:53.627Z'
 draft: false
 ---
 

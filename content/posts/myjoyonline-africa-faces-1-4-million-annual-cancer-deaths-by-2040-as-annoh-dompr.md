@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/africa-faces-1-4-million-annual-cancer-deaths-by-2040-as-annoh-dompreh-leads-push-for-reforms/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T08:31:00.000Z'
-updatedAt: '2026-12-08T09:00:56.588Z'
+updatedAt: '2026-12-08T10:09:44.977Z'
 draft: false
 ---
 

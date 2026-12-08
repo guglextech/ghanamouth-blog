@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/gse-november-2026-market-value-falls'
 sourceName: 3News
 publishedAt: '2026-12-08T06:06:25.000Z'
-updatedAt: '2026-12-08T09:01:05.548Z'
+updatedAt: '2026-12-08T10:09:54.364Z'
 draft: false
 ---
 

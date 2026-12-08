@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/health/banned-pesticides-chlorpyrifos-paraquat-atrazine-ghana-farms
 sourceName: 3News
 publishedAt: '2026-12-08T06:13:21.000Z'
-updatedAt: '2026-12-08T09:01:05.148Z'
+updatedAt: '2026-12-08T10:09:53.979Z'
 draft: false
 ---
 

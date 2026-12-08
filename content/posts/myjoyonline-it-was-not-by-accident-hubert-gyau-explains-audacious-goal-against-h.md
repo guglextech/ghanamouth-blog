@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/it-was-not-by-accident-hubert-gyau-explains-audacious-goal-against-hearts/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T08:27:23.000Z'
-updatedAt: '2026-12-08T09:00:56.589Z'
+updatedAt: '2026-12-08T10:09:45.042Z'
 draft: false
 ---
 

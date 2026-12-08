@@ -27,7 +27,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kufuor-scholars-celebrate-former-president-at-88-hail-his-legacy-of-youth-development/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T08:32:16.000Z'
-updatedAt: '2026-12-08T09:00:56.587Z'
+updatedAt: '2026-12-08T10:09:44.915Z'
 draft: false
 ---
 

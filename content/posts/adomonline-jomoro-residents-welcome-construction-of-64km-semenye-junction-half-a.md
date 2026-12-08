@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/jomoro-residents-welcome-construction-of-64km-semenye-junction-half-aassini-road/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T20:17:54.000Z'
-updatedAt: '2026-12-08T09:01:01.168Z'
+updatedAt: '2026-12-08T10:09:50.261Z'
 draft: false
 ---
 

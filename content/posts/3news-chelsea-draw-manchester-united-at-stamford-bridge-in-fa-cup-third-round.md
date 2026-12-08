@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/fa-cup-third-round-draw-chelsea-man-utd'
 sourceName: 3News
 publishedAt: '2026-12-08T05:43:25.000Z'
-updatedAt: '2026-12-08T09:01:06.051Z'
+updatedAt: '2026-12-08T10:09:54.881Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/government-moves-to-boost-fish-production/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:33:00.000Z'
-updatedAt: '2026-12-08T09:00:57.183Z'
+updatedAt: '2026-12-08T10:09:46.169Z'
 draft: false
 ---
 

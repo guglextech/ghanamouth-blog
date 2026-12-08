@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/education/auditor-general-wassce-certificates-tablets'
 sourceName: 3News
 publishedAt: '2026-12-08T04:31:59.000Z'
-updatedAt: '2026-12-08T09:01:06.980Z'
+updatedAt: '2026-12-08T10:09:55.690Z'
 draft: false
 ---
 

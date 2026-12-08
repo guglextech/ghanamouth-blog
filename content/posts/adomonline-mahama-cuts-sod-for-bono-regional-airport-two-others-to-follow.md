@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-cuts-sod-for-bono-regional-airport-two-others-to-follow/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T16:43:30.000Z'
-updatedAt: '2026-12-08T09:01:02.088Z'
+updatedAt: '2026-12-08T10:09:51.160Z'
 draft: false
 ---
 

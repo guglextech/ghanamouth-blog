@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-702-750x102
 sourceUrl: 'https://www.myjoyonline.com/todays-front-pages-tuesday-december-8-2026/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T08:12:47.000Z'
-updatedAt: '2026-12-08T09:00:56.590Z'
+updatedAt: '2026-12-08T10:09:45.169Z'
 draft: false
 ---
 

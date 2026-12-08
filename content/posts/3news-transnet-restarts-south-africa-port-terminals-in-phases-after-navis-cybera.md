@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/south-africa-ports-cyber-threat-transnet'
 sourceName: 3News
 publishedAt: '2026-12-08T06:08:25.000Z'
-updatedAt: '2026-12-08T09:01:05.415Z'
+updatedAt: '2026-12-08T10:09:54.238Z'
 draft: false
 ---
 

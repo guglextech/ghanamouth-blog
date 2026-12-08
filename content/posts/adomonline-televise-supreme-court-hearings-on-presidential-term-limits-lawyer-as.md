@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/televise-supreme-court-hearings-on-presidential-term-limits-lawyer-asks-chief-justice/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:22:25.000Z'
-updatedAt: '2026-12-08T09:01:00.606Z'
+updatedAt: '2026-12-08T10:09:49.722Z'
 draft: false
 ---
 

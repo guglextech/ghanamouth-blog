@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/sawla-tuna-kalba-mp-gives-gh%c2%a220k-to-young-entrepreneur-urges-youth-to-embrace-farming/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T19:15:16.000Z'
-updatedAt: '2026-12-08T09:01:01.389Z'
+updatedAt: '2026-12-08T10:09:50.461Z'
 draft: false
 ---
 

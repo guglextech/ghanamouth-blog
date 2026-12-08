@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/annoh-dompreh-leads-pan-african-parliaments-push-to-tackle-cancer-vaccine-gaps-and-drug-abuse/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T08:45:43.000Z'
-updatedAt: '2026-12-08T09:00:56.585Z'
+updatedAt: '2026-12-08T10:09:44.778Z'
 draft: false
 ---
 

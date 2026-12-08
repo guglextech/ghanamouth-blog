@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/when-evidence-fails-to-match-allegations-against-ofori-atta-and-ernest-akore-the-osps-political-extradition-dilemma-part-2/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T06:38:00.000Z'
-updatedAt: '2026-12-08T09:01:00.889Z'
+updatedAt: '2026-12-08T10:09:49.977Z'
 draft: false
 ---
 

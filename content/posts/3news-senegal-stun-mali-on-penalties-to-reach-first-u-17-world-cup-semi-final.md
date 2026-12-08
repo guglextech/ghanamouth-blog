@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/m8g-u17-the-fifa-u-17-world-cup-trophy-1200x800.
 sourceUrl: 'https://3news.com/sports/football/u17-world-cup-semi-finals-senegal'
 sourceName: 3News
 publishedAt: '2026-12-08T05:49:25.000Z'
-updatedAt: '2026-12-08T09:01:05.735Z'
+updatedAt: '2026-12-08T10:09:54.563Z'
 draft: false
 ---
 

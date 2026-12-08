@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/bezos-consortium-liverpool-stake-approval'
 sourceName: 3News
 publishedAt: '2026-12-08T06:09:25.000Z'
-updatedAt: '2026-12-08T09:01:05.348Z'
+updatedAt: '2026-12-08T10:09:54.172Z'
 draft: false
 ---
 

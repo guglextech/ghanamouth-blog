@@ -16,7 +16,7 @@ cover: 'https://www.youtube.com/embed/yJjjfIlqpMc'
 sourceUrl: 'https://www.adomonline.com/livestream-dwaso-nsem-on-adom-fm-7/'
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:01:30.000Z'
-updatedAt: '2026-12-08T09:01:00.746Z'
+updatedAt: '2026-12-08T10:09:49.845Z'
 draft: false
 ---
 
