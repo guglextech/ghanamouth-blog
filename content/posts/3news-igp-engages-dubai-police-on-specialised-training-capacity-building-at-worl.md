@@ -21,7 +21,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/igp-engages-dubai-police-specialised-training-capacity'
 sourceName: 3News
 publishedAt: '2026-12-08T09:41:20.000Z'
-updatedAt: '2026-12-08T10:09:53.229Z'
+updatedAt: '2026-12-08T15:18:23.618Z'
 draft: false
 ---
 

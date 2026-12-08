@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/somali-ref-to-oversee-conference-league-fixture/'
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:22:02.000Z'
-updatedAt: '2026-12-08T10:09:48.954Z'
+updatedAt: '2026-12-08T15:18:20.831Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/there-are-quality-players-in-ghana-premier-league-despite-poor-pitches-ibrahim-tanko/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T09:50:20.000Z'
-updatedAt: '2026-12-08T10:09:48.407Z'
+updatedAt: '2026-12-08T15:18:20.278Z'
 draft: false
 ---
 

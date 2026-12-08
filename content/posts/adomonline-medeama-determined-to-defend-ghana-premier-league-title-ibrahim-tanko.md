@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/medeama-determined-to-defend-ghana-premier-league-title-ibrahim-tanko/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T09:37:05.000Z'
-updatedAt: '2026-12-08T10:09:48.479Z'
+updatedAt: '2026-12-08T15:18:20.362Z'
 draft: false
 ---
 

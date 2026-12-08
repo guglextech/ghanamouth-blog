@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/pochettino-criticises-premier-league-over-yoro-injury/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:59:24.000Z'
-updatedAt: '2026-12-08T10:09:49.214Z'
+updatedAt: '2026-12-08T15:18:21.172Z'
 draft: false
 ---
 

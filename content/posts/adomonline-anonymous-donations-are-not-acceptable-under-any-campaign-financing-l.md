@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/anonymous-donations-are-not-acceptable-under-any-campaign-financing-legislation-inusah-fuseini/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T10:01:33.000Z'
-updatedAt: '2026-12-08T10:09:48.219Z'
+updatedAt: '2026-12-08T15:18:20.083Z'
 draft: false
 ---
 

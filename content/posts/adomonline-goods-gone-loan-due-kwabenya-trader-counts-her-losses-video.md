@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/goods-gone-loan-due-kwabenya-trader-counts-her-losses-video/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T10:00:03.000Z'
-updatedAt: '2026-12-08T10:09:48.340Z'
+updatedAt: '2026-12-08T15:18:20.213Z'
 draft: false
 ---
 

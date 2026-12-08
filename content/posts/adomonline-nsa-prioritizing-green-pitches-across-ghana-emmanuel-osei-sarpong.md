@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/nsa-prioritizing-green-pitches-across-ghana-emmanuel-osei-sarpong/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T10:05:58.000Z'
-updatedAt: '2026-12-08T10:09:48.144Z'
+updatedAt: '2026-12-08T15:18:20.007Z'
 draft: false
 ---
 

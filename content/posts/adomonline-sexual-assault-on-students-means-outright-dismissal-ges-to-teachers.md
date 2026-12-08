@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/sexual-assault-on-students-means-outright-dismissal-ges-to-teachers/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:44:09.000Z'
-updatedAt: '2026-12-08T10:09:48.629Z'
+updatedAt: '2026-12-08T15:18:20.499Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/ama-recruits-600-revenue-collectors-painters-ahead-christmas
 sourceName: 3News
 publishedAt: '2026-12-08T09:53:49.000Z'
-updatedAt: '2026-12-08T10:09:53.163Z'
+updatedAt: '2026-12-08T15:18:23.555Z'
 draft: false
 ---
 

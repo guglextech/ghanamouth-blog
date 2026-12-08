@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ndc-numbers-push-mahama-third-term-through-referendum
 sourceName: 3News
 publishedAt: '2026-12-08T08:28:06.000Z'
-updatedAt: '2026-12-08T10:09:53.364Z'
+updatedAt: '2026-12-08T15:18:23.743Z'
 draft: false
 ---
 

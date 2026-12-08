@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/medeama-sign-defender-razak-simpson-on-two-year-deal/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:39:20.000Z'
-updatedAt: '2026-12-08T10:09:48.691Z'
+updatedAt: '2026-12-08T15:18:20.566Z'
 draft: false
 ---
 

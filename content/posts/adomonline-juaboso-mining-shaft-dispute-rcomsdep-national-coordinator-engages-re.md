@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/juaboso-mining-shaft-dispute-rcomsdep-national-coordinator-engages-residents-after-naimos-aggrieved-youth-feud/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:34:57.000Z'
-updatedAt: '2026-12-08T10:09:48.818Z'
+updatedAt: '2026-12-08T15:18:20.701Z'
 draft: false
 ---
 

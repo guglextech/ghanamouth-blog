@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/who-are-the-nine-man-city-officials-in-sham-funding-circle-of-trust/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:06:08.000Z'
-updatedAt: '2026-12-08T10:09:49.150Z'
+updatedAt: '2026-12-08T15:18:21.106Z'
 draft: false
 ---
 

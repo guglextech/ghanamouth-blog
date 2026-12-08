@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/messi-considering-future-year-by-year/'
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:12:20.000Z'
-updatedAt: '2026-12-08T10:09:49.019Z'
+updatedAt: '2026-12-08T15:18:20.895Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/mining-conference-offing-address-concerns-small-scale-miners
 sourceName: 3News
 publishedAt: '2026-12-08T09:58:22.000Z'
-updatedAt: '2026-12-08T10:09:53.095Z'
+updatedAt: '2026-12-08T15:18:23.490Z'
 draft: false
 ---
 

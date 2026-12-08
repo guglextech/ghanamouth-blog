@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/baffour-agyeman-duah-urges-ghanaians-to-end-mahama-third-term-debate-and-focus-on-development/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T08:37:58.000Z'
-updatedAt: '2026-12-08T10:09:48.756Z'
+updatedAt: '2026-12-08T15:18:20.631Z'
 draft: false
 ---
 

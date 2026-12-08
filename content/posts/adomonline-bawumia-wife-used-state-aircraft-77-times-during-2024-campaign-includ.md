@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawumia-wife-used-state-aircraft-77-times-during-2024-campaign-including-for-personal-trips-cdd-joynews-investigation/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T10:01:02.000Z'
-updatedAt: '2026-12-08T10:09:48.279Z'
+updatedAt: '2026-12-08T15:18:20.145Z'
 draft: false
 ---
 
