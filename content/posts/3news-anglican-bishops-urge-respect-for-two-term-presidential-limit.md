@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/anglican-bishops-urge-respect-two-term-presidential-limit
 sourceName: 3News
 publishedAt: '2026-12-07T20:51:43.000Z'
-updatedAt: '2026-12-08T07:19:36.667Z'
+updatedAt: '2026-12-08T09:01:07.303Z'
 draft: false
 ---
 

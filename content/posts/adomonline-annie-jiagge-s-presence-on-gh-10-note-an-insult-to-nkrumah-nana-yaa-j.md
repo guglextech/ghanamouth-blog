@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/annie-jiagges-presence-on-gh%c2%a210-note-an-insult-to-nkrumah-nana-yaa-jantuah/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T15:04:00.000Z'
-updatedAt: '2026-12-08T07:19:30.198Z'
+updatedAt: '2026-12-08T09:01:02.520Z'
 draft: false
 ---
 

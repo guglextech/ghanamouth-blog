@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/prof-gyampo-delivers-1000-exercise-books-to-his-alma-matta/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T15:28:35.000Z'
-updatedAt: '2026-12-08T07:19:29.992Z'
+updatedAt: '2026-12-08T09:01:02.338Z'
 draft: false
 ---
 

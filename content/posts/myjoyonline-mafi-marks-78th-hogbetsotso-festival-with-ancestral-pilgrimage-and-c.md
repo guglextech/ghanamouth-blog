@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mafi-marks-78th-hogbetsotso-festival-with-ancestral-pilgrimage-and-call-for-unity/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T03:27:00.000Z'
-updatedAt: '2026-12-08T07:19:24.510Z'
+updatedAt: '2026-12-08T09:00:58.007Z'
 draft: false
 ---
 

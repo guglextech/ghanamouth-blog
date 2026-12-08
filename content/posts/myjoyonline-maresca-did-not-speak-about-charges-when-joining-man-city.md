@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/maresca-did-not-speak-about-charges-when-joining-man-city/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T00:17:00.000Z'
-updatedAt: '2026-12-08T07:19:25.248Z'
+updatedAt: '2026-12-08T09:00:58.910Z'
 draft: false
 ---
 

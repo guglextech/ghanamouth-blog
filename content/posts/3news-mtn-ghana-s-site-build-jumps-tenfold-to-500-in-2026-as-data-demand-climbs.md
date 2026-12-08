@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/telecom/mtn-ghana-network-investment-tenfold'
 sourceName: 3News
 publishedAt: '2026-12-08T04:54:24.000Z'
-updatedAt: '2026-12-08T07:19:36.094Z'
+updatedAt: '2026-12-08T09:01:06.717Z'
 draft: false
 ---
 

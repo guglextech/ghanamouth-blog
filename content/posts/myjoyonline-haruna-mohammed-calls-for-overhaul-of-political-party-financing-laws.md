@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/haruna-mohammed-calls-for-overhaul-of-political-party-financing-laws/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T02:34:00.000Z'
-updatedAt: '2026-12-08T07:19:24.858Z'
+updatedAt: '2026-12-08T09:00:58.321Z'
 draft: false
 ---
 

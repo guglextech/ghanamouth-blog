@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/turkiye-foreigners-live-without-residence-permit
 sourceName: 3News
 publishedAt: '2026-12-07T19:42:21.000Z'
-updatedAt: '2026-12-08T07:19:37.027Z'
+updatedAt: '2026-12-08T09:01:07.716Z'
 draft: false
 ---
 

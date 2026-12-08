@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/prof-gyampo-gives-back-to-alma-maters-with-1000-exercise-books/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T04:50:00.000Z'
-updatedAt: '2026-12-08T07:19:24.005Z'
+updatedAt: '2026-12-08T09:00:57.496Z'
 draft: false
 ---
 

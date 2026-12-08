@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sold-your-car-update-dvla-records-or-pay-for-another-drivers-offence/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T06:40:14.000Z'
-updatedAt: '2026-12-08T07:19:23.230Z'
+updatedAt: '2026-12-08T09:00:56.760Z'
 draft: false
 ---
 
@@ -43,6 +43,8 @@ The system also allows motorists to check outstanding fines on vehicles they cur
 The Police say the measures are intended to ensure that vehicle ownership and contact records are accurate, allowing notices to reach the person legally responsible for the vehicle.
 
 Traffitech-GH became operational on November 1, 2026, as part of efforts to strengthen enforcement of road traffic laws through digital technology.
+
+This road safety campaign is brought to you by Petrosol Energies, with support from Impact Life Insurance Company, Viron Delivery Services and MCL.
 
 
 ![](https://www.myjoyonline.com/wp-content/uploads/2026/01/DVLA.jpg)

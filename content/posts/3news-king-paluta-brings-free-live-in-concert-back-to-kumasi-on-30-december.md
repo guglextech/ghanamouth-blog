@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/music/king-paluta-live-in-concert-kumasi-december-30'
 sourceName: 3News
 publishedAt: '2026-12-08T06:17:25.000Z'
-updatedAt: '2026-12-08T07:19:34.361Z'
+updatedAt: '2026-12-08T09:01:04.920Z'
 draft: false
 ---
 

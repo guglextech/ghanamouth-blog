@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-681-1024x57
 sourceUrl: 'https://www.myjoyonline.com/us-pilot-found-with-cocaine-at-heathrow-sentenced/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T01:52:00.000Z'
-updatedAt: '2026-12-08T07:19:24.983Z'
+updatedAt: '2026-12-08T09:00:58.448Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/adb-congratulates-national-best-farmer-and-all-award-winners-nationwide/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T04:16:00.000Z'
-updatedAt: '2026-12-08T07:19:24.197Z'
+updatedAt: '2026-12-08T09:00:57.696Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/china-mall-circle-fire-no-exits-hydrants'
 sourceName: 3News
 publishedAt: '2026-12-08T05:03:25.000Z'
-updatedAt: '2026-12-08T07:19:35.975Z'
+updatedAt: '2026-12-08T09:01:06.583Z'
 draft: false
 ---
 

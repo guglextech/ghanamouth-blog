@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/beyond-donations-how-kgl-is-helping-reshape-future-of-public-healthcare-in-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T04:36:00.000Z'
-updatedAt: '2026-12-08T07:19:24.066Z'
+updatedAt: '2026-12-08T09:00:57.557Z'
 draft: false
 ---
 

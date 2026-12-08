@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/soaag-shipping-charge-caps-divert-cargo'
 sourceName: 3News
 publishedAt: '2026-12-08T05:47:25.000Z'
-updatedAt: '2026-12-08T07:19:35.325Z'
+updatedAt: '2026-12-08T09:01:05.860Z'
 draft: false
 ---
 

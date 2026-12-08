@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/supercar-spectacle-postpones-second-edition-promises-bigger-2027-festival/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T07:07:47.000Z'
-updatedAt: '2026-12-08T07:19:23.137Z'
+updatedAt: '2026-12-08T09:00:56.684Z'
 draft: false
 ---
 

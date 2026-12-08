@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/crime/koforidua-momo-agents-robbed'
 sourceName: 3News
 publishedAt: '2026-12-08T05:11:25.000Z'
-updatedAt: '2026-12-08T07:19:35.852Z'
+updatedAt: '2026-12-08T09:01:06.456Z'
 draft: false
 ---
 

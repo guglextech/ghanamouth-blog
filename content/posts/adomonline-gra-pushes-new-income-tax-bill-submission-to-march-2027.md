@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gra-pushes-new-income-tax-bill-submission-to-march-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T17:40:26.000Z'
-updatedAt: '2026-12-08T07:19:29.323Z'
+updatedAt: '2026-12-08T09:01:01.649Z'
 draft: false
 ---
 

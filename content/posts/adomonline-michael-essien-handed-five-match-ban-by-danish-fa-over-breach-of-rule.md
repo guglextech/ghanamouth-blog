@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/michael-essien-handed-five-match-ban-by-danish-fa-over-breach-of-rules/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T16:45:00.000Z'
-updatedAt: '2026-12-08T07:19:29.690Z'
+updatedAt: '2026-12-08T09:01:02.027Z'
 draft: false
 ---
 

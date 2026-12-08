@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/australia-police-arrest-accountant-accused-of-spying-for-china/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T02:50:11.000Z'
-updatedAt: '2026-12-08T07:19:24.787Z'
+updatedAt: '2026-12-08T09:00:58.257Z'
 draft: false
 ---
 

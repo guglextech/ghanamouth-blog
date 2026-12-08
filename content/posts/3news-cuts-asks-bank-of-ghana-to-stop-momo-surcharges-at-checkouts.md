@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mtn-mobile-money-stand-accra-1200x900.webp'
 sourceUrl: 'https://3news.com/business/banking/cuts-bog-momo-surcharges-checkout'
 sourceName: 3News
 publishedAt: '2026-12-08T04:52:06.000Z'
-updatedAt: '2026-12-08T07:19:36.158Z'
+updatedAt: '2026-12-08T09:01:06.780Z'
 draft: false
 ---
 

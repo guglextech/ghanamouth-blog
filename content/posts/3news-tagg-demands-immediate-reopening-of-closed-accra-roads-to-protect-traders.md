@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/tagg-demands-immediate-reopening-closed-accra-roads-protect
 sourceName: 3News
 publishedAt: '2026-12-07T22:49:45.000Z'
-updatedAt: '2026-12-08T07:19:36.489Z'
+updatedAt: '2026-12-08T09:01:07.109Z'
 draft: false
 ---
 

@@ -3,9 +3,7 @@ title: Police warn motorists against fake Traffitech-GH traffic tickets
 description: >-
   The Ghana Police Service has cautioned motorists to be on the alert for
   fraudsters who may exploit the introduction of the Traffitech-GH system to
-  circulate fake traffic violation notices and demand payments. The police say
-  genuine Electronic Notices of Violation (ENVs) are sent through the official
-  sender identification, GPS-MTTD, and contain details such as the […]
+  circulate fake traffic violation notices and demand payments.
 slug: myjoyonline-police-warn-motorists-against-fake-traffitech-gh-traffic-tickets
 category: news
 tags:
@@ -19,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-warn-motorists-against-fake-traffitech-gh-traffic-tickets/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:39:01.000Z'
-updatedAt: '2026-12-08T07:19:23.633Z'
+updatedAt: '2026-12-08T09:00:57.125Z'
 draft: false
 ---
 
@@ -43,6 +41,8 @@ The Police have provided a Traffitech-GH information website, [www.traffitech-gh
 For assistance, motorists may contact the Traffitech-GH call centre on 059 692 2402 or send an email to [traffitech@police.gov.gh](mailto:traffitech@police.gov.gh).
 
 The warning comes as the automated traffic enforcement system, which became operational on November 1, 2026, introduces electronic notices and digital payment procedures for traffic offences.
+
+This road safety campaign is brought to you by Petrosol Energies, with support from Impact Life Insurance Company, Viron Delivery Services and MCL.
 
 
 ![](https://www.myjoyonline.com/wp-content/uploads/2026/09/316201770512_426a128e337347ec7585187edc467fd9_districttrafficcamerastotrafficcams_628420.jpeg)

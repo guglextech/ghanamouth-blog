@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/safeimagekit-Prof. Kwadwo Appiagyei-Atua-1200x67
 sourceUrl: 'https://3news.com/news/too-early-conclude-third-termism-will-never-happen'
 sourceName: 3News
 publishedAt: '2026-12-08T06:59:00.000Z'
-updatedAt: '2026-12-08T07:19:34.065Z'
+updatedAt: '2026-12-08T09:01:04.707Z'
 draft: false
 ---
 

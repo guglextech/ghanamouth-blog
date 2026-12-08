@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/proposed-campaign-financing-law-submitted-to-attorney-general-inusah-fuseini/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T03:35:00.000Z'
-updatedAt: '2026-12-08T07:19:24.451Z'
+updatedAt: '2026-12-08T09:00:57.945Z'
 draft: false
 ---
 

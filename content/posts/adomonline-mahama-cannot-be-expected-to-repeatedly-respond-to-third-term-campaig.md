@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-cannot-be-expected-to-repeatedly-respond-to-third-term-campaign-kwakye-ofosu/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T19:22:27.000Z'
-updatedAt: '2026-12-08T07:19:29.015Z'
+updatedAt: '2026-12-08T09:01:01.319Z'
 draft: false
 ---
 

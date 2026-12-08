@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/okada-aboboyaa-and-taxis-are-not-exempted-fromtraffitech-gh/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T04:02:27.000Z'
-updatedAt: '2026-12-08T07:19:24.322Z'
+updatedAt: '2026-12-08T09:00:57.822Z'
 draft: false
 ---
 
@@ -50,6 +50,8 @@ The handheld police device is linked to the DVLA’s driver registration databas
 Traffitech-GH became operational on November 1, 2026, initially focusing on speeding at selected locations identified as high-risk areas for road crashes.
 
 The police say the broader objective is to improve compliance with traffic laws and promote safer road use across the country.
+
+This road safety campaign is brought to you by Petrosol Energies, with support from Impact Life Insurance Company, Viron Delivery Services and MCL.
 
 
 ![](https://www.myjoyonline.com/wp-content/uploads/2026/12/1025202163611-m6itl8w331-aboboyaa-1.jpg)

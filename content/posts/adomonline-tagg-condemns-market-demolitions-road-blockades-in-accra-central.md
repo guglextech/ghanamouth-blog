@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/tagg-condemns-market-demolitions-road-blockades-in-accra-central/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T14:35:57.000Z'
-updatedAt: '2026-12-08T07:19:30.318Z'
+updatedAt: '2026-12-08T09:01:02.644Z'
 draft: false
 ---
 

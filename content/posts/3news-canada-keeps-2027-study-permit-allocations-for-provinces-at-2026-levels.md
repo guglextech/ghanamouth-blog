@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/canada-2027-study-permits-province-allocations'
 sourceName: 3News
 publishedAt: '2026-12-07T19:40:21.000Z'
-updatedAt: '2026-12-08T07:19:37.153Z'
+updatedAt: '2026-12-08T09:01:07.848Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/between-the-pulpit-and-the-presidency-when-moral-authority-meets-constitutional-authority/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T00:34:00.000Z'
-updatedAt: '2026-12-08T07:19:25.120Z'
+updatedAt: '2026-12-08T09:00:58.770Z'
 draft: false
 ---
 

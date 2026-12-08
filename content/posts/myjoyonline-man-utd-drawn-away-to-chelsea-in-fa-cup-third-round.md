@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/man-utd-drawn-away-to-chelsea-in-fa-cup-third-round/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T00:06:00.000Z'
-updatedAt: '2026-12-08T07:19:25.311Z'
+updatedAt: '2026-12-08T09:00:58.978Z'
 draft: false
 ---
 

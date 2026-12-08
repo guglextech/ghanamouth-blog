@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Avedzi-800x534.webp'
 sourceUrl: 'https://3news.com/business/economy/sec-government-considers-listing-soes-gse'
 sourceName: 3News
 publishedAt: '2026-12-08T04:35:16.000Z'
-updatedAt: '2026-12-08T07:19:36.227Z'
+updatedAt: '2026-12-08T09:01:06.854Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/past-students-of-ketasco-reunite-in-grand-style-as-dzolali-connects-sets-tone-for-ketasco75/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T20:28:07.000Z'
-updatedAt: '2026-12-08T07:19:28.842Z'
+updatedAt: '2026-12-08T09:01:01.107Z'
 draft: false
 ---
 

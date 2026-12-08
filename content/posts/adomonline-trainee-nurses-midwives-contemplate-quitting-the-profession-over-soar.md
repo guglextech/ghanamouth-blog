@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/trainee-nurses-midwives-contemplate-quitting-the-profession-over-soaring-fees-unemployment/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T17:45:13.000Z'
-updatedAt: '2026-12-08T07:19:29.193Z'
+updatedAt: '2026-12-08T09:01:01.522Z'
 draft: false
 ---
 

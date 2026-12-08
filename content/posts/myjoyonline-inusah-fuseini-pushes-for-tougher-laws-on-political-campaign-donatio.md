@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/inusah-fuseini-pushes-for-tougher-laws-on-political-campaign-donations/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T03:15:00.000Z'
-updatedAt: '2026-12-08T07:19:24.634Z'
+updatedAt: '2026-12-08T09:00:58.126Z'
 draft: false
 ---
 

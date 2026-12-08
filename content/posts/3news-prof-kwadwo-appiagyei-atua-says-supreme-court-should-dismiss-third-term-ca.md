@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/appiagyei-atua-supreme-court-dismiss-third-term-cases
 sourceName: 3News
 publishedAt: '2026-12-08T06:05:25.000Z'
-updatedAt: '2026-12-08T07:19:35.068Z'
+updatedAt: '2026-12-08T09:01:05.610Z'
 draft: false
 ---
 

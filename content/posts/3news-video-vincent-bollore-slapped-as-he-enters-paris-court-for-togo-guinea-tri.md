@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/vincent-bollore-slapped-paris-corruption-trial'
 sourceName: 3News
 publishedAt: '2026-12-07T20:20:38.000Z'
-updatedAt: '2026-12-08T07:19:36.963Z'
+updatedAt: '2026-12-08T09:01:07.635Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/oman-new-rules-foreign-workers-recruitment'
 sourceName: 3News
 publishedAt: '2026-12-07T19:41:21.000Z'
-updatedAt: '2026-12-08T07:19:37.087Z'
+updatedAt: '2026-12-08T09:01:07.785Z'
 draft: false
 ---
 

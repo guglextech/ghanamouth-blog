@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/can-nigerias-opposition-unite-to-stop-tinubu-from-winning-a-second-term/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T03:20:00.000Z'
-updatedAt: '2026-12-08T07:19:24.575Z'
+updatedAt: '2026-12-08T09:00:58.066Z'
 draft: false
 ---
 

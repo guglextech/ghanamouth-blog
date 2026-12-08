@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/women-must-shape-policy-not-just-hold-office-ecowas-parliament-speaker-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:40:00.000Z'
-updatedAt: '2026-12-08T07:19:23.565Z'
+updatedAt: '2026-12-08T09:00:57.063Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/revise-political-parties-act-to-strengthen-financial-accountability-haruna-mohammed/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T02:13:00.000Z'
-updatedAt: '2026-12-08T07:19:24.920Z'
+updatedAt: '2026-12-08T09:00:58.386Z'
 draft: false
 ---
 

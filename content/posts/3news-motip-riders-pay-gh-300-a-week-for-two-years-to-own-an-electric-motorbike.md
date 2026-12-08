@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/motip-electric-motorbike-ghs300-weekly'
 sourceName: 3News
 publishedAt: '2026-12-08T05:15:25.000Z'
-updatedAt: '2026-12-08T07:19:35.708Z'
+updatedAt: '2026-12-08T09:01:06.325Z'
 draft: false
 ---
 

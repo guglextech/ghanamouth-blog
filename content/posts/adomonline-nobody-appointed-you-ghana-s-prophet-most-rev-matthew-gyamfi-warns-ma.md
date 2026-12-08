@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/nobody-appointed-you-ghanas-prophet-most-rev-matthew-gyamfi-warns-mahama-third-term-pastors/
 sourceName: AdomOnline
 publishedAt: '2026-12-08T07:05:17.000Z'
-updatedAt: '2026-12-08T07:19:28.434Z'
+updatedAt: '2026-12-08T09:01:00.675Z'
 draft: false
 ---
 

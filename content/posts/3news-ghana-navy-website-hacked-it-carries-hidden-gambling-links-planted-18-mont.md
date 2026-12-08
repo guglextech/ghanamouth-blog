@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/ghana-navy-website-hidden-gambling-links'
 sourceName: 3News
 publishedAt: '2026-12-07T21:21:45.000Z'
-updatedAt: '2026-12-08T07:19:36.607Z'
+updatedAt: '2026-12-08T09:01:07.235Z'
 draft: false
 ---
 

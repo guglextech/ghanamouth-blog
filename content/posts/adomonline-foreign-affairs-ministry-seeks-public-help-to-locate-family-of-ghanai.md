@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/foreign-affairs-ministry-seeks-public-help-to-locate-family-of-ghanaian-in-japan/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T17:01:29.000Z'
-updatedAt: '2026-12-08T07:19:29.572Z'
+updatedAt: '2026-12-08T09:01:01.902Z'
 draft: false
 ---
 

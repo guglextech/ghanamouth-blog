@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanas-brics-partnership-to-boost-trade-investment-and-industrialisation-leciad-lecturer/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T21:10:00.000Z'
-updatedAt: '2026-12-08T07:19:28.715Z'
+updatedAt: '2026-12-08T09:01:00.962Z'
 draft: false
 ---
 

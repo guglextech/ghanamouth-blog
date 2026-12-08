@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/libya-submit-bid-to-host-2031-or-2033-africa-cup-of-nations/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T14:37:56.000Z'
-updatedAt: '2026-12-08T07:19:30.257Z'
+updatedAt: '2026-12-08T09:01:02.585Z'
 draft: false
 ---
 

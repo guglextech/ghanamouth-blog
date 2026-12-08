@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/obuasi-shts-scandal-victims-seek-court-order-to-conceal-identities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T01:24:00.000Z'
-updatedAt: '2026-12-08T07:19:25.051Z'
+updatedAt: '2026-12-08T09:00:58.674Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-07 at 22.19.18-1200x663.w
 sourceUrl: 'https://3news.com/news/mahama-holds-bilateral-talks-dutch-pm-rob-jetten'
 sourceName: 3News
 publishedAt: '2026-12-07T22:20:54.000Z'
-updatedAt: '2026-12-08T07:19:36.549Z'
+updatedAt: '2026-12-08T09:01:07.172Z'
 draft: false
 ---
 

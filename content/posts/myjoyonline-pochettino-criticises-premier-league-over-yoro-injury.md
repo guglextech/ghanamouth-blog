@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/pochettino-criticises-premier-league-over-yoro-injury/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-07T23:50:00.000Z'
-updatedAt: '2026-12-08T07:19:25.507Z'
+updatedAt: '2026-12-08T09:00:59.175Z'
 draft: false
 ---
 

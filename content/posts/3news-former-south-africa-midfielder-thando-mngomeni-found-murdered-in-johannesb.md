@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/sports/football/thando-mngomeni-south-africa-star-murdered-johannesburg
 sourceName: 3News
 publishedAt: '2026-12-08T06:11:25.000Z'
-updatedAt: '2026-12-08T07:19:34.692Z'
+updatedAt: '2026-12-08T09:01:05.218Z'
 draft: false
 ---
 

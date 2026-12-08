@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/state-must-fund-political-parties-to-demand-accountability-inusah-fuseini/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T02:53:00.000Z'
-updatedAt: '2026-12-08T07:19:24.723Z'
+updatedAt: '2026-12-08T09:00:58.190Z'
 draft: false
 ---
 

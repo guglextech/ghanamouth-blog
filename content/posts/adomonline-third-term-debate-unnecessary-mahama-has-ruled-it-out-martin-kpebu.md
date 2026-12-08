@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/third-term-debate-unnecessary-mahama-has-ruled-it-out-martin-kpebu/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T21:00:00.000Z'
-updatedAt: '2026-12-08T07:19:28.780Z'
+updatedAt: '2026-12-08T09:01:01.045Z'
 draft: false
 ---
 

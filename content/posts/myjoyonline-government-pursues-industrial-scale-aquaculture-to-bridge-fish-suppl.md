@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-pursues-industrial-scale-aquaculture-to-bridge-fish-supply-deficit/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:12:00.000Z'
-updatedAt: '2026-12-08T07:19:23.887Z'
+updatedAt: '2026-12-08T09:00:57.370Z'
 draft: false
 ---
 

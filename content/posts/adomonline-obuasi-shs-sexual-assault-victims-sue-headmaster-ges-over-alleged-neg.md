@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/obuasi-shs-sexual-assault-victims-sue-headmaster-ges-over-alleged-negligence/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T15:07:22.000Z'
-updatedAt: '2026-12-08T07:19:30.111Z'
+updatedAt: '2026-12-08T09:01:02.461Z'
 draft: false
 ---
 

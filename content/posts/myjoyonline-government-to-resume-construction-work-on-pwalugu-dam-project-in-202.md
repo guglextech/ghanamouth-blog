@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-to-resume-construction-work-on-pwalugu-dam-project-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:27:00.000Z'
-updatedAt: '2026-12-08T07:19:23.762Z'
+updatedAt: '2026-12-08T09:00:57.243Z'
 draft: false
 ---
 

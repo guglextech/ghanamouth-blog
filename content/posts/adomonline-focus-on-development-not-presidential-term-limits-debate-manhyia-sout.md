@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/focus-on-development-not-presidential-term-limits-debate-manhyia-south-mp/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T17:22:34.000Z'
-updatedAt: '2026-12-08T07:19:29.451Z'
+updatedAt: '2026-12-08T09:01:01.779Z'
 draft: false
 ---
 

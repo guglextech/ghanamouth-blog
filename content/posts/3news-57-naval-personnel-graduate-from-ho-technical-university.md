@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/education/ho-technical-university-graduates-57-naval-personnel
 sourceName: 3News
 publishedAt: '2026-12-07T20:47:15.000Z'
-updatedAt: '2026-12-08T07:19:36.728Z'
+updatedAt: '2026-12-08T09:01:07.377Z'
 draft: false
 ---
 

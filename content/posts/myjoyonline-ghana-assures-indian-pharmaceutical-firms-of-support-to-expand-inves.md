@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-assures-indian-pharmaceutical-firms-of-support-to-expand-investments/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T05:48:00.000Z'
-updatedAt: '2026-12-08T07:19:23.502Z'
+updatedAt: '2026-12-08T09:00:57.002Z'
 draft: false
 ---
 

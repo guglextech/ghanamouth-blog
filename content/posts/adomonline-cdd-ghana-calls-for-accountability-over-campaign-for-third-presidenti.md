@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/cdd-ghana-calls-for-accountability-over-campaign-for-third-presidential-term-for-mahama/
 sourceName: AdomOnline
 publishedAt: '2026-12-07T17:42:36.000Z'
-updatedAt: '2026-12-08T07:19:29.252Z'
+updatedAt: '2026-12-08T09:01:01.587Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/anonymous-donations-are-not-acceptable-under-any-campaign-financing-legislation-inusah-fuseini/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-08T03:53:00.000Z'
-updatedAt: '2026-12-08T07:19:24.385Z'
+updatedAt: '2026-12-08T09:00:57.885Z'
 draft: false
 ---
 

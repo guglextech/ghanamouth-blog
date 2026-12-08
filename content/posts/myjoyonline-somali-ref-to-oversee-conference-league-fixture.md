@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/06/image-1182.png'
 sourceUrl: 'https://www.myjoyonline.com/somali-ref-to-oversee-conference-league-fixture/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-07T23:58:00.000Z'
-updatedAt: '2026-12-08T07:19:25.374Z'
+updatedAt: '2026-12-08T09:00:59.046Z'
 draft: false
 ---
 

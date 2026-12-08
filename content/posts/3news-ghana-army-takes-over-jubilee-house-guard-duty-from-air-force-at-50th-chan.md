@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghana-army-takes-over-jubilee-house-guard-duties'
 sourceName: 3News
 publishedAt: '2026-12-07T20:38:19.000Z'
-updatedAt: '2026-12-08T07:19:36.903Z'
+updatedAt: '2026-12-08T09:01:07.566Z'
 draft: false
 ---
 

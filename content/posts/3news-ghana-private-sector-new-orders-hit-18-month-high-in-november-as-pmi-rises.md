@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/ghana-pmi-november-2026-new-orders'
 sourceName: 3News
 publishedAt: '2026-12-08T05:09:20.000Z'
-updatedAt: '2026-12-08T07:19:35.912Z'
+updatedAt: '2026-12-08T09:01:06.521Z'
 draft: false
 ---
 

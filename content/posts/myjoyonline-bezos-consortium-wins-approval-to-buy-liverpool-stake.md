@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bezos-consortium-wins-approval-to-buy-liverpool-stake/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-07T23:38:00.000Z'
-updatedAt: '2026-12-08T07:19:25.572Z'
+updatedAt: '2026-12-08T09:00:59.244Z'
 draft: false
 ---
 
