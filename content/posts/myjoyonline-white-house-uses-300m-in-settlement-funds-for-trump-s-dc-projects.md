@@ -1,0 +1,91 @@
+---
+title: White House uses $300m in settlement funds for Trump’s DC projects
+description: >-
+  The Trump administration has used over $300m (£230m) in legal settlement
+  payments to help fund Donald Trump's large-scale "beautification" projects in
+  Washington DC, officials have confirmed.
+slug: myjoyonline-white-house-uses-300m-in-settlement-funds-for-trump-s-dc-projects
+category: news
+tags:
+  - ghana
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/11/image-865-1024x576.png'
+sourceUrl: >-
+  https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-07T22:19:29.000Z'
+updatedAt: '2026-12-08T07:19:26.080Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/). Full feed content with attribution.
+The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump’s large-scale “beautification” projects in Washington DC, officials have confirmed.
+
+Among the sources of funds was TikTok, which agreed in August to [pay $400m to settle a lawsuit](https://www.bbc.com/news/articles/cwyr0l45xjro) alleging it violated children’s privacy.
+
+Vice-President JD Vance on Monday justified the move, saying the administration saw the money as being used to “benefit” the American people. But legal ethics experts have described it as unusual and largely without precedent.
+
+It comes as President Trump pursues a number of large-scale projects in and around the US capital.
+
+These projects, which include a massive new White House ballroom and a planned 250ft (76m) “Triumphal Arch” near Arlington National Cemetery in Virginia, have been undertaken outside the congressional appropriations process, including with private donations from prominent US companies.
+
+Such payments as that made by TikTok usually go to the US Treasury, where Congress controls how they are spent, or to those who have been harmed.
+
+Citing anonymous sources familiar with the decision, the Washington Post reported that the administration’s decision to use settlement funds came after Trump directed administration officials to find additional funding sources for the projects.
+
+A White House official told the BBC that the use of settlement funds was “thoroughly vetted and found to be legal” by the justice department (DOJ).
+
+In a statement to the Washington Post, a DOJ spokesperson told “this is not the first settlement that has resulted in a public gift to DC beautification”.
+
+A department spokesperson also told the BBC that the settlement “was done in accordance with the laws set by Congress” and that it is common for settlement money to go to the treasury.
+
+The spokesperson also denied that any of the money would be used for Trump’s Triumphal Arch project.
+
+An internal DOJ memo from September seen by the BBC noted that longstanding department policy has permitted settlement agreements that include payments to federal agencies that are not parties to particular settlements, provided they “ensure the betterment of the American people.”
+
+Speaking at an unrelated news conference in Washington on Monday, Vance was specifically asked about the $300m from the social media company and said: “We’ve invested a lot of resources in ensuring that DC is a safe place for people from all walks of life….because this is ultimately their capital.”
+
+“We did, I think, generously create a kind of mechanism to ensure that American tax dollars didn’t have to go into that effort,” he added.
+
+“We were able to do it with some of the money that came in through the TikTok settlement.”
+
+Attorney General Todd Blanche called questions about the legality of using the money “absurd” and pushed back on suggestions that the money was used in secret.
+
+“The nature of settlements have to be confidential. The settlement itself is not confidential, but the settlement discussions are confidential, and that’s in every single case,” he said, adding that “we do it all the time.”
+
+A spokesperson for the Department of the Interior – which reportedly received the TikTok settlement money into an account managed by the Treasury Department – said “these funds – at no cost to taxpayers – will support the historic effort to make DC safer and more beautiful than ever before”.
+
+[![](https://ichef.bbci.co.uk/news/480/cpsprodpb/ed63/live/a452f220-f279-11f1-afc8-1fa1277e7603.jpg.webp)](https://ichef.bbci.co.uk/news/480/cpsprodpb/ed63/live/a452f220-f279-11f1-afc8-1fa1277e7603.jpg.webp)A “Triumphal Arch” near Arlington National Cemetery in Virginia is among Trump’s planned construction projects[https://ichef.bbci.co.uk/news/480/cpsprodpb/ed63/live/a452f220-f279-11f1-afc8-1fa1277e7603.jpg.webp](https://ichef.bbci.co.uk/news/480/cpsprodpb/ed63/live/a452f220-f279-11f1-afc8-1fa1277e7603.jpg.webp)
+
+Despite the administration’s public assurance that the use of the funds is legal, it has already prompted questions from Democrats and legal ethics scholars.
+
+Washington state Senator Patty Murray – the top Democrat on the Senate Appropriations Committee – told the New York Times she believes Trump appears to be “stealing” funds that should be overseen by Congress.
+
+“The American people deserve immediate answers about why a $400m penalty for violating children’s privacy is being looted to fund Trump’s ridiculous arch, what exactly TikTok knew about this insanely corrupt scheme and why it was all hidden from the public,” Murray said.
+
+“The Constitution is crystal clear: not a dollar leaves the Treasury unless Congress says so,” she added.
+
+Cassandra Burke Robertson, a law professor and the director of the Center for Professional Ethics at Case Western Reserve University in Ohio, told the BBC the move is “troubling from both a legal and ethical perspective”.
+
+“I wouldn’t be surprised to see it ultimately result in litigation,” she said.
+
+According to Robertson, the money is “not a true gift or voluntary donation”, as the settlement deal required that the government give up its right to pursue a legal claim in exchange for the monetary settlement.
+
+Once the funds are with the treasury department, Robertson said she would expect that a longstanding federal law known as the Miscellaneous Receipts Act would control how it can be spent.
+
+“My understanding is certainly that a Congressional appropriation would be needed,” she added. “I do not understand the argument that a side agreement could direct the funds to a Park Service donation account, especially because this is not a gift or voluntary donation.”
+
+“Especially with the change in Congress in January, I would certainly expect the new Congress to contest its expenditure for this purpose,” Robertson said.
+
+Two settlement agreements reached during the Obama administration in 2013 and 2014 required that financial institutions make donations to non-profits aimed at consumer relief.
+
+Those agreements, however, were significantly different than the Trump administration’s, according to Robertson.
+
+“That was both related to the topic of the litigation and required payment to outside nonprofits, not to discretionary executive spending,” she said. “And also, those settlements were roundly criticised by Republicans at the time.”
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/11/image-865-1024x576.png)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/)
