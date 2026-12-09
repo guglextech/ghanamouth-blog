@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/papillon-kempinski-accra-christmas-1200x800.webp
 sourceUrl: 'https://3news.com/lifestyle/food-drink/accra-family-restaurants-christmas-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T12:00:04.000Z'
-updatedAt: '2026-12-09T16:00:06.590Z'
+updatedAt: '2026-12-09T16:09:13.922Z'
 draft: false
 ---
 

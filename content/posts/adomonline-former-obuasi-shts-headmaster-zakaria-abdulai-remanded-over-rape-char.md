@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/former-obuasi-shts-headmaster-zakaria-abdulai-remanded-over-rape-charge/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T15:24:34.000Z'
-updatedAt: '2026-12-09T16:00:04.978Z'
+updatedAt: '2026-12-09T16:09:04.818Z'
 draft: false
 ---
 

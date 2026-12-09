@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/Atchulo Abdul Baki-800x482.webp'
 sourceUrl: 'https://3news.com/news/ndc-must-justify-overwhelming-2024-mandate-no-excuses'
 sourceName: 3News
 publishedAt: '2026-12-09T15:40:03.000Z'
-updatedAt: '2026-12-09T16:00:06.576Z'
+updatedAt: '2026-12-09T16:09:11.450Z'
 draft: false
 ---
 

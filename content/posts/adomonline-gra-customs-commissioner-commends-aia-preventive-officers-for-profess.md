@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/gra-customs-commissioner-commends-aia-preventive-officers-for-professionalism-and-excellent-service/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T11:47:29.000Z'
-updatedAt: '2026-12-09T16:00:04.988Z'
+updatedAt: '2026-12-09T16:09:06.083Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/obuasi-shts-scandal-demoted-girls-education-officer-sat-on-regional-committee-that-commended-headmaster/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T08:50:42.000Z'
-updatedAt: '2026-12-09T16:00:04.996Z'
+updatedAt: '2026-12-09T16:09:07.322Z'
 draft: false
 ---
 

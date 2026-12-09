@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ecg-completes-199-of-348-power-improvement-projects-in-tema/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T10:00:04.000Z'
-updatedAt: '2026-12-09T16:00:04.993Z'
+updatedAt: '2026-12-09T16:09:06.772Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: /default_featured.png
 sourceUrl: 'https://3news.com/opinion/cartoon/daily-cartoon-wednesday-december-09-tilapia'
 sourceName: 3News
 publishedAt: '2026-12-09T15:09:27.000Z'
-updatedAt: '2026-12-09T16:00:06.579Z'
+updatedAt: '2026-12-09T16:09:11.813Z'
 draft: false
 ---
 

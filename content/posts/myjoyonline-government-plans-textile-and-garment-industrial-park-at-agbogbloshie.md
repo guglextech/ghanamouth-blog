@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-plans-textile-and-garment-industrial-park-at-agbogbloshie/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:07:47.000Z'
-updatedAt: '2026-12-09T16:00:01.893Z'
+updatedAt: '2026-12-09T16:09:01.990Z'
 draft: false
 ---
 

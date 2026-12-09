@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/8545af654abe4c3f9ed83c25a6a01446-800x653.webp'
 sourceUrl: 'https://3news.com/sports/karela-united-part-ways-head-coach-amadu-nurudeen'
 sourceName: 3News
 publishedAt: '2026-12-09T12:44:43.000Z'
-updatedAt: '2026-12-09T16:00:06.585Z'
+updatedAt: '2026-12-09T16:09:12.883Z'
 draft: false
 ---
 

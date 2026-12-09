@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/goldbod-steps-up-dollar-supply-to-ease-pressure-on-cedi-targets-additional-120m-sale/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T07:46:13.000Z'
-updatedAt: '2026-12-09T16:00:04.999Z'
+updatedAt: '2026-12-09T16:09:08.002Z'
 draft: false
 ---
 

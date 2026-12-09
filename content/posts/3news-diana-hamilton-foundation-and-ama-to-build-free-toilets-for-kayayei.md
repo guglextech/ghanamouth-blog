@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/ama-diana-hamilton-tuesday-market-1200x675.webp'
 sourceUrl: 'https://3news.com/news/diana-hamilton-foundation-ama-kayayei-toilets'
 sourceName: 3News
 publishedAt: '2026-12-09T11:18:12.000Z'
-updatedAt: '2026-12-09T16:00:06.593Z'
+updatedAt: '2026-12-09T16:09:14.697Z'
 draft: false
 ---
 

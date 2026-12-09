@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/the-process-is-too-slow-hawa-koomson-on-obuasi-shts-case/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T10:53:21.000Z'
-updatedAt: '2026-12-09T16:00:04.991Z'
+updatedAt: '2026-12-09T16:09:06.496Z'
 draft: false
 ---
 

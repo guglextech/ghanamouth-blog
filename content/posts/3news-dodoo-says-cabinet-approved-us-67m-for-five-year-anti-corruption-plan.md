@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/francis-dodoo-anti-corruption-adviser-640x420.we
 sourceUrl: 'https://3news.com/news/politics/dodoo-neacap-67-million-ethics-commission'
 sourceName: 3News
 publishedAt: '2026-12-09T11:32:48.000Z'
-updatedAt: '2026-12-09T16:00:06.592Z'
+updatedAt: '2026-12-09T16:09:14.474Z'
 draft: false
 ---
 

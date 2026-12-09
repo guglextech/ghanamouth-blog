@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cdkn-ghana-country-lead-wins-awards-at-2026-esg-and-sustainability-awards-africa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:33:40.000Z'
-updatedAt: '2026-12-09T16:00:01.883Z'
+updatedAt: '2026-12-09T16:09:00.080Z'
 draft: false
 ---
 

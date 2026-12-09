@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/sahadatu-ali-eduwatch-tv3-760x420.webp'
 sourceUrl: 'https://3news.com/news/eduwatch-obuasi-shts-safeguarding-gaps'
 sourceName: 3News
 publishedAt: '2026-12-09T12:44:37.000Z'
-updatedAt: '2026-12-09T16:00:06.586Z'
+updatedAt: '2026-12-09T16:09:12.955Z'
 draft: false
 ---
 

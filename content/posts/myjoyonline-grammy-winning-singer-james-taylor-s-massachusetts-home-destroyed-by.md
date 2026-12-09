@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/grammy-winning-singer-james-taylors-massachusetts-home-destroyed-by-fire/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:50:37.000Z'
-updatedAt: '2026-12-09T16:00:01.887Z'
+updatedAt: '2026-12-09T16:09:00.716Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/conduct-of-public-officers-bill-will-strengthen-asset-checks-sanctions-ayine/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T13:24:20.000Z'
-updatedAt: '2026-12-09T16:00:01.895Z'
+updatedAt: '2026-12-09T16:09:02.704Z'
 draft: false
 ---
 

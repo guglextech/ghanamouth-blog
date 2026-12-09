@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/Prof. Opoku Antwi-1200x773.webp'
 sourceUrl: 'https://3news.com/news/obuasi-shts-sanctions-leadership-expert-explains-why'
 sourceName: 3News
 publishedAt: '2026-12-09T11:38:09.000Z'
-updatedAt: '2026-12-09T16:00:06.592Z'
+updatedAt: '2026-12-09T16:09:14.404Z'
 draft: false
 ---
 

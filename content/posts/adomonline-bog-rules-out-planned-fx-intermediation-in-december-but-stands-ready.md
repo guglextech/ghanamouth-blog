@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/bog-rules-out-planned-fx-intermediation-in-december-but-stands-ready-to-curb-volatility/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T07:43:12.000Z'
-updatedAt: '2026-12-09T16:00:05.000Z'
+updatedAt: '2026-12-09T16:09:08.140Z'
 draft: false
 ---
 

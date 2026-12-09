@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/russian-film-festival-ends-in-accra-with-calls-for-ghana-russia-film-partnerships/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:43:33.000Z'
-updatedAt: '2026-12-09T16:00:01.888Z'
+updatedAt: '2026-12-09T16:09:00.930Z'
 draft: false
 ---
 

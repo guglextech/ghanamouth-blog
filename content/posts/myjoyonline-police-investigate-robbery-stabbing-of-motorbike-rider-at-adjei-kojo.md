@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-investigate-robbery-stabbing-of-motorbike-rider-at-adjei-kojo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:33:43.000Z'
-updatedAt: '2026-12-09T16:00:01.890Z'
+updatedAt: '2026-12-09T16:09:01.285Z'
 draft: false
 ---
 

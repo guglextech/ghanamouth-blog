@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/politics/gacc-witness-protection-agency-anti-corruption-day
 sourceName: 3News
 publishedAt: '2026-12-09T11:23:49.000Z'
-updatedAt: '2026-12-09T16:00:06.592Z'
+updatedAt: '2026-12-09T16:09:14.623Z'
 draft: false
 ---
 

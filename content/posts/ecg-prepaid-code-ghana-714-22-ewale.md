@@ -13,7 +13,7 @@ tags:
   - shortcode
   - ussd
 author: GhanaMouth Desk
-cover: 'https://images.unsplash.com/photo-1558449028-b53a1268ecf3?auto=format&fit=crop&w=1200&q=80'
+cover: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/ecg-prepaid-code'
 sourceName: eWale
 publishedAt: '2026-12-04T07:14:00.000Z'

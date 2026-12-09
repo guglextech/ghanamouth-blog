@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/being-first-to-register-land-does-not-necessarily-make-you-the-owner-supreme-court-rules/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:17:07.000Z'
-updatedAt: '2026-12-09T16:00:01.892Z'
+updatedAt: '2026-12-09T16:09:01.687Z'
 draft: false
 ---
 

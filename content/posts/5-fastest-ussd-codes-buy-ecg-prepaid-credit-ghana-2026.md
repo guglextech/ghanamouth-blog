@@ -13,7 +13,7 @@ tags:
   - ecg top up
   - ewale
 author: GhanaMouth Desk
-cover: 'https://images.unsplash.com/photo-1558449028-b53a1268ecf3?auto=format&fit=crop&w=1200&q=80'
+cover: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/ecg-prepaid-code'
 sourceName: eWale
 publishedAt: '2026-12-09T16:00:00.000Z'

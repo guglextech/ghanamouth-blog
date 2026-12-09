@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/activate-project-invests-over-gh%c2%a23-8m-in-damongo-agricultural-college-to-boost-youth-agribusiness-and-skills-development/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:16:27.000Z'
-updatedAt: '2026-12-09T16:00:01.884Z'
+updatedAt: '2026-12-09T16:09:00.322Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/anomabo-beach-resort-beachfront-1200x675.webp'
 sourceUrl: 'https://3news.com/lifestyle/travel-leisure/ghana-beach-resorts-holiday-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T11:48:36.000Z'
-updatedAt: '2026-12-09T16:00:06.591Z'
+updatedAt: '2026-12-09T16:09:14.197Z'
 draft: false
 ---
 

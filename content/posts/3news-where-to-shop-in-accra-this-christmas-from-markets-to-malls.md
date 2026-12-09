@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/makola-market-street-accra-1200x800.webp'
 sourceUrl: 'https://3news.com/lifestyle/style/where-to-shop-accra-christmas-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T11:53:45.000Z'
-updatedAt: '2026-12-09T16:00:06.590Z'
+updatedAt: '2026-12-09T16:09:14.060Z'
 draft: false
 ---
 

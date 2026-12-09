@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/attorney-general-ayine-neacap-lifestyle-audit'
 sourceName: 3News
 publishedAt: '2026-12-09T12:26:05.000Z'
-updatedAt: '2026-12-09T16:00:06.588Z'
+updatedAt: '2026-12-09T16:09:13.495Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ag-outlines-5-measures-to-strengthen-ghanas-anti-corruption-fight/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:37:35.000Z'
-updatedAt: '2026-12-09T16:00:01.889Z'
+updatedAt: '2026-12-09T16:09:01.135Z'
 draft: false
 ---
 

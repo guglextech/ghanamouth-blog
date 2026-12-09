@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/travel-leisure/volta-region-weekend-guide-december-2026
 sourceName: 3News
 publishedAt: '2026-12-09T11:57:20.000Z'
-updatedAt: '2026-12-09T16:00:06.590Z'
+updatedAt: '2026-12-09T16:09:13.990Z'
 draft: false
 ---
 

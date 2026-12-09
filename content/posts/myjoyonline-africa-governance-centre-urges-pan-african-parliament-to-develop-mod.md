@@ -30,7 +30,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/africa-governance-centre-urges-pan-african-parliament-to-develop-model-law-on-conflict-prevention/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:54:53.000Z'
-updatedAt: '2026-12-09T16:00:01.877Z'
+updatedAt: '2026-12-09T16:08:59.904Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gacc-urges-government-to-operationalise-witness-protection-agency-to-strengthen-anti-corruption-fight/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T12:47:44.000Z'
-updatedAt: '2026-12-09T16:00:01.897Z'
+updatedAt: '2026-12-09T16:09:03.142Z'
 draft: false
 ---
 

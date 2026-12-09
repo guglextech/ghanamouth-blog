@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/they-exposed-alleged-corruption-now-two-nigerian-journalists-face-prison/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T13:34:23.000Z'
-updatedAt: '2026-12-09T16:00:01.894Z'
+updatedAt: '2026-12-09T16:09:02.469Z'
 draft: false
 ---
 

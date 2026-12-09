@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/men-can-apply-womens-development-bank-opens-recruitment-for-multiple-roles/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:24:26.000Z'
-updatedAt: '2026-12-09T16:00:01.891Z'
+updatedAt: '2026-12-09T16:09:01.488Z'
 draft: false
 ---
 

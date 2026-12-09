@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/hawa-koomson-defends-appeal-to-muslims-to-back-bawumia/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T11:25:34.000Z'
-updatedAt: '2026-12-09T16:00:04.989Z'
+updatedAt: '2026-12-09T16:09:06.291Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/mowag-raises-alarm-over-bodies-kept-on-floors-upright-in-some-mortuaries/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T10:14:39.000Z'
-updatedAt: '2026-12-09T16:00:04.992Z'
+updatedAt: '2026-12-09T16:09:06.702Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/tema-police-nab-three-over-gh%c2%a268000-armed-robbery-recover-vehicle-and-phone/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T14:20:26.000Z'
-updatedAt: '2026-12-09T16:00:04.982Z'
+updatedAt: '2026-12-09T16:09:05.314Z'
 draft: false
 ---
 

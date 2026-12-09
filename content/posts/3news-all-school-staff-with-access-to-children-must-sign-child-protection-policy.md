@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/Dzimega-1200x687.webp'
 sourceUrl: 'https://3news.com/news/all-school-staff-access-children-must-sign-child'
 sourceName: 3News
 publishedAt: '2026-12-09T15:48:44.000Z'
-updatedAt: '2026-12-09T16:00:06.576Z'
+updatedAt: '2026-12-09T16:09:11.310Z'
 draft: false
 ---
 

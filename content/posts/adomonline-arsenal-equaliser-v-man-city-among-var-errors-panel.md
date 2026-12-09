@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/arsenal-equaliser-v-man-city-among-var-errors-panel/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T08:00:00.000Z'
-updatedAt: '2026-12-09T16:00:04.997Z'
+updatedAt: '2026-12-09T16:09:07.659Z'
 draft: false
 ---
 

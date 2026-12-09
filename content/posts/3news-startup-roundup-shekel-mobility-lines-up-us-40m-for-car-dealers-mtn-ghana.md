@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/shekel-mobility-40m-announcement-1200x471.webp'
 sourceUrl: 'https://3news.com/business/startups/startup-roundup-9-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T13:18:16.000Z'
-updatedAt: '2026-12-09T16:00:06.581Z'
+updatedAt: '2026-12-09T16:09:12.154Z'
 draft: false
 ---
 

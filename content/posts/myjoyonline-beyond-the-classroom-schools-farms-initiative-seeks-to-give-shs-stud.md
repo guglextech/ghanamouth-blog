@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/beyond-the-classroom-schools-farms-initiative-seeks-to-give-shs-students-an-alternative-to-galamsey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:48:43.000Z'
-updatedAt: '2026-12-09T16:00:01.888Z'
+updatedAt: '2026-12-09T16:09:00.783Z'
 draft: false
 ---
 

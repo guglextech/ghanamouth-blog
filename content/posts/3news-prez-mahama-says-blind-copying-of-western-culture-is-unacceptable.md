@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mahama-western-culture-made-in-africa-festival'
 sourceName: 3News
 publishedAt: '2026-12-09T12:53:08.000Z'
-updatedAt: '2026-12-09T16:00:06.585Z'
+updatedAt: '2026-12-09T16:09:12.813Z'
 draft: false
 ---
 

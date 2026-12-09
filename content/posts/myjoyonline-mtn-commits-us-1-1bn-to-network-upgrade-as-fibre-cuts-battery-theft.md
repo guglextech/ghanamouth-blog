@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mtn-commits-us1-1bn-to-network-upgrade-as-fibre-cuts-battery-theft-disrupt-services/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:05:56.000Z'
-updatedAt: '2026-12-09T16:00:01.893Z'
+updatedAt: '2026-12-09T16:09:02.054Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/felix-kwakye-ofosu-tv3-studio-640x480.webp'
 sourceUrl: 'https://3news.com/business/banking/womens-development-bank-recruitment-adverts'
 sourceName: 3News
 publishedAt: '2026-12-09T11:28:32.000Z'
-updatedAt: '2026-12-09T16:00:06.592Z'
+updatedAt: '2026-12-09T16:09:14.549Z'
 draft: false
 ---
 

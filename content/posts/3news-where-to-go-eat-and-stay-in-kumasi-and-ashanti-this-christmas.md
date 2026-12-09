@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/manhyia-palace-museum-kumasi-1200x800.webp'
 sourceUrl: 'https://3news.com/lifestyle/travel-leisure/kumasi-ashanti-holiday-guide-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T12:32:28.000Z'
-updatedAt: '2026-12-09T16:00:06.587Z'
+updatedAt: '2026-12-09T16:09:13.271Z'
 draft: false
 ---
 

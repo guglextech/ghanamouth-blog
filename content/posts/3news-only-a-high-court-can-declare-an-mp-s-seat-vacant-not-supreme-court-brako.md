@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/only-high-court-can-declare-mps-seat-vacant'
 sourceName: 3News
 publishedAt: '2026-12-09T15:14:08.000Z'
-updatedAt: '2026-12-09T16:00:06.579Z'
+updatedAt: '2026-12-09T16:09:11.744Z'
 draft: false
 ---
 

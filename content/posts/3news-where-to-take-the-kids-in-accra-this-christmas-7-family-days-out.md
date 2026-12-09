@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/kwame-nkrumah-memorial-park-accra-1200x800.webp'
 sourceUrl: 'https://3news.com/lifestyle/travel-leisure/family-days-out-accra-holidays-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T11:46:38.000Z'
-updatedAt: '2026-12-09T16:00:06.591Z'
+updatedAt: '2026-12-09T16:09:14.267Z'
 draft: false
 ---
 

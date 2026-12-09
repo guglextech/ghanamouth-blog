@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawku-west-dce-admits-seizure-of-best-female-farmers-motorcycle-was-improper/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T07:40:15.000Z'
-updatedAt: '2026-12-09T16:00:05.000Z'
+updatedAt: '2026-12-09T16:09:08.206Z'
 draft: false
 ---
 

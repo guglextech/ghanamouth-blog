@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govts-commitment-to-fighting-corruption-is-not-mere-rhetoric-attorney-general/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T12:45:11.000Z'
-updatedAt: '2026-12-09T16:00:01.903Z'
+updatedAt: '2026-12-09T16:09:03.285Z'
 draft: false
 ---
 

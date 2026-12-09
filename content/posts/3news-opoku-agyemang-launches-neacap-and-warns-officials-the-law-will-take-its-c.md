@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/vice-president-opoku-agyemang-neacap-launch-speech
 sourceName: 3News
 publishedAt: '2026-12-09T12:56:16.000Z'
-updatedAt: '2026-12-09T16:00:06.585Z'
+updatedAt: '2026-12-09T16:09:12.744Z'
 draft: false
 ---
 

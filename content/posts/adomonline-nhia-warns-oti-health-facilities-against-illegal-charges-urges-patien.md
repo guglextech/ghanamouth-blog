@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/nhia-warns-oti-health-facilities-against-illegal-charges-urges-patients-to-demand-receipts/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T09:48:11.000Z'
-updatedAt: '2026-12-09T16:00:04.993Z'
+updatedAt: '2026-12-09T16:09:06.909Z'
 draft: false
 ---
 

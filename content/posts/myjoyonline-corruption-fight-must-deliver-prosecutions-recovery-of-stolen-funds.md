@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/corruption-fight-must-deliver-prosecutions-recovery-of-stolen-funds-eu-ambassador/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T12:41:28.000Z'
-updatedAt: '2026-12-09T16:00:01.903Z'
+updatedAt: '2026-12-09T16:09:03.357Z'
 draft: false
 ---
 

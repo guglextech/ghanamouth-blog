@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/eriksen-retires-months-after-second-collapse-on-pitch/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T08:00:00.000Z'
-updatedAt: '2026-12-09T16:00:04.998Z'
+updatedAt: '2026-12-09T16:09:07.728Z'
 draft: false
 ---
 

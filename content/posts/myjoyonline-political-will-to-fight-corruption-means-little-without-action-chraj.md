@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/political-will-to-fight-corruption-means-little-without-action-chraj-commissioner/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T12:58:16.000Z'
-updatedAt: '2026-12-09T16:00:01.896Z'
+updatedAt: '2026-12-09T16:09:02.927Z'
 draft: false
 ---
 

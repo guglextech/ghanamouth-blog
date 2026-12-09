@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-launches-maiden-national-stem-day-ahead-of-february-6-solar-eclipse/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T09:12:19.000Z'
-updatedAt: '2026-12-09T16:00:04.994Z'
+updatedAt: '2026-12-09T16:09:07.112Z'
 draft: false
 ---
 
