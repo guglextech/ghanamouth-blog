@@ -14,7 +14,7 @@ tags:
   - "*714*22#"
   - waec
 author: GhanaMouth Desk
-cover: 'https://images.unsplash.com/photo-1427504496430-9b6a6d65fc7e?auto=format&fit=crop&w=1200&q=80'
+cover: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/blogs/buy-waec-result-checker-momo-ghana-2026'
 sourceName: eWale
 publishedAt: '2026-12-09T17:30:00.000Z'

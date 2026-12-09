@@ -15,7 +15,7 @@ tags:
   - ewale
   - "*714*22#"
 author: GhanaMouth Desk
-cover: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80'
+cover: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/blogs/how-to-buy-bece-result-checker'
 sourceName: eWale
 publishedAt: '2026-12-09T17:35:00.000Z'
