@@ -11,6 +11,8 @@ tags:
   - meter token
   - ewale
   - ecg top up
+  - load prepaid meter
+  - "*714*22#"
 author: GhanaMouth Desk
 cover: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/ecg-prepaid-code'

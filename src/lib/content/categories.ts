@@ -14,7 +14,8 @@ export const categoryCatalog: Omit<Category, "posts">[] = [
   {
     slug: "lifestyle",
     name: "Lifestyle",
-    description: "Relationships and the rhythms of everyday living.",
+    description:
+      "Everyday Ghana living — relationships, ECG prepaid top-up guides, USSD shortcodes, and practical how-tos.",
   },
   {
     slug: "sports",

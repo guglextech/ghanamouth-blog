@@ -1,9 +1,68 @@
 import type { Article } from "@/lib/content/types";
 import { categoryLabel } from "@/lib/content/categories";
-import { SITE_NAME, siteUrl } from "@/lib/site";
+import { SITE_NAME, SITE_TAGLINE, siteUrl } from "@/lib/site";
+
+export function organizationJsonLd() {
+  const url = siteUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    name: SITE_NAME,
+    alternateName: ["Ghana Mouth", "ghanamouth"],
+    url,
+    description: SITE_TAGLINE,
+    publishingPrinciples: `${url}/`,
+    sameAs: [],
+    areaServed: {
+      "@type": "Country",
+      name: "Ghana",
+    },
+    knowsAbout: [
+      "Ghana news",
+      "ECG prepaid",
+      "ECG top up",
+      "USSD shortcodes",
+      "WAEC results",
+      "Ghana lifestyle",
+    ],
+  };
+}
+
+export function websiteJsonLd() {
+  const url = siteUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url,
+    description: SITE_TAGLINE,
+    inLanguage: "en-GH",
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url,
+    },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${url}/?q={search_term_string}`,
+      "query-input": "required name=search_term_string",
+    },
+  };
+}
 
 export function articleJsonLd(article: Article, path = `/post/${article.slug}`) {
   const url = `${siteUrl()}${path}`;
+  const keywords = Array.from(
+    new Set(
+      [
+        ...article.tags,
+        categoryLabel(article.category),
+        "Ghana",
+        SITE_NAME,
+      ].filter(Boolean),
+    ),
+  );
+
   return {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
@@ -17,14 +76,22 @@ export function articleJsonLd(article: Article, path = `/post/${article.slug}`) 
       name: article.author,
     },
     publisher: {
-      "@type": "Organization",
+      "@type": "NewsMediaOrganization",
       name: SITE_NAME,
       url: siteUrl(),
     },
-    mainEntityOfPage: url,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url,
+    },
     articleSection: categoryLabel(article.category),
-    keywords: article.tags.join(", "),
+    keywords: keywords.join(", "),
     inLanguage: "en-GH",
+    isAccessibleForFree: true,
     url,
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: [".article-title", ".article-dek"],
+    },
   };
 }

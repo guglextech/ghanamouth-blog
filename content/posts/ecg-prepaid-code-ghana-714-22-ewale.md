@@ -12,6 +12,8 @@ tags:
   - ewale
   - shortcode
   - ussd
+  - "*714*22#"
+  - ECG prepaid code Ghana
 author: GhanaMouth Desk
 cover: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/ecg-prepaid-code'

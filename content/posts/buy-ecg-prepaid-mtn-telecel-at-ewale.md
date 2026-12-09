@@ -12,6 +12,9 @@ tags:
   - telecel
   - at
   - ewale
+  - ussd
+  - "*714*22#"
+  - mobile money
 author: GhanaMouth Desk
 cover: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/ecg-prepaid-code'

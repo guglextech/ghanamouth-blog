@@ -14,12 +14,33 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = await getArticle(slug);
   if (!article) return { title: "Story" };
   const url = articlePath(article.slug);
+  const keywords = Array.from(
+    new Set([
+      ...article.tags,
+      categoryLabel(article.category),
+      "Ghana",
+      "GhanaMouth",
+    ]),
+  );
+
   return {
     title: article.title,
     description: article.description,
-    keywords: article.tags,
+    keywords,
     authors: [{ name: article.author }],
+    category: categoryLabel(article.category),
     alternates: { canonical: url },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
     openGraph: {
       type: "article",
       url,
@@ -30,7 +51,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       authors: [article.author],
       tags: article.tags,
       section: categoryLabel(article.category),
-      images: article.cover ? [{ url: article.cover }] : undefined,
+      images: article.cover
+        ? [{ url: article.cover, alt: article.title }]
+        : undefined,
     },
     twitter: {
       card: "summary_large_image",

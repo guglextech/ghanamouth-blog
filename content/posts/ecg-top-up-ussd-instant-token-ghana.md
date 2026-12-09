@@ -11,6 +11,8 @@ tags:
   - ussd
   - ewale
   - mobile money
+  - instant token
+  - "*714*22#"
 author: GhanaMouth Desk
 cover: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/ecg-prepaid-code'

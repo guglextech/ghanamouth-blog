@@ -16,10 +16,38 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const category = categoryCatalog.find((item) => item.slug === slug);
   if (!category) return { title: "Category" };
+
+  const keywords = [
+    `Ghana ${category.name}`,
+    category.name,
+    "GhanaMouth",
+    "Ghana news",
+    ...(category.slug === "lifestyle"
+      ? ["ECG prepaid", "ECG top up", "USSD codes", "eWale"]
+      : []),
+  ];
+
   return {
-    title: category.name,
+    title: `${category.name} — Ghana stories`,
     description: category.description,
+    keywords,
     alternates: { canonical: `/category/${category.slug}` },
+    openGraph: {
+      type: "website",
+      title: `${category.name} · GhanaMouth`,
+      description: category.description,
+      url: `/category/${category.slug}`,
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
   };
 }
 

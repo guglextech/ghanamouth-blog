@@ -5,37 +5,20 @@ export const STATIC_PUBLIC_ROUTES = [
     changeFrequency: "hourly" as const,
     priority: 1,
   },
-  {
-    path: "/explore",
-    changeFrequency: "hourly" as const,
-    priority: 0.9,
-  },
-  {
-    path: "/waec-results-checker-ghana",
-    changeFrequency: "weekly" as const,
-    priority: 0.7,
-  },
-  {
-    path: "/buy-bece-results-checker-online",
-    changeFrequency: "weekly" as const,
-    priority: 0.65,
-  },
-  {
-    path: "/buy-bece-placement-checker-online",
-    changeFrequency: "weekly" as const,
-    priority: 0.65,
-  },
-  {
-    path: "/buy-wassce-results-checker-online",
-    changeFrequency: "weekly" as const,
-    priority: 0.65,
-  },
-  {
-    path: "/ecg/x",
-    changeFrequency: "hourly" as const,
-    priority: 0.6,
-  },
 ] as const;
+
+/** High-intent guide posts boosted for search + AI discovery. */
+export const PRIORITY_GUIDE_SLUGS = [
+  "5-fastest-ussd-codes-buy-ecg-prepaid-credit-ghana-2026",
+  "how-to-buy-ecg-prepaid-online-ghana-2026",
+  "ecg-prepaid-code-ghana-714-22-ewale",
+  "ecg-top-up-ussd-instant-token-ghana",
+  "buy-ecg-prepaid-mtn-telecel-at-ewale",
+  "ecg-prepaid-meter-token-guide-ewale",
+] as const;
+
+const GUIDE_SIGNAL =
+  /\b(ecg|ewale|prepaid|ussd|waec|bece|wassce|checker|top[\s-]?up|shortcode|meter)\b/i;
 
 export function absoluteUrl(base: string, path: string): string {
   if (!path) return base;
@@ -52,4 +35,49 @@ export function sitemapXmlUrl(url: string): string {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&apos;");
+}
+
+export function isPriorityGuide(slug: string, title = "", tags: string[] = []) {
+  if ((PRIORITY_GUIDE_SLUGS as readonly string[]).includes(slug)) return true;
+  return GUIDE_SIGNAL.test(`${slug} ${title} ${tags.join(" ")}`);
+}
+
+export function articleSitemapPriority(input: {
+  slug: string;
+  title: string;
+  tags: string[];
+  publishedAt: string;
+  updatedAt: string;
+}): number {
+  if (isPriorityGuide(input.slug, input.title, input.tags)) return 0.98;
+
+  const stamp = new Date(input.updatedAt || input.publishedAt).getTime();
+  const ageDays = Number.isFinite(stamp)
+    ? (Date.now() - stamp) / (1000 * 60 * 60 * 24)
+    : 30;
+
+  if (ageDays <= 1) return 0.92;
+  if (ageDays <= 7) return 0.85;
+  if (ageDays <= 30) return 0.75;
+  return 0.65;
+}
+
+export function articleChangeFrequency(input: {
+  slug: string;
+  title: string;
+  tags: string[];
+  publishedAt: string;
+  updatedAt: string;
+}): "hourly" | "daily" | "weekly" | "monthly" {
+  if (isPriorityGuide(input.slug, input.title, input.tags)) return "daily";
+
+  const stamp = new Date(input.updatedAt || input.publishedAt).getTime();
+  const ageDays = Number.isFinite(stamp)
+    ? (Date.now() - stamp) / (1000 * 60 * 60 * 24)
+    : 30;
+
+  if (ageDays <= 2) return "hourly";
+  if (ageDays <= 14) return "daily";
+  if (ageDays <= 60) return "weekly";
+  return "monthly";
 }

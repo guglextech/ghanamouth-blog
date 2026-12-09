@@ -12,6 +12,9 @@ tags:
   - ecg-prepaid-code
   - ecg top up
   - ewale
+  - "*714*22#"
+  - buy ecg prepaid ghana
+  - fastest ecg ussd
 author: GhanaMouth Desk
 cover: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80'
 sourceUrl: 'https://www.ewalepay.com/ecg-prepaid-code'
