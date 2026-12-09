@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/eu-ambassador-meets-kojo-antwi-ahead-of-january-2027-cultural-celebration/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T14:23:00.000Z'
-updatedAt: '2026-12-09T16:09:05.229Z'
+updatedAt: '2026-12-09T16:42:33.471Z'
 draft: false
 ---
 

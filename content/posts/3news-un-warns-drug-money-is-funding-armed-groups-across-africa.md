@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/un-drug-money-fuelling-violence-africa'
 sourceName: 3News
 publishedAt: '2026-12-09T13:13:18.000Z'
-updatedAt: '2026-12-09T16:09:12.386Z'
+updatedAt: '2026-12-09T16:42:39.534Z'
 draft: false
 ---
 

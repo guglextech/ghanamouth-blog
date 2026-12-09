@@ -22,7 +22,10 @@ export function organizationJsonLd() {
       "ECG prepaid",
       "ECG top up",
       "USSD shortcodes",
+      "BECE result checker",
+      "WASSCE checker",
       "WAEC results",
+      "CSSPS placement",
       "Ghana lifestyle",
     ],
   };

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/japan-immigration-office-tachikawa-1200x675.webp
 sourceUrl: 'https://3news.com/news/diaspora/japan-language-requirement-foreigners-2027'
 sourceName: 3News
 publishedAt: '2026-12-09T12:00:15.000Z'
-updatedAt: '2026-12-09T16:09:13.781Z'
+updatedAt: '2026-12-09T16:42:40.972Z'
 draft: false
 ---
 

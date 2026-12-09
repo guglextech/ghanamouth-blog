@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/age-is-just-a-number-akuruku-responds-to-critics/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T13:45:34.000Z'
-updatedAt: '2026-12-09T16:09:02.390Z'
+updatedAt: '2026-12-09T16:42:30.508Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/ethiopian-athlete-frehiwot-gesese-found-killed-at-home/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T07:59:39.000Z'
-updatedAt: '2026-12-09T16:09:07.797Z'
+updatedAt: '2026-12-09T16:42:36.199Z'
 draft: false
 ---
 

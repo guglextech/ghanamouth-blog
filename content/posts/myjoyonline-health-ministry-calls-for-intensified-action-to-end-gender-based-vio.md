@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/health-ministry-calls-for-intensified-action-to-end-gender-based-violence/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:12:14.000Z'
-updatedAt: '2026-12-09T16:09:00.565Z'
+updatedAt: '2026-12-09T16:42:28.305Z'
 draft: false
 ---
 

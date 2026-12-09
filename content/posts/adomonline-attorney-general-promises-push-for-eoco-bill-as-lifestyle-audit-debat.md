@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/attorney-general-promises-push-for-eoco-bill-as-lifestyle-audit-debate-continues/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T13:41:09.000Z'
-updatedAt: '2026-12-09T16:09:05.553Z'
+updatedAt: '2026-12-09T16:42:33.792Z'
 draft: false
 ---
 

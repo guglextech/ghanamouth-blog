@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/narm-gh-calls-on-govt-to-review-midwives-remuneration-emphasizes-those-serving-in-rural-underserved-communities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T13:00:00.000Z'
-updatedAt: '2026-12-09T16:09:02.855Z'
+updatedAt: '2026-12-09T16:42:30.979Z'
 draft: false
 ---
 

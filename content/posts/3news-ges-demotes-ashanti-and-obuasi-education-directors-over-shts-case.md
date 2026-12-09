@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/haruna-iddrisu-education-minister-tv3-1200x675.w
 sourceUrl: 'https://3news.com/news/obuasi-shts-ges-officials-sanctioned-list'
 sourceName: 3News
 publishedAt: '2026-12-09T15:50:12.000Z'
-updatedAt: '2026-12-09T16:09:11.242Z'
+updatedAt: '2026-12-09T16:42:38.344Z'
 draft: false
 ---
 

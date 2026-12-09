@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-urged-to-increase-domestic-funding-for-family-planning-as-donor-support-faces-uncertainty/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:59:21.000Z'
-updatedAt: '2026-12-09T16:08:59.821Z'
+updatedAt: '2026-12-09T16:42:27.611Z'
 draft: false
 ---
 

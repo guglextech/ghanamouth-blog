@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/businessman-granted-gh%c2%a2100k-bail-over-alleged-car-fraud/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T09:02:53.000Z'
-updatedAt: '2026-12-09T16:09:07.184Z'
+updatedAt: '2026-12-09T16:42:35.513Z'
 draft: false
 ---
 

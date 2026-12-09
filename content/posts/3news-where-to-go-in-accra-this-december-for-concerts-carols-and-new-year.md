@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/lifestyle/accra-december-events-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T12:08:25.000Z'
-updatedAt: '2026-12-09T16:09:13.636Z'
+updatedAt: '2026-12-09T16:42:40.817Z'
 draft: false
 ---
 

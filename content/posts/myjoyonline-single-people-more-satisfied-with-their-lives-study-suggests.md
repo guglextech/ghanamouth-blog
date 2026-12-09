@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/single-people-more-satisfied-with-their-lives-study-suggests/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T12:46:08.000Z'
-updatedAt: '2026-12-09T16:09:03.214Z'
+updatedAt: '2026-12-09T16:42:31.363Z'
 draft: false
 ---
 

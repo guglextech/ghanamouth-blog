@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/former-obuasi-shts-headmaster-charged-with-rape-remanded-until-december-23/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:12:19.000Z'
-updatedAt: '2026-12-09T16:09:00.482Z'
+updatedAt: '2026-12-09T16:42:28.232Z'
 draft: false
 ---
 

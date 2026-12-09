@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/lifestyle-audits-should-be-introduced-as-laws-of-general-application-edem-senanu/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T13:16:49.000Z'
-updatedAt: '2026-12-09T16:09:05.689Z'
+updatedAt: '2026-12-09T16:42:33.942Z'
 draft: false
 ---
 

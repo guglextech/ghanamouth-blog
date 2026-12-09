@@ -15,6 +15,15 @@ export const PRIORITY_GUIDE_SLUGS = [
   "ecg-top-up-ussd-instant-token-ghana",
   "buy-ecg-prepaid-mtn-telecel-at-ewale",
   "ecg-prepaid-meter-token-guide-ewale",
+  "short-code-for-bece-checker-714-22-ewale",
+  "bece-checker-code-2026-ewale",
+  "how-to-buy-bece-result-checker-with-momo",
+  "how-to-buy-bece-checker-online-ghana-2026",
+  "buy-bece-result-checker-online-ewale",
+  "bece-results-checker-pins-serial-guide",
+  "bece-and-wassce-checker-waec-ewale",
+  "cssps-bece-placement-checker-2026",
+  "2026-bece-checker-results-how-to-check",
 ] as const;
 
 const GUIDE_SIGNAL =

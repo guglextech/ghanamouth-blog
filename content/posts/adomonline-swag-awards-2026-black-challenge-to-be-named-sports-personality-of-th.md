@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/swag-awards-2026-black-challenge-to-be-named-sports-personality-of-the-year/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T07:45:26.000Z'
-updatedAt: '2026-12-09T16:09:08.070Z'
+updatedAt: '2026-12-09T16:42:36.501Z'
 draft: false
 ---
 

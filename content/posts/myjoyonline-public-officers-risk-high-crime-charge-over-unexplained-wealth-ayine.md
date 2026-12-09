@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/public-officers-risk-high-crime-charge-over-unexplained-wealth-ayine/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:24:36.000Z'
-updatedAt: '2026-12-09T16:09:01.422Z'
+updatedAt: '2026-12-09T16:42:29.200Z'
 draft: false
 ---
 

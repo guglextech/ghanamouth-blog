@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/mary-addah-gii-neacap-launch-civil-society'
 sourceName: 3News
 publishedAt: '2026-12-09T11:38:51.000Z'
-updatedAt: '2026-12-09T16:09:14.335Z'
+updatedAt: '2026-12-09T16:42:41.595Z'
 draft: false
 ---
 

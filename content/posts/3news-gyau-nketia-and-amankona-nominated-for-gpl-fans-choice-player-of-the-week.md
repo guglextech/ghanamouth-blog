@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/FotoJet (4)-1200x661.webp'
 sourceUrl: 'https://3news.com/sports/gyau-nketia-amankona-nominated-gpl-fans-choice-player'
 sourceName: 3News
 publishedAt: '2026-12-09T12:21:51.000Z'
-updatedAt: '2026-12-09T16:09:13.565Z'
+updatedAt: '2026-12-09T16:42:40.743Z'
 draft: false
 ---
 

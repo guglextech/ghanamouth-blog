@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/osp-calls-for-stronger-anti-corruption-measures-as-ghana-marks-international-anti-corruption-day/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T09:50:04.000Z'
-updatedAt: '2026-12-09T16:09:06.840Z'
+updatedAt: '2026-12-09T16:42:35.141Z'
 draft: false
 ---
 

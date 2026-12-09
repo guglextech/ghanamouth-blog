@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/govts-commitment-to-fighting-corruption-is-not-mere-rhetoric-attorney-general/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T13:17:15.000Z'
-updatedAt: '2026-12-09T16:09:05.621Z'
+updatedAt: '2026-12-09T16:42:33.869Z'
 draft: false
 ---
 

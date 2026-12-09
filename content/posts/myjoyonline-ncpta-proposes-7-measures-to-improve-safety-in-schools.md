@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ncpta-proposes-7-measures-to-improve-safety-in-schools/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:13:38.000Z'
-updatedAt: '2026-12-09T16:09:00.397Z'
+updatedAt: '2026-12-09T16:42:28.153Z'
 draft: false
 ---
 

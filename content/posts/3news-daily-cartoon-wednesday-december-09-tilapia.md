@@ -10,11 +10,11 @@ tags:
   - wire
   - 3news
 author: 3News via GhanaMouth
-cover: /default_featured.png
+cover: 'https://media.3news.com/Join political parties-800x600.webp'
 sourceUrl: 'https://3news.com/opinion/cartoon/daily-cartoon-wednesday-december-09-tilapia'
 sourceName: 3News
 publishedAt: '2026-12-09T15:09:27.000Z'
-updatedAt: '2026-12-09T16:09:11.813Z'
+updatedAt: '2026-12-09T16:42:38.934Z'
 draft: false
 ---
 
@@ -22,6 +22,6 @@ draft: false
 Daily satirical cartoons and caricatures from 3News.com's in-house cartoonist, made for humour and commentary. Follow our WhatsApp Channel for more cartoons.
 
 
-![](/default_featured.png)
+![](https://media.3news.com/Join political parties-800x600.webp)
 **Source:** [3News](https://3news.com/opinion/cartoon/daily-cartoon-wednesday-december-09-tilapia)
 [Read on 3News](https://3news.com/opinion/cartoon/daily-cartoon-wednesday-december-09-tilapia)

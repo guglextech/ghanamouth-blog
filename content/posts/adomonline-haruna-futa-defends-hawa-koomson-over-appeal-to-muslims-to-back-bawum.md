@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/haruna-futa-defends-hawa-koomson-over-appeal-to-muslims-to-back-bawumia/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T10:24:20.000Z'
-updatedAt: '2026-12-09T16:09:06.634Z'
+updatedAt: '2026-12-09T16:42:34.919Z'
 draft: false
 ---
 

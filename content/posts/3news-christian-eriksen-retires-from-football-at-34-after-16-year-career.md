@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/images (25)-3-738x414.webp'
 sourceUrl: 'https://3news.com/sports/christian-eriksen-retires-football-34-after-16-year'
 sourceName: 3News
 publishedAt: '2026-12-09T12:35:18.000Z'
-updatedAt: '2026-12-09T16:09:13.024Z'
+updatedAt: '2026-12-09T16:42:40.216Z'
 draft: false
 ---
 

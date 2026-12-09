@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/osp-eoco-move-to-formalise-cooperation-with-proposed-mou/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T11:12:12.000Z'
-updatedAt: '2026-12-09T16:09:06.359Z'
+updatedAt: '2026-12-09T16:42:34.620Z'
 draft: false
 ---
 

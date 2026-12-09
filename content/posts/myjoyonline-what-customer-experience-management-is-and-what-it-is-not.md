@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/what-customer-experience-management-is-and-what-it-is-not/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:13:16.000Z'
-updatedAt: '2026-12-09T16:09:01.850Z'
+updatedAt: '2026-12-09T16:42:29.916Z'
 draft: false
 ---
 

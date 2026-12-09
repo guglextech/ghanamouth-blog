@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vice-president-launches-five-year-anti-corruption-plan-swears-in-43-member-committee/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:15:48.000Z'
-updatedAt: '2026-12-09T16:09:01.781Z'
+updatedAt: '2026-12-09T16:42:29.729Z'
 draft: false
 ---
 

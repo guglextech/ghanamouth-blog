@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/african-union-congratulates-adama-barrow-on-re-election-as-gambian-president/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:41:51.000Z'
-updatedAt: '2026-12-09T16:09:01.003Z'
+updatedAt: '2026-12-09T16:42:28.755Z'
 draft: false
 ---
 

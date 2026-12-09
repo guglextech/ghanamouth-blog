@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/russias-a7-payments-group-met-senior-ghanaians-over-gold-for-oil-deal-ft-report/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T09:12:53.000Z'
-updatedAt: '2026-12-09T16:09:07.047Z'
+updatedAt: '2026-12-09T16:42:35.364Z'
 draft: false
 ---
 

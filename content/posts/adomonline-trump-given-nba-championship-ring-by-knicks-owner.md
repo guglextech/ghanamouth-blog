@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/trump-given-nba-championship-ring-by-knicks-owner/'
 sourceName: AdomOnline
 publishedAt: '2026-12-09T07:52:15.000Z'
-updatedAt: '2026-12-09T16:09:07.933Z'
+updatedAt: '2026-12-09T16:42:36.347Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/piac-partners-call-accelerated-development-takoradi-tema-gas
 sourceName: 3News
 publishedAt: '2026-12-09T15:45:34.000Z'
-updatedAt: '2026-12-09T16:09:11.380Z'
+updatedAt: '2026-12-09T16:42:38.494Z'
 draft: false
 ---
 

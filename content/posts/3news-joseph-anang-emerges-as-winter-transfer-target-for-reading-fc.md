@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/sports/joseph-anang-emerges-winter-transfer-target-reading-fc
 sourceName: 3News
 publishedAt: '2026-12-09T12:28:32.000Z'
-updatedAt: '2026-12-09T16:09:13.418Z'
+updatedAt: '2026-12-09T16:42:40.596Z'
 draft: false
 ---
 

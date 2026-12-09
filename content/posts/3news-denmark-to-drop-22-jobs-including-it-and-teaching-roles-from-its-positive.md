@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/nyhavn-copenhagen-denmark-1200x675.webp'
 sourceUrl: 'https://3news.com/news/diaspora/denmark-positive-list-22-jobs-removed'
 sourceName: 3News
 publishedAt: '2026-12-09T12:00:15.000Z'
-updatedAt: '2026-12-09T16:09:13.853Z'
+updatedAt: '2026-12-09T16:42:41.046Z'
 draft: false
 ---
 

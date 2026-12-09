@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/attorney-general-directs-prosecution-of-former-obuasi-shts-headmaster-over-alleged-sexual-assault/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T07:52:40.000Z'
-updatedAt: '2026-12-09T16:09:07.866Z'
+updatedAt: '2026-12-09T16:42:36.272Z'
 draft: false
 ---
 

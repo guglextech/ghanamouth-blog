@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-09 at 15.16.06-800x448.we
 sourceUrl: 'https://3news.com/news/galamsey-fight-naimos-receives-3-pick-up-vehicles'
 sourceName: 3News
 publishedAt: '2026-12-09T15:57:32.000Z'
-updatedAt: '2026-12-09T16:09:11.173Z'
+updatedAt: '2026-12-09T16:42:38.268Z'
 draft: false
 ---
 

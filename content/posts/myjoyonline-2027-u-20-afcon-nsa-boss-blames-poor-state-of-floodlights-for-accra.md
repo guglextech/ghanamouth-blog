@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2027-u-20-afcon-nsa-boss-blames-poor-state-of-floodlights-for-accra-sports-stadium-omission/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:07:49.000Z'
-updatedAt: '2026-12-09T16:09:01.921Z'
+updatedAt: '2026-12-09T16:42:29.996Z'
 draft: false
 ---
 

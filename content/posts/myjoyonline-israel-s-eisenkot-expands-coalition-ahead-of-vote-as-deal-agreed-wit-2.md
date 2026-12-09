@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/israels-eisenkot-expands-coalition-ahead-of-vote-as-deal-agreed-with-ultra-orthodox-party/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:28:31.000Z'
-updatedAt: '2026-12-09T16:09:00.248Z'
+updatedAt: '2026-12-09T16:42:28.002Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/karela-united-sack-nurudeen-amadu-after-seven-successive-matches-without-a-win/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:26:20.000Z'
-updatedAt: '2026-12-09T16:09:01.354Z'
+updatedAt: '2026-12-09T16:42:29.122Z'
 draft: false
 ---
 

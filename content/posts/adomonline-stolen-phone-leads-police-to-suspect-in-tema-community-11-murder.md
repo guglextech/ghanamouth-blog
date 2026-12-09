@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/stolen-phone-leads-police-to-suspect-in-tema-community-11-murder/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T14:06:35.000Z'
-updatedAt: '2026-12-09T16:09:05.400Z'
+updatedAt: '2026-12-09T16:42:33.625Z'
 draft: false
 ---
 

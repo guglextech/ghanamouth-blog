@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/tcda-dismisses-reports-claiming-ceo-has-attained-60-year-retirement-age/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T09:15:57.000Z'
-updatedAt: '2026-12-09T16:09:06.978Z'
+updatedAt: '2026-12-09T16:42:35.289Z'
 draft: false
 ---
 

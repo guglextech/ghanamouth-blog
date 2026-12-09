@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-boy-who-counted-the-stars-but-forgot-his-sandals/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:31:54.000Z'
-updatedAt: '2026-12-09T16:09:00.168Z'
+updatedAt: '2026-12-09T16:42:27.928Z'
 draft: false
 ---
 

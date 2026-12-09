@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jospong-groups-annual-thanksgiving-to-offer-nationwide-free-health-screening/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:37:17.000Z'
-updatedAt: '2026-12-09T16:09:01.205Z'
+updatedAt: '2026-12-09T16:42:28.973Z'
 draft: false
 ---
 

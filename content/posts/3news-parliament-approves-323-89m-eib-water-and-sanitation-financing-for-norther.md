@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Thomy-800x463.webp'
 sourceUrl: 'https://3news.com/business/parliament-approves-eib-water-financing'
 sourceName: 3News
 publishedAt: '2026-12-09T13:01:16.000Z'
-updatedAt: '2026-12-09T16:09:12.597Z'
+updatedAt: '2026-12-09T16:42:39.764Z'
 draft: false
 ---
 

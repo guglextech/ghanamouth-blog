@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-investigate-suspected-murder-of-woman-16-month-old-daughter-hospitalised/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:17:23.000Z'
-updatedAt: '2026-12-09T16:09:01.620Z'
+updatedAt: '2026-12-09T16:42:29.469Z'
 draft: false
 ---
 

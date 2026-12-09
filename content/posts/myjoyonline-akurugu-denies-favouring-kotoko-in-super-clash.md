@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/akurugu-denies-favouring-kotoko-in-super-clash/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:18:27.000Z'
-updatedAt: '2026-12-09T16:09:01.555Z'
+updatedAt: '2026-12-09T16:42:29.392Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/super-clash-i-hope-our-win-over-hearts-of-oak-will-be-the-turning-point-kotoko-coach-stanley-menzo/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T08:10:55.000Z'
-updatedAt: '2026-12-09T16:09:07.591Z'
+updatedAt: '2026-12-09T16:42:35.974Z'
 draft: false
 ---
 

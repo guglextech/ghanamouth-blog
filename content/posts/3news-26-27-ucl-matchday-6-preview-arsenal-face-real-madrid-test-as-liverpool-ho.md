@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/UCL TROPHY-612x408.webp'
 sourceUrl: 'https://3news.com/sports/26-27-ucl-matchday-6-preview-arsenal-face'
 sourceName: 3News
 publishedAt: '2026-12-09T12:32:57.000Z'
-updatedAt: '2026-12-09T16:09:13.200Z'
+updatedAt: '2026-12-09T16:42:40.370Z'
 draft: false
 ---
 

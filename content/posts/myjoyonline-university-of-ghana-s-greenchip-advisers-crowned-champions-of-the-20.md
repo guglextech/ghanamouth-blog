@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/university-of-ghanas-greenchip-advisers-crowned-champions-of-the-2026-national-stock-pitch-competition/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T13:59:55.000Z'
-updatedAt: '2026-12-09T16:09:02.127Z'
+updatedAt: '2026-12-09T16:42:30.269Z'
 draft: false
 ---
 

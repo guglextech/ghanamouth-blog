@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/obuasi-shts-sex-scandal-i-wasnt-surprised-but-impressed-manasseh-welcomes-sanctions/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T08:58:03.000Z'
-updatedAt: '2026-12-09T16:09:07.250Z'
+updatedAt: '2026-12-09T16:42:35.587Z'
 draft: false
 ---
 

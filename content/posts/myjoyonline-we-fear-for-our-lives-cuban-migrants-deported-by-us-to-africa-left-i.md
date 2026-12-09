@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/we-fear-for-our-lives-cuban-migrants-deported-by-us-to-africa-left-in-limbo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T13:29:14.000Z'
-updatedAt: '2026-12-09T16:09:02.551Z'
+updatedAt: '2026-12-09T16:42:30.660Z'
 draft: false
 ---
 

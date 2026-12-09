@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/Barcelona vs Man-1200x803.webp'
 sourceUrl: 'https://3news.com/sports/26-27-ucl-matchday-6-review-slavia-stun'
 sourceName: 3News
 publishedAt: '2026-12-09T11:52:14.000Z'
-updatedAt: '2026-12-09T16:09:14.128Z'
+updatedAt: '2026-12-09T16:42:41.345Z'
 draft: false
 ---
 

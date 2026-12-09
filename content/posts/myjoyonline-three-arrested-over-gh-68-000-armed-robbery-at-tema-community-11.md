@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/three-arrested-over-gh%c2%a268000-armed-robbery-at-tema-community-11/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:38:21.000Z'
-updatedAt: '2026-12-09T16:09:01.070Z'
+updatedAt: '2026-12-09T16:42:28.827Z'
 draft: false
 ---
 

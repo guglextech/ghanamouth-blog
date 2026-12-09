@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/133-policy-is-dead-amin-adam-questions-job-creation-under-24-hour-economy/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:46:31.000Z'
-updatedAt: '2026-12-09T16:09:00.860Z'
+updatedAt: '2026-12-09T16:42:28.603Z'
 draft: false
 ---
 

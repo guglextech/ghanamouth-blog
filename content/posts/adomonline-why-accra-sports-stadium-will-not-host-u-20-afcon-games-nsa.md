@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/why-accra-sports-stadium-will-not-host-u-20-afcon-games-nsa/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T08:18:46.000Z'
-updatedAt: '2026-12-09T16:09:07.457Z'
+updatedAt: '2026-12-09T16:42:35.815Z'
 draft: false
 ---
 

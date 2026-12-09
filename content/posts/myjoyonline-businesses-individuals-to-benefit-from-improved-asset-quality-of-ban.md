@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/businesses-individuals-to-benefit-from-improved-asset-quality-of-banks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T15:59:42.000Z'
-updatedAt: '2026-12-09T16:08:59.820Z'
+updatedAt: '2026-12-09T16:42:27.532Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahamas-netherlands-visit-yields-8-major-deals-for-ghana/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T11:27:11.000Z'
-updatedAt: '2026-12-09T16:09:06.222Z'
+updatedAt: '2026-12-09T16:42:34.469Z'
 draft: false
 ---
 

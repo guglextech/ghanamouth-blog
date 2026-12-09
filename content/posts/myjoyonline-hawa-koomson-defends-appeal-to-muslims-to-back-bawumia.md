@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/hawa-koomson-defends-appeal-to-muslims-to-back-bawumia/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-09T14:51:23.000Z'
-updatedAt: '2026-12-09T16:09:00.638Z'
+updatedAt: '2026-12-09T16:42:28.379Z'
 draft: false
 ---
 

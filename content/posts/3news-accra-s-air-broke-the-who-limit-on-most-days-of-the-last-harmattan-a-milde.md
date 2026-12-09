@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/health/accra-air-quality-2026-data'
 sourceName: 3News
 publishedAt: '2026-12-09T12:30:16.000Z'
-updatedAt: '2026-12-09T16:09:13.344Z'
+updatedAt: '2026-12-09T16:42:40.518Z'
 draft: false
 ---
 

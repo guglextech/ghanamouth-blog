@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/obuasi-shts-ncpta-demands-counselling-for-affected-students-proposes-7-point-child-protection-charter/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T14:44:46.000Z'
-updatedAt: '2026-12-09T16:09:04.888Z'
+updatedAt: '2026-12-09T16:42:33.142Z'
 draft: false
 ---
 
