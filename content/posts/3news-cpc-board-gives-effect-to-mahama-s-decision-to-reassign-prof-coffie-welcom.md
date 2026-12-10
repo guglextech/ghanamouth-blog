@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/business/cpc-board-gives-effect-mahamas-decision-reassign-prof
 sourceName: 3News
 publishedAt: '2026-12-09T14:41:57.000Z'
-updatedAt: '2026-12-09T16:42:39.011Z'
+updatedAt: '2026-12-10T05:32:11.873Z'
 draft: false
 ---
 

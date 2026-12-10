@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/unexplained-wealth-by-public-officers-constitutes-high-crime-ayine/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T16:03:30.000Z'
-updatedAt: '2026-12-09T16:42:32.976Z'
+updatedAt: '2026-12-10T05:32:08.319Z'
 draft: false
 ---
 

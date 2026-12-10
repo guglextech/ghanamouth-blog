@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/businesses-must-uphold-sovereignty-dignity-new-banknote-aboa
 sourceName: 3News
 publishedAt: '2026-12-09T16:29:33.000Z'
-updatedAt: '2026-12-09T16:42:38.194Z'
+updatedAt: '2026-12-10T05:32:10.887Z'
 draft: false
 ---
 

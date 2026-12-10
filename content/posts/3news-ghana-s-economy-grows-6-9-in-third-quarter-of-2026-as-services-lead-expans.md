@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Alhassan-4-1200x800.webp'
 sourceUrl: 'https://3news.com/business/ghana-economy-grows-q3-2026'
 sourceName: 3News
 publishedAt: '2026-12-09T13:06:42.000Z'
-updatedAt: '2026-12-09T16:42:39.616Z'
+updatedAt: '2026-12-10T05:32:12.796Z'
 draft: false
 ---
 

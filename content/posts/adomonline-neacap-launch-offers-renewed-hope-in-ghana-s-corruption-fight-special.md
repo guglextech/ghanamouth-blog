@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/neacap-launch-offers-renewed-hope-in-ghanas-corruption-fight-special-prosecutor/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T14:27:26.000Z'
-updatedAt: '2026-12-09T16:42:33.318Z'
+updatedAt: '2026-12-10T05:32:08.638Z'
 draft: false
 ---
 

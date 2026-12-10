@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/us-based-seinua-chiefs-donate-two-incubators-to-asunafo-south-district-hospital/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T13:46:50.000Z'
-updatedAt: '2026-12-09T16:42:33.702Z'
+updatedAt: '2026-12-10T05:32:09.017Z'
 draft: false
 ---
 

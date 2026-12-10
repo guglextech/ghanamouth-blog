@@ -19,8 +19,8 @@ cover: >-
 sourceUrl: >-
   https://www.adomonline.com/karela-united-part-ways-with-coach-nurudeen-amadu-after-poor-run-of-form/
 sourceName: AdomOnline
-publishedAt: '2026-12-09T16:28:06.000Z'
-updatedAt: '2026-12-09T16:42:32.812Z'
+publishedAt: '2026-12-09T22:24:00.000Z'
+updatedAt: '2026-12-10T05:32:08.089Z'
 draft: false
 ---
 

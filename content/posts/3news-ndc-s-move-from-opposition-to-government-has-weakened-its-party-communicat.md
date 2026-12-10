@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/ndcs-move-opposition-government-weakened-party-communication
 sourceName: 3News
 publishedAt: '2026-12-09T15:22:53.000Z'
-updatedAt: '2026-12-09T16:42:38.713Z'
+updatedAt: '2026-12-10T05:32:11.575Z'
 draft: false
 ---
 

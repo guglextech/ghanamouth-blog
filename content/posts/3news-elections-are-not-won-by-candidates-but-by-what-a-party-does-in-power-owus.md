@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/elections-not-won-candidates-what-party-power-owusu
 sourceName: 3News
 publishedAt: '2026-12-09T14:34:41.000Z'
-updatedAt: '2026-12-09T16:42:39.083Z'
+updatedAt: '2026-12-10T05:32:11.948Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/Brako-Powers.png'
 sourceUrl: 'https://3news.com/news/what-so-unique-mahamas-govt-deserve-third-term'
 sourceName: 3News
 publishedAt: '2026-12-09T16:15:31.000Z'
-updatedAt: '2026-12-09T16:42:38.195Z'
+updatedAt: '2026-12-10T05:32:10.958Z'
 draft: false
 ---
 

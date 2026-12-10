@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/district-best-farmer-ashnati-region-laments-effects-galamsey
 sourceName: 3News
 publishedAt: '2026-12-09T16:15:31.000Z'
-updatedAt: '2026-12-09T16:42:38.195Z'
+updatedAt: '2026-12-10T05:32:11.032Z'
 draft: false
 ---
 

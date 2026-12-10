@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-gas-transports-83-of-gas-for-power-plants-ceo/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T14:44:05.000Z'
-updatedAt: '2026-12-09T16:42:33.217Z'
+updatedAt: '2026-12-10T05:32:08.557Z'
 draft: false
 ---
 

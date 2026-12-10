@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/asakaa-gave-kumasi-global-musical-voice-identity-okenneth
 sourceName: 3News
 publishedAt: '2026-12-09T15:17:14.000Z'
-updatedAt: '2026-12-09T16:42:38.786Z'
+updatedAt: '2026-12-10T05:32:11.647Z'
 draft: false
 ---
 

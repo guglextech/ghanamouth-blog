@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghs-orders-mandatory-name-tags-cctv-surveillance-to-curb-hospital-extortion/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T14:25:03.000Z'
-updatedAt: '2026-12-09T16:42:33.398Z'
+updatedAt: '2026-12-10T05:32:08.725Z'
 draft: false
 ---
 

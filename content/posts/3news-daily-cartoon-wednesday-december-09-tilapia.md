@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Join political parties-800x600.webp'
 sourceUrl: 'https://3news.com/opinion/cartoon/daily-cartoon-wednesday-december-09-tilapia'
 sourceName: 3News
 publishedAt: '2026-12-09T15:09:27.000Z'
-updatedAt: '2026-12-09T16:42:38.934Z'
+updatedAt: '2026-12-10T05:32:11.799Z'
 draft: false
 ---
 

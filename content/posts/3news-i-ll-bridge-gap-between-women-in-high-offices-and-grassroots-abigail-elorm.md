@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ill-bridge-gap-between-women-high-offices-grassroots
 sourceName: 3News
 publishedAt: '2026-12-09T15:35:57.000Z'
-updatedAt: '2026-12-09T16:42:38.639Z'
+updatedAt: '2026-12-10T05:32:11.501Z'
 draft: false
 ---
 

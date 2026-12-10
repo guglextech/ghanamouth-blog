@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/relief-and-regret-obuasi-shts-students-torn-over-headmasters-dismissal-video/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T13:14:22.000Z'
-updatedAt: '2026-12-09T16:42:34.022Z'
+updatedAt: '2026-12-10T05:32:09.334Z'
 draft: false
 ---
 

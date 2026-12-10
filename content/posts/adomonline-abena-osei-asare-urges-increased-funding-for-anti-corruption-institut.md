@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/abena-osei-asare-urges-increased-funding-for-anti-corruption-institutions-questions-mps-asset-declarations/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T16:07:26.000Z'
-updatedAt: '2026-12-09T16:42:32.900Z'
+updatedAt: '2026-12-10T05:32:08.246Z'
 draft: false
 ---
 

@@ -1,0 +1,83 @@
+---
+title: >-
+  Federal Reserve hikes US interest rate and signals further rises likely in
+  2027
+description: >-
+  The US Federal Reserve has hiked interest rates and signalled more increases
+  are likely despite pressure from President Donald Trump to lower them instead.
+slug: >-
+  myjoyonline-federal-reserve-hikes-us-interest-rate-and-signals-further-rises-lik
+category: news
+tags:
+  - politics
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-979-1024x577.png'
+sourceUrl: >-
+  https://www.myjoyonline.com/federal-reserve-hikes-us-interest-rate-and-signals-further-rises-likely-in-2027/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-09T23:13:00.000Z'
+updatedAt: '2026-12-10T05:32:06.622Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/federal-reserve-hikes-us-interest-rate-and-signals-further-rises-likely-in-2027/). Full feed content with attribution.
+The US Federal Reserve has hiked interest rates and signalled more increases are likely, despite pressure from President Donald Trump to lower them.
+
+It raised rates to between 4% and 4.25% as inflation remains above its target, with Fed chair Kevin Warsh saying the central bank is serious about reducing inflation.
+
+“We needed more action. That’s why we voted unanimously to raise rates,” Warsh said.
+
+Reacting to the rate rise, Trump said the Fed was “doing everything possible to kill the potentially Greatest Economy in the History of America”.
+
+Warsh said the US economy was strong and consumer spending remained resilient despite geopolitical uncertainty, with the jobs market seeing close to full employment.
+
+A strong economy needs lower inflation, he added.
+
+“In a vigorous, resilient economy, quite near full employment, our aim is to make this period of expansion longer, more durable, and more far-reaching,” he said.
+
+Higher inflation hurts consumers, eroding their sense of wellbeing and “making it among the most aggressive and unfair burdens for our fellow Americans”.
+
+“Consumers are showing their resilience, and they will be the biggest beneficiaries of lower inflation,” Warsh said.
+
+Prices rose by 3.8% in the year to October – nearly double the Fed’s target of 2%.
+
+Most members of the central bank’s Open Market Committee think two or three more rate rises will be needed to bring inflation down.
+
+Eight of the committee members think interest rates will need to rise as high as 4.75%-5% to get inflation under control next year, according to its latest economic projections, while another nine foresee a peak of 4.5%-4.75%. Just one member has pencilled in cuts.
+
+Michael Pearce, Oxford Economics’ chief US economist, said that while today’s increase was expected, the projections for next year were a surprise.
+
+“In the near term, the key uncertainty is disagreement over how quickly to deliver rate hikes,” he says.
+
+Kit Rees, investment strategist at Quilter, said inflation remains “stuck”. She pointed to the AI boom underpinning the strength of the US economy.
+
+But she said the Fed will look at whether the potential for more regulation of the technology, particularly the rollout of data centres, could hit economic growth.
+
+“For now, though, the economy remains just about robust enough to keep ploughing on in the face of rate hikes.”
+
+## Trump comments don’t upset Warsh
+
+Trump has repeatedly urged the Fed to lower rates.
+
+Following the rate decision, Trump said lower rates would help the US government pay down debt.
+
+In a post on Truth Social, Trump said the Fed has got the “inflation ‘yips’, and don’t realise that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE!”
+
+Earlier, Trump also shared more direct thoughts with people within the Fed.
+
+Warsh said several of his colleagues received emails from the US president calling for reductions.
+
+The Fed chair said the contents of the email reflected what Trump has said publicly and that the decision to hike rates was not intended as a message to the president.
+
+The Fed chair and the president speak regularly, Warsh said, adding that the pair have a good relationship and he welcomed views from a variety of people.
+
+“I said that we would be independent in the conduct of monetary policy, and that’s exactly what we’ve been. But I want to maybe offer one other point: independent does not mean isolated,” he said.
+
+“The president, leaders in Congress, the treasury secretary, they can express their views on a whole range of matters, including monetary policy. That doesn’t upset me, trouble me. I’m interested in their views.”
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-979-1024x577.png)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/federal-reserve-hikes-us-interest-rate-and-signals-further-rises-likely-in-2027/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/federal-reserve-hikes-us-interest-rate-and-signals-further-rises-likely-in-2027/)

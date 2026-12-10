@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/sammy-gyamfi-goldbod-ceo-800x533.webp'
 sourceUrl: 'https://3news.com/business/goldbod-120m-dollar-sales-banks-cedi'
 sourceName: 3News
 publishedAt: '2026-12-09T16:35:45.000Z'
-updatedAt: '2026-12-09T16:42:38.194Z'
+updatedAt: '2026-12-10T05:32:10.811Z'
 draft: false
 ---
 

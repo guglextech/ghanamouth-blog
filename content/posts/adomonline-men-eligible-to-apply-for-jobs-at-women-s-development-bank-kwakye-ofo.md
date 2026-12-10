@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/men-eligible-to-apply-for-jobs-at-womens-development-bank-kwakye-ofosu/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T16:30:05.000Z'
-updatedAt: '2026-12-09T16:42:32.811Z'
+updatedAt: '2026-12-10T05:32:08.170Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanas-economy-expands-6-9-in-q3-2026-driven-by-services-and-industry/
 sourceName: AdomOnline
 publishedAt: '2026-12-09T12:07:51.000Z'
-updatedAt: '2026-12-09T16:42:34.170Z'
+updatedAt: '2026-12-10T05:32:09.479Z'
 draft: false
 ---
 

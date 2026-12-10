@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/no-experience-can-erase-npp-scandals-ghanaians-minds
 sourceName: 3News
 publishedAt: '2026-12-09T14:04:18.000Z'
-updatedAt: '2026-12-09T16:42:39.159Z'
+updatedAt: '2026-12-10T05:32:12.022Z'
 draft: false
 ---
 
