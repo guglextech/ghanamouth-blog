@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dont-be-hungry-for-power-to-entertain-fake-3rd-term-prophecies-sir-john-tells-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T15:37:48.000Z'
-updatedAt: '2026-12-13T10:20:30.122Z'
+updatedAt: '2026-12-13T10:29:13.730Z'
 draft: false
 ---
 

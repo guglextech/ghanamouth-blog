@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mtn-showcases-home-broadband-solutions-at-republic-bank-joynews-habitat-fair/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T15:33:01.000Z'
-updatedAt: '2026-12-13T10:20:30.379Z'
+updatedAt: '2026-12-13T10:29:14.001Z'
 draft: false
 ---
 

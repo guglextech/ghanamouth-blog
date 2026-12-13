@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/amin-adam-warns-of-reversal-in-economic-stability-cites-rising-inflation-debt-and-cedi-depreciation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-13T07:07:00.000Z'
-updatedAt: '2026-12-13T10:20:28.248Z'
+updatedAt: '2026-12-13T10:29:11.944Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/politics/make-content-eoco-bill-public-scrutiny-kpebu-demands
 sourceName: 3News
 publishedAt: '2026-12-13T01:14:46.000Z'
-updatedAt: '2026-12-13T10:20:35.632Z'
+updatedAt: '2026-12-13T10:29:21.439Z'
 draft: false
 ---
 

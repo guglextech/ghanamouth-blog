@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-police-service-urges-ignite-to-improve-public-access-to-information-strengthen-collaboration/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:28:56.000Z'
-updatedAt: '2026-12-13T10:20:31.656Z'
+updatedAt: '2026-12-13T10:29:15.299Z'
 draft: false
 ---
 

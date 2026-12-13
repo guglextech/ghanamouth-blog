@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/stanchart-ghana-retail-sale'
 sourceName: 3News
 publishedAt: '2026-12-13T06:28:26.000Z'
-updatedAt: '2026-12-13T10:20:35.368Z'
+updatedAt: '2026-12-13T10:29:20.161Z'
 draft: false
 ---
 

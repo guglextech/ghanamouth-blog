@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/obuasi-shts-scandal-theres-a-complete-breakdown-of-discipline-in-our-schools-sulemana-braimah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T15:36:20.000Z'
-updatedAt: '2026-12-13T10:20:30.203Z'
+updatedAt: '2026-12-13T10:29:13.838Z'
 draft: false
 ---
 

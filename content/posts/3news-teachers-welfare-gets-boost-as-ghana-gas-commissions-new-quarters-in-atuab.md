@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Atuabo teachers'
 sourceUrl: 'https://3news.com/news/teachers-welfare-gets-boost-ghana-gas-commissions-new'
 sourceName: 3News
 publishedAt: '2026-12-13T08:01:04.000Z'
-updatedAt: '2026-12-13T10:20:35.366Z'
+updatedAt: '2026-12-13T10:29:19.646Z'
 draft: false
 ---
 

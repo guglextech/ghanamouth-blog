@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ignite-social-enterprise-opens-sub-saharan-africa-regional-headquarters-in-accra/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:25:24.000Z'
-updatedAt: '2026-12-13T10:20:31.734Z'
+updatedAt: '2026-12-13T10:29:15.378Z'
 draft: false
 ---
 

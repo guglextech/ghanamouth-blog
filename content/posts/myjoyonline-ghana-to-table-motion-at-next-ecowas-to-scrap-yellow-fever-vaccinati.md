@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-to-table-motion-at-next-ecowas-to-scrap-yellow-fever-vaccination-card-requirement-president-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T10:47:24.000Z'
-updatedAt: '2026-12-13T10:20:31.253Z'
+updatedAt: '2026-12-13T10:29:14.899Z'
 draft: false
 ---
 

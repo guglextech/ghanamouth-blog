@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/nkoko-nkitinkiti-farmer-promised-birds-phase-two
 sourceName: 3News
 publishedAt: '2026-12-13T06:35:13.000Z'
-updatedAt: '2026-12-13T10:20:35.367Z'
+updatedAt: '2026-12-13T10:29:19.904Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jordan-ayew-gets-brace-as-sheffield-united-beat-burnley/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T22:09:14.000Z'
-updatedAt: '2026-12-13T10:20:28.697Z'
+updatedAt: '2026-12-13T10:29:12.380Z'
 draft: false
 ---
 

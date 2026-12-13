@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/basiera-saankara-defeats-okai-mintah-to-win-ndc-national-youth-organiser-race/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T18:05:42.000Z'
-updatedAt: '2026-12-13T10:20:29.286Z'
+updatedAt: '2026-12-13T10:29:12.932Z'
 draft: false
 ---
 

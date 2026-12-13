@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/ges-warns-education-directors-against-charging-unauthorised
 sourceName: 3News
 publishedAt: '2026-12-13T08:41:21.000Z'
-updatedAt: '2026-12-13T10:20:35.365Z'
+updatedAt: '2026-12-13T10:29:19.475Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Ghana Gas-1200x653.webp'
 sourceUrl: 'https://3news.com/news/ghana-gas-restores-supply-after-technical-fault-anokyi'
 sourceName: 3News
 publishedAt: '2026-12-13T09:46:43.000Z'
-updatedAt: '2026-12-13T10:20:35.364Z'
+updatedAt: '2026-12-13T10:29:19.197Z'
 draft: false
 ---
 

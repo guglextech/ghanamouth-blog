@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/opinion/ghanas-cybersecurity-tragedy-waiting-date-senyo-hosi-writes
 sourceName: 3News
 publishedAt: '2026-12-13T10:13:36.000Z'
-updatedAt: '2026-12-13T10:20:35.363Z'
+updatedAt: '2026-12-13T10:29:19.090Z'
 draft: false
 ---
 

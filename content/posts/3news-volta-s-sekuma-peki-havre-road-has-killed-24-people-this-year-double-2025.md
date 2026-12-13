@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/sekuma-peki-havre-road-volta-800x449.webp'
 sourceUrl: 'https://3news.com/news/volta-sekuma-peki-havre-road-deaths'
 sourceName: 3News
 publishedAt: '2026-12-13T06:27:26.000Z'
-updatedAt: '2026-12-13T10:20:35.368Z'
+updatedAt: '2026-12-13T10:29:20.246Z'
 draft: false
 ---
 

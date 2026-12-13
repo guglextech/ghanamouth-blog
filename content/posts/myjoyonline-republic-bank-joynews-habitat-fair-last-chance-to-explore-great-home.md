@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-last-chance-to-explore-great-homeownership-deals-as-exhibition-ends-today/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-13T10:07:27.000Z'
-updatedAt: '2026-12-13T10:20:28.246Z'
+updatedAt: '2026-12-13T10:29:11.578Z'
 draft: false
 ---
 

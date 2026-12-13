@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/health/western-region-dialysis-patients-association-machines
 sourceName: 3News
 publishedAt: '2026-12-13T06:37:23.000Z'
-updatedAt: '2026-12-13T10:20:35.366Z'
+updatedAt: '2026-12-13T10:29:19.816Z'
 draft: false
 ---
 

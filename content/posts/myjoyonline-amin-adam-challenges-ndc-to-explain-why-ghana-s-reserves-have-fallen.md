@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/amin-adam-challenges-ndc-to-explain-why-ghanas-reserves-have-fallen-to-4-4-months-of-import-cover/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-13T08:09:00.000Z'
-updatedAt: '2026-12-13T10:20:28.248Z'
+updatedAt: '2026-12-13T10:29:11.747Z'
 draft: false
 ---
 

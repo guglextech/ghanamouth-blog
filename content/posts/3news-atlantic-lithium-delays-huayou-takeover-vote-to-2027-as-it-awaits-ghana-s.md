@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/r23-ewoyaa-lithium-project-site-1200x800.webp'
 sourceUrl: 'https://3news.com/business/atlantic-lithium-huayou-vote-delayed-2027'
 sourceName: 3News
 publishedAt: '2026-12-12T17:52:27.000Z'
-updatedAt: '2026-12-13T10:20:37.182Z'
+updatedAt: '2026-12-13T10:29:22.962Z'
 draft: false
 ---
 

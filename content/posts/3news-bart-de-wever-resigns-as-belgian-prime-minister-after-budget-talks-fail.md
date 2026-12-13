@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/bart-de-wever-belgian-prime-minister-1200x719.we
 sourceUrl: 'https://3news.com/news/world/belgium-prime-minister-resigns-budget'
 sourceName: 3News
 publishedAt: '2026-12-13T06:21:26.000Z'
-updatedAt: '2026-12-13T10:20:35.370Z'
+updatedAt: '2026-12-13T10:29:20.755Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/third-term-push-is-a-dangerous-slippery-slope-hassan-tampuli/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T10:26:00.000Z'
-updatedAt: '2026-12-13T10:20:31.410Z'
+updatedAt: '2026-12-13T10:29:15.060Z'
 draft: false
 ---
 

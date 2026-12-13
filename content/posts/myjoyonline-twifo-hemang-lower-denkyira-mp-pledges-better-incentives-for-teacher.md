@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/twifo-hemang-lower-denkyira-mp-pledges-better-incentives-for-teachers-pensioners/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T11:25:18.000Z'
-updatedAt: '2026-12-13T10:20:31.012Z'
+updatedAt: '2026-12-13T10:29:14.659Z'
 draft: false
 ---
 

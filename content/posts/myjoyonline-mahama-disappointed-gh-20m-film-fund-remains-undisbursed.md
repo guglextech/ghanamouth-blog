@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-disappointed-gh%c2%a220m-film-fund-remains-undisbursed/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-13T08:39:42.000Z'
-updatedAt: '2026-12-13T10:20:28.247Z'
+updatedAt: '2026-12-13T10:29:11.666Z'
 draft: false
 ---
 

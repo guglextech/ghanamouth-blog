@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-12 at 2.39.40 PM-800x1000
 sourceUrl: 'https://3news.com/gallery/photos-ndc-national-youth-womens-organiser-elections'
 sourceName: 3News
 publishedAt: '2026-12-13T09:30:00.000Z'
-updatedAt: '2026-12-13T10:20:35.364Z'
+updatedAt: '2026-12-13T10:29:19.301Z'
 draft: false
 ---
 

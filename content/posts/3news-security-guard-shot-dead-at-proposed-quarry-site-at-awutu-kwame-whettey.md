@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/stone-quarry-file-photo-1200x675.webp'
 sourceUrl: 'https://3news.com/news/crime/awutu-kwame-whettey-quarry-guard-shot-dead'
 sourceName: 3News
 publishedAt: '2026-12-12T17:59:53.000Z'
-updatedAt: '2026-12-13T10:20:36.754Z'
+updatedAt: '2026-12-13T10:29:22.540Z'
 draft: false
 ---
 

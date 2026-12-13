@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/piracy-holding-ghanas-movie-industry-back-chike-daniels/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T12:28:46.000Z'
-updatedAt: '2026-12-13T10:20:30.932Z'
+updatedAt: '2026-12-13T10:29:14.578Z'
 draft: false
 ---
 

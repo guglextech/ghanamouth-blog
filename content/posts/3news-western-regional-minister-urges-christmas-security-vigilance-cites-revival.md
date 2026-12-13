@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/western-regional-minister-urges-christmas-security-vigilance
 sourceName: 3News
 publishedAt: '2026-12-13T08:27:03.000Z'
-updatedAt: '2026-12-13T10:20:35.365Z'
+updatedAt: '2026-12-13T10:29:19.561Z'
 draft: false
 ---
 

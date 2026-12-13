@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/education/800-postgraduate-students-including-six-phd-holders-graduate
 sourceName: 3News
 publishedAt: '2026-12-12T22:34:03.000Z'
-updatedAt: '2026-12-13T10:20:35.977Z'
+updatedAt: '2026-12-13T10:29:21.797Z'
 draft: false
 ---
 

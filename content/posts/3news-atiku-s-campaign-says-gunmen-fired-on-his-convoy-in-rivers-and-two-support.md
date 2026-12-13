@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/atiku-abubakar-adc-1200x673.webp'
 sourceUrl: 'https://3news.com/news/world/atiku-convoy-rivers-attack-claim'
 sourceName: 3News
 publishedAt: '2026-12-12T17:58:45.000Z'
-updatedAt: '2026-12-13T10:20:36.840Z'
+updatedAt: '2026-12-13T10:29:22.626Z'
 draft: false
 ---
 

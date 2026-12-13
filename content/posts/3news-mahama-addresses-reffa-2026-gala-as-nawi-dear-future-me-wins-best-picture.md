@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/mahama-reffa-2026-gala-address-720x404.webp'
 sourceUrl: 'https://3news.com/showbiz/art-design/reffa-awards-2026-winners'
 sourceName: 3News
 publishedAt: '2026-12-13T06:25:30.000Z'
-updatedAt: '2026-12-13T10:20:35.369Z'
+updatedAt: '2026-12-13T10:29:20.416Z'
 draft: false
 ---
 

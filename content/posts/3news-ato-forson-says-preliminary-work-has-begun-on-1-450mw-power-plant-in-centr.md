@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/ATO (3)-800x517.webp'
 sourceUrl: 'https://3news.com/business/energy/ato-forson-1450mw-power-plant-central-region'
 sourceName: 3News
 publishedAt: '2026-12-13T06:21:05.000Z'
-updatedAt: '2026-12-13T10:20:35.370Z'
+updatedAt: '2026-12-13T10:29:20.843Z'
 draft: false
 ---
 

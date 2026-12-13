@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/illegal-mining-aisha-huang-deported-to-china-after-prison-term/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:03:00.000Z'
-updatedAt: '2026-12-13T10:20:31.892Z'
+updatedAt: '2026-12-13T10:29:15.539Z'
 draft: false
 ---
 

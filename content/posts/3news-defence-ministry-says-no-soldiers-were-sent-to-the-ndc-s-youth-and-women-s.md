@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/defence-ministry-no-soldiers-ndc-youth-women-vote
 sourceName: 3News
 publishedAt: '2026-12-12T17:57:28.000Z'
-updatedAt: '2026-12-13T10:20:36.928Z'
+updatedAt: '2026-12-13T10:29:22.715Z'
 draft: false
 ---
 

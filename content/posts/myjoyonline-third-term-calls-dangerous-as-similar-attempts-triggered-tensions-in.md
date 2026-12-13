@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/third-term-calls-dangerous-as-similar-attempts-triggered-tensions-in-other-countries-hassan-tampuli/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T11:01:48.000Z'
-updatedAt: '2026-12-13T10:20:31.090Z'
+updatedAt: '2026-12-13T10:29:14.738Z'
 draft: false
 ---
 

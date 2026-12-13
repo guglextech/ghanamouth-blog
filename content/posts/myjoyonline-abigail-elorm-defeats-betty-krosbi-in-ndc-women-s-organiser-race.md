@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/abigail-elorm-defeats-betty-krosbi-in-ndc-womens-organiser-race/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T18:03:41.000Z'
-updatedAt: '2026-12-13T10:20:29.371Z'
+updatedAt: '2026-12-13T10:29:13.009Z'
 draft: false
 ---
 

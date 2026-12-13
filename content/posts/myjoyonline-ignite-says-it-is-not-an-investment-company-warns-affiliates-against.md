@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ignite-says-it-is-not-an-investment-company-warns-affiliates-against-fraudulent-activities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T10:18:09.000Z'
-updatedAt: '2026-12-13T10:20:31.491Z'
+updatedAt: '2026-12-13T10:29:15.140Z'
 draft: false
 ---
 

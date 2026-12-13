@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/politics/eoco-bill-edudzi-tameklo-minoritys-concerns-deserve-serious
 sourceName: 3News
 publishedAt: '2026-12-13T01:19:13.000Z'
-updatedAt: '2026-12-13T10:20:35.548Z'
+updatedAt: '2026-12-13T10:29:21.355Z'
 draft: false
 ---
 

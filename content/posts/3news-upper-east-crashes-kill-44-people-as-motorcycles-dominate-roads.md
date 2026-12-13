@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/upper-east-road-deaths-motorcycles-2026'
 sourceName: 3News
 publishedAt: '2026-12-13T06:26:26.000Z'
-updatedAt: '2026-12-13T10:20:35.368Z'
+updatedAt: '2026-12-13T10:29:20.329Z'
 draft: false
 ---
 

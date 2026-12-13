@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/muhoozi-kainerugaba-uganda-cdf-800x450.webp'
 sourceUrl: 'https://3news.com/news/world/uganda-withdraws-air-crew-somalia'
 sourceName: 3News
 publishedAt: '2026-12-12T17:56:47.000Z'
-updatedAt: '2026-12-13T10:20:37.011Z'
+updatedAt: '2026-12-13T10:29:22.795Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/bawumia-third-term-npp-washington-dc-1200x675.we
 sourceUrl: 'https://3news.com/news/politics/corruption-watch-bawumia-air-force-flights'
 sourceName: 3News
 publishedAt: '2026-12-13T06:25:26.000Z'
-updatedAt: '2026-12-13T10:20:35.369Z'
+updatedAt: '2026-12-13T10:29:20.501Z'
 draft: false
 ---
 

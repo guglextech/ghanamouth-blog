@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-gas-halts-supply-of-gas-after-technical-fault/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T19:54:00.000Z'
-updatedAt: '2026-12-13T10:20:29.042Z'
+updatedAt: '2026-12-13T10:29:12.686Z'
 draft: false
 ---
 

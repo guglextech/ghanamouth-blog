@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/abigail-elorm-mensah-ndc-women-organiser-800x450
 sourceUrl: 'https://3news.com/news/politics/ndc-women-organiser-abigail-elorm-mensah-wins'
 sourceName: 3News
 publishedAt: '2026-12-12T17:49:04.000Z'
-updatedAt: '2026-12-13T10:20:37.380Z'
+updatedAt: '2026-12-13T10:29:23.148Z'
 draft: false
 ---
 

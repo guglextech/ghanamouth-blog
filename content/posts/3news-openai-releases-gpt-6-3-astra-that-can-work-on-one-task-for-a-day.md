@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/sam-altman-openai-chief-executive-1200x671.webp'
 sourceUrl: 'https://3news.com/tech/openai-releases-gpt-6-3-astra-day-long-tasks'
 sourceName: 3News
 publishedAt: '2026-12-13T06:29:26.000Z'
-updatedAt: '2026-12-13T10:20:35.367Z'
+updatedAt: '2026-12-13T10:29:20.076Z'
 draft: false
 ---
 

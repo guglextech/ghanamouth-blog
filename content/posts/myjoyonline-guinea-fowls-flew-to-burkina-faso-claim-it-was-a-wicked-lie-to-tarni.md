@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/guinea-fowls-flew-to-burkina-faso-claim-it-was-a-wicked-lie-to-tarnish-my-image-mahama-hits-back/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T16:25:00.000Z'
-updatedAt: '2026-12-13T10:20:29.780Z'
+updatedAt: '2026-12-13T10:29:13.407Z'
 draft: false
 ---
 
