@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/sec-tower-abuja-nigeria-765x430.webp'
 sourceUrl: 'https://3news.com/tech/blockchain-com-nigeria-sec-registration'
 sourceName: 3News
 publishedAt: '2026-12-12T18:14:18.000Z'
-updatedAt: '2026-12-13T05:43:46.392Z'
+updatedAt: '2026-12-13T10:20:36.491Z'
 draft: false
 ---
 

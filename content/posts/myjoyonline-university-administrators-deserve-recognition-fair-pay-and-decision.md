@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/university-administrators-deserve-recognition-fair-pay-and-decision-making-roles-tusaag/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T16:30:40.000Z'
-updatedAt: '2026-12-13T05:43:41.791Z'
+updatedAt: '2026-12-13T10:20:29.700Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mercy-yaba-bredu-to-be-laid-to-rest-on-december-19-at-new-akyem-tafo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T17:11:45.000Z'
-updatedAt: '2026-12-13T05:43:41.790Z'
+updatedAt: '2026-12-13T10:20:29.531Z'
 draft: false
 ---
 

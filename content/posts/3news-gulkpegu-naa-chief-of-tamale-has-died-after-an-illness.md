@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/gulkpegu-naa-tamale-chief-dies'
 sourceName: 3News
 publishedAt: '2026-12-12T13:51:35.000Z'
-updatedAt: '2026-12-13T05:43:46.397Z'
+updatedAt: '2026-12-13T10:20:37.552Z'
 draft: false
 ---
 

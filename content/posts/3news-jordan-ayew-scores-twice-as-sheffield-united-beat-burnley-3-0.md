@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/jordan-ayew-brace-sheffield-united-burnley'
 sourceName: 3News
 publishedAt: '2026-12-12T17:55:17.000Z'
-updatedAt: '2026-12-13T05:43:46.395Z'
+updatedAt: '2026-12-13T10:20:37.096Z'
 draft: false
 ---
 

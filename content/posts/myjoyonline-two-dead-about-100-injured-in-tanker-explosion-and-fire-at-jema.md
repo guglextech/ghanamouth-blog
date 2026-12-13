@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/two-dead-about-100-injured-in-tanker-explosion-and-fire-at-jema/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T22:16:25.000Z'
-updatedAt: '2026-12-13T05:43:41.787Z'
+updatedAt: '2026-12-13T10:20:28.610Z'
 draft: false
 ---
 

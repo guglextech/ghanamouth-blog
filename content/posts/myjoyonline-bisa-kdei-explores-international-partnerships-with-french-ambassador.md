@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bisa-kdei-explores-international-partnerships-with-french-ambassador-ahead-of-maiden-convention/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T15:22:31.000Z'
-updatedAt: '2026-12-13T05:43:41.796Z'
+updatedAt: '2026-12-13T10:20:30.540Z'
 draft: false
 ---
 

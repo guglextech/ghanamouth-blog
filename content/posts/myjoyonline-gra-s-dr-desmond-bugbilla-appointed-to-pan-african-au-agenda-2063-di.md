@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gras-dr-desmond-bugbilla-appointed-to-pan-african-au-agenda-2063-diplomatic-mission/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T20:00:00.000Z'
-updatedAt: '2026-12-13T05:43:41.788Z'
+updatedAt: '2026-12-13T10:20:28.962Z'
 draft: false
 ---
 

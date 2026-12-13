@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/huge-task-correct-wrongs-yesterday-brogya-genfi-newly
 sourceName: 3News
 publishedAt: '2026-12-13T01:06:16.000Z'
-updatedAt: '2026-12-13T05:43:46.388Z'
+updatedAt: '2026-12-13T10:20:35.719Z'
 draft: false
 ---
 

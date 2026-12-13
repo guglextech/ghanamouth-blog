@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/UPSA Dr-800x418.webp'
 sourceUrl: 'https://3news.com/news/politics/ghanas-politics-hate-kills-trust-first'
 sourceName: 3News
 publishedAt: '2026-12-12T21:57:59.000Z'
-updatedAt: '2026-12-13T05:43:46.391Z'
+updatedAt: '2026-12-13T10:20:36.236Z'
 draft: false
 ---
 

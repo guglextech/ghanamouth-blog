@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/government-working-open-sewua-hospital-before-end-2026
 sourceName: 3News
 publishedAt: '2026-12-12T22:07:28.000Z'
-updatedAt: '2026-12-13T05:43:46.390Z'
+updatedAt: '2026-12-13T10:20:36.150Z'
 draft: false
 ---
 

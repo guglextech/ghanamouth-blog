@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/energy/ghana-gas-company-suspends-gas-supply-following-technical
 sourceName: 3News
 publishedAt: '2026-12-13T00:19:56.000Z'
-updatedAt: '2026-12-13T05:43:46.389Z'
+updatedAt: '2026-12-13T10:20:35.892Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/no-soldiers-deployed-for-ndc-youth-womens-elections-defence-ministry/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T17:24:24.000Z'
-updatedAt: '2026-12-13T05:43:41.790Z'
+updatedAt: '2026-12-13T10:20:29.451Z'
 draft: false
 ---
 

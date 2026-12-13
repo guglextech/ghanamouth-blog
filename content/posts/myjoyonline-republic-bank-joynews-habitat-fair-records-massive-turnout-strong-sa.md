@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T19:03:37.000Z'
-updatedAt: '2026-12-13T05:43:41.789Z'
+updatedAt: '2026-12-13T10:20:29.122Z'
 draft: false
 ---
 

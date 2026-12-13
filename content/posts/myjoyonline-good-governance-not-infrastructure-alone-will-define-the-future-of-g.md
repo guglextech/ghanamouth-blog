@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/good-governance-not-infrastructure-alone-will-define-the-future-of-ghanaian-universities-stu-pro-vc/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T16:11:00.000Z'
-updatedAt: '2026-12-13T05:43:41.792Z'
+updatedAt: '2026-12-13T10:20:29.867Z'
 draft: false
 ---
 

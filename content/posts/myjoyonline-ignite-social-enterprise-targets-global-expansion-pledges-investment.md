@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ignite-social-enterprise-targets-global-expansion-pledges-investment-in-africa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:21:47.000Z'
-updatedAt: '2026-12-13T05:43:42.307Z'
+updatedAt: '2026-12-13T10:20:31.814Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/malta-guinness-bottle-glass-1200x799.webp'
 sourceUrl: 'https://3news.com/news/malta-guinness-batch-retrieval-fda'
 sourceName: 3News
 publishedAt: '2026-12-12T17:51:21.000Z'
-updatedAt: '2026-12-13T05:43:46.396Z'
+updatedAt: '2026-12-13T10:20:37.295Z'
 draft: false
 ---
 

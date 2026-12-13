@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/mahama-traore-ouagadougou-honours-1200x800.webp'
 sourceUrl: 'https://3news.com/news/politics/mahama-guinea-fowl-burkina-lie'
 sourceName: 3News
 publishedAt: '2026-12-12T18:05:46.000Z'
-updatedAt: '2026-12-13T05:43:46.393Z'
+updatedAt: '2026-12-13T10:20:36.669Z'
 draft: false
 ---
 

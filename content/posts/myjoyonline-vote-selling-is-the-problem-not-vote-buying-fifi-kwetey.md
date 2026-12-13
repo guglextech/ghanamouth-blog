@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vote-selling-is-the-problem-not-vote-buying-fifi-kwetey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T15:29:22.000Z'
-updatedAt: '2026-12-13T05:43:41.795Z'
+updatedAt: '2026-12-13T10:20:30.459Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/livestream-newsfile-discusses-obuasi-shts-sex-scandal-third-term-presidential-agenda-lifestyle-audit-calls/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:00:00.000Z'
-updatedAt: '2026-12-13T05:43:42.469Z'
+updatedAt: '2026-12-13T10:20:31.971Z'
 draft: false
 ---
 

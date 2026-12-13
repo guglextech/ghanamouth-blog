@@ -27,7 +27,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kintampo-south-mp-felicia-adjei-expresses-condolences-after-jema-tanker-explosion/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T22:21:53.000Z'
-updatedAt: '2026-12-13T05:43:41.786Z'
+updatedAt: '2026-12-13T10:20:28.426Z'
 draft: false
 ---
 

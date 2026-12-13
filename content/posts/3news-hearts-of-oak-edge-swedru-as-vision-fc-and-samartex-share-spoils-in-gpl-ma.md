@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/IMG-20261212-WA0054-1200x999.webp'
 sourceUrl: 'https://3news.com/sports/hearts-oak-edge-swedru-vision-fc-samartex-share'
 sourceName: 3News
 publishedAt: '2026-12-12T17:12:54.000Z'
-updatedAt: '2026-12-13T05:43:46.396Z'
+updatedAt: '2026-12-13T10:20:37.465Z'
 draft: false
 ---
 

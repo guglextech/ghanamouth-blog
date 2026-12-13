@@ -27,7 +27,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghs-targets-35-modern-contraceptive-use-by-2027-45-by-2030/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T13:00:10.000Z'
-updatedAt: '2026-12-13T05:43:41.797Z'
+updatedAt: '2026-12-13T10:20:30.776Z'
 draft: false
 ---
 

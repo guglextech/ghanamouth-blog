@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/six-suits-filed-at-supreme-court-over-proposed-third-presidential-term-since-december-2025/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T10:27:54.000Z'
-updatedAt: '2026-12-13T05:43:41.940Z'
+updatedAt: '2026-12-13T10:20:31.331Z'
 draft: false
 ---
 

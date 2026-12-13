@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/abolish-third-term-proposal-other-ndc-members-could-perform-better-than-mahama-hassan-tampuli/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T11:00:07.000Z'
-updatedAt: '2026-12-13T05:43:41.798Z'
+updatedAt: '2026-12-13T10:20:31.170Z'
 draft: false
 ---
 

@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/energy-minister-john-jinapor-donates-gh%c2%a2100000-to-damongo-nursing-college-pledges-administration-block/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T22:31:00.000Z'
-updatedAt: '2026-12-13T05:43:41.784Z'
+updatedAt: '2026-12-13T10:20:28.328Z'
 draft: false
 ---
 

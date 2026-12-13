@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/business/energy/24-communities-affected-ecgs-planned-power-outage-parts
 sourceName: 3News
 publishedAt: '2026-12-12T22:21:44.000Z'
-updatedAt: '2026-12-13T05:43:46.390Z'
+updatedAt: '2026-12-13T10:20:36.063Z'
 draft: false
 ---
 

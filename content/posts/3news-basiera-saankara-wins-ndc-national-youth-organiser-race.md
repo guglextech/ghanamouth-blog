@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/basiera-saankara-ndc-youth-organiser-790x444.web
 sourceUrl: 'https://3news.com/news/politics/ndc-youth-organiser-basiera-saankara-wins'
 sourceName: 3News
 publishedAt: '2026-12-12T18:17:09.000Z'
-updatedAt: '2026-12-13T05:43:46.392Z'
+updatedAt: '2026-12-13T10:20:36.407Z'
 draft: false
 ---
 

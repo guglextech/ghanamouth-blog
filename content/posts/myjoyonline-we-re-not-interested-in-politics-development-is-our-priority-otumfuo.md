@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/were-not-interested-in-politics-development-is-our-priority-otumfuo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T15:34:17.000Z'
-updatedAt: '2026-12-13T05:43:41.795Z'
+updatedAt: '2026-12-13T10:20:30.290Z'
 draft: false
 ---
 

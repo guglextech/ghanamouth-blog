@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/education/use-media-communications-strengthen-democratic-values
 sourceName: 3News
 publishedAt: '2026-12-13T00:30:59.000Z'
-updatedAt: '2026-12-13T05:43:46.388Z'
+updatedAt: '2026-12-13T10:20:35.806Z'
 draft: false
 ---
 

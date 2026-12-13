@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/atlantic-lithium-takeover-vote-delayed-as-lands-ministry-consent-remains-outstanding/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T15:44:21.000Z'
-updatedAt: '2026-12-13T05:43:41.792Z'
+updatedAt: '2026-12-13T10:20:29.953Z'
 draft: false
 ---
 

@@ -30,7 +30,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/giisdec-proposes-registration-and-permits-for-scrap-metal-operators/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T12:53:17.000Z'
-updatedAt: '2026-12-13T05:43:41.797Z'
+updatedAt: '2026-12-13T10:20:30.855Z'
 draft: false
 ---
 
