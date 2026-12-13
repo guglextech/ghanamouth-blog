@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/34-ghanaian-journalists-visit-canada-for-political-reporting-exchange-at-carleton-university/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:43:08.000Z'
-updatedAt: '2026-12-12T10:40:48.491Z'
+updatedAt: '2026-12-12T10:42:11.050Z'
 draft: false
 ---
 

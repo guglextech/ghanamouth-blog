@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sports-fund-will-help-develop-sports-in-ghana-stephen-appiah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:23:19.000Z'
-updatedAt: '2026-12-12T10:40:48.488Z'
+updatedAt: '2026-12-12T10:42:10.132Z'
 draft: false
 ---
 

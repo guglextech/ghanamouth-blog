@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-11 at 19.34.32-1200x800.w
 sourceUrl: 'https://3news.com/news/stop-proliferation-stools-without-historical-customary'
 sourceName: 3News
 publishedAt: '2026-12-12T09:07:38.000Z'
-updatedAt: '2026-12-12T10:40:51.822Z'
+updatedAt: '2026-12-13T05:43:46.948Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/ndc-national-youth-and-womens-conference-underway/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:50:00.000Z'
-updatedAt: '2026-12-12T10:40:48.473Z'
+updatedAt: '2026-12-13T05:43:42.149Z'
 draft: false
 ---
 

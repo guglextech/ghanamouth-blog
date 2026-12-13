@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-30 at 17.36.01-800x650.we
 sourceUrl: 'https://3news.com/tech/ghana-records-over-5000-cyber-incidents-between-january'
 sourceName: 3News
 publishedAt: '2026-12-12T09:57:28.000Z'
-updatedAt: '2026-12-12T10:40:51.821Z'
+updatedAt: '2026-12-13T05:43:46.685Z'
 draft: false
 ---
 

@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/melpwu-gives-health-ministry-december-25-deadline-to-resolve-korle-bu-laboratory-dispute-or-face-nationwide-strike/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:49:57.000Z'
-updatedAt: '2026-12-12T10:40:48.491Z'
+updatedAt: '2026-12-12T10:42:10.975Z'
 draft: false
 ---
 

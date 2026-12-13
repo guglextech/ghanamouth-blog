@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/la-traditional-council-moves-to-repossess-2-apartments-from-cheddars-wonda-world-estates/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:12:02.000Z'
-updatedAt: '2026-12-12T10:40:48.489Z'
+updatedAt: '2026-12-12T10:42:10.524Z'
 draft: false
 ---
 

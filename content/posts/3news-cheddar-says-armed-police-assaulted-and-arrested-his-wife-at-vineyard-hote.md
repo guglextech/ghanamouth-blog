@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/cheddar-wife-arrest-claim'
 sourceName: 3News
 publishedAt: '2026-12-12T07:25:42.000Z'
-updatedAt: '2026-12-12T10:40:51.829Z'
+updatedAt: '2026-12-12T10:42:15.449Z'
 draft: false
 ---
 

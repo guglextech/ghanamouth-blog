@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/crime/obuasi-sexual-abuse-case-gender-justice-network-welcomes
 sourceName: 3News
 publishedAt: '2026-12-12T08:00:00.000Z'
-updatedAt: '2026-12-12T10:40:51.824Z'
+updatedAt: '2026-12-13T05:43:47.278Z'
 draft: false
 ---
 

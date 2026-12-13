@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/okese1-stonebwoy-na-today-remix-cover-1200x675.w
 sourceUrl: 'https://3news.com/showbiz/music/okese1-stonebwoy-na-today-remix'
 sourceName: 3News
 publishedAt: '2026-12-11T18:54:15.000Z'
-updatedAt: '2026-12-12T10:40:51.833Z'
+updatedAt: '2026-12-12T10:42:16.509Z'
 draft: false
 ---
 

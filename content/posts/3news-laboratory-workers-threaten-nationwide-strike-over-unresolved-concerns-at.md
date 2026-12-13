@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/lab  scientists-640x480.webp'
 sourceUrl: 'https://3news.com/news/health/laboratory-workers-threaten-nationwide-strike'
 sourceName: 3News
 publishedAt: '2026-12-11T19:31:44.000Z'
-updatedAt: '2026-12-12T10:40:51.832Z'
+updatedAt: '2026-12-12T10:42:16.188Z'
 draft: false
 ---
 

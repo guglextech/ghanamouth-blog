@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/anthony-joshua-defeats-tyson-fury-to-win-wba-super-heavyweight-title/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T05:29:15.000Z'
-updatedAt: '2026-12-12T10:40:48.478Z'
+updatedAt: '2026-12-13T05:43:42.783Z'
 draft: false
 ---
 
@@ -53,7 +53,7 @@ There was no contractual rematch clause and, on the evidence of this contest, th
 
 For Fury, beaten for a third time as a professional, stark questions now hang over his future. At 38, Father Time appears to have caught up with the Gypsy King.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-5.28.44-AM-1024x362.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-5.28.44-AM.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-5.28.44-AM.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-5.28.44-AM.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-5.28.44-AM-1024x362.png)
 
 
 ![](https://www.myjoyonline.com/wp-content/uploads/2026/12/2026-12-12T032402Z_76682968_UP1EMCC09G1EL_RTRMADP_3_BOXING-HEAVYWEIGHT-JOSHUA-FURY-1797046167.webp)

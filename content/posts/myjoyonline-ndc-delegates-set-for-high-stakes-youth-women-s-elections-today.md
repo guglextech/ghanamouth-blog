@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-delegates-set-for-high-stakes-youth-womens-elections-today/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T04:36:36.000Z'
-updatedAt: '2026-12-12T10:40:48.480Z'
+updatedAt: '2026-12-12T10:42:08.664Z'
 draft: false
 ---
 

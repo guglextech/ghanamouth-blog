@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/nigeria-immigration-data-breach-response'
 sourceName: 3News
 publishedAt: '2026-12-12T07:35:18.000Z'
-updatedAt: '2026-12-12T10:40:51.826Z'
+updatedAt: '2026-12-12T10:42:14.888Z'
 draft: false
 ---
 

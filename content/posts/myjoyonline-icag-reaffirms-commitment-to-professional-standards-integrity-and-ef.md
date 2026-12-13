@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/icag-reaffirms-commitment-to-professional-standards-integrity-and-effective-regulation-of-accountancy-profession-in-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T21:19:32.000Z'
-updatedAt: '2026-12-12T10:40:48.484Z'
+updatedAt: '2026-12-12T10:42:09.200Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/gsa-qr-code-counterfeit-goods'
 sourceName: 3News
 publishedAt: '2026-12-12T07:38:37.000Z'
-updatedAt: '2026-12-12T10:40:51.825Z'
+updatedAt: '2026-12-12T10:42:14.565Z'
 draft: false
 ---
 

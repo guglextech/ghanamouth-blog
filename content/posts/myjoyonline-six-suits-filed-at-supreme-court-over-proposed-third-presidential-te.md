@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/six-suits-filed-at-supreme-court-over-proposed-third-presidential-term-since-december-2025/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T10:27:54.000Z'
-updatedAt: '2026-12-12T10:40:48.468Z'
+updatedAt: '2026-12-13T05:43:41.940Z'
 draft: false
 ---
 
@@ -39,7 +39,7 @@ Ganiwu Alhassan filed suit J1/21/2026 on July 9, followed by Derick Adu Gyamfi, 
 
 Eric Appiah subsequently filed suit J1/26/2026 on July 20, while the NPP filed the sixth case, J1/27/2026, on July 30, 2026.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1293-1024x576.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1293.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1293.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1293.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1293-1024x576.png)
 
 The NPP’s involvement adds a significant political dimension to the legal challenges, as the party has strongly opposed proposals that could extend presidential eligibility beyond the existing two-term limit.
 

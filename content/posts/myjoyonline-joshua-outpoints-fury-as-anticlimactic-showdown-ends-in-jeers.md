@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/joshua-outpoints-fury-as-anticlimactic-showdown-ends-in-jeers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T05:01:00.000Z'
-updatedAt: '2026-12-12T10:40:48.479Z'
+updatedAt: '2026-12-13T05:43:42.867Z'
 draft: false
 ---
 

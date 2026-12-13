@@ -15,7 +15,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2021/01/GSE-1024x852.jpg'
 sourceUrl: 'https://www.myjoyonline.com/chai-energy-extends-ipo-to-december-17-2026/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:19:31.000Z'
-updatedAt: '2026-12-12T10:40:48.488Z'
+updatedAt: '2026-12-12T10:42:10.212Z'
 draft: false
 ---
 

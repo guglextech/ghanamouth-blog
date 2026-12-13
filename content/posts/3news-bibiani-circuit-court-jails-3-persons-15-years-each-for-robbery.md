@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-11 at 18.50.37-1200x955.w
 sourceUrl: 'https://3news.com/news/crime/bibiani-circuit-court-jails-3-persons-15-years'
 sourceName: 3News
 publishedAt: '2026-12-11T23:03:18.000Z'
-updatedAt: '2026-12-12T10:40:51.831Z'
+updatedAt: '2026-12-12T10:42:15.947Z'
 draft: false
 ---
 

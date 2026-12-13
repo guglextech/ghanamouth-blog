@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/kwesi-arthur-performing-800x450.webp'
 sourceUrl: 'https://3news.com/showbiz/music/ghana-music-charts-wiggle-kwesi-arthur'
 sourceName: 3News
 publishedAt: '2026-12-12T07:38:18.000Z'
-updatedAt: '2026-12-12T10:40:51.825Z'
+updatedAt: '2026-12-12T10:42:14.648Z'
 draft: false
 ---
 

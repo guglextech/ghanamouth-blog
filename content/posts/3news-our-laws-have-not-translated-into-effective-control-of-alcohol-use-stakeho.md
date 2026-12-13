@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/laws-not-translated-effective-control-alcohol-use
 sourceName: 3News
 publishedAt: '2026-12-12T10:20:49.000Z'
-updatedAt: '2026-12-12T10:40:51.821Z'
+updatedAt: '2026-12-13T05:43:46.598Z'
 draft: false
 ---
 

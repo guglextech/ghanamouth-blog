@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/republic-bank-atlantic-meridian-ev-partner-to-expand-electric-vehicle-access-in-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:01:23.000Z'
-updatedAt: '2026-12-12T10:40:48.497Z'
+updatedAt: '2026-12-12T10:42:11.359Z'
 draft: false
 ---
 

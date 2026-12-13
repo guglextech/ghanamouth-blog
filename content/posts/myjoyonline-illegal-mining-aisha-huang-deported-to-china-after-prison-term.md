@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/illegal-mining-aisha-huang-deported-to-china-after-prison-term/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:03:00.000Z'
-updatedAt: '2026-12-12T10:40:48.476Z'
+updatedAt: '2026-12-13T05:43:42.388Z'
 draft: false
 ---
 
@@ -28,7 +28,7 @@ The Ghana Immigration Service (GIS) said Huang was removed from the country on F
 
 Her deportation followed her release from the Nsawam Female Prison, where she had been serving the sentence imposed by the Accra High Court in December 2023.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha2.jpg)](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha2.jpg)[https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha2.jpg](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha2.jpg)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha2.jpg)
 
 In a statement issued by the GIS and signed by its Head of Public Affairs, Deputy Commissioner of Immigration Maud Anima Quainoo, the Service said Huang was formally handed over by the Ghana Prisons Service before immigration officers completed the procedures for her removal.
 
@@ -42,7 +42,7 @@ Huang’s latest departure brings to a close a case that has attracted considera
 
 According to the GIS, she was first repatriated to China on December 19, 2018, after the Office of the Attorney-General discontinued her initial prosecution.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha3.jpg)](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha3.jpg)[https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha3.jpg](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha3.jpg)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/aisha3.jpg)
 
 At the time, she was prohibited from returning to Ghana without the express approval of the Comptroller-General of Immigration.
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/photos-mahama-joins-burkina-faso-to-commemorate-66th-national-day/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T19:59:04.000Z'
-updatedAt: '2026-12-12T10:40:48.485Z'
+updatedAt: '2026-12-12T10:42:09.354Z'
 draft: false
 ---
 

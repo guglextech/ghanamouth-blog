@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/somalia-military-aircraft-crash'
 sourceName: 3News
 publishedAt: '2026-12-12T07:37:18.000Z'
-updatedAt: '2026-12-12T10:40:51.826Z'
+updatedAt: '2026-12-12T10:42:14.728Z'
 draft: false
 ---
 

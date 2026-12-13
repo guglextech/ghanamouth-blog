@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ignite-social-enterprise-opens-sub-saharan-africa-regional-headquarters-in-accra/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:25:24.000Z'
-updatedAt: '2026-12-12T10:40:48.475Z'
+updatedAt: '2026-12-13T05:43:42.227Z'
 draft: false
 ---
 
@@ -37,7 +37,7 @@ He said the establishment of the regional headquarters in Accra fulfilled a comm
 
 Mr Johl explained that IGNITE was established with the mission of empowering individuals to take control of their future with confidence and integrity, particularly by providing a platform for people with entrepreneurial ambitions to turn their ideas into reality.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1287-1024x768.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1287.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1287.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1287.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1287-1024x768.png)
 
 He said the company was expanding its international operations, with offices in Dubai to serve the Middle East and North Africa, Bali for Southeast Asia and Malaysia as its operational headquarters. Its global headquarters is in Hong Kong.
 
@@ -51,7 +51,7 @@ Mr Johl said Africa remained a major priority for the company, pledging to commi
 
 He cited some of the company’s activities in Ghana, including a cybersecurity and artificial intelligence training programme organised for personnel from the Criminal Investigations Department (CID) and the Ghana Immigration Service, as well as participants from various ministries.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1290-1024x1024.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1290.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1290.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1290.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1290-1024x1024.png)
 
 According to him, trainers from the United Arab Emirates facilitated the programme, which was delivered over two days.
 
@@ -67,11 +67,11 @@ Mr Johl emphasised that the company was more than an e-commerce platform, descri
 
 “Those were the days when we waited for people to help us. Now we become the people who help others,” he said.
 
-**Ghana Immigration Service urges IGNITE to strengthen public accountability**
+**Ghana Police Service urges IGNITE to strengthen public accountability**
 
-The Director of the Police Anti-Human Trafficking Unit of the Ghana Immigration Service, Superintendent William Ayariga, who spoke at the event, urged IGNITE Social Enterprise to strengthen public access to information about its operations and improve collaboration with law enforcement agencies.
+The Director of the Police Anti-Human Trafficking Unit of the Ghana Police Service, Superintendent William Ayariga, who spoke at the event, urged IGNITE Social Enterprise to strengthen public access to information about its operations and improve collaboration with law enforcement agencies.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1289-1024x1024.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1289.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1289.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1289.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1289-1024x1024.png)
 
 Delivering a goodwill message at the inauguration, he said the establishment of the regional office represented an opportunity to renew collective efforts to address human trafficking and other human rights violations.
 
@@ -83,7 +83,7 @@ He said such measures would promote transparency and accountability, strengthen 
 
 “An organisation that prioritises public engagement must also ensure that its communication channels are visible, accessible and responsive to the needs of the people it serves,” he said.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1288-1024x1024.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1288.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1288.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1288.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1288-1024x1024.png)
 
 He further urged IGNITE to deepen its collaboration with law enforcement agencies to support efforts to combat crime and address security challenges.
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/twicy-leans-into-romance-on-mellow-afrobeats-track-loving-you/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T22:59:27.000Z'
-updatedAt: '2026-12-12T10:40:48.481Z'
+updatedAt: '2026-12-12T10:42:08.896Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2027-wwc-black-queens-to-face-germany-norway-and-south-korea-in-group-e-if-they-qualify/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:29:20.000Z'
-updatedAt: '2026-12-12T10:40:48.487Z'
+updatedAt: '2026-12-12T10:42:09.826Z'
 draft: false
 ---
 

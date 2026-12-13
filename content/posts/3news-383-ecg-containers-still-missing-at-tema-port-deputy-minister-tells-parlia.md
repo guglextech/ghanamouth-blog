@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Richard Gyan-Mensah-1-1200x800.webp'
 sourceUrl: 'https://3news.com/business/energy/ecg-missing-containers-tema'
 sourceName: 3News
 publishedAt: '2026-12-12T07:29:18.000Z'
-updatedAt: '2026-12-12T10:40:51.829Z'
+updatedAt: '2026-12-12T10:42:15.370Z'
 draft: false
 ---
 

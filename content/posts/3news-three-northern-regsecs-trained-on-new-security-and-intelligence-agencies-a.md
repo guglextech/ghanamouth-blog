@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/three-northern-regsecs-trained-new-security-intelligence
 sourceName: 3News
 publishedAt: '2026-12-11T18:06:24.000Z'
-updatedAt: '2026-12-12T10:40:51.835Z'
+updatedAt: '2026-12-12T10:42:17.479Z'
 draft: false
 ---
 

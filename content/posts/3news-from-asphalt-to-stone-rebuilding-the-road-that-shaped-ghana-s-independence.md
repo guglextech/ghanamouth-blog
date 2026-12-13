@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/asphalt-stone-rebuilding-road-shaped-ghanas-independence
 sourceName: 3News
 publishedAt: '2026-12-11T18:38:36.000Z'
-updatedAt: '2026-12-12T10:40:51.834Z'
+updatedAt: '2026-12-12T10:42:17.072Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-deputy-works-and-housing-minister-urges-stronger-partnerships-to-address-ghanas-housing-deficit/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:28:58.000Z'
-updatedAt: '2026-12-12T10:40:48.494Z'
+updatedAt: '2026-12-12T10:42:11.283Z'
 draft: false
 ---
 

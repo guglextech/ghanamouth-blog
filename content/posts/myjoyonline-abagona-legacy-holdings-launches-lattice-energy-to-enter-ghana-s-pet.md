@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/abagona-legacy-holdings-launches-lattice-energy-to-enter-ghanas-petroleum-supply-chain/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:15:29.000Z'
-updatedAt: '2026-12-12T10:40:48.488Z'
+updatedAt: '2026-12-12T10:42:10.293Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/davido-named-2027-black-music-walk-fame-inductee
 sourceName: 3News
 publishedAt: '2026-12-11T18:20:43.000Z'
-updatedAt: '2026-12-12T10:40:51.835Z'
+updatedAt: '2026-12-12T10:42:17.319Z'
 draft: false
 ---
 

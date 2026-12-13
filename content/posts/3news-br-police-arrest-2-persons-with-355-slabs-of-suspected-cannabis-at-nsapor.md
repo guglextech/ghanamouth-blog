@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-11 at 13.51.17 (1)-800x70
 sourceUrl: 'https://3news.com/news/crime/br-police-arrest-2-persons-355-slabs-suspected'
 sourceName: 3News
 publishedAt: '2026-12-11T19:41:54.000Z'
-updatedAt: '2026-12-12T10:40:51.832Z'
+updatedAt: '2026-12-12T10:42:16.109Z'
 draft: false
 ---
 

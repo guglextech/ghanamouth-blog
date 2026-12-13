@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/republic-bankjoynews-habitat-fair-day-one-ends-with-massive-patronage-public-urged-to-seize-remaining-opportunities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:38:37.000Z'
-updatedAt: '2026-12-12T10:40:48.486Z'
+updatedAt: '2026-12-12T10:42:09.596Z'
 draft: false
 ---
 

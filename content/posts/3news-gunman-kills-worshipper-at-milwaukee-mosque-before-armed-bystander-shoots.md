@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/mk12-milwaukee-skyline-night-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/milwaukee-mosque-shooting'
 sourceName: 3News
 publishedAt: '2026-12-12T07:34:18.000Z'
-updatedAt: '2026-12-12T10:40:51.827Z'
+updatedAt: '2026-12-12T10:42:14.969Z'
 draft: false
 ---
 

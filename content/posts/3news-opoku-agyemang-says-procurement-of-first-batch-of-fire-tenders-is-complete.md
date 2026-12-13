@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/vp-opoku-agyemang-fire-academy-parade-1200x800.w
 sourceUrl: 'https://3news.com/news/fire-tenders-procurement-complete-vp'
 sourceName: 3News
 publishedAt: '2026-12-11T18:42:15.000Z'
-updatedAt: '2026-12-12T10:40:51.834Z'
+updatedAt: '2026-12-12T10:42:16.993Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/amputee-football-world-cup-black-challenge-present-trophy-to-gold-fields/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:34:20.000Z'
-updatedAt: '2026-12-12T10:40:48.493Z'
+updatedAt: '2026-12-12T10:42:11.203Z'
 draft: false
 ---
 

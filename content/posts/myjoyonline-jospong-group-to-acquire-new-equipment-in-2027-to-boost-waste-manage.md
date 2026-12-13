@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jospong-group-to-acquire-new-equipment-in-2027-to-boost-waste-management-operations/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:53:54.000Z'
-updatedAt: '2026-12-12T10:40:48.491Z'
+updatedAt: '2026-12-12T10:42:10.901Z'
 draft: false
 ---
 

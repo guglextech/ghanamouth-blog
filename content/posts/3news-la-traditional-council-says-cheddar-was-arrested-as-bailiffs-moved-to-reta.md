@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/cheddar-la-council-court-order'
 sourceName: 3News
 publishedAt: '2026-12-11T18:21:25.000Z'
-updatedAt: '2026-12-12T10:40:51.834Z'
+updatedAt: '2026-12-12T10:42:17.235Z'
 draft: false
 ---
 

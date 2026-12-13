@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/afcb61741c7d4e0c99d5bb5af2f8ca10-800x539.webp'
 sourceUrl: 'https://3news.com/sports/anthony-joshua-defeats-tyson-fury-become-three-time'
 sourceName: 3News
 publishedAt: '2026-12-12T03:46:38.000Z'
-updatedAt: '2026-12-12T10:40:51.830Z'
+updatedAt: '2026-12-12T10:42:15.709Z'
 draft: false
 ---
 

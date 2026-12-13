@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/bagbin-leads-african-speakers-talks-removing-trade-barriers
 sourceName: 3News
 publishedAt: '2026-12-11T19:13:47.000Z'
-updatedAt: '2026-12-12T10:40:51.833Z'
+updatedAt: '2026-12-12T10:42:16.269Z'
 draft: false
 ---
 

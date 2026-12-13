@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/belgrade-baric-explosives-factory-blast'
 sourceName: 3News
 publishedAt: '2026-12-12T07:33:18.000Z'
-updatedAt: '2026-12-12T10:40:51.827Z'
+updatedAt: '2026-12-12T10:42:15.048Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1267-1024x5
 sourceUrl: 'https://www.myjoyonline.com/kaiptc-graduates-47-at-16th-congregation/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:33:23.000Z'
-updatedAt: '2026-12-12T10:40:48.486Z'
+updatedAt: '2026-12-12T10:42:09.752Z'
 draft: false
 ---
 

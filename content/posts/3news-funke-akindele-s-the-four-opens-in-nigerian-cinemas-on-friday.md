@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/movies/funke-akindele-the-four-nigeria-cinemas'
 sourceName: 3News
 publishedAt: '2026-12-11T18:56:15.000Z'
-updatedAt: '2026-12-12T10:40:51.833Z'
+updatedAt: '2026-12-12T10:42:16.432Z'
 draft: false
 ---
 

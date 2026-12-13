@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/bw12-bawumia-tamale-shs-75th-anniversary-1200x67
 sourceUrl: 'https://3news.com/news/bawumia-tamale-shs-75th-anniversary'
 sourceName: 3News
 publishedAt: '2026-12-12T07:41:18.000Z'
-updatedAt: '2026-12-12T10:40:51.825Z'
+updatedAt: '2026-12-12T10:42:14.486Z'
 draft: false
 ---
 

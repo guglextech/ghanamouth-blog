@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/increased-short-term-debt-has-a-tendency-to-increase-rollover-and-refinancing-risks-bog/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:59:40.000Z'
-updatedAt: '2026-12-12T10:40:48.490Z'
+updatedAt: '2026-12-12T10:42:10.749Z'
 draft: false
 ---
 

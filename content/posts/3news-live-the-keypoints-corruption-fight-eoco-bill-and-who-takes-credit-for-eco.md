@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-12 at 00.00.03-1200x1030.
 sourceUrl: 'https://3news.com/news/keypoints-corruption-fight-eoco-bill-who-takes-credit'
 sourceName: 3News
 publishedAt: '2026-12-12T07:06:45.000Z'
-updatedAt: '2026-12-12T10:40:51.830Z'
+updatedAt: '2026-12-12T10:42:15.554Z'
 draft: false
 ---
 

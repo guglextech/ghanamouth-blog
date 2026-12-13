@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-11 at 23.36.24-1200x857.w
 sourceUrl: 'https://3news.com/news/full-text-joint-communique-issued-end-mahamas-3'
 sourceName: 3News
 publishedAt: '2026-12-11T23:38:14.000Z'
-updatedAt: '2026-12-12T10:40:51.831Z'
+updatedAt: '2026-12-12T10:42:15.789Z'
 draft: false
 ---
 

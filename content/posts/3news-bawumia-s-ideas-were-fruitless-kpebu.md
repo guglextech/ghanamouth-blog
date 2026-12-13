@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/kpebu kpebu-4-640x457.webp'
 sourceUrl: 'https://3news.com/business/economy/bawumias-ideas-fruitless-kpebu'
 sourceName: 3News
 publishedAt: '2026-12-12T08:36:28.000Z'
-updatedAt: '2026-12-12T10:40:51.823Z'
+updatedAt: '2026-12-13T05:43:47.109Z'
 draft: false
 ---
 

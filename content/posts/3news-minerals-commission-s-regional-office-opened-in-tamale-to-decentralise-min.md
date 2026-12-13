@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-11 at 18.22.20-1200x800.w
 sourceUrl: 'https://3news.com/news/minerals-commissions-regional-office-opened-tamale'
 sourceName: 3News
 publishedAt: '2026-12-11T19:57:55.000Z'
-updatedAt: '2026-12-12T10:40:51.832Z'
+updatedAt: '2026-12-12T10:42:16.028Z'
 draft: false
 ---
 

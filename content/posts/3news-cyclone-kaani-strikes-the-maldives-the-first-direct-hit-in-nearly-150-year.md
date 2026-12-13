@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/muizzu-ndma-cyclone-kaani-briefing-1200x800.webp
 sourceUrl: 'https://3news.com/news/world/cyclone-kaani-strikes-maldives'
 sourceName: 3News
 publishedAt: '2026-12-11T18:48:15.000Z'
-updatedAt: '2026-12-12T10:40:51.834Z'
+updatedAt: '2026-12-12T10:42:16.749Z'
 draft: false
 ---
 

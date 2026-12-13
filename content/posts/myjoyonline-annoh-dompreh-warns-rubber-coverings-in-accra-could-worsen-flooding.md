@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/annoh-dompreh-warns-rubber-coverings-in-accra-could-worsen-flooding/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T16:57:05.000Z'
-updatedAt: '2026-12-12T10:40:48.497Z'
+updatedAt: '2026-12-12T10:42:11.437Z'
 draft: false
 ---
 

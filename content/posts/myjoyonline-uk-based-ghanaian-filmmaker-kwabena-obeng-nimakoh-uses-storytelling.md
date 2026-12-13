@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/uk-based-ghanaian-filmmaker-kwabena-obeng-nimakoh-uses-storytelling-to-promote-social-change/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:37:18.000Z'
-updatedAt: '2026-12-12T10:40:48.486Z'
+updatedAt: '2026-12-12T10:42:09.673Z'
 draft: false
 ---
 

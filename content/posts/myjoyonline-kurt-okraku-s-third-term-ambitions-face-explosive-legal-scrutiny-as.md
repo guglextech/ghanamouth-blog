@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kurt-okrakus-third-term-ambitions-face-explosive-legal-scrutiny-as-heavyweight-law-firm-sory-partners-enter-gfa-battle/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:15:08.000Z'
-updatedAt: '2026-12-12T10:40:48.489Z'
+updatedAt: '2026-12-12T10:42:10.372Z'
 draft: false
 ---
 

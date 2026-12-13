@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/ghana-journalists-carleton-canada-exchange'
 sourceName: 3News
 publishedAt: '2026-12-11T18:52:15.000Z'
-updatedAt: '2026-12-12T10:40:51.833Z'
+updatedAt: '2026-12-12T10:42:16.587Z'
 draft: false
 ---
 

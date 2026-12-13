@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/yt-QMDwrB-zGkw-1200x675.webp'
 sourceUrl: 'https://3news.com/business/economy/week-in-numbers-12-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-12T07:31:18.000Z'
-updatedAt: '2026-12-12T10:40:51.828Z'
+updatedAt: '2026-12-12T10:42:15.209Z'
 draft: false
 ---
 

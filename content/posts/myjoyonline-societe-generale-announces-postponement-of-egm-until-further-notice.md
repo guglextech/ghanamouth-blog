@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/societe-generale-announces-postponement-of-egm-until-further-notice/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:51:45.000Z'
-updatedAt: '2026-12-12T10:40:48.485Z'
+updatedAt: '2026-12-12T10:42:09.517Z'
 draft: false
 ---
 

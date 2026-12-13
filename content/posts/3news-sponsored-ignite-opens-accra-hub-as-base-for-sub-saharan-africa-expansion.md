@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/economy/ignite-opens-accra-hub-base-sub-saharan-africa
 sourceName: 3News
 publishedAt: '2026-12-12T09:41:23.000Z'
-updatedAt: '2026-12-12T10:40:51.822Z'
+updatedAt: '2026-12-13T05:43:46.863Z'
 draft: false
 ---
 

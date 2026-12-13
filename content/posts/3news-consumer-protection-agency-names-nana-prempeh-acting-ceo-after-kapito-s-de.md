@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/consumer-protection-agency-acting-ceo'
 sourceName: 3News
 publishedAt: '2026-12-11T18:50:15.000Z'
-updatedAt: '2026-12-12T10:40:51.833Z'
+updatedAt: '2026-12-12T10:42:16.667Z'
 draft: false
 ---
 

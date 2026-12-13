@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-12 at 08.47.56-750x375.we
 sourceUrl: 'https://3news.com/news/asantehene-appeals-bog-incorporate-chieftaincy-cultural'
 sourceName: 3News
 publishedAt: '2026-12-12T08:57:14.000Z'
-updatedAt: '2026-12-12T10:40:51.823Z'
+updatedAt: '2026-12-13T05:43:47.028Z'
 draft: false
 ---
 

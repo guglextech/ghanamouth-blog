@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/law-lecturer-calls-for-moral-education-to-tackle-get-rich-quick-mentality/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:24:08.000Z'
-updatedAt: '2026-12-12T10:40:48.488Z'
+updatedAt: '2026-12-12T10:42:10.060Z'
 draft: false
 ---
 

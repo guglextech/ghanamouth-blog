@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/bog-remittance-agents-guidelines'
 sourceName: 3News
 publishedAt: '2026-12-12T07:30:18.000Z'
-updatedAt: '2026-12-12T10:40:51.828Z'
+updatedAt: '2026-12-12T10:42:15.290Z'
 draft: false
 ---
 

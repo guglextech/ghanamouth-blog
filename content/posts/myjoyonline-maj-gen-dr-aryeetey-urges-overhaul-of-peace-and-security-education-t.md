@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/maj-gen-dr-aryeetey-urges-overhaul-of-peace-and-security-education-to-address-emerging-threats/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:27:27.000Z'
-updatedAt: '2026-12-12T10:40:48.487Z'
+updatedAt: '2026-12-12T10:42:09.905Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/donald-trump-official-portrait-2025-1200x675.web
 sourceUrl: 'https://3news.com/news/world/trump-putin-holiday-ceasefire-ukraine'
 sourceName: 3News
 publishedAt: '2026-12-11T19:05:24.000Z'
-updatedAt: '2026-12-12T10:40:51.833Z'
+updatedAt: '2026-12-12T10:42:16.351Z'
 draft: false
 ---
 

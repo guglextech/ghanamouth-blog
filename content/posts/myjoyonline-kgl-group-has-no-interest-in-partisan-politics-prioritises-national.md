@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kgl-group-has-no-interest-in-partisan-politics-prioritises-national-development-dr-kojo-opoku/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T22:51:34.000Z'
-updatedAt: '2026-12-12T10:40:48.482Z'
+updatedAt: '2026-12-12T10:42:08.973Z'
 draft: false
 ---
 

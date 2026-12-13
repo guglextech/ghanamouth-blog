@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/oil-price-lowest-since-august'
 sourceName: 3News
 publishedAt: '2026-12-12T07:36:18.000Z'
-updatedAt: '2026-12-12T10:40:51.826Z'
+updatedAt: '2026-12-12T10:42:14.806Z'
 draft: false
 ---
 

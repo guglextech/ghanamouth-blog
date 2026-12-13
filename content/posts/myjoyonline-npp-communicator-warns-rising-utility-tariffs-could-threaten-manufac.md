@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npp-communicator-warns-rising-utility-tariffs-could-threaten-manufacturing-jobs/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:27:07.000Z'
-updatedAt: '2026-12-12T10:40:48.488Z'
+updatedAt: '2026-12-12T10:42:09.981Z'
 draft: false
 ---
 

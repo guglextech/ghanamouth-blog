@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gideon-aryeequaye-leads-creative-arts-agencys-push-for-a-pension-scheme-for-creatives/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T22:19:39.000Z'
-updatedAt: '2026-12-12T10:40:48.483Z'
+updatedAt: '2026-12-12T10:42:09.048Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/csa-e-visa-platform-secure'
 sourceName: 3News
 publishedAt: '2026-12-11T18:44:15.000Z'
-updatedAt: '2026-12-12T10:40:51.834Z'
+updatedAt: '2026-12-12T10:42:16.910Z'
 draft: false
 ---
 

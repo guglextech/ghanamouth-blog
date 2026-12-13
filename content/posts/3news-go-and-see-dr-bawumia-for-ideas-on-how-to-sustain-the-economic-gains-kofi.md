@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/economy/go-see-dr-bawumia-ideas-how-sustain-economic
 sourceName: 3News
 publishedAt: '2026-12-12T08:17:44.000Z'
-updatedAt: '2026-12-12T10:40:51.823Z'
+updatedAt: '2026-12-13T05:43:47.191Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/icag-reviews-foreign-accountancy-qualifications-says-membership-and-practice-rights-not-automatic/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T21:27:53.000Z'
-updatedAt: '2026-12-12T10:40:48.483Z'
+updatedAt: '2026-12-12T10:42:09.123Z'
 draft: false
 ---
 

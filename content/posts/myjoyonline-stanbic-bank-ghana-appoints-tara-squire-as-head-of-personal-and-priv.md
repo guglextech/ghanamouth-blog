@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/stanbic-bank-ghana-appoints-tara-squire-as-head-of-personal-and-private-banking/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:08:18.000Z'
-updatedAt: '2026-12-12T10:40:48.490Z'
+updatedAt: '2026-12-12T10:42:10.597Z'
 draft: false
 ---
 

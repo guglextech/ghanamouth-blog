@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/bawumia-disowned-economic-ideas-when-npps-economy-collapsed
 sourceName: 3News
 publishedAt: '2026-12-12T09:46:24.000Z'
-updatedAt: '2026-12-12T10:40:51.821Z'
+updatedAt: '2026-12-13T05:43:46.776Z'
 draft: false
 ---
 

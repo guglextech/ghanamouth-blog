@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/court-dismisses-uds-bid-to-exit-suit-over-alleged-graduation-of-unqualified-students-at-ghana-christian-university-college/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T18:12:35.000Z'
-updatedAt: '2026-12-12T10:40:48.489Z'
+updatedAt: '2026-12-12T10:42:10.447Z'
 draft: false
 ---
 

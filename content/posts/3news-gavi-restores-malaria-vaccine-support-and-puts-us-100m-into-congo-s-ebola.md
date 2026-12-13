@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/gv12-gavi-board-group-photo-800x533.webp'
 sourceUrl: 'https://3news.com/news/world/gavi-malaria-vaccine-ebola-funding'
 sourceName: 3News
 publishedAt: '2026-12-12T07:32:18.000Z'
-updatedAt: '2026-12-12T10:40:51.828Z'
+updatedAt: '2026-12-12T10:42:15.128Z'
 draft: false
 ---
 

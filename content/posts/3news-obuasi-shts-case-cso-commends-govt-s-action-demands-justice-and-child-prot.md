@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/education/obuasi-shts-case-cso-commends-govts-action-demands
 sourceName: 3News
 publishedAt: '2026-12-11T17:54:16.000Z'
-updatedAt: '2026-12-12T10:40:51.835Z'
+updatedAt: '2026-12-12T10:42:17.560Z'
 draft: false
 ---
 

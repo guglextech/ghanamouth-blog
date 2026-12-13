@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/immigration-service-urges-ignite-to-improve-public-access-to-information-strengthen-police-collaboration/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T09:28:56.000Z'
-updatedAt: '2026-12-12T10:40:48.474Z'
+updatedAt: '2026-12-12T10:42:07.862Z'
 draft: false
 ---
 

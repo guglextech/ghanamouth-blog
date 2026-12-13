@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-opens-with-call-for-stronger-housing-partnerships/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:40:47.000Z'
-updatedAt: '2026-12-12T10:40:48.493Z'
+updatedAt: '2026-12-12T10:42:11.122Z'
 draft: false
 ---
 

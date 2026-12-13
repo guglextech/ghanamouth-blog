@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mortgages-land-and-building-deals-take-centre-stage-as-republic-bank-joynews-habitat-fair-enters-day-2/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T05:50:29.000Z'
-updatedAt: '2026-12-12T10:40:48.478Z'
+updatedAt: '2026-12-13T05:43:42.703Z'
 draft: false
 ---
 
@@ -34,7 +34,7 @@ From mortgage financing and residential developments to building materials, sola
 
 With Saturday and Sunday still available, organisers are encouraging people planning to buy, build or renovate homes to visit the exhibition and engage the businesses and professionals on the ground.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1283-1024x768.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1283.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1283.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1283.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1283-1024x768.png)
 
 The fair continues today, Saturday, December 12, and tomorrow, Sunday, December 13, at the State House forecourt in Accra.
 
@@ -44,7 +44,7 @@ Admission is free, and the exhibition opens from 8 a.m. to 8 p.m. each day.
 
 Republic Bank Ghana, the headline sponsor, is presenting mortgage packages for salaried employees, self-employed professionals, entrepreneurs and business owners seeking financing to purchase, construct or improve residential properties.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1285-1024x768.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1285.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1285.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1285.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1285-1024x768.png)
 
 A number of property developers are also using the platform to showcase their projects and investment opportunities.
 
@@ -60,7 +60,7 @@ Virtual Security Africa is showcasing electronic security products, with MTN als
 
 Beyond the commercial displays, the fair is providing access to professional advice on some of the challenges associated with acquiring land, designing buildings and undertaking construction projects.
 
-[![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1277-1024x768.png)](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1277.png)[https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1277.png](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1277.png)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1277-1024x768.png)
 
 The Architects Association is offering guidance on architectural drawings and related services, while the Police Property Fraud Office is available to advise patrons on land-related concerns and property fraud.
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kotoko-must-reconsider-their-recruitment-strategies-in-the-past-ex-kotoko-forward-bomfah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T17:58:44.000Z'
-updatedAt: '2026-12-12T10:40:48.491Z'
+updatedAt: '2026-12-12T10:42:10.825Z'
 draft: false
 ---
 

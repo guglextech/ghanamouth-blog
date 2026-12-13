@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/why-game-covers-borrow-familiar-objects-from-the-everyday-world/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T01:21:42.000Z'
-updatedAt: '2026-12-12T10:40:48.480Z'
+updatedAt: '2026-12-12T10:42:08.743Z'
 draft: false
 ---
 

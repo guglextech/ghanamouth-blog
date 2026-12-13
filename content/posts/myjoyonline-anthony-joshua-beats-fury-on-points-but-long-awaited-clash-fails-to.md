@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/anthony-joshua-beats-fury-on-points-but-long-awaited-clash-fails-to-spark/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-12T07:07:52.000Z'
-updatedAt: '2026-12-12T10:40:48.477Z'
+updatedAt: '2026-12-13T05:43:42.624Z'
 draft: false
 ---
 

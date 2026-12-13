@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sewua-regional-hospital-two-agenda-111-facilities-to-be-operationalised-before-end-of-year-dr-frank-amoakohene/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-11T19:49:52.000Z'
-updatedAt: '2026-12-12T10:40:48.485Z'
+updatedAt: '2026-12-12T10:42:09.439Z'
 draft: false
 ---
 

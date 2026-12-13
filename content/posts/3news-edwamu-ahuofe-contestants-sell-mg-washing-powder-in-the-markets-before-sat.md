@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/yt-gseJJ4Sq6dU-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/radio-tv/edwamu-ahuofe-mg-warehouse-market-visit'
 sourceName: 3News
 publishedAt: '2026-12-12T07:42:18.000Z'
-updatedAt: '2026-12-12T10:40:51.824Z'
+updatedAt: '2026-12-12T10:42:14.403Z'
 draft: false
 ---
 
