@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/us-court-immigrant-visa-review-ghana'
 sourceName: 3News
 publishedAt: '2026-12-15T06:35:00.000Z'
-updatedAt: '2026-12-15T06:47:24.030Z'
+updatedAt: '2026-12-15T09:41:18.155Z'
 draft: false
 ---
 

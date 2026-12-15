@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/opinion/automation-paradox-can-technology-make-brands-less-human
 sourceName: 3News
 publishedAt: '2026-12-14T21:21:50.000Z'
-updatedAt: '2026-12-15T06:47:25.577Z'
+updatedAt: '2026-12-15T09:41:20.419Z'
 draft: false
 ---
 

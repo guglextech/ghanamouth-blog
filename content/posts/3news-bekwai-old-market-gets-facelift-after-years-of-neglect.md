@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/bekwai-old-market-gets-facelift-after-years-neglect
 sourceName: 3News
 publishedAt: '2026-12-14T22:20:26.000Z'
-updatedAt: '2026-12-15T06:47:24.843Z'
+updatedAt: '2026-12-15T09:41:19.691Z'
 draft: false
 ---
 

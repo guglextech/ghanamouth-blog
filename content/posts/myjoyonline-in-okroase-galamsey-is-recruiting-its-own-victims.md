@@ -12,7 +12,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-1831-1024x6
 sourceUrl: 'https://www.myjoyonline.com/in-okroase-galamsey-is-recruiting-its-own-victims/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T06:00:00.000Z'
-updatedAt: '2026-12-15T06:47:13.214Z'
+updatedAt: '2026-12-15T09:41:11.198Z'
 draft: false
 ---
 

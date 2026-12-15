@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/dual-citizenship-bill-consideration-stage'
 sourceName: 3News
 publishedAt: '2026-12-14T20:55:18.000Z'
-updatedAt: '2026-12-15T06:47:25.909Z'
+updatedAt: '2026-12-15T09:41:20.680Z'
 draft: false
 ---
 

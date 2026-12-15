@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/security-agencies-test-cbrn-emergency-response-readiness-at-tema-port/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T04:55:00.000Z'
-updatedAt: '2026-12-15T06:47:13.872Z'
+updatedAt: '2026-12-15T09:41:12.225Z'
 draft: false
 ---
 

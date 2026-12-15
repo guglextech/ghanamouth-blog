@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/registrar-of-companies-office-building'
 sourceName: 3News
 publishedAt: '2026-12-15T05:02:23.000Z'
-updatedAt: '2026-12-15T06:47:24.395Z'
+updatedAt: '2026-12-15T09:41:19.228Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/10-more-unsafe-buildings-face-demolition-as-nadmo-pulls-down-six-in-accra/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:54:00.000Z'
-updatedAt: '2026-12-15T06:47:13.215Z'
+updatedAt: '2026-12-15T09:41:11.410Z'
 draft: false
 ---
 

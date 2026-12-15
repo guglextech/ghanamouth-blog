@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/we-validated-youth-and-women-election-register-three-times-to-avert-disputes-ndc-director-of-elections/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T04:06:44.000Z'
-updatedAt: '2026-12-15T06:47:14.377Z'
+updatedAt: '2026-12-15T09:41:12.780Z'
 draft: false
 ---
 

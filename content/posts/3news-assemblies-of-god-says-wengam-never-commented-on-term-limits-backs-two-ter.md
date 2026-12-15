@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Wengam-800x533.webp'
 sourceUrl: 'https://3news.com/news/politics/assemblies-of-god-wengam-term-limits'
 sourceName: 3News
 publishedAt: '2026-12-14T20:55:34.000Z'
-updatedAt: '2026-12-15T06:47:25.806Z'
+updatedAt: '2026-12-15T09:41:20.594Z'
 draft: false
 ---
 

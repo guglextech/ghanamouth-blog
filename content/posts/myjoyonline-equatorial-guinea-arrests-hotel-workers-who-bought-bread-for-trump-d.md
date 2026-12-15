@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/equatorial-guinea-arrests-hotel-workers-who-bought-bread-for-trump-deportees-lawyers-say/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T03:41:00.000Z'
-updatedAt: '2026-12-15T06:47:14.560Z'
+updatedAt: '2026-12-15T09:41:12.969Z'
 draft: false
 ---
 

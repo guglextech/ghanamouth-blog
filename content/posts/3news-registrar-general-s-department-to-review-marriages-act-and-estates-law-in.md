@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/marriages-act-estates-law-review'
 sourceName: 3News
 publishedAt: '2026-12-15T05:08:23.000Z'
-updatedAt: '2026-12-15T06:47:24.131Z'
+updatedAt: '2026-12-15T09:41:18.949Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mintah-was-losing-even-in-akan-speaking-areas-mussa-dankwah-reveals/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T04:17:00.000Z'
-updatedAt: '2026-12-15T06:47:14.277Z'
+updatedAt: '2026-12-15T09:41:12.680Z'
 draft: false
 ---
 

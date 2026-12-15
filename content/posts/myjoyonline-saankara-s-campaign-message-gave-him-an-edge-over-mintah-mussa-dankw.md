@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/saankaras-campaign-message-gave-him-an-edge-over-mintah-mussa-dankwah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T02:54:00.000Z'
-updatedAt: '2026-12-15T06:47:15.037Z'
+updatedAt: '2026-12-15T09:41:13.478Z'
 draft: false
 ---
 

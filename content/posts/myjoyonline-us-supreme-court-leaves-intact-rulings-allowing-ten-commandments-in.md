@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-supreme-court-leaves-intact-rulings-allowing-ten-commandments-in-schools/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T02:36:00.000Z'
-updatedAt: '2026-12-15T06:47:15.127Z'
+updatedAt: '2026-12-15T09:41:13.563Z'
 draft: false
 ---
 

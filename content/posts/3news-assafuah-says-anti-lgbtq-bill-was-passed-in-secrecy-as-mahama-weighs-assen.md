@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/anti-lgbtq-bill-reactions-assafuah-cdd'
 sourceName: 3News
 publishedAt: '2026-12-15T06:22:24.000Z'
-updatedAt: '2026-12-15T06:47:24.032Z'
+updatedAt: '2026-12-15T09:41:18.690Z'
 draft: false
 ---
 

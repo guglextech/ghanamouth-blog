@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/bawumia-to-prioritise-youth-job-creation/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T06:02:26.000Z'
-updatedAt: '2026-12-15T06:47:13.213Z'
+updatedAt: '2026-12-15T09:41:11.106Z'
 draft: false
 ---
 

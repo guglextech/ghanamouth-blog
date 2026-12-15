@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/ecg-tema-fault-ashanti-power-cuts'
 sourceName: 3News
 publishedAt: '2026-12-14T22:29:03.000Z'
-updatedAt: '2026-12-15T06:47:24.668Z'
+updatedAt: '2026-12-15T09:41:19.505Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/it-is-time-for-it-to-go-back-to-the-north-mussa-dankwah-on-ndc-youth-wing-elections/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T03:16:00.000Z'
-updatedAt: '2026-12-15T06:47:14.857Z'
+updatedAt: '2026-12-15T09:41:13.287Z'
 draft: false
 ---
 

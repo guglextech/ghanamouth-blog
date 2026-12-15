@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/gwl-addressing-water-supply-challenges-eastern-part-greater
 sourceName: 3News
 publishedAt: '2026-12-14T19:25:36.000Z'
-updatedAt: '2026-12-15T06:47:26.000Z'
+updatedAt: '2026-12-15T09:41:20.765Z'
 draft: false
 ---
 

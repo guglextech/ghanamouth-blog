@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-elections-director-exposes-tein-mushroom-campuses-that-appear-overnight-to-influence-polls/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T03:26:11.000Z'
-updatedAt: '2026-12-15T06:47:14.761Z'
+updatedAt: '2026-12-15T09:41:13.183Z'
 draft: false
 ---
 

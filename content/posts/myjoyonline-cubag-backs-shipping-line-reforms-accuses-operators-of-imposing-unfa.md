@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cubag-backs-shipping-line-reforms-accuses-operators-of-imposing-unfair-charges/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:49:00.000Z'
-updatedAt: '2026-12-15T06:47:13.216Z'
+updatedAt: '2026-12-15T09:41:11.504Z'
 draft: false
 ---
 

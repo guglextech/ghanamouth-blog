@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/merriam-webster-word-of-the-year-agency'
 sourceName: 3News
 publishedAt: '2026-12-15T06:39:25.000Z'
-updatedAt: '2026-12-15T06:47:24.030Z'
+updatedAt: '2026-12-15T09:41:17.808Z'
 draft: false
 ---
 

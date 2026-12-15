@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/crime/out-of-the-shadows-index-ghana-child-sexual-violence
 sourceName: 3News
 publishedAt: '2026-12-15T06:36:25.000Z'
-updatedAt: '2026-12-15T06:47:24.030Z'
+updatedAt: '2026-12-15T09:41:18.068Z'
 draft: false
 ---
 

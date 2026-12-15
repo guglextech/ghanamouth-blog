@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/western-regional-minister-urges-mmdces-enforce-sanitation
 sourceName: 3News
 publishedAt: '2026-12-14T21:46:23.000Z'
-updatedAt: '2026-12-15T06:47:25.397Z'
+updatedAt: '2026-12-15T09:41:20.243Z'
 draft: false
 ---
 

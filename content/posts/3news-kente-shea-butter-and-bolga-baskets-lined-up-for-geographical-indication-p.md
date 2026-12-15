@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/bonwire-kente-weaver-loom-1200x900.webp'
 sourceUrl: 'https://3news.com/business/kente-shea-bolga-baskets-geographical-indications'
 sourceName: 3News
 publishedAt: '2026-12-15T05:04:23.000Z'
-updatedAt: '2026-12-15T06:47:24.308Z'
+updatedAt: '2026-12-15T09:41:19.136Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bono-takes-lead-in-national-rollout-of-seah-policy-as-minister-calls-for-zero-tolerance-for-abuse/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T06:23:38.000Z'
-updatedAt: '2026-12-15T06:47:13.207Z'
+updatedAt: '2026-12-15T09:41:10.780Z'
 draft: false
 ---
 

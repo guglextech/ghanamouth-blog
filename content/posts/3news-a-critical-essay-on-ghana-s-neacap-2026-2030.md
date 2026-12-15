@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/opinion/critical-essay-ghanas-neacap-2026-2030'
 sourceName: 3News
 publishedAt: '2026-12-14T22:44:05.000Z'
-updatedAt: '2026-12-15T06:47:24.579Z'
+updatedAt: '2026-12-15T09:41:19.413Z'
 draft: false
 ---
 

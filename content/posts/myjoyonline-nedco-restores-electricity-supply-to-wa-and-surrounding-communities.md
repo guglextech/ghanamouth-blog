@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nedco-restores-electricity-supply-to-wa-and-surrounding-communities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T04:43:00.000Z'
-updatedAt: '2026-12-15T06:47:13.962Z'
+updatedAt: '2026-12-15T09:41:12.399Z'
 draft: false
 ---
 

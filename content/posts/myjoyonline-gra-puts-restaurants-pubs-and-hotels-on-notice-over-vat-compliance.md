@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gra-puts-restaurants-pubs-and-hotels-on-notice-over-vat-compliance/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:45:41.000Z'
-updatedAt: '2026-12-15T06:47:13.216Z'
+updatedAt: '2026-12-15T09:41:11.597Z'
 draft: false
 ---
 

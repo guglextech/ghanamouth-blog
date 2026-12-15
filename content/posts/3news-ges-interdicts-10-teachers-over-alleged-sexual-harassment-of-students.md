@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/education/ges-interdicts-teachers-sexual-harassment'
 sourceName: 3News
 publishedAt: '2026-12-15T06:19:18.000Z'
-updatedAt: '2026-12-15T06:47:24.032Z'
+updatedAt: '2026-12-15T09:41:18.864Z'
 draft: false
 ---
 

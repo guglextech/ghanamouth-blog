@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/mark-zuckerberg-meta-1200x675.webp'
 sourceUrl: 'https://3news.com/tech/florida-investigates-meta-muse-ai-agent'
 sourceName: 3News
 publishedAt: '2026-12-15T06:26:25.000Z'
-updatedAt: '2026-12-15T06:47:24.031Z'
+updatedAt: '2026-12-15T09:41:18.329Z'
 draft: false
 ---
 

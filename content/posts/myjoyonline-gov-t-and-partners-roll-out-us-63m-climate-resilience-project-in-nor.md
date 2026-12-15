@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-and-partners-roll-out-us63m-climate-resilience-project-in-northern-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T06:08:24.000Z'
-updatedAt: '2026-12-15T06:47:13.212Z'
+updatedAt: '2026-12-15T09:41:10.966Z'
 draft: false
 ---
 

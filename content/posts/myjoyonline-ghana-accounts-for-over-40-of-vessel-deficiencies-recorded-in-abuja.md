@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-accounts-for-over-40-of-vessel-deficiencies-recorded-in-abuja-mou-region/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:03:00.000Z'
-updatedAt: '2026-12-15T06:47:13.785Z'
+updatedAt: '2026-12-15T09:41:12.137Z'
 draft: false
 ---
 

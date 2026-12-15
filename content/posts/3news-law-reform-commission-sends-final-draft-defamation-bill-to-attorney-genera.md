@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/law-reform-commission-defamation-bill'
 sourceName: 3News
 publishedAt: '2026-12-15T05:06:23.000Z'
-updatedAt: '2026-12-15T06:47:24.219Z'
+updatedAt: '2026-12-15T09:41:19.042Z'
 draft: false
 ---
 

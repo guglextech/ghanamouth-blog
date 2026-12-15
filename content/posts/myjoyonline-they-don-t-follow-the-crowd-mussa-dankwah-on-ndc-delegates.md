@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/they-dont-follow-the-crowd-mussa-dankwah-on-ndc-delegates/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T03:58:00.000Z'
-updatedAt: '2026-12-15T06:47:14.472Z'
+updatedAt: '2026-12-15T09:41:12.874Z'
 draft: false
 ---
 

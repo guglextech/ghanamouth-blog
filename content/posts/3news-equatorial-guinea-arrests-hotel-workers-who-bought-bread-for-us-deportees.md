@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/equatorial-guinea-hotel-workers-us-deportees'
 sourceName: 3News
 publishedAt: '2026-12-15T06:38:25.000Z'
-updatedAt: '2026-12-15T06:47:24.030Z'
+updatedAt: '2026-12-15T09:41:17.893Z'
 draft: false
 ---
 

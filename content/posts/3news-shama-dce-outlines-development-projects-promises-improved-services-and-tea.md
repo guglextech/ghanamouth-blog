@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/shama-dce-outlines-development-projects-promises-improved
 sourceName: 3News
 publishedAt: '2026-12-14T21:58:15.000Z'
-updatedAt: '2026-12-15T06:47:25.022Z'
+updatedAt: '2026-12-15T09:41:19.870Z'
 draft: false
 ---
 

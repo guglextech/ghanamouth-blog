@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nigeria-expects-increases-in-oil-output-and-investment-led-by-locals-regulator-says/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T04:44:00.000Z'
-updatedAt: '2026-12-15T06:47:13.875Z'
+updatedAt: '2026-12-15T09:41:12.314Z'
 draft: false
 ---
 

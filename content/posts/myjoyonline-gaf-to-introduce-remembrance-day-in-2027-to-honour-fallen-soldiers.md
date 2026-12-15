@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gaf-to-introduce-remembrance-day-in-2027-to-honour-fallen-soldiers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:17:00.000Z'
-updatedAt: '2026-12-15T06:47:13.610Z'
+updatedAt: '2026-12-15T09:41:11.959Z'
 draft: false
 ---
 

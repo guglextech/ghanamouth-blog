@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/imf-zambia-credit-facility-rwanda-review'
 sourceName: 3News
 publishedAt: '2026-12-15T06:37:25.000Z'
-updatedAt: '2026-12-15T06:47:24.030Z'
+updatedAt: '2026-12-15T09:41:17.981Z'
 draft: false
 ---
 

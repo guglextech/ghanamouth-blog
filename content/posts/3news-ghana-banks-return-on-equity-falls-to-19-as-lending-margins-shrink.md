@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/ghana-banks-return-on-equity-falls'
 sourceName: 3News
 publishedAt: '2026-12-15T06:23:24.000Z'
-updatedAt: '2026-12-15T06:47:24.032Z'
+updatedAt: '2026-12-15T09:41:18.601Z'
 draft: false
 ---
 

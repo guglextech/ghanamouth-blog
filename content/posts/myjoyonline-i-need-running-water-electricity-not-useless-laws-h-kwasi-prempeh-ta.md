@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-need-running-water-electricity-not-useless-laws-h-kwasi-prempeh-takes-on-parliament-over-anti-lgbt-bill/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T03:32:00.000Z'
-updatedAt: '2026-12-15T06:47:14.658Z'
+updatedAt: '2026-12-15T09:41:13.057Z'
 draft: false
 ---
 

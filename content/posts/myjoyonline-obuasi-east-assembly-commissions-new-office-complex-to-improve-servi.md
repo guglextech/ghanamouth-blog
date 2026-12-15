@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/obuasi-east-assembly-commissions-new-office-complex-to-improve-service-delivery/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:10:00.000Z'
-updatedAt: '2026-12-15T06:47:13.703Z'
+updatedAt: '2026-12-15T09:41:12.047Z'
 draft: false
 ---
 

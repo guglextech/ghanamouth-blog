@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/health/ghana-regional-health-security-ministerial-meeting
 sourceName: 3News
 publishedAt: '2026-12-15T06:42:25.000Z'
-updatedAt: '2026-12-15T06:47:24.029Z'
+updatedAt: '2026-12-15T09:41:17.497Z'
 draft: false
 ---
 

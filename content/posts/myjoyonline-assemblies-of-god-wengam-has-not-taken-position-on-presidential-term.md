@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/assemblies-of-god-wengam-has-not-taken-position-on-presidential-term-limits/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:30:00.000Z'
-updatedAt: '2026-12-15T06:47:13.430Z'
+updatedAt: '2026-12-15T09:41:11.786Z'
 draft: false
 ---
 

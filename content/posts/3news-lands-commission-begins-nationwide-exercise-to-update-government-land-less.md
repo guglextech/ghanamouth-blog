@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-14 at 20.13.33-1200x900.w
 sourceUrl: 'https://3news.com/news/lands-commission-begins-nationwide-exercise-update'
 sourceName: 3News
 publishedAt: '2026-12-14T22:09:10.000Z'
-updatedAt: '2026-12-15T06:47:24.934Z'
+updatedAt: '2026-12-15T09:41:19.782Z'
 draft: false
 ---
 

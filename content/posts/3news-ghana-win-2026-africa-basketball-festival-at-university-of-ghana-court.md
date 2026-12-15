@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/basketball/ghana-win-africa-basketball-festival-2026'
 sourceName: 3News
 publishedAt: '2026-12-15T06:43:25.000Z'
-updatedAt: '2026-12-15T06:47:24.029Z'
+updatedAt: '2026-12-15T09:41:17.394Z'
 draft: false
 ---
 

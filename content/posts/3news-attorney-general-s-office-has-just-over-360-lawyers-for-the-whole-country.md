@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/attorney-general-lawyer-shortage'
 sourceName: 3News
 publishedAt: '2026-12-14T21:54:07.000Z'
-updatedAt: '2026-12-15T06:47:25.215Z'
+updatedAt: '2026-12-15T09:41:20.067Z'
 draft: false
 ---
 

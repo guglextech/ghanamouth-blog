@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Ghana-School-of-Law.jpg'
 sourceUrl: 'https://3news.com/news/education/law-faculties-accreditation-clet'
 sourceName: 3News
 publishedAt: '2026-12-15T05:00:23.000Z'
-updatedAt: '2026-12-15T06:47:24.484Z'
+updatedAt: '2026-12-15T09:41:19.320Z'
 draft: false
 ---
 

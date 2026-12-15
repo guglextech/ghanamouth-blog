@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/iran-foreign-minister-araghchi-ghana-visit'
 sourceName: 3News
 publishedAt: '2026-12-15T06:44:55.000Z'
-updatedAt: '2026-12-15T06:47:24.028Z'
+updatedAt: '2026-12-15T09:41:17.305Z'
 draft: false
 ---
 

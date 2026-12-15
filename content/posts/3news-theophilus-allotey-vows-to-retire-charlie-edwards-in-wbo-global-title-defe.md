@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/boxing/theophilus-allotey-charlie-edwards-showdown'
 sourceName: 3News
 publishedAt: '2026-12-14T21:47:33.000Z'
-updatedAt: '2026-12-15T06:47:25.308Z'
+updatedAt: '2026-12-15T09:41:20.156Z'
 draft: false
 ---
 

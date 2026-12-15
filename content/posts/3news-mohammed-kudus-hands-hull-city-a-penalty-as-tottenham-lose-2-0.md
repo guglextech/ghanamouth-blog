@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/kudus-celebrates-goal-spurs-arsenal-1200x675.web
 sourceUrl: 'https://3news.com/sports/football/kudus-penalty-hull-tottenham'
 sourceName: 3News
 publishedAt: '2026-12-15T06:24:25.000Z'
-updatedAt: '2026-12-15T06:47:24.031Z'
+updatedAt: '2026-12-15T09:41:18.515Z'
 draft: false
 ---
 

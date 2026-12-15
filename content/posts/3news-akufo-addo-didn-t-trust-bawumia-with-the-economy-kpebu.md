@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/akufo-addo-didnt-trust-bawumia-economy-kpebu'
 sourceName: 3News
 publishedAt: '2026-12-14T21:04:17.000Z'
-updatedAt: '2026-12-15T06:47:25.692Z'
+updatedAt: '2026-12-15T09:41:20.507Z'
 draft: false
 ---
 

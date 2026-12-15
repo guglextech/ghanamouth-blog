@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/crime/4-persons-arrested-over-alleged-robbery-sefwi-muoho
 sourceName: 3News
 publishedAt: '2026-12-14T19:09:37.000Z'
-updatedAt: '2026-12-15T06:47:26.092Z'
+updatedAt: '2026-12-15T09:41:20.853Z'
 draft: false
 ---
 

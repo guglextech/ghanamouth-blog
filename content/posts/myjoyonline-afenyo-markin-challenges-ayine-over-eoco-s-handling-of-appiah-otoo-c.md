@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/afenyo-markin-challenges-ayine-over-eocos-handling-of-appiah-otoo-case/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:23:00.000Z'
-updatedAt: '2026-12-15T06:47:13.523Z'
+updatedAt: '2026-12-15T09:41:11.872Z'
 draft: false
 ---
 

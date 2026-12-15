@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/you-are-the-future-of-ghana-adb-md-inspires-students/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T04:28:00.000Z'
-updatedAt: '2026-12-15T06:47:14.141Z'
+updatedAt: '2026-12-15T09:41:12.591Z'
 draft: false
 ---
 

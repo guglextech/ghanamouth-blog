@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oil-steady-near-4-month-lows-on-forecasts-of-oil-surplus/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T04:36:00.000Z'
-updatedAt: '2026-12-15T06:47:14.047Z'
+updatedAt: '2026-12-15T09:41:12.505Z'
 draft: false
 ---
 

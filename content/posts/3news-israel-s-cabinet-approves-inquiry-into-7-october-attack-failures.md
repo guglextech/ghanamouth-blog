@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/gadi-eisenkot-portrait-1200x801.webp'
 sourceUrl: 'https://3news.com/news/world/israel-cabinet-october-7-inquiry'
 sourceName: 3News
 publishedAt: '2026-12-15T06:25:25.000Z'
-updatedAt: '2026-12-15T06:47:24.031Z'
+updatedAt: '2026-12-15T09:41:18.418Z'
 draft: false
 ---
 

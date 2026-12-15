@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/telecel-hr-director-calls-for-intentional-career-growth-among-young-professionals/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:55:43.000Z'
-updatedAt: '2026-12-15T06:47:13.215Z'
+updatedAt: '2026-12-15T09:41:11.287Z'
 draft: false
 ---
 

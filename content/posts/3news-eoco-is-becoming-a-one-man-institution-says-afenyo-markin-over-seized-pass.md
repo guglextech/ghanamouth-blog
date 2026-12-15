@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/afenyo-markin-ayine-eoco-court-order'
 sourceName: 3News
 publishedAt: '2026-12-15T06:40:42.000Z'
-updatedAt: '2026-12-15T06:47:24.029Z'
+updatedAt: '2026-12-15T09:41:17.718Z'
 draft: false
 ---
 

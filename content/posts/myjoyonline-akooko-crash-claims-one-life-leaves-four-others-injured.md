@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/akooko-crash-claims-one-life-leaves-four-others-injured/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T05:38:14.000Z'
-updatedAt: '2026-12-15T06:47:13.316Z'
+updatedAt: '2026-12-15T09:41:11.690Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/osp-eoco-archer-agyebeng-1200x860.webp'
 sourceUrl: 'https://3news.com/news/politics/eoco-recoveries-2026-committee-report'
 sourceName: 3News
 publishedAt: '2026-12-14T21:24:04.000Z'
-updatedAt: '2026-12-15T06:47:25.487Z'
+updatedAt: '2026-12-15T09:41:20.331Z'
 draft: false
 ---
 

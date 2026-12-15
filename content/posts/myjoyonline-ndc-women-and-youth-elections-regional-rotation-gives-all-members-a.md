@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-women-and-youth-elections-regional-rotation-gives-all-members-a-sense-of-belonging-ras-mubarak/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-15T02:59:06.000Z'
-updatedAt: '2026-12-15T06:47:14.947Z'
+updatedAt: '2026-12-15T09:41:13.373Z'
 draft: false
 ---
 
