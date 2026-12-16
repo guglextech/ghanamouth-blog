@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ecg-outage-westhills-mall-weija-juapong'
 sourceName: 3News
 publishedAt: '2026-12-16T09:48:38.000Z'
-updatedAt: '2026-12-16T16:21:51.521Z'
+updatedAt: '2026-12-16T17:08:04.829Z'
 draft: false
 ---
 

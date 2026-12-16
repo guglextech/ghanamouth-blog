@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/state-prosecutors-detail-how-adu-boahene-allegedly-used-private-company-to-divert-gh%c2%a228-4m-in-ghana-water-company-payments/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:27:21.000Z'
-updatedAt: '2026-12-16T16:21:48.356Z'
+updatedAt: '2026-12-16T17:07:54.088Z'
 draft: false
 ---
 

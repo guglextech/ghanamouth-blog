@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-am-your-son-and-can-never-disrespect-you-tarkwa-nsuaem-mce-tells-esuaso-chiefs/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:40:50.000Z'
-updatedAt: '2026-12-16T16:21:49.922Z'
+updatedAt: '2026-12-16T17:07:59.434Z'
 draft: false
 ---
 

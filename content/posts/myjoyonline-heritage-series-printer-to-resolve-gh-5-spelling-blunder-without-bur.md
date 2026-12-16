@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/heritage-series-printer-to-resolve-gh%c2%a25-spelling-blunder-without-burdening-ghanaians-bog-governor/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T14:47:28.000Z'
-updatedAt: '2026-12-16T16:21:48.353Z'
+updatedAt: '2026-12-16T17:07:53.100Z'
 draft: false
 ---
 

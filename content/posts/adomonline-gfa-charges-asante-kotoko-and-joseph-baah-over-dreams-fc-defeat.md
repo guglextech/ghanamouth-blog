@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gfa-charges-asante-kotoko-and-joseph-baah-over-dreams-fc-defeat/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:03:50.000Z'
-updatedAt: '2026-12-16T16:21:49.910Z'
+updatedAt: '2026-12-16T17:07:56.954Z'
 draft: false
 ---
 

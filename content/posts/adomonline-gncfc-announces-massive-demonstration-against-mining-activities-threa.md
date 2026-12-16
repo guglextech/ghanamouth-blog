@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/gncfc-announces-massive-demonstration-against-mining-activities-threatening-fisheries/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:29:46.000Z'
-updatedAt: '2026-12-16T16:21:49.909Z'
+updatedAt: '2026-12-16T17:07:56.676Z'
 draft: false
 ---
 

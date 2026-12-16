@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/more-than-60-of-ghanaian-children-leave-primary-school-without-basic-skills-haruna-iddrisu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:13:56.000Z'
-updatedAt: '2026-12-16T16:21:48.345Z'
+updatedAt: '2026-12-16T17:07:51.396Z'
 draft: false
 ---
 

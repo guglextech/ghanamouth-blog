@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-to-cut-sod-for-construction-of-upper-east-regional-airport/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T11:55:48.000Z'
-updatedAt: '2026-12-16T16:21:49.919Z'
+updatedAt: '2026-12-16T17:07:58.705Z'
 draft: false
 ---
 

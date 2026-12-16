@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/suhum-mp-urges-shift-to-preventive-healthcare-as-screening-exercise-reaches-over-42000-residents/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:50:51.000Z'
-updatedAt: '2026-12-16T16:21:48.354Z'
+updatedAt: '2026-12-16T17:07:53.582Z'
 draft: false
 ---
 

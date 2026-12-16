@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/church-in-lashibi-allegedly-turned-into-counterfeiting-centre-bog-governor-reveals/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T16:17:25.000Z'
-updatedAt: '2026-12-16T16:21:49.906Z'
+updatedAt: '2026-12-16T17:07:56.261Z'
 draft: false
 ---
 

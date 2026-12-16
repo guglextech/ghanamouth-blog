@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/cc3b9751-19f2-457a-b3aa-31ca7fd14c31-800x1067.we
 sourceUrl: 'https://3news.com/news/kumasi-burnt-high-tension-pole-kotwi-leaves-ashanti'
 sourceName: 3News
 publishedAt: '2026-12-16T12:07:52.000Z'
-updatedAt: '2026-12-16T16:21:51.520Z'
+updatedAt: '2026-12-16T17:08:04.187Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/hefra-to-hand-over-unlicensed-practitioner-who-livestreamed-surgery-on-tiktok-to-police/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T14:23:32.000Z'
-updatedAt: '2026-12-16T16:21:49.914Z'
+updatedAt: '2026-12-16T17:07:57.445Z'
 draft: false
 ---
 

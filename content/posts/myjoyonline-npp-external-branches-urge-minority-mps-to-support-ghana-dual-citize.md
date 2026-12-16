@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npp-external-branches-urge-minority-mps-to-support-ghana-dual-citizenship-amendment/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:12:26.000Z'
-updatedAt: '2026-12-16T16:21:48.346Z'
+updatedAt: '2026-12-16T17:07:51.484Z'
 draft: false
 ---
 

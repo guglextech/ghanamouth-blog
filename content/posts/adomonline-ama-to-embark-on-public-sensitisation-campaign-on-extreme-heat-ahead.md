@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ama-to-embark-on-public-sensitisation-campaign-on-extreme-heat-ahead-of-christmas-festivities/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:05:28.000Z'
-updatedAt: '2026-12-16T16:21:49.910Z'
+updatedAt: '2026-12-16T17:07:56.864Z'
 draft: false
 ---
 

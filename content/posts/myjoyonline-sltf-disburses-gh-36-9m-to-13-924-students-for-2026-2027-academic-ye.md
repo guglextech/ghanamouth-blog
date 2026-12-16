@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sltf-disburses-gh%c2%a236-9m-to-13924-students-for-2026-2027-academic-year/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:13:23.000Z'
-updatedAt: '2026-12-16T16:21:48.357Z'
+updatedAt: '2026-12-16T17:07:54.411Z'
 draft: false
 ---
 

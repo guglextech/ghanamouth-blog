@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/kbth-management-plans-increase-maternity-fees-after-icag
 sourceName: 3News
 publishedAt: '2026-12-16T14:43:40.000Z'
-updatedAt: '2026-12-16T16:21:51.513Z'
+updatedAt: '2026-12-16T17:08:01.904Z'
 draft: false
 ---
 

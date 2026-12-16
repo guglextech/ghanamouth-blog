@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/joynews-tip-off-ayensu-lake-threatened-by-landfilling-as-residents-fear-worsening-floods/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:41:22.000Z'
-updatedAt: '2026-12-16T16:21:48.355Z'
+updatedAt: '2026-12-16T17:07:53.821Z'
 draft: false
 ---
 

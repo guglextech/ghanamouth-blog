@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/agyarego-residents-commend-former-mce-robert-kwakye-for-chps-compound-project/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:55:28.000Z'
-updatedAt: '2026-12-16T16:21:49.915Z'
+updatedAt: '2026-12-16T17:07:57.530Z'
 draft: false
 ---
 

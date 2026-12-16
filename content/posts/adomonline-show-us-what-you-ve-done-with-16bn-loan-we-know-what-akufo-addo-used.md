@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/show-us-what-youve-done-with-16bn-loan-we-know-what-akufo-addo-used-his-for-gideon-boako-challenges-govt/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T12:50:51.000Z'
-updatedAt: '2026-12-16T16:21:49.917Z'
+updatedAt: '2026-12-16T17:07:58.278Z'
 draft: false
 ---
 

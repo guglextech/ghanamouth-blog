@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-embassy-visits-four-nationals-held-at-us-immigration-detention-facility/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:32:29.000Z'
-updatedAt: '2026-12-16T16:21:49.907Z'
+updatedAt: '2026-12-16T17:07:56.476Z'
 draft: false
 ---
 

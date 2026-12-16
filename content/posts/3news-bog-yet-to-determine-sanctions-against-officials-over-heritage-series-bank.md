@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/bog-yet-determine-sanctions-against-officials-over-heritage
 sourceName: 3News
 publishedAt: '2026-12-16T15:35:27.000Z'
-updatedAt: '2026-12-16T16:21:51.513Z'
+updatedAt: '2026-12-16T17:08:01.569Z'
 draft: false
 ---
 

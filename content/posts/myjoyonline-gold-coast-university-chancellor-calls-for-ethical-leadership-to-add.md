@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gold-coast-university-chancellor-calls-for-ethical-leadership-to-address-ghanas-leadership-deficit/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:18:13.000Z'
-updatedAt: '2026-12-16T16:21:48.344Z'
+updatedAt: '2026-12-16T17:07:51.310Z'
 draft: false
 ---
 

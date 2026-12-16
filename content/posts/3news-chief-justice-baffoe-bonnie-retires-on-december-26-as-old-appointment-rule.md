@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/chief-justice-appointment-rules-baffoe-bonnie'
 sourceName: 3News
 publishedAt: '2026-12-16T12:43:47.000Z'
-updatedAt: '2026-12-16T16:21:51.519Z'
+updatedAt: '2026-12-16T17:08:04.024Z'
 draft: false
 ---
 

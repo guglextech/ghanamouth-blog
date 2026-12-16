@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/sports/gfa-charges-asante-kotoko-goalkeepers-coach-over-dreams
 sourceName: 3News
 publishedAt: '2026-12-16T12:50:43.000Z'
-updatedAt: '2026-12-16T16:21:51.518Z'
+updatedAt: '2026-12-16T17:08:03.457Z'
 draft: false
 ---
 

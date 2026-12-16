@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/sustainable-oceans-project-has-protected-ghanas-fisheries-fisheries-commission-deputy-executive-director/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T16:20:49.000Z'
-updatedAt: '2026-12-16T16:21:49.905Z'
+updatedAt: '2026-12-16T17:07:56.180Z'
 draft: false
 ---
 

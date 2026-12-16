@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-announces-46m-investment-in-vaccines-as-ghana-transitions-from-gavi-support/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T11:54:12.000Z'
-updatedAt: '2026-12-16T16:21:49.919Z'
+updatedAt: '2026-12-16T17:07:58.787Z'
 draft: false
 ---
 

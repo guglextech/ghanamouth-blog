@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ama-intensifies-rat-control-accra-markets-recovers-1700'
 sourceName: 3News
 publishedAt: '2026-12-16T12:29:03.000Z'
-updatedAt: '2026-12-16T16:21:51.520Z'
+updatedAt: '2026-12-16T17:08:04.106Z'
 draft: false
 ---
 

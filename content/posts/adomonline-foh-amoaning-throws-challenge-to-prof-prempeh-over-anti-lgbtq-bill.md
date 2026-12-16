@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/foh-amoaning-throws-challenge-to-prof-prempeh-over-anti-lgbtq-bill/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T12:17:02.000Z'
-updatedAt: '2026-12-16T16:21:49.918Z'
+updatedAt: '2026-12-16T17:07:58.522Z'
 draft: false
 ---
 

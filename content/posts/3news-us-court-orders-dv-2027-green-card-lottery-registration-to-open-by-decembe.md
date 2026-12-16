@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/dv-2027-green-card-lottery-timeline'
 sourceName: 3News
 publishedAt: '2026-12-16T12:56:00.000Z'
-updatedAt: '2026-12-16T16:21:51.516Z'
+updatedAt: '2026-12-16T17:08:03.050Z'
 draft: false
 ---
 

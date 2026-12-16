@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-development-depends-more-on-efficient-use-of-public-funds-prof-bokpin/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:33:18.000Z'
-updatedAt: '2026-12-16T16:21:48.355Z'
+updatedAt: '2026-12-16T17:07:53.907Z'
 draft: false
 ---
 

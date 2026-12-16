@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/over-200-suspected-criminals-arrested-in-special-western-and-western-north-christmas-swoop/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T12:31:20.000Z'
-updatedAt: '2026-12-16T16:21:49.917Z'
+updatedAt: '2026-12-16T17:07:58.361Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/health-workers-train-250-nursing-mothers-on-exclusive-breastfeeding-and-proper-nutrition-at-mama-akura/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T11:19:27.000Z'
-updatedAt: '2026-12-16T16:21:49.919Z'
+updatedAt: '2026-12-16T17:07:58.868Z'
 draft: false
 ---
 

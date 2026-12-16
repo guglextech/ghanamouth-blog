@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2030-fifa-world-cup-six-hosts-automatically-qualify-for-tournament-as-qualification-slots-confirmed/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:03:56.000Z'
-updatedAt: '2026-12-16T16:21:48.348Z'
+updatedAt: '2026-12-16T17:07:51.909Z'
 draft: false
 ---
 

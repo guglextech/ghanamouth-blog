@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ballet-helps-children-in-nairobis-biggest-slum-leap-towards-their-dreams/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T12:55:54.000Z'
-updatedAt: '2026-12-16T16:21:48.357Z'
+updatedAt: '2026-12-16T17:07:54.650Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-japan-sign-agreement-for-proposed-540-metre-volivo-bridge/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T14:49:29.000Z'
-updatedAt: '2026-12-16T16:21:49.913Z'
+updatedAt: '2026-12-16T17:07:57.281Z'
 draft: false
 ---
 

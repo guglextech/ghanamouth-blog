@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ndc-benefitted-most-politically-national-cathedral'
 sourceName: 3News
 publishedAt: '2026-12-16T13:47:34.000Z'
-updatedAt: '2026-12-16T16:21:51.514Z'
+updatedAt: '2026-12-16T17:08:02.229Z'
 draft: false
 ---
 

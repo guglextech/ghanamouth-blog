@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-07-22 at 14.26.08-1200x900.w
 sourceUrl: 'https://3news.com/news/education/nupsg-postpone-basic-school-curriculum'
 sourceName: 3News
 publishedAt: '2026-12-16T13:12:00.000Z'
-updatedAt: '2026-12-16T16:21:51.515Z'
+updatedAt: '2026-12-16T17:08:02.652Z'
 draft: false
 ---
 

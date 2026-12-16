@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/sudan-1-800x533.webp'
 sourceUrl: 'https://3news.com/news/world/sudan-army-drone-strikes-darfur-camp'
 sourceName: 3News
 publishedAt: '2026-12-16T13:06:25.000Z'
-updatedAt: '2026-12-16T16:21:51.515Z'
+updatedAt: '2026-12-16T17:08:02.809Z'
 draft: false
 ---
 

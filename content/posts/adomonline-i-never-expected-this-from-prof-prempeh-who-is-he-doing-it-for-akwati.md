@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-never-expected-this-from-prof-prempeh-who-is-he-doing-it-for-akwatia-mp-questions-anti-lgbtq-bill-criticism/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:03:44.000Z'
-updatedAt: '2026-12-16T16:21:49.911Z'
+updatedAt: '2026-12-16T17:07:57.037Z'
 draft: false
 ---
 

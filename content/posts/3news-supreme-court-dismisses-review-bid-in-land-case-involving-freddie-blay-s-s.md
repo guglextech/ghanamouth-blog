@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/supreme-court-dismisses-review-bid-land-case-involving'
 sourceName: 3News
 publishedAt: '2026-12-16T12:02:13.000Z'
-updatedAt: '2026-12-16T16:21:51.520Z'
+updatedAt: '2026-12-16T17:08:04.268Z'
 draft: false
 ---
 

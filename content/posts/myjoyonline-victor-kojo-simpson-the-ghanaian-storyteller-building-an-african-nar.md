@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/victor-kojo-simpson-the-ghanaian-storyteller-building-an-african-narrative-from-tarkwa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T14:01:53.000Z'
-updatedAt: '2026-12-16T16:21:48.354Z'
+updatedAt: '2026-12-16T17:07:53.501Z'
 draft: false
 ---
 

@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/the-church-of-pentecost-partners-with-nacoc-to-establish-drug-rehabilitation-centre-in-madina/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:44:32.000Z'
-updatedAt: '2026-12-16T16:21:49.921Z'
+updatedAt: '2026-12-16T17:07:59.193Z'
 draft: false
 ---
 

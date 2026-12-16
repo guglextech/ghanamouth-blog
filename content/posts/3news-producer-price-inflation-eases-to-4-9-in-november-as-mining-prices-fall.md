@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/business/economy/producer-price-inflation-eases-november-mining
 sourceName: 3News
 publishedAt: '2026-12-16T12:54:00.000Z'
-updatedAt: '2026-12-16T16:21:51.517Z'
+updatedAt: '2026-12-16T17:08:03.216Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/crime/police-arrest-262-western-central-christmas'
 sourceName: 3News
 publishedAt: '2026-12-16T12:50:13.000Z'
-updatedAt: '2026-12-16T16:21:51.518Z'
+updatedAt: '2026-12-16T17:08:03.539Z'
 draft: false
 ---
 

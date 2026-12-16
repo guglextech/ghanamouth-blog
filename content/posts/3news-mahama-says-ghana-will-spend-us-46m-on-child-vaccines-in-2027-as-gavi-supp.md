@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-15 at 14.21.51-800x450.we
 sourceUrl: 'https://3news.com/news/health/mahama-child-vaccines-gavi-transition'
 sourceName: 3News
 publishedAt: '2026-12-16T12:53:00.000Z'
-updatedAt: '2026-12-16T16:21:51.517Z'
+updatedAt: '2026-12-16T17:08:03.296Z'
 draft: false
 ---
 

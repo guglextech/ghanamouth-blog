@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/asunafo-south-dce-impressed-with-progress-of-kukuom-24-hour-market-project/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:53:39.000Z'
-updatedAt: '2026-12-16T16:21:49.915Z'
+updatedAt: '2026-12-16T17:07:57.609Z'
 draft: false
 ---
 

@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-tvet-service-condemns-alleged-double-pta-levies-at-ho-technical-institute/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:26:39.000Z'
-updatedAt: '2026-12-16T16:21:49.916Z'
+updatedAt: '2026-12-16T17:07:57.771Z'
 draft: false
 ---
 

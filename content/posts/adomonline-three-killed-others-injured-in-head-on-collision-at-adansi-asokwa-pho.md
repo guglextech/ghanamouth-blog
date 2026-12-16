@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/three-killed-others-injured-in-head-on-collision-at-adansi-asokwa-photos/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T09:20:19.000Z'
-updatedAt: '2026-12-16T16:21:49.924Z'
+updatedAt: '2026-12-16T17:07:59.850Z'
 draft: false
 ---
 

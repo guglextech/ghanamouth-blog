@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/korle-bu-teaching-hospital-1200x961.webp'
 sourceUrl: 'https://3news.com/news/health/korle-bu-proposes-dialysis-fee-rise'
 sourceName: 3News
 publishedAt: '2026-12-16T12:52:00.000Z'
-updatedAt: '2026-12-16T16:21:51.518Z'
+updatedAt: '2026-12-16T17:08:03.377Z'
 draft: false
 ---
 

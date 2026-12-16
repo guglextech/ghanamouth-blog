@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/government-revive-central-region-tourism-sites-ato-forson
 sourceName: 3News
 publishedAt: '2026-12-16T10:26:04.000Z'
-updatedAt: '2026-12-16T16:21:51.521Z'
+updatedAt: '2026-12-16T17:08:04.749Z'
 draft: false
 ---
 

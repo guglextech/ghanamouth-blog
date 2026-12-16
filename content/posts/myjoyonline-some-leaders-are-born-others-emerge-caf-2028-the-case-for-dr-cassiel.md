@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/some-leaders-are-born-others-emerge-caf-2028-the-case-for-dr-cassiel-ato-forson/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:09:31.000Z'
-updatedAt: '2026-12-16T16:21:48.347Z'
+updatedAt: '2026-12-16T17:07:51.666Z'
 draft: false
 ---
 

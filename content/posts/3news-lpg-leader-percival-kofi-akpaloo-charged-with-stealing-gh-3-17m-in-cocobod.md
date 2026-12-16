@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/lpg-leader-percival-kofi-akpaloo-charged-stealing-gh3'
 sourceName: 3News
 publishedAt: '2026-12-16T13:56:41.000Z'
-updatedAt: '2026-12-16T16:21:51.514Z'
+updatedAt: '2026-12-16T17:08:02.148Z'
 draft: false
 ---
 

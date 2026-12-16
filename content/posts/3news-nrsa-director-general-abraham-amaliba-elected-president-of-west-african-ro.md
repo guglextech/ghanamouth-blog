@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/nrsa-director-general-abraham-amaliba-elected-president-west
 sourceName: 3News
 publishedAt: '2026-12-16T13:57:38.000Z'
-updatedAt: '2026-12-16T16:21:51.514Z'
+updatedAt: '2026-12-16T17:08:02.066Z'
 draft: false
 ---
 

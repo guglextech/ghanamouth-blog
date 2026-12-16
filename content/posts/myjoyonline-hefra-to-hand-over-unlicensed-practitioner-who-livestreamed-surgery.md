@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/hefra-to-hand-over-unlicensed-practitioner-who-livestreamed-surgery-on-tiktok-to-police/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:45:00.000Z'
-updatedAt: '2026-12-16T16:21:48.355Z'
+updatedAt: '2026-12-16T17:07:53.661Z'
 draft: false
 ---
 

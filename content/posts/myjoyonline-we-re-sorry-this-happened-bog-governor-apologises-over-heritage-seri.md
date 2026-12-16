@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/were-sorry-this-happened-bog-governor-apologises-over-heritage-series-note-errors/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:18:25.000Z'
-updatedAt: '2026-12-16T16:21:48.342Z'
+updatedAt: '2026-12-16T17:07:51.228Z'
 draft: false
 ---
 

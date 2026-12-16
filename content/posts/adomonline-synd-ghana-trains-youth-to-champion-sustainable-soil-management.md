@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/synd-ghana-trains-youth-to-champion-sustainable-soil-management/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:48:04.000Z'
-updatedAt: '2026-12-16T16:21:49.921Z'
+updatedAt: '2026-12-16T17:07:59.112Z'
 draft: false
 ---
 

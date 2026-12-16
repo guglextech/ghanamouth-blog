@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/finance-minister-announces-plans-to-revitalise-castles-forts-and-kakum-national-park-to-boost-tourism/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:20:25.000Z'
-updatedAt: '2026-12-16T16:21:48.356Z'
+updatedAt: '2026-12-16T17:07:54.249Z'
 draft: false
 ---
 

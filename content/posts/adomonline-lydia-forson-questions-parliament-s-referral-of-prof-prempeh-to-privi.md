@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/lydia-forson-questions-parliaments-referral-of-prof-prempeh-to-privileges-committee/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:12:48.000Z'
-updatedAt: '2026-12-16T16:21:49.923Z'
+updatedAt: '2026-12-16T17:07:59.685Z'
 draft: false
 ---
 

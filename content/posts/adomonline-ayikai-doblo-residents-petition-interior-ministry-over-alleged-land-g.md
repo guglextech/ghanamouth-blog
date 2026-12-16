@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ayikai-doblo-residents-petition-interior-ministry-over-alleged-land-guard-threats/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T09:28:36.000Z'
-updatedAt: '2026-12-16T16:21:49.924Z'
+updatedAt: '2026-12-16T17:07:59.766Z'
 draft: false
 ---
 

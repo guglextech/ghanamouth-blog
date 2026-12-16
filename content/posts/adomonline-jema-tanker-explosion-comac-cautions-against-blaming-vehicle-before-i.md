@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/jema-tanker-explosion-comac-cautions-against-blaming-vehicle-before-investigations/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:31:36.000Z'
-updatedAt: '2026-12-16T16:21:49.908Z'
+updatedAt: '2026-12-16T17:07:56.584Z'
 draft: false
 ---
 

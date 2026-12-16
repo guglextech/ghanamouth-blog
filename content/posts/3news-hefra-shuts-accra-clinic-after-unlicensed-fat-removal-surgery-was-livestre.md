@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/hefra-shuts-accra-clinic-after-unlicensed-fat-removal
 sourceName: 3News
 publishedAt: '2026-12-16T15:12:49.000Z'
-updatedAt: '2026-12-16T16:21:51.513Z'
+updatedAt: '2026-12-16T17:08:01.821Z'
 draft: false
 ---
 

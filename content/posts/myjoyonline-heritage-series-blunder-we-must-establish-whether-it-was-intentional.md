@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/heritage-series-blunder-we-must-establish-whether-it-was-intentional-or-accidental-bog-on-gh%c2%a25-mistake-probe/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:06:19.000Z'
-updatedAt: '2026-12-16T16:21:48.348Z'
+updatedAt: '2026-12-16T17:07:51.829Z'
 draft: false
 ---
 

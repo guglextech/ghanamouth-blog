@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/praise-achord-releases-debut-live-album-jesus-revealed/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:32:26.000Z'
-updatedAt: '2026-12-16T16:21:48.355Z'
+updatedAt: '2026-12-16T17:07:53.998Z'
 draft: false
 ---
 

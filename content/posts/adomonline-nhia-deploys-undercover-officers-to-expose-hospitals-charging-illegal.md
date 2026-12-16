@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/nhia-deploys-undercover-officers-to-expose-hospitals-charging-illegal-fees/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:58:21.000Z'
-updatedAt: '2026-12-16T16:21:49.906Z'
+updatedAt: '2026-12-16T17:07:56.357Z'
 draft: false
 ---
 

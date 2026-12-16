@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mahama-upper-east-regional-airport-bolgatanga'
 sourceName: 3News
 publishedAt: '2026-12-16T13:17:45.000Z'
-updatedAt: '2026-12-16T16:21:51.514Z'
+updatedAt: '2026-12-16T17:08:02.495Z'
 draft: false
 ---
 

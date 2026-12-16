@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/hefra-condemns-tiktok-surgery-livestream-as-professional-recklessness/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T14:22:09.000Z'
-updatedAt: '2026-12-16T16:21:48.353Z'
+updatedAt: '2026-12-16T17:07:53.341Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/453-youth-pitch-business-ideas-for-adwumawura-grants-in-upper-west/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T14:57:34.000Z'
-updatedAt: '2026-12-16T16:21:48.352Z'
+updatedAt: '2026-12-16T17:07:52.860Z'
 draft: false
 ---
 

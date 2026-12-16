@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/bog-introduce-additional-verification-layers-production-new
 sourceName: 3News
 publishedAt: '2026-12-16T14:26:23.000Z'
-updatedAt: '2026-12-16T16:21:51.513Z'
+updatedAt: '2026-12-16T17:08:01.986Z'
 draft: false
 ---
 

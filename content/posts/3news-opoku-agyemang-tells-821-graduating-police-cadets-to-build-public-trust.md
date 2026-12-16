@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Prof. Jane Opoku-Agyemang (2)-1200x710.webp'
 sourceUrl: 'https://3news.com/news/opoku-agyemang-police-academy-cadets-trust'
 sourceName: 3News
 publishedAt: '2026-12-16T12:48:00.000Z'
-updatedAt: '2026-12-16T16:21:51.519Z'
+updatedAt: '2026-12-16T17:08:03.702Z'
 draft: false
 ---
 

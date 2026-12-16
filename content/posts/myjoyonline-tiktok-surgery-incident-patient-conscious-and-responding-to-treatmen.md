@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tiktok-surgery-incident-patient-conscious-and-responding-to-treatment-at-korle-bu-hefra/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:02:45.000Z'
-updatedAt: '2026-12-16T16:21:48.357Z'
+updatedAt: '2026-12-16T17:07:54.489Z'
 draft: false
 ---
 

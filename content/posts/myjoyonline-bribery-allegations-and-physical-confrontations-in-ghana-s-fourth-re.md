@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bribery-allegations-and-physical-confrontations-in-ghanas-fourth-republic-7-january-1993-16-december-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T13:24:41.000Z'
-updatedAt: '2026-12-16T16:21:48.356Z'
+updatedAt: '2026-12-16T17:07:54.171Z'
 draft: false
 ---
 

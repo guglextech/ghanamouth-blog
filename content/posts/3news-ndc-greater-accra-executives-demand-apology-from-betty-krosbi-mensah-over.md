@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/ndc-greater-accra-executives-demand-apology-betty-krosbi
 sourceName: 3News
 publishedAt: '2026-12-16T12:46:57.000Z'
-updatedAt: '2026-12-16T16:21:51.519Z'
+updatedAt: '2026-12-16T17:08:03.861Z'
 draft: false
 ---
 

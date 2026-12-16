@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/dollar-rate-today-16-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-16T08:23:43.000Z'
-updatedAt: '2026-12-16T16:21:51.522Z'
+updatedAt: '2026-12-16T17:08:05.153Z'
 draft: false
 ---
 

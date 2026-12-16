@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawumia-urges-ecowas-to-abandon-eco-currency-project-in-favour-of-papss-momo-interoperability/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T12:07:44.000Z'
-updatedAt: '2026-12-16T16:21:49.918Z'
+updatedAt: '2026-12-16T17:07:58.625Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/producer-price-inflation-drops-to-4-9-in-november-2026-gss/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:10:08.000Z'
-updatedAt: '2026-12-16T16:21:49.909Z'
+updatedAt: '2026-12-16T17:07:56.772Z'
 draft: false
 ---
 

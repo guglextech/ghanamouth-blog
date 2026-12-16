@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/agn-chair-warns-against-weakening-environmental-commitments-in-push-for-global-climate-cooperation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T12:55:58.000Z'
-updatedAt: '2026-12-16T16:21:48.357Z'
+updatedAt: '2026-12-16T17:07:54.570Z'
 draft: false
 ---
 

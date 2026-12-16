@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/man-city-will-still-qualify-for-europe-if-they-win-efl-cup/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T14:55:00.000Z'
-updatedAt: '2026-12-16T16:21:48.352Z'
+updatedAt: '2026-12-16T17:07:52.939Z'
 draft: false
 ---
 

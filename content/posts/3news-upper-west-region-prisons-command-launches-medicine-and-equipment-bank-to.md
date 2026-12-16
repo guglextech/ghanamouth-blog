@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/e1450e0c-2775-4d36-a96b-e7834e5f749d-800x681.web
 sourceUrl: 'https://3news.com/news/upper-west-region-prisons-command-launches-medicine'
 sourceName: 3News
 publishedAt: '2026-12-16T11:11:40.000Z'
-updatedAt: '2026-12-16T16:21:51.521Z'
+updatedAt: '2026-12-16T17:08:04.670Z'
 draft: false
 ---
 

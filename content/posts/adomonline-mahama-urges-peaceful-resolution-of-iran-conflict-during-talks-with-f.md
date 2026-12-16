@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-urges-peaceful-resolution-of-iran-conflict-during-talks-with-foreign-minister/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:41:03.000Z'
-updatedAt: '2026-12-16T16:21:49.922Z'
+updatedAt: '2026-12-16T17:07:59.353Z'
 draft: false
 ---
 

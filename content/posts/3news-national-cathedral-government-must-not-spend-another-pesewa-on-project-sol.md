@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/national-cathedral-government-must-not-spend-another-pesewa
 sourceName: 3News
 publishedAt: '2026-12-16T13:27:43.000Z'
-updatedAt: '2026-12-16T16:21:51.514Z'
+updatedAt: '2026-12-16T17:08:02.391Z'
 draft: false
 ---
 

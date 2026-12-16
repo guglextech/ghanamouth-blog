@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/tiktok-surgery-incident-patient-conscious-and-responding-to-treatment-at-korle-bu-hefra/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:32:03.000Z'
-updatedAt: '2026-12-16T16:21:49.916Z'
+updatedAt: '2026-12-16T17:07:57.691Z'
 draft: false
 ---
 

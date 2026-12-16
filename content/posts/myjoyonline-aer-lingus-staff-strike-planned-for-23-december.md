@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2077-1024x5
 sourceUrl: 'https://www.myjoyonline.com/aer-lingus-staff-strike-planned-for-23-december/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T15:44:36.000Z'
-updatedAt: '2026-12-16T16:21:48.349Z'
+updatedAt: '2026-12-16T17:07:52.147Z'
 draft: false
 ---
 

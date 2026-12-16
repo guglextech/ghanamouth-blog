@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nacoc-urges-churches-to-use-platforms-to-protect-youth-from-substance-abuse/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:00:42.000Z'
-updatedAt: '2026-12-16T16:21:48.348Z'
+updatedAt: '2026-12-16T17:07:51.989Z'
 draft: false
 ---
 

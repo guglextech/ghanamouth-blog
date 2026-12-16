@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/energy/nedco-senior-staff-resist-private-sector-participation
 sourceName: 3News
 publishedAt: '2026-12-16T13:11:15.000Z'
-updatedAt: '2026-12-16T16:21:51.515Z'
+updatedAt: '2026-12-16T17:08:02.729Z'
 draft: false
 ---
 

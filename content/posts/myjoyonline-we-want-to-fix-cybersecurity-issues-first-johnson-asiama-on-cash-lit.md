@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/we-want-to-fix-cybersecurity-issues-first-johnson-asiama-on-cash-lite-agenda/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T15:21:40.000Z'
-updatedAt: '2026-12-16T16:21:48.351Z'
+updatedAt: '2026-12-16T17:07:52.547Z'
 draft: false
 ---
 

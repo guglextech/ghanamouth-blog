@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mamelodi-sundowns-target-history-as-they-prepare-to-face-psg-in-the-intercontinental-cup-final/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T14:39:46.000Z'
-updatedAt: '2026-12-16T16:21:48.353Z'
+updatedAt: '2026-12-16T17:07:53.179Z'
 draft: false
 ---
 

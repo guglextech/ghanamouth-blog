@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/you-will-not-click-phone-scrolling-1200x800.webp
 sourceUrl: 'https://3news.com/tech/michigan-sues-meta-over-scam-ads'
 sourceName: 3News
 publishedAt: '2026-12-16T12:49:00.000Z'
-updatedAt: '2026-12-16T16:21:51.518Z'
+updatedAt: '2026-12-16T17:08:03.621Z'
 draft: false
 ---
 

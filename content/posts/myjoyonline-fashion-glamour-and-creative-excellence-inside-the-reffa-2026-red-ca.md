@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fashion-glamour-and-creative-excellence-inside-the-reffa-2026-red-carpet-experience/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T15:02:30.000Z'
-updatedAt: '2026-12-16T16:21:48.351Z'
+updatedAt: '2026-12-16T17:07:52.626Z'
 draft: false
 ---
 

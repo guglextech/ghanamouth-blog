@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/education-ministry-to-strengthen-collaboration-among-schools-to-improve-foundational-learning-outcomes/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:06:37.000Z'
-updatedAt: '2026-12-16T16:21:49.917Z'
+updatedAt: '2026-12-16T17:07:58.119Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/richard-appiah-otoo-charged-ghana-water'
 sourceName: 3News
 publishedAt: '2026-12-16T15:14:36.000Z'
-updatedAt: '2026-12-16T16:21:51.513Z'
+updatedAt: '2026-12-16T17:08:01.741Z'
 draft: false
 ---
 

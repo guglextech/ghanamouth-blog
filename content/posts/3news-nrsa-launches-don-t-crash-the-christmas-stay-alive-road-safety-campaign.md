@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/nrsa-launches-dont-crash-christmas-campaign'
 sourceName: 3News
 publishedAt: '2026-12-16T12:47:00.000Z'
-updatedAt: '2026-12-16T16:21:51.519Z'
+updatedAt: '2026-12-16T17:08:03.782Z'
 draft: false
 ---
 

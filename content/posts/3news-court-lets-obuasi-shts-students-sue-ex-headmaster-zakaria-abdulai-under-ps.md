@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/education/kumasi-high-court-obuasi-shts-pseudonyms'
 sourceName: 3News
 publishedAt: '2026-12-16T12:55:00.000Z'
-updatedAt: '2026-12-16T16:21:51.516Z'
+updatedAt: '2026-12-16T17:08:03.132Z'
 draft: false
 ---
 

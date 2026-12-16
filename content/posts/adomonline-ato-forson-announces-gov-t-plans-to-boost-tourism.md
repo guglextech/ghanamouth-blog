@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/ato-forson-announces-govt-plans-to-boost-tourism/'
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:21:07.000Z'
-updatedAt: '2026-12-16T16:21:49.916Z'
+updatedAt: '2026-12-16T17:07:57.957Z'
 draft: false
 ---
 

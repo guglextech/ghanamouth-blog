@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npp-external-branches-warn-party-leadership-over-alleged-obstruction-of-ghana-dual-citizenship-amendment/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:08:18.000Z'
-updatedAt: '2026-12-16T16:21:48.347Z'
+updatedAt: '2026-12-16T17:07:51.746Z'
 draft: false
 ---
 

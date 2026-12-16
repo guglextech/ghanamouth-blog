@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/banking/mineworkers-union-bog-locked-up-funds'
 sourceName: 3News
 publishedAt: '2026-12-16T12:46:00.000Z'
-updatedAt: '2026-12-16T16:21:51.519Z'
+updatedAt: '2026-12-16T17:08:03.941Z'
 draft: false
 ---
 

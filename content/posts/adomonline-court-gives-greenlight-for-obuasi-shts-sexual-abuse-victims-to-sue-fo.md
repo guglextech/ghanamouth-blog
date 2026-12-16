@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/court-gives-greenlight-for-obuasi-shts-sexual-abuse-victims-to-sue-former-headmaster/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T12:57:48.000Z'
-updatedAt: '2026-12-16T16:21:49.917Z'
+updatedAt: '2026-12-16T17:07:58.199Z'
 draft: false
 ---
 

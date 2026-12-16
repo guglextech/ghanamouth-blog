@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanas-development-depends-more-on-efficient-use-of-public-funds-prof-bokpin/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:00:52.000Z'
-updatedAt: '2026-12-16T16:21:49.912Z'
+updatedAt: '2026-12-16T17:07:57.201Z'
 draft: false
 ---
 

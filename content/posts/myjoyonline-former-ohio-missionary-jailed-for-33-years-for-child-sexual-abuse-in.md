@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/former-ohio-missionary-jailed-for-33-years-for-child-sexual-abuse-in-haiti/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:00:27.000Z'
-updatedAt: '2026-12-16T16:21:48.349Z'
+updatedAt: '2026-12-16T17:07:52.069Z'
 draft: false
 ---
 

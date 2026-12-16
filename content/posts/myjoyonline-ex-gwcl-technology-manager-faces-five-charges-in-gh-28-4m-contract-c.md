@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ex-gwcl-technology-manager-faces-five-charges-in-gh%c2%a228-4m-contract-case/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T16:09:45.000Z'
-updatedAt: '2026-12-16T16:21:48.347Z'
+updatedAt: '2026-12-16T17:07:51.585Z'
 draft: false
 ---
 

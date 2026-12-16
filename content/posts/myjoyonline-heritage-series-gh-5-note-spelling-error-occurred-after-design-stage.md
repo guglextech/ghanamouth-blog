@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/heritage-series-gh%c2%a25-note-spelling-error-occurred-after-design-stage-asiama-tells-parliament/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T14:26:42.000Z'
-updatedAt: '2026-12-16T16:21:48.353Z'
+updatedAt: '2026-12-16T17:07:53.265Z'
 draft: false
 ---
 

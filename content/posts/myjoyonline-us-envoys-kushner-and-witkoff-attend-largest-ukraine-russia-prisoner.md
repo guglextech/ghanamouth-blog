@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-envoys-kushner-and-witkoff-attend-largest-ukraine-russia-prisoner-swap/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T15:34:48.000Z'
-updatedAt: '2026-12-16T16:21:48.350Z'
+updatedAt: '2026-12-16T17:07:52.305Z'
 draft: false
 ---
 

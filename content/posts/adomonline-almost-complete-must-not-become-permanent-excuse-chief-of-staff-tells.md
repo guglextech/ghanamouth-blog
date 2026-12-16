@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/almost-complete-must-not-become-permanent-excuse-chief-of-staff-tells-contractors/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:43:47.000Z'
-updatedAt: '2026-12-16T16:21:49.922Z'
+updatedAt: '2026-12-16T17:07:59.273Z'
 draft: false
 ---
 

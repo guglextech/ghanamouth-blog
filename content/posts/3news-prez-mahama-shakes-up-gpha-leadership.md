@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-16 at 15.11.05 (1)-600x40
 sourceUrl: 'https://3news.com/news/prez-mahama-reshuffles-gpha-leadership'
 sourceName: 3News
 publishedAt: '2026-12-16T15:15:03.000Z'
-updatedAt: '2026-12-16T16:21:51.513Z'
+updatedAt: '2026-12-16T17:08:01.656Z'
 draft: false
 ---
 

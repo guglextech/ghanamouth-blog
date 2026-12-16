@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-church-of-pentecost-partners-nacoc-to-establish-drug-rehabilitation-support-centre-in-madina/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-16T15:21:48.000Z'
-updatedAt: '2026-12-16T16:21:48.350Z'
+updatedAt: '2026-12-16T17:07:52.461Z'
 draft: false
 ---
 

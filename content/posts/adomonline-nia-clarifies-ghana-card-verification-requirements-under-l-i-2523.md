@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/nia-clarifies-ghana-card-verification-requirements-under-l-i-2523/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T11:13:34.000Z'
-updatedAt: '2026-12-16T16:21:49.919Z'
+updatedAt: '2026-12-16T17:07:58.948Z'
 draft: false
 ---
 

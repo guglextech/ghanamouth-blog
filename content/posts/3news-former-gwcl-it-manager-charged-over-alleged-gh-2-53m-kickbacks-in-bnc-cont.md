@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/Screenshot 2026-12-16 at 3.57.08 PM-762x928.we
 sourceUrl: 'https://3news.com/news/former-gwcl-it-manager-charged-over-alleged-gh2'
 sourceName: 3News
 publishedAt: '2026-12-16T15:59:15.000Z'
-updatedAt: '2026-12-16T16:21:51.512Z'
+updatedAt: '2026-12-16T17:08:01.473Z'
 draft: false
 ---
 

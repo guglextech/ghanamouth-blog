@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/celebrities/wode-maya-stonebwoy-mahama-traore-row'
 sourceName: 3News
 publishedAt: '2026-12-16T13:14:00.000Z'
-updatedAt: '2026-12-16T16:21:51.515Z'
+updatedAt: '2026-12-16T17:08:02.572Z'
 draft: false
 ---
 

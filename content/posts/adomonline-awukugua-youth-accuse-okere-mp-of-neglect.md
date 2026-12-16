@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/awukugua-youth-accuse-okere-mp-of-neglect/'
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:22:50.000Z'
-updatedAt: '2026-12-16T16:21:49.916Z'
+updatedAt: '2026-12-16T17:07:57.850Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bog-governor-apologises-over-gh%c2%a25-heritage-series-banknote-inscription-error/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T15:01:56.000Z'
-updatedAt: '2026-12-16T16:21:49.912Z'
+updatedAt: '2026-12-16T17:07:57.118Z'
 draft: false
 ---
 

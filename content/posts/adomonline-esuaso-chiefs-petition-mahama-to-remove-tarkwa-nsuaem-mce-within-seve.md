@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/esuaso-chiefs-petition-mahama-to-remove-tarkwa-nsuaem-mce-within-seven-days/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:36:44.000Z'
-updatedAt: '2026-12-16T16:21:49.922Z'
+updatedAt: '2026-12-16T17:07:59.515Z'
 draft: false
 ---
 

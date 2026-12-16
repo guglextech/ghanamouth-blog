@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/rural-voices-2030-synd-ghana-pushes-for-equal-access-to-land-for-women-in-sustainable-soil-management/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:48:56.000Z'
-updatedAt: '2026-12-16T16:21:49.920Z'
+updatedAt: '2026-12-16T17:07:59.029Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/semenyo-efl-cup-goal-612x408.webp'
 sourceUrl: 'https://3news.com/sports/semenyo-helps-manchester-city-cruise-efl-cup-semi'
 sourceName: 3News
 publishedAt: '2026-12-16T09:22:56.000Z'
-updatedAt: '2026-12-16T16:21:51.521Z'
+updatedAt: '2026-12-16T17:08:04.993Z'
 draft: false
 ---
 

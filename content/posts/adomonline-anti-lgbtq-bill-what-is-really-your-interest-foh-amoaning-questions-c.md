@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/anti-lgbtq-bill-what-is-really-your-interest-foh-amoaning-questions-cdd-boss-over-stupid-law-remark/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T12:26:23.000Z'
-updatedAt: '2026-12-16T16:21:49.917Z'
+updatedAt: '2026-12-16T17:07:58.442Z'
 draft: false
 ---
 

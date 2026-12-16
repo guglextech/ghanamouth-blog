@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/10-year-old-boy-injured-after-falling-into-open-gutter-at-airport-west/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T13:07:53.000Z'
-updatedAt: '2026-12-16T16:21:49.917Z'
+updatedAt: '2026-12-16T17:07:58.038Z'
 draft: false
 ---
 

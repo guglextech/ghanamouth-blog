@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ama-kills-over-1700-rats-in-accra-markets-ahead-of-christmas/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T10:31:26.000Z'
-updatedAt: '2026-12-16T16:21:49.923Z'
+updatedAt: '2026-12-16T17:07:59.596Z'
 draft: false
 ---
 

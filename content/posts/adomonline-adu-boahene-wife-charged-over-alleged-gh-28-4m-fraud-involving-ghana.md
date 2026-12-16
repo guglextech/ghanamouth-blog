@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/adu-boahene-wife-charged-over-alleged-gh%c2%a228-4m-fraud-involving-ghana-water-company/
 sourceName: AdomOnline
 publishedAt: '2026-12-16T14:23:47.000Z'
-updatedAt: '2026-12-16T16:21:49.913Z'
+updatedAt: '2026-12-16T17:07:57.363Z'
 draft: false
 ---
 
