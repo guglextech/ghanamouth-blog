@@ -9,9 +9,16 @@ import { navTree } from "@/lib/content/categories";
 import { SITE_NAME } from "@/lib/site";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
 
+function isBareChromePath(pathname: string) {
+  if (pathname === "/") return true;
+  return pathname.startsWith("/category/") || pathname.startsWith("/post/");
+}
+
 export function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+
+  if (isBareChromePath(pathname)) return null;
 
   return (
     <header className="site-top">

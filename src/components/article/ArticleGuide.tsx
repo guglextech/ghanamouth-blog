@@ -6,11 +6,24 @@ import { getArticle, listArticles } from "@/lib/content/repository";
 import { articlePath } from "@/lib/content/paths";
 import { buildArticleSummary, buildKeyPoints } from "@/lib/content/search";
 import { articleJsonLd } from "@/lib/seo/jsonld";
-import { formatGuideDate, readingMinutes } from "@/components/TimeAgo";
+import {
+  formatRelativeDate,
+  readingMinutes,
+} from "@/components/TimeAgo";
 import { MarkdownBody } from "@/components/article/MarkdownBody";
 import { AiTools } from "@/components/article/AiTools";
 import { PostListItem } from "@/components/blog/PostListItem";
 import { CoverImage } from "@/components/media/CoverImage";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
+import { SITE_NAME, siteUrl } from "@/lib/site";
+
+function hostLabel() {
+  try {
+    return new URL(siteUrl()).host.replace(/^www\./, "");
+  } catch {
+    return "ghanamouth.com";
+  }
+}
 
 export async function ArticleGuide({ slug }: { slug: string }) {
   await connection();
@@ -25,6 +38,7 @@ export async function ArticleGuide({ slug }: { slug: string }) {
   const label = categoryLabel(article.category);
   const summary = buildArticleSummary(article);
   const points = buildKeyPoints(article);
+  const host = hostLabel();
 
   return (
     <div className="article-page">
@@ -32,30 +46,57 @@ export async function ArticleGuide({ slug }: { slug: string }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+
       <article className="article-wrap">
-        <p className="article-kicker">
+        <div className="article-topbar">
+          <Link href="/" className="blog-brand">
+            {SITE_NAME}
+          </Link>
+          <div className="article-topbar-actions">
+            <Link href="/" className="article-back">
+              Results
+            </Link>
+            <ThemeToggle />
+          </div>
+        </div>
+
+        <p className="article-source-path">
+          <Link href="/">{host}</Link>
+          <span aria-hidden> › </span>
           <Link href={`/category/${article.category}`}>{label}</Link>
         </p>
+
         <h1 className="article-title">{article.title}</h1>
         <p className="article-dek">{article.description}</p>
+
         <div className="article-byline">
-          <span>
-            By <strong>{article.author}</strong>
-          </span>
-          <span>
-            {formatGuideDate(article.publishedAt)} · {minutes} min read
-          </span>
+          <span>{article.author}</span>
+          <span aria-hidden>·</span>
+          <time dateTime={article.publishedAt}>
+            {formatRelativeDate(article.publishedAt)}
+          </time>
+          <span aria-hidden>·</span>
+          <span>{minutes} min read</span>
           {article.sourceUrl ? (
-            <a
-              href={article.sourceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="article-source"
-            >
-              Source{article.sourceName ? `: ${article.sourceName}` : ""}
-            </a>
+            <>
+              <span aria-hidden>·</span>
+              <a
+                href={article.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="article-source"
+              >
+                {article.sourceName || "Source"}
+              </a>
+            </>
           ) : null}
         </div>
+
+        {article.cover ? (
+          <div className="article-hero-media">
+            <CoverImage src={article.cover} alt="" priority />
+          </div>
+        ) : null}
 
         <AiTools
           title={article.title}
@@ -64,20 +105,14 @@ export async function ArticleGuide({ slug }: { slug: string }) {
           body={article.body}
         />
 
-        {article.cover ? (
-          <div className="article-hero-media">
-            <CoverImage src={article.cover} alt="" priority />
-          </div>
-        ) : null}
-
         <div className="article-body">
           <MarkdownBody source={article.body} />
         </div>
 
         {related.length > 0 ? (
           <section className="related">
-            <h2 className="section-title">Read next</h2>
-            <div className="post-panel related-panel">
+            <h2 className="section-title">More like this</h2>
+            <div className="result-list related-panel">
               {related.map((item) => (
                 <PostListItem key={item.slug} article={item} />
               ))}

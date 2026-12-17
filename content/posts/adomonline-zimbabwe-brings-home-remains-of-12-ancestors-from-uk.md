@@ -1,0 +1,68 @@
+---
+title: Zimbabwe brings home remains of 12 ancestors from UK
+description: >-
+  Zimbabwe has recovered the human remains of 12 of its ancestors from the UK,
+  but authorities say they have yet to establish their identities or where they
+  came from. During the colonial era, human remains were often taken from
+  battlefields and burial sites, either as trophies or for research based on
+  now-discredited scientific theories about […]
+slug: adomonline-zimbabwe-brings-home-remains-of-12-ancestors-from-uk
+category: news
+tags:
+  - world
+  - wire
+  - adomonline
+author: AdomOnline via GhanaMouth
+cover: >-
+  https://www.adomonline.com/wp-content/uploads/2026/12/image-2026-12-17T044938.009.jpg
+sourceUrl: >-
+  https://www.adomonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk/
+sourceName: AdomOnline
+publishedAt: '2026-12-17T12:54:27.000Z'
+updatedAt: '2026-12-17T17:01:29.909Z'
+draft: false
+---
+
+> Via [AdomOnline](https://www.adomonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk/). Full feed content with attribution.
+Zimbabwe has recovered the human remains of 12 of its ancestors from the UK, but authorities say they have yet to establish their identities or where they came from.
+
+During the colonial era, human remains were often taken from battlefields and burial sites, either as trophies or for research based on now-discredited scientific theories about racial differences.
+
+Home Affairs and Cultural Heritage Minister Kazembe Kazembe described the return as “an important milestone” in Zimbabwe’s efforts to restore the dignity of its ancestors and reclaim its cultural heritage.
+
+“At this stage, the identities and specific ancestral communities of origin of the remains have not yet been established,” he added.
+
+In a statement on Monday, Kazembe said the remains had been returned on 1 November, more than five weeks before the government made the repatriation public.
+
+He did not name the British institutions that handed over the remains or explain why the announcement had been delayed.
+
+Zimbabwe has for years been pressing Britain to return the remains of its anti-colonial resistance fighters, whose skulls are believed to have been taken to the UK as trophies.
+
+One of them is Mbuya Nehanda, a revered spiritual leader who was executed in 1898 for her role in an uprising against British colonial rule, under the British South Africa Company known as the First Chimurenga.
+
+She remains a powerful symbol of Zimbabwe’s struggle for independence, which the country achieved in 1980.
+
+In 2022, London’s Natural History Museum and the University of Cambridge expressed their willingness to return human remains from Zimbabwe held in their collections.
+
+The institutions had identified remains believed to be of Zimbabwean origin, but found no evidence linking them to Nehanda or other prominent leaders of the anti-colonial resistance.
+
+Kazembe said the latest repatriation followed discussions between a Zimbabwean government delegation and British authorities on the return of human remains, historical records and cultural artefacts.
+
+The government is now examining historical records and consulting traditional leaders in an effort to establish the identities of those whose remains have been returned and the communities to which they belonged.
+
+Kazembe said the remains would be treated with “the utmost dignity, respect and cultural sensitivity”. Traditional rituals would be performed once research into their origins had been completed.
+
+No timeframe has been given for the identification process or a decision on where the remains will be laid to rest.
+
+The minister also thanked the British government and heritage institutions for their co-operation and commitment to supporting further repatriations.
+
+“The return of our ancestors goes beyond the physical recovery of ancestral remains,” Kazembe said.
+
+“It is about restoring dignity, reconnecting with our history and reaffirming our responsibility to safeguard the cultural heritage of future generations.”
+
+*Clarification 17 December: This article was amended to make clear that what is now Zimbabwe was under the rule of the British South Africa Company at the time of the First Chimurenga uprising, It formally became part of the British Empire in 1923.*
+
+
+![](https://www.adomonline.com/wp-content/uploads/2026/12/image-2026-12-17T044938.009.jpg)
+**Source:** [AdomOnline](https://www.adomonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk/)
+[Read on AdomOnline](https://www.adomonline.com/zimbabwe-brings-home-remains-of-12-ancestors-from-uk/)

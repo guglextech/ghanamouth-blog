@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/layout/SiteFooter";
 import { UssdPromo } from "@/components/layout/UssdPromo";
 
 function HeaderFallback() {
-  return <div className="site-top" style={{ minHeight: "4.25rem" }} aria-hidden />;
+  return null;
 }
 
 export function AppShell({ children }: { children: ReactNode }) {

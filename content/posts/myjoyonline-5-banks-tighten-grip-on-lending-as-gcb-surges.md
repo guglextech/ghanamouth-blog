@@ -1,0 +1,85 @@
+---
+title: 5 Banks tighten grip on lending as GCB surges
+description: >-
+  Ghana's five biggest lenders tightened their grip on bank credit in the year
+  by September, driven largely by a surge at GCB Bank, a PwC Ghana report
+  showed, as the industry stepped up lending in response to falling interest
+  rates and a deadline to cut bad loans.
+slug: myjoyonline-5-banks-tighten-grip-on-lending-as-gcb-surges
+category: news
+tags:
+  - business
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2185.png'
+sourceUrl: 'https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/'
+sourceName: MyJoyOnline
+publishedAt: '2026-12-17T16:54:19.000Z'
+updatedAt: '2026-12-17T17:01:28.547Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/). Full feed content with attribution.
+Ghana’s five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up lending in response to falling interest rates and a deadline to cut bad loans.
+
+GCB, Ecobank Ghana, Absa Bank Ghana, Zenith Bank Ghana and Stanbic Bank Ghana, together held 60.6 per cent of loans reported by 21 banks at the end of September, up from 59.4 per cent a year earlier, according to PwC’s latest Quarterly Banking League Table.
+
+That means about six of every 10 cedis lent by the banks covered sat with just five of them. The other 16 shared the remaining 39.4 per cent.
+
+The 10 banks with the smallest shares held only 14.1 per cent between them, less than GCB held on its own.
+
+GCB led with 21.4 per cent, up from 17.8 per cent, followed by Ecobank with 13.7 per cent, down from 14.7 per cent. Absa’s share fell to 9.8 per cent from 11.1 per cent, Zenith’s rose to 8.0 per cent from 7.4 per cent and Stanbic’s slipped to 7.7 per cent from 8.4 per cent.
+
+GCB is now the country’s biggest lender by a wide margin, accounting for slightly more than one in every five cedis lent by the banks in the survey.
+
+Its share rose by 3.6 percentage points over the year, and its lead over second-placed Ecobank more than doubled, to 7.7 points from 3.1.
+
+The bank’s weight in lending far exceeds its size by other measures. GCB held 13.9 per cent of industry deposits and 14.1 per cent of total assets, compared with its 21.4 per cent share of loans.
+
+Its loan-to-deposit ratio, which measures how much a bank lends for every cedi it holds in deposits, stood at 49.7 per cent, against an industry average of 32.3 per cent.
+
+The rapid growth has come with a thinner capital cushion. GCB’s capital adequacy ratio, a measure of capital held against risks, fell to 14.6 per cent, one of the lowest among the banks covered, though still above the Bank of Ghana’s 13 per cent minimum.
+
+## **Uneven gains**
+
+The increase in the top five’s combined share, of 1.2 percentage points, did not reflect gains across the group.
+
+Zenith added 0.6 point alongside GCB’s advance. Absa lost 1.3 points, Ecobank 1.0 point and Stanbic 0.7 point.
+
+A smaller share does not necessarily mean a bank lent less. PwC reported that the industry’s loan-to-deposit ratio rose to 32.3 per cent from 27.7 per cent a year earlier, while deposits grew by 22.7 per cent. A bank can, therefore,   increase its lending and still lose ground if rivals expand faster.
+
+Outside the top five, the biggest movements were among mid-sized banks. GTBank climbed four places to sixth, with its loan share rising to 5.4 per cent from 4.1 per cent, while UBA moved up two places as its share increased to 1.4 per cent from 1.0 per cent.
+
+Standard Chartered’s share roughly halved to 2.2 per cent from 4.5 per cent, taking it down to 11th place from eighth. Societe Generale Ghana fell three places as its share dropped to 4.0 per cent from 5.3 per cent. The share of the Agricultural Development Bank (ADB) slid to 1.8 per cent from 2.9 per cent.
+
+## **Why banks are lending**
+
+Two forces are pushing banks to extend more credit.
+
+The first is lower returns on government securities. As interest rates fall, Treasury bills and bonds are earning less, and PwC said banks had been shifting money out of them and into loans.
+
+Government securities fell to 35.2 per cent of total industry assets from 37.5 per cent in the previous quarter.
+
+The second is a push to clean up loan books. The central bank has told all banks to bring their non-performing loan ratios, the share of loans not being repaid, down to 10 per cent or less by the end of December.
+
+PwC observed that lending appeared to be one of the tactics banks were using to get there, since adding new loans lowers the proportion of bad ones. It cautioned that this would help only if the new credit was well chosen and repaid.
+
+## **Concentration risk**
+
+The dominance of a handful of lenders carries implications for borrowers and the wider economy.
+
+A market led by a few large players can mean less choice for customers and less pressure on lending rates. Trouble at one of the biggest lenders could also have a significant impact on businesses and households that depend on credit.
+
+PwC described the dominance of the 10 largest banks as a sign of concentration risk. Those banks held about 74 per cent of industry assets and deposits and accounted for 85 per cent of pre-tax profit.
+
+## **What comes next**
+
+The December deadline will test whether banks that lent heavily can also keep bad loans within the 10 per cent limit. Audited full-year results will show whether GCB’s surge holds, while capital buffers at the fastest-growing lenders will be in focus as their loan books expand.
+
+The PwC analysis, published in November, covers 21 of Ghana’s 23 banks and is based on unaudited results. Third-quarter figures for Consolidated Bank Ghana and Universal Merchant Bank were not available.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2185.png)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/)

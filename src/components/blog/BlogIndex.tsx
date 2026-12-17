@@ -8,7 +8,9 @@ import { SearchForm } from "@/components/blog/SearchForm";
 import { CategoryFilter } from "@/components/blog/CategoryFilter";
 import { Pagination } from "@/components/blog/Pagination";
 import { PostListItem } from "@/components/blog/PostListItem";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import Link from "next/link";
+import { SITE_NAME } from "@/lib/site";
 
 type Props = {
   searchParams: Promise<{ q?: string; category?: string; page?: string }>;
@@ -20,9 +22,7 @@ type Props = {
 
 export async function BlogIndex({
   searchParams,
-  eyebrow = "Blog",
-  title = "Stories shaping Ghana today.",
-  description = "News, culture, sport, and wellness — written clearly, without the clutter.",
+  title = SITE_NAME,
   lockedCategory,
 }: Props) {
   await connection();
@@ -40,19 +40,30 @@ export async function BlogIndex({
   const page = parsePage(params.page, pages);
   const start = (page - 1) * PAGE_SIZE;
   const visible = matched.slice(start, start + PAGE_SIZE);
-  const end = matched.length === 0 ? 0 : Math.min(start + visible.length, matched.length);
+  const end =
+    matched.length === 0 ? 0 : Math.min(start + visible.length, matched.length);
   const categoryName =
     category === "all"
       ? null
       : categoryCatalog.find((item) => item.slug === category)?.name;
   const basePath = lockedCategory ? `/category/${lockedCategory}` : "/";
+  const heading = lockedCategory && categoryName ? categoryName : title;
 
   return (
     <div className="blog-page">
-      <div className="blog-hero">
-        <p className="blog-eyebrow">{eyebrow}</p>
-        <h1 className="blog-title">{title}</h1>
-        <p className="blog-dek">{description}</p>
+      <header className="blog-hero">
+        <div className="blog-hero-bar">
+          <Link href="/" className="blog-brand">
+            {SITE_NAME}
+          </Link>
+          <ThemeToggle />
+        </div>
+
+        {lockedCategory ? (
+          <h1 className="blog-title">{heading}</h1>
+        ) : (
+          <h1 className="sr-only">{SITE_NAME}</h1>
+        )}
 
         <Suspense fallback={<div className="blog-search" />}>
           <SearchForm
@@ -65,7 +76,7 @@ export async function BlogIndex({
         {!lockedCategory ? (
           <CategoryFilter active={category} query={query} />
         ) : (
-          <div className="blog-filters">
+          <div className="blog-filters" role="navigation" aria-label="Categories">
             <Link href="/" className="blog-filter">
               All
             </Link>
@@ -74,16 +85,22 @@ export async function BlogIndex({
             </span>
           </div>
         )}
-      </div>
+      </header>
 
       <p className="blog-count">
         {matched.length === 0
           ? "No matches"
-          : `${start + 1}–${end} of ${matched.length}`}
+          : `About ${matched.length.toLocaleString()} results`}
         {query ? ` for “${query}”` : null}
+        {matched.length > 0 ? (
+          <span className="blog-count-range">
+            {" "}
+            · showing {start + 1}–{end}
+          </span>
+        ) : null}
       </p>
 
-      <div className="post-panel">
+      <div className="result-list">
         {visible.map((article) => (
           <PostListItem key={article.slug} article={article} />
         ))}
