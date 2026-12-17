@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-16 at 19.07.47-1200x631.w
 sourceUrl: 'https://3news.com/news/mahama-pwalugu-dam-construction-2027'
 sourceName: 3News
 publishedAt: '2026-12-17T09:56:19.000Z'
-updatedAt: '2026-12-17T17:01:31.570Z'
+updatedAt: '2026-12-17T17:23:41.727Z'
 draft: false
 ---
 

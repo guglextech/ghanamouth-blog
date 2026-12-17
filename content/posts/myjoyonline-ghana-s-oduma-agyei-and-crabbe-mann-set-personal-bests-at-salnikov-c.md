@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-oduma-agyei-and-crabbe-mann-set-personal-bests-at-salnikov-cup/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:49:27.000Z'
-updatedAt: '2026-12-17T17:01:28.570Z'
+updatedAt: '2026-12-17T17:23:26.646Z'
 draft: false
 ---
 

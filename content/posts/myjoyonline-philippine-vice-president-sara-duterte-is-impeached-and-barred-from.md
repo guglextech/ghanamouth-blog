@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/philippine-vice-president-sara-duterte-is-impeached-and-barred-from-running-for-president/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:42:57.000Z'
-updatedAt: '2026-12-17T17:01:28.571Z'
+updatedAt: '2026-12-17T17:23:26.983Z'
 draft: false
 ---
 

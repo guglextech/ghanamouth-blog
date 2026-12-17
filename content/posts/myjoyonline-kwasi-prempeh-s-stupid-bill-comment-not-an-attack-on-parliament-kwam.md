@@ -31,7 +31,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kwasi-prempehs-stupid-bill-comment-not-an-attack-on-parliament-kwame-owusu-darko/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:06:05.000Z'
-updatedAt: '2026-12-17T17:01:28.557Z'
+updatedAt: '2026-12-17T17:23:22.923Z'
 draft: false
 ---
 

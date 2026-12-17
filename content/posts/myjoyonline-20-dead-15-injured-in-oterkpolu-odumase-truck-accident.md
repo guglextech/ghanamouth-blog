@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/20-dead-15-injured-in-oterkpolu-odumase-truck-accident/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:46:29.000Z'
-updatedAt: '2026-12-17T17:01:28.566Z'
+updatedAt: '2026-12-17T17:23:25.153Z'
 draft: false
 ---
 

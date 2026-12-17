@@ -12,7 +12,7 @@ cover: 'https://media.3news.com/Laryea Kingston-1-669x457.webp'
 sourceUrl: 'https://3news.com/sports/time-kingston-eyes-black-stars-coaching-job'
 sourceName: 3News
 publishedAt: '2026-12-17T09:40:04.000Z'
-updatedAt: '2026-12-17T17:01:31.571Z'
+updatedAt: '2026-12-17T17:23:41.996Z'
 draft: false
 ---
 

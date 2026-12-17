@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/med104-agradaa-nana-agradaa-800x829.webp'
 sourceUrl: 'https://3news.com/news/crime/adenta-court-remands-hoahi-agradaa'
 sourceName: 3News
 publishedAt: '2026-12-17T13:43:21.000Z'
-updatedAt: '2026-12-17T17:01:31.558Z'
+updatedAt: '2026-12-17T17:23:38.600Z'
 draft: false
 ---
 

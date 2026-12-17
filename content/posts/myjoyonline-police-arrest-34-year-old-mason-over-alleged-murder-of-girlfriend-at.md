@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-arrest-34-year-old-mason-over-alleged-murder-of-girlfriend-at-kubekro/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T15:40:41.000Z'
-updatedAt: '2026-12-17T17:01:28.559Z'
+updatedAt: '2026-12-17T17:23:23.261Z'
 draft: false
 ---
 

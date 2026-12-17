@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/moroccos-legal-challenge-against-senegals-restored-afcon-title-dismissed/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T13:41:02.000Z'
-updatedAt: '2026-12-17T17:01:29.906Z'
+updatedAt: '2026-12-17T17:23:31.041Z'
 draft: false
 ---
 

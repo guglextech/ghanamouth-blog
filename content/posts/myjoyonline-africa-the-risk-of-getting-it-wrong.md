@@ -18,7 +18,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2166.png'
 sourceUrl: 'https://www.myjoyonline.com/africa-the-risk-of-getting-it-wrong/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:28:00.000Z'
-updatedAt: '2026-12-17T17:01:28.556Z'
+updatedAt: '2026-12-17T17:23:22.572Z'
 draft: false
 ---
 

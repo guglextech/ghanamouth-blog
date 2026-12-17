@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/movies/toyin-abraham-bestie-pete-edochie'
 sourceName: 3News
 publishedAt: '2026-12-17T10:11:19.000Z'
-updatedAt: '2026-12-17T17:01:31.566Z'
+updatedAt: '2026-12-17T17:23:40.233Z'
 draft: false
 ---
 

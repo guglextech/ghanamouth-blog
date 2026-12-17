@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/brake-failure-overloading-caused-oterkpolu-odumase-crash-mce/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T15:51:38.000Z'
-updatedAt: '2026-12-17T17:01:28.558Z'
+updatedAt: '2026-12-17T17:23:23.138Z'
 draft: false
 ---
 

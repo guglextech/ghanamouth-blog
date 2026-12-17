@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/west-african-journalists-researchers-call-for-stronger-collaboration-to-bring-science-to-the-public/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:45:36.000Z'
-updatedAt: '2026-12-17T17:01:28.570Z'
+updatedAt: '2026-12-17T17:23:26.875Z'
 draft: false
 ---
 

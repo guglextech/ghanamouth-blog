@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jema-gas-tanker-explosion-death-toll-rises-to-three-as-27-patients-remain-admitted/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:57:00.000Z'
-updatedAt: '2026-12-17T17:01:28.569Z'
+updatedAt: '2026-12-17T17:23:26.430Z'
 draft: false
 ---
 

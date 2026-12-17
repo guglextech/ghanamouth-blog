@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ama-arrests-taskforce-member-over-unauthorised-christmas-fundraising-envelopes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:53:47.000Z'
-updatedAt: '2026-12-17T17:01:28.570Z'
+updatedAt: '2026-12-17T17:23:26.539Z'
 draft: false
 ---
 

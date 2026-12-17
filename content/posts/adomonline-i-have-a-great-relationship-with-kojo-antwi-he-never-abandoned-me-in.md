@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-have-a-great-relationship-with-kojo-antwi-he-never-abandoned-me-in-prison-geeman/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:53:33.000Z'
-updatedAt: '2026-12-17T17:01:29.912Z'
+updatedAt: '2026-12-17T17:23:32.772Z'
 draft: false
 ---
 

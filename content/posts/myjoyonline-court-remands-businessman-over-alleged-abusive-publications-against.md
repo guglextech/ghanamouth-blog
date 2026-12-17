@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/court-remands-businessman-over-alleged-abusive-publications-against-agradaa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:52:58.000Z'
-updatedAt: '2026-12-17T17:01:28.564Z'
+updatedAt: '2026-12-17T17:23:24.518Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/real-estate/lands-commission-inducts-70-licensed-surveyors
 sourceName: 3News
 publishedAt: '2026-12-17T10:08:19.000Z'
-updatedAt: '2026-12-17T17:01:31.567Z'
+updatedAt: '2026-12-17T17:23:40.464Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/asiedu-nketiah-notifies-presbyterian-church'
 sourceName: 3News
 publishedAt: '2026-12-17T10:01:19.000Z'
-updatedAt: '2026-12-17T17:01:31.569Z'
+updatedAt: '2026-12-17T17:23:41.270Z'
 draft: false
 ---
 

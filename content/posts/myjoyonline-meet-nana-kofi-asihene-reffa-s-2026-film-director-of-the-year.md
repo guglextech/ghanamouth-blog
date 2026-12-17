@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/meet-nana-kofi-asihene-reffas-2026-film-director-of-the-year/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:20:16.000Z'
-updatedAt: '2026-12-17T17:01:28.568Z'
+updatedAt: '2026-12-17T17:23:25.988Z'
 draft: false
 ---
 

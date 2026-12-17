@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/sara-duterte-convicted-senate-impeachment'
 sourceName: 3News
 publishedAt: '2026-12-17T09:28:00.000Z'
-updatedAt: '2026-12-17T17:01:31.571Z'
+updatedAt: '2026-12-17T17:23:42.099Z'
 draft: false
 ---
 

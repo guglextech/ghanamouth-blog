@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/djibouti-tanker-fire-seven-missing'
 sourceName: 3News
 publishedAt: '2026-12-17T13:46:21.000Z'
-updatedAt: '2026-12-17T17:01:31.557Z'
+updatedAt: '2026-12-17T17:23:38.365Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/dual-citizenship-bill-president-speaker'
 sourceName: 3News
 publishedAt: '2026-12-17T09:55:00.000Z'
-updatedAt: '2026-12-17T17:01:31.571Z'
+updatedAt: '2026-12-17T17:23:41.847Z'
 draft: false
 ---
 

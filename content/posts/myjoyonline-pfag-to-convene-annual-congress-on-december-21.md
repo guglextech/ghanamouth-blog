@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/pfag-to-convene-annual-congress-on-december-21/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T14:02:38.000Z'
-updatedAt: '2026-12-17T17:01:28.563Z'
+updatedAt: '2026-12-17T17:23:24.251Z'
 draft: false
 ---
 

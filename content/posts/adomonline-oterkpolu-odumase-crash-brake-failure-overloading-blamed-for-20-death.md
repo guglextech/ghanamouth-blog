@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/oterkpolu-odumase-crash-brake-failure-overloading-blamed-for-20-deaths-mce/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T16:36:13.000Z'
-updatedAt: '2026-12-17T17:01:29.894Z'
+updatedAt: '2026-12-17T17:23:29.021Z'
 draft: false
 ---
 

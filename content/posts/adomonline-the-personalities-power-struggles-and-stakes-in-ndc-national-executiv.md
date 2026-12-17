@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/the-personalities-power-struggles-and-stakes-in-ndc-national-executive-elections/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:05:04.000Z'
-updatedAt: '2026-12-17T17:01:29.902Z'
+updatedAt: '2026-12-17T17:23:30.123Z'
 draft: false
 ---
 

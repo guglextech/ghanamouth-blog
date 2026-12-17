@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/armed-men-break-home-asiedu-nketias-son-trasacco
 sourceName: 3News
 publishedAt: '2026-12-17T12:10:38.000Z'
-updatedAt: '2026-12-17T17:01:31.563Z'
+updatedAt: '2026-12-17T17:23:39.874Z'
 draft: false
 ---
 

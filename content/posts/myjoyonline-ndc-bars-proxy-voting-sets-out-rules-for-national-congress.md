@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-bars-proxy-voting-sets-out-rules-for-national-congress/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:10:15.000Z'
-updatedAt: '2026-12-17T17:01:28.557Z'
+updatedAt: '2026-12-17T17:23:22.812Z'
 draft: false
 ---
 

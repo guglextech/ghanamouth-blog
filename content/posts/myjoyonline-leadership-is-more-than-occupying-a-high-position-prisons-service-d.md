@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/leadership-is-more-than-occupying-a-high-position-prisons-service-d-g/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T14:35:37.000Z'
-updatedAt: '2026-12-17T17:01:28.561Z'
+updatedAt: '2026-12-17T17:23:23.696Z'
 draft: false
 ---
 

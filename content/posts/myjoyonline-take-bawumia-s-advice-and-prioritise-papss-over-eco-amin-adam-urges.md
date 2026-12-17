@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/take-bawumias-advice-and-prioritise-papss-over-eco-amin-adam-urges-ecowas/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:22:00.000Z'
-updatedAt: '2026-12-17T17:01:28.572Z'
+updatedAt: '2026-12-17T17:23:27.424Z'
 draft: false
 ---
 

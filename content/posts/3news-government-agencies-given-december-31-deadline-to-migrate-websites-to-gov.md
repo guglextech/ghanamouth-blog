@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/government-agencies-given-december-31-deadline-migrate'
 sourceName: 3News
 publishedAt: '2026-12-17T12:54:16.000Z'
-updatedAt: '2026-12-17T17:01:31.562Z'
+updatedAt: '2026-12-17T17:23:39.590Z'
 draft: false
 ---
 

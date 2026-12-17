@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/Assitey accident-800x400.webp'
 sourceUrl: 'https://3news.com/news/10-feared-dead-truck-carrying-passengers-cattle-plunges'
 sourceName: 3News
 publishedAt: '2026-12-17T09:05:05.000Z'
-updatedAt: '2026-12-17T17:01:31.572Z'
+updatedAt: '2026-12-17T17:23:42.205Z'
 draft: false
 ---
 

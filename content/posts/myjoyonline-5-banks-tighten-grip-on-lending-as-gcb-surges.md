@@ -16,7 +16,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2185.png'
 sourceUrl: 'https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:54:19.000Z'
-updatedAt: '2026-12-17T17:01:28.547Z'
+updatedAt: '2026-12-17T17:23:21.923Z'
 draft: false
 ---
 

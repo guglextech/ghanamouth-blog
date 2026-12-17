@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/un-urges-mahama-anti-lgbtq-bill'
 sourceName: 3News
 publishedAt: '2026-12-17T13:32:00.000Z'
-updatedAt: '2026-12-17T17:01:31.561Z'
+updatedAt: '2026-12-17T17:23:39.372Z'
 draft: false
 ---
 

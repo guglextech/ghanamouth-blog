@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-have-forgiven-jagger-pee-but-we-have-no-relationship-geeman/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:02:07.000Z'
-updatedAt: '2026-12-17T17:01:29.902Z'
+updatedAt: '2026-12-17T17:23:30.236Z'
 draft: false
 ---
 

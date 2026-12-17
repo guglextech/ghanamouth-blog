@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2027-budget-designed-to-rely-heavily-on-borrowing-to-survive-gideon-boako/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:40:49.000Z'
-updatedAt: '2026-12-17T17:01:28.567Z'
+updatedAt: '2026-12-17T17:23:25.700Z'
 draft: false
 ---
 

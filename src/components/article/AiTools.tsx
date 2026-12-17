@@ -59,7 +59,6 @@ export function AiTools({ title, summary, points, body }: Props) {
             <HugeiconsIcon icon={AiMagicIcon} size={20} strokeWidth={1.7} />
           </span>
           <div className="ai-copy">
-            <p className="ai-kicker">AI summary</p>
             <h2 className="ai-title">Quick read</h2>
           </div>
         </div>
@@ -88,9 +87,7 @@ export function AiTools({ title, summary, points, body }: Props) {
       ) : null}
       {!supported ? (
         <p className="ai-note">Listening needs a browser with speech support.</p>
-      ) : (
-        <p className="ai-note">Listen reads this story aloud in your browser.</p>
-      )}
+      ) : null}
     </aside>
   );
 }

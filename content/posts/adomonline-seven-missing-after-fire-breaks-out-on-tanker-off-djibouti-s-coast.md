@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/seven-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:42:57.000Z'
-updatedAt: '2026-12-17T17:01:29.910Z'
+updatedAt: '2026-12-17T17:23:31.914Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mining-must-be-treated-as-value-chain-to-drive-industrialisation-create-jobs-kenneth-ashigbey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T14:11:06.000Z'
-updatedAt: '2026-12-17T17:01:28.562Z'
+updatedAt: '2026-12-17T17:23:23.916Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahamas-new-city-project-envisioned-as-global-economic-and-financial-hub-ato-forson/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T10:23:56.000Z'
-updatedAt: '2026-12-17T17:01:29.916Z'
+updatedAt: '2026-12-17T17:23:34.042Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/institute-of-executive-studies-opens-registration-for-l-e-a-d-academy-in-canada-for-students-aged-14-18/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:40:35.000Z'
-updatedAt: '2026-12-17T17:01:28.553Z'
+updatedAt: '2026-12-17T17:23:22.145Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahamas-new-city-project-envisioned-as-global-economic-and-financial-hub-dr-ato-forson/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T14:13:35.000Z'
-updatedAt: '2026-12-17T17:01:28.562Z'
+updatedAt: '2026-12-17T17:23:23.807Z'
 draft: false
 ---
 

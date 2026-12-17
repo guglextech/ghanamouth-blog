@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/women-benefit-more-from-marriage-than-men-alex-king-nartey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:32:12.000Z'
-updatedAt: '2026-12-17T17:01:28.571Z'
+updatedAt: '2026-12-17T17:23:27.102Z'
 draft: false
 ---
 

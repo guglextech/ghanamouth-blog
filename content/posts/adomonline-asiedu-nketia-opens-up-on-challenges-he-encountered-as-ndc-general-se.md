@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/asiedu-nketia-opens-up-on-challenges-he-encountered-as-ndc-general-secretary-video/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:07:17.000Z'
-updatedAt: '2026-12-17T17:01:29.915Z'
+updatedAt: '2026-12-17T17:23:33.684Z'
 draft: false
 ---
 

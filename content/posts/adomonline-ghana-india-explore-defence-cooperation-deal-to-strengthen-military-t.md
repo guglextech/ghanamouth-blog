@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-india-explore-defence-cooperation-deal-to-strengthen-military-ties/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T16:39:14.000Z'
-updatedAt: '2026-12-17T17:01:29.893Z'
+updatedAt: '2026-12-17T17:23:28.913Z'
 draft: false
 ---
 

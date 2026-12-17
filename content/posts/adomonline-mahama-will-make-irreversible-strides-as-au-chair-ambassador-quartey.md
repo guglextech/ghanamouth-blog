@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-will-make-irreversible-strides-as-au-chair-ambassador-quartey/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:35:36.000Z'
-updatedAt: '2026-12-17T17:01:29.913Z'
+updatedAt: '2026-12-17T17:23:33.224Z'
 draft: false
 ---
 

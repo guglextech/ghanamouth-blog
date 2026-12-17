@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-15 at 14.21.51-800x450.we
 sourceUrl: 'https://3news.com/news/advocates-christ-ghana-commends-parliament-urges-mahama'
 sourceName: 3News
 publishedAt: '2026-12-17T15:05:36.000Z'
-updatedAt: '2026-12-17T17:01:31.554Z'
+updatedAt: '2026-12-17T17:23:37.187Z'
 draft: false
 ---
 

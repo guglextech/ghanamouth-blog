@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/lighthouse-director-testify-manasseh-contempt'
 sourceName: 3News
 publishedAt: '2026-12-17T13:35:21.000Z'
-updatedAt: '2026-12-17T17:01:31.560Z'
+updatedAt: '2026-12-17T17:23:39.039Z'
 draft: false
 ---
 

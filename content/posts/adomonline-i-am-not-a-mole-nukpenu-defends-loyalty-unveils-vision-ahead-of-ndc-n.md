@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-am-not-a-mole-nukpenu-defends-loyalty-unveils-vision-ahead-of-ndc-national-election/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:22:50.000Z'
-updatedAt: '2026-12-17T17:01:29.901Z'
+updatedAt: '2026-12-17T17:23:29.778Z'
 draft: false
 ---
 

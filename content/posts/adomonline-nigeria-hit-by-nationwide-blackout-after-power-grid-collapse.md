@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/nigeria-hit-by-nationwide-blackout-after-power-grid-collapse/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:13:44.000Z'
-updatedAt: '2026-12-17T17:01:29.915Z'
+updatedAt: '2026-12-17T17:23:33.557Z'
 draft: false
 ---
 

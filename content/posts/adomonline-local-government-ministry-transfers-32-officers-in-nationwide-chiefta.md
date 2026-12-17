@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/local-government-ministry-transfers-32-officers-in-nationwide-chieftaincy-administration-reshuffle/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T13:21:34.000Z'
-updatedAt: '2026-12-17T17:01:29.909Z'
+updatedAt: '2026-12-17T17:23:31.592Z'
 draft: false
 ---
 

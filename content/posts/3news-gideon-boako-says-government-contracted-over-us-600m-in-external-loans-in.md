@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-03 at 17.16.01-1200x776.w
 sourceUrl: 'https://3news.com/news/politics/gideon-boako-600m-external-loans'
 sourceName: 3News
 publishedAt: '2026-12-17T09:59:19.000Z'
-updatedAt: '2026-12-17T17:01:31.569Z'
+updatedAt: '2026-12-17T17:23:41.429Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-17 at 14.00.45-800x1132.w
 sourceUrl: 'https://3news.com/sports/pfag-convene-annual-congress-december-21'
 sourceName: 3News
 publishedAt: '2026-12-17T14:25:19.000Z'
-updatedAt: '2026-12-17T17:01:31.555Z'
+updatedAt: '2026-12-17T17:23:37.632Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/sports/icas-dismisses-moroccos-challenge-against-arbitrator-senegal
 sourceName: 3News
 publishedAt: '2026-12-17T14:19:38.000Z'
-updatedAt: '2026-12-17T17:01:31.556Z'
+updatedAt: '2026-12-17T17:23:37.742Z'
 draft: false
 ---
 

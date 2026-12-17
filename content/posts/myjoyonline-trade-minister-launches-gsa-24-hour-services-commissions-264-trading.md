@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trade-minister-launches-gsa-24-hour-services-commissions-264-trading-standards-inspectors/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:41:05.000Z'
-updatedAt: '2026-12-17T17:01:28.567Z'
+updatedAt: '2026-12-17T17:23:25.481Z'
 draft: false
 ---
 

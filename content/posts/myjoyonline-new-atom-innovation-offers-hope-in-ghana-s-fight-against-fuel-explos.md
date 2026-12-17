@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-atom-innovation-offers-hope-in-ghanas-fight-against-fuel-explosions/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:48:02.000Z'
-updatedAt: '2026-12-17T17:01:28.552Z'
+updatedAt: '2026-12-17T17:23:22.038Z'
 draft: false
 ---
 

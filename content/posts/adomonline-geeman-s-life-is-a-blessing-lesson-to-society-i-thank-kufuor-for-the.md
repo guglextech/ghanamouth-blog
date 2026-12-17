@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/geemans-life-is-a-blessing-lesson-to-society-i-thank-kufuor-for-the-presidential-pardon-mikki-osei-berko/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:53:03.000Z'
-updatedAt: '2026-12-17T17:01:29.913Z'
+updatedAt: '2026-12-17T17:23:32.881Z'
 draft: false
 ---
 

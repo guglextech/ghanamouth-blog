@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/manasseh-made-no-prejudicial-statement-lawyer-challenges-lighthouse-chapels-contempt-claims/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:02:15.000Z'
-updatedAt: '2026-12-17T17:01:29.912Z'
+updatedAt: '2026-12-17T17:23:32.665Z'
 draft: false
 ---
 

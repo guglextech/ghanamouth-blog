@@ -46,12 +46,11 @@ export async function ArticleGuide({ slug }: { slug: string }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <header className="feed-top">
+      <header className="feed-top article-chrome">
         <Link href="/" className="blog-brand">
           {SITE_NAME}
         </Link>
-        <div className="feed-search article-top-spacer" />
-        <div className="feed-actions">
+        <div className="article-toolbar">
           <Link href="/" className="article-back" aria-label="Back to results">
             <HugeiconsIcon icon={ArrowLeft01Icon} size={18} strokeWidth={1.8} />
             <span>Results</span>
@@ -61,7 +60,6 @@ export async function ArticleGuide({ slug }: { slug: string }) {
       </header>
 
       <article className="article-wrap">
-
         <p className="article-source-path">
           <Link href="/">{host}</Link>
           <span aria-hidden> › </span>

@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/asitey-truck-crash-injured-rise'
 sourceName: 3News
 publishedAt: '2026-12-17T13:34:21.000Z'
-updatedAt: '2026-12-17T17:01:31.560Z'
+updatedAt: '2026-12-17T17:23:39.149Z'
 draft: false
 ---
 

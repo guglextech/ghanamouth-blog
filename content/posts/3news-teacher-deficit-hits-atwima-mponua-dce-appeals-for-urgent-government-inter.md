@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/education/teacher-deficit-hits-atwima-mponua-dce-appeals-urgent
 sourceName: 3News
 publishedAt: '2026-12-17T16:39:12.000Z'
-updatedAt: '2026-12-17T17:01:31.551Z'
+updatedAt: '2026-12-17T17:23:36.641Z'
 draft: false
 ---
 

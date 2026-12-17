@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/eastern-regional-police-warn-against-overloading-after-20-die-in-oterkpolu-odumase-truck-crash/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T14:34:15.000Z'
-updatedAt: '2026-12-17T17:01:29.905Z'
+updatedAt: '2026-12-17T17:23:30.710Z'
 draft: false
 ---
 

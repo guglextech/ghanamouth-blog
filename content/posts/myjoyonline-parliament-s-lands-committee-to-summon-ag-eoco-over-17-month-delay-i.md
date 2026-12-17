@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/parliaments-lands-committee-to-summon-ag-eoco-over-17-month-delay-in-yammin-galamsey-probe/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T14:48:57.000Z'
-updatedAt: '2026-12-17T17:01:28.560Z'
+updatedAt: '2026-12-17T17:23:23.586Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-youth-organiser-begins-nationwide-distribution-of-828-motorbikes/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:51:20.000Z'
-updatedAt: '2026-12-17T17:01:28.564Z'
+updatedAt: '2026-12-17T17:23:24.648Z'
 draft: false
 ---
 

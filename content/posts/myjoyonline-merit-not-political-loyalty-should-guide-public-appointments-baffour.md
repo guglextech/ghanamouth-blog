@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/merit-not-political-loyalty-should-guide-public-appointments-baffour-agyeman-duah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:28:24.000Z'
-updatedAt: '2026-12-17T17:01:28.555Z'
+updatedAt: '2026-12-17T17:23:22.463Z'
 draft: false
 ---
 

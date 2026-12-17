@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/amin-adam-finance-ministry-mda-releases'
 sourceName: 3News
 publishedAt: '2026-12-17T10:04:19.000Z'
-updatedAt: '2026-12-17T17:01:31.568Z'
+updatedAt: '2026-12-17T17:23:40.999Z'
 draft: false
 ---
 
