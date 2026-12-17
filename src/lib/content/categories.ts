@@ -15,7 +15,7 @@ export const categoryCatalog: Omit<Category, "posts">[] = [
     slug: "lifestyle",
     name: "Lifestyle",
     description:
-      "Everyday Ghana living — relationships, ECG prepaid top-up guides, USSD shortcodes, and practical how-tos.",
+      "Everyday Ghana living — relationships, ECG and NEDCo prepaid, USSD shortcodes, BECE checker PINs, and practical how-tos.",
   },
   {
     slug: "sports",

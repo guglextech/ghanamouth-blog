@@ -14,6 +14,11 @@ import { AiTools } from "@/components/article/AiTools";
 import { PostListItem } from "@/components/blog/PostListItem";
 import { CoverImage } from "@/components/media/CoverImage";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
+import {
+  articleHasUssdEmbed,
+  UssdEmbed,
+  ussdEmbedHint,
+} from "@/components/article/UssdEmbed";
 import { SITE_NAME, siteUrl } from "@/lib/site";
 
 function hostLabel() {
@@ -91,6 +96,10 @@ export async function ArticleGuide({ slug }: { slug: string }) {
             </>
           ) : null}
         </div>
+
+        {articleHasUssdEmbed(article) ? (
+          <UssdEmbed hint={ussdEmbedHint(article)} />
+        ) : null}
 
         {article.cover ? (
           <div className="article-hero-media">

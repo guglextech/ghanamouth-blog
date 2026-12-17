@@ -9,6 +9,11 @@ export const STATIC_PUBLIC_ROUTES = [
 
 /** High-intent guide posts boosted for search + AI discovery. */
 export const PRIORITY_GUIDE_SLUGS = [
+  "how-to-buy-nedco-prepaid-electricity-credit-phone-ghana",
+  "how-to-buy-ecg-prepaid-credit-ghana-without-vendor",
+  "how-to-buy-bece-result-checker-pin-ghana",
+  "ecg-power-app-vs-ussd-buy-ecg-prepaid-credit",
+  "electricity-bill-payment-ghana-ecg-nedco-prepaid-ussd",
   "5-fastest-ussd-codes-buy-ecg-prepaid-credit-ghana-2026",
   "how-to-buy-ecg-prepaid-online-ghana-2026",
   "ecg-prepaid-code-ghana-714-22-ewale",
@@ -27,7 +32,7 @@ export const PRIORITY_GUIDE_SLUGS = [
 ] as const;
 
 const GUIDE_SIGNAL =
-  /\b(ecg|ewale|prepaid|ussd|waec|bece|wassce|checker|top[\s-]?up|shortcode|meter)\b/i;
+  /\b(ecg|nedco|ewale|prepaid|ussd|waec|bece|wassce|checker|top[\s-]?up|shortcode|meter|power app)\b/i;
 
 export function absoluteUrl(base: string, path: string): string {
   if (!path) return base;
