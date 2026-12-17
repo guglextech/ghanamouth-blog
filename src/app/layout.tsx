@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Geist } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import "./studio.css";
 import { SITE_NAME, SITE_TAGLINE, siteUrl } from "@/lib/site";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo/jsonld";
 
-const geist = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -106,7 +106,7 @@ export default function RootLayout({
   const graph = [organizationJsonLd(), websiteJsonLd()];
 
   return (
-    <html lang="en-GH" className={`${geist.variable} h-full antialiased`} suppressHydrationWarning>
+    <html lang="en-GH" className={`${inter.variable} h-full antialiased`} suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
@@ -119,7 +119,7 @@ export default function RootLayout({
         />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
       </head>
-      <body className={geist.className}>{children}</body>
+      <body className={inter.className}>{children}</body>
     </html>
   );
 }

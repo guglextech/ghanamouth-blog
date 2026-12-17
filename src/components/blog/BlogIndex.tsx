@@ -50,28 +50,28 @@ export async function BlogIndex({
   const heading = lockedCategory && categoryName ? categoryName : title;
 
   return (
-    <div className="blog-page">
-      <header className="blog-header">
-        <div className="blog-header-row">
-          <Link href="/" className="blog-brand">
-            {SITE_NAME}
-          </Link>
+    <div className="feed-shell">
+      <header className="feed-top">
+        <Link href="/" className="blog-brand">
+          {SITE_NAME}
+        </Link>
 
-          <div className="blog-header-search">
-            <Suspense fallback={<div className="blog-search" />}>
-              <SearchForm
-                initialQuery={query}
-                actionPath={lockedCategory ? `/category/${lockedCategory}` : "/"}
-                category={lockedCategory}
-              />
-            </Suspense>
-          </div>
-
-          <div className="blog-header-actions">
-            <ThemeToggle />
-          </div>
+        <div className="feed-search">
+          <Suspense fallback={<div className="blog-search" />}>
+            <SearchForm
+              initialQuery={query}
+              actionPath={lockedCategory ? `/category/${lockedCategory}` : "/"}
+              category={lockedCategory}
+            />
+          </Suspense>
         </div>
 
+        <div className="feed-actions">
+          <ThemeToggle />
+        </div>
+      </header>
+
+      <div className="feed-body">
         {lockedCategory ? (
           <h1 className="blog-title">{heading}</h1>
         ) : (
@@ -90,40 +90,40 @@ export async function BlogIndex({
             </span>
           </div>
         )}
-      </header>
 
-      <p className="blog-count">
-        {matched.length === 0
-          ? "No matches"
-          : `About ${matched.length.toLocaleString()} results`}
-        {query ? ` for “${query}”` : null}
+        <p className="blog-count">
+          {matched.length === 0
+            ? "No matches"
+            : `About ${matched.length.toLocaleString()} results`}
+          {query ? ` for “${query}”` : null}
+          {matched.length > 0 ? (
+            <span className="blog-count-range">
+              {" "}
+              · showing {start + 1}–{end}
+            </span>
+          ) : null}
+        </p>
+
+        <div className="result-list">
+          {visible.map((article) => (
+            <PostListItem key={article.slug} article={article} />
+          ))}
+          {visible.length === 0 ? (
+            <p className="post-empty">Try another search or category.</p>
+          ) : null}
+        </div>
+
         {matched.length > 0 ? (
-          <span className="blog-count-range">
-            {" "}
-            · showing {start + 1}–{end}
-          </span>
-        ) : null}
-      </p>
-
-      <div className="result-list">
-        {visible.map((article) => (
-          <PostListItem key={article.slug} article={article} />
-        ))}
-        {visible.length === 0 ? (
-          <p className="post-empty">Try another search or category.</p>
+          <Pagination
+            page={page}
+            pages={pages}
+            total={matched.length}
+            basePath={basePath}
+            query={query}
+            category={lockedCategory ? undefined : category}
+          />
         ) : null}
       </div>
-
-      {matched.length > 0 ? (
-        <Pagination
-          page={page}
-          pages={pages}
-          total={matched.length}
-          basePath={basePath}
-          query={query}
-          category={lockedCategory ? undefined : category}
-        />
-      ) : null}
     </div>
   );
 }
