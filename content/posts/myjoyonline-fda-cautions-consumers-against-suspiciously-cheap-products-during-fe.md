@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fda-cautions-consumers-against-suspiciously-cheap-products-during-festive-season/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T17:14:54.000Z'
-updatedAt: '2026-12-17T17:23:21.790Z'
+updatedAt: '2026-12-17T17:38:51.343Z'
 draft: false
 ---
 

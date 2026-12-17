@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-14 at 12.33.47 PM-800x572
 sourceUrl: 'https://3news.com/news/police-jema-blast-victims-filming'
 sourceName: 3News
 publishedAt: '2026-12-17T13:41:21.000Z'
-updatedAt: '2026-12-17T17:23:38.710Z'
+updatedAt: '2026-12-17T17:39:09.973Z'
 draft: false
 ---
 

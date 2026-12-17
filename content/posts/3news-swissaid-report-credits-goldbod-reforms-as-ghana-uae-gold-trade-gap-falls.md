@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/sammy-gyamfi-goldbod-ceo-800x533.webp'
 sourceUrl: 'https://3news.com/business/economy/goldbod-swissaid-ghana-gold-smuggling'
 sourceName: 3News
 publishedAt: '2026-12-17T10:05:19.000Z'
-updatedAt: '2026-12-17T17:23:40.801Z'
+updatedAt: '2026-12-17T17:39:12.028Z'
 draft: false
 ---
 

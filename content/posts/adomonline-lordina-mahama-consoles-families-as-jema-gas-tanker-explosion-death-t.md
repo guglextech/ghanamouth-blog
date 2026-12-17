@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/lordina-mahama-consoles-families-as-jema-gas-tanker-explosion-death-toll-rises/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T16:35:40.000Z'
-updatedAt: '2026-12-17T17:23:29.128Z'
+updatedAt: '2026-12-17T17:38:59.001Z'
 draft: false
 ---
 

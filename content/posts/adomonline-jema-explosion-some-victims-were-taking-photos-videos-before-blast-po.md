@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/jema-explosion-some-victims-were-taking-photos-videos-before-blast-police/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:25:36.000Z'
-updatedAt: '2026-12-17T17:23:32.344Z'
+updatedAt: '2026-12-17T17:39:02.495Z'
 draft: false
 ---
 

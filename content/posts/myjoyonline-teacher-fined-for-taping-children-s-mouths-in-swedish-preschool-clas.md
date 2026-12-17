@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/teacher-fined-for-taping-childrens-mouths-in-swedish-preschool-class/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T15:54:27.000Z'
-updatedAt: '2026-12-17T17:23:23.029Z'
+updatedAt: '2026-12-17T17:38:53.068Z'
 draft: false
 ---
 

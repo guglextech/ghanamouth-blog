@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-have-never-smoked-wee-or-used-cocaine-geeman-says-allegations-after-murder-incident-shocked-him/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T14:33:14.000Z'
-updatedAt: '2026-12-17T17:23:30.818Z'
+updatedAt: '2026-12-17T17:39:00.782Z'
 draft: false
 ---
 

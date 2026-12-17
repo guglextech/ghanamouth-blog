@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/you-stood-with-us-when-we-had-barely-three-staff-gmtf-administrator-celebrates-nhia-ceo-and-staff/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T10:25:53.000Z'
-updatedAt: '2026-12-17T17:23:33.903Z'
+updatedAt: '2026-12-17T17:39:04.569Z'
 draft: false
 ---
 

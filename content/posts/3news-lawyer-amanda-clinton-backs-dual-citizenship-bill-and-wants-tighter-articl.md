@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/amanda-clinton-dual-citizenship-article-284'
 sourceName: 3News
 publishedAt: '2026-12-17T13:38:21.000Z'
-updatedAt: '2026-12-17T17:23:38.820Z'
+updatedAt: '2026-12-17T17:39:10.148Z'
 draft: false
 ---
 

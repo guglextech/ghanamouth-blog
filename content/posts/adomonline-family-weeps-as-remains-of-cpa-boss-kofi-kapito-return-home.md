@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/family-weeps-as-remains-of-cpa-boss-kofi-kapito-return-home/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T13:20:41.000Z'
-updatedAt: '2026-12-17T17:23:31.698Z'
+updatedAt: '2026-12-17T17:39:01.785Z'
 draft: false
 ---
 

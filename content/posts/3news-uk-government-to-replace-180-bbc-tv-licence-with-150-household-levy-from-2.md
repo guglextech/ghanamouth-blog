@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/radio-tv/uk-bbc-licence-fee-household-levy'
 sourceName: 3News
 publishedAt: '2026-12-17T10:07:19.000Z'
-updatedAt: '2026-12-17T17:23:40.579Z'
+updatedAt: '2026-12-17T17:39:11.910Z'
 draft: false
 ---
 

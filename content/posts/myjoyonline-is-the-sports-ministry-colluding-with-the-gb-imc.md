@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/is-the-sports-ministry-colluding-with-the-gb-imc/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:48:14.000Z'
-updatedAt: '2026-12-17T17:23:25.009Z'
+updatedAt: '2026-12-17T17:38:55.028Z'
 draft: false
 ---
 

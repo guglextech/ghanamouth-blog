@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/simon-essilfie-acting-md-gnpc-explorco'
 sourceName: 3News
 publishedAt: '2026-12-17T13:44:21.000Z'
-updatedAt: '2026-12-17T17:23:38.484Z'
+updatedAt: '2026-12-17T17:39:09.706Z'
 draft: false
 ---
 

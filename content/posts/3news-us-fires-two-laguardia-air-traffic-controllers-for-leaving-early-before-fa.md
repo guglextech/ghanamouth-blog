@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/laguardia-air-traffic-controllers-fired'
 sourceName: 3News
 publishedAt: '2026-12-17T10:10:19.000Z'
-updatedAt: '2026-12-17T17:23:40.351Z'
+updatedAt: '2026-12-17T17:39:11.676Z'
 draft: false
 ---
 

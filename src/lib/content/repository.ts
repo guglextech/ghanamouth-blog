@@ -1,10 +1,13 @@
 import { promises as fs } from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { cacheLife, cacheTag } from "next/cache";
 import type { Category, CategorySlug } from "@/types/blog";
 import type { Article, ArticleInput } from "@/lib/content/types";
 import { categoryCatalog, isCategory } from "@/lib/content/categories";
 import { slugify } from "@/lib/content/slug";
+
+export const ARTICLES_CACHE_TAG = "articles";
 
 const DIR = path.join(process.cwd(), "content", "posts");
 
@@ -77,22 +80,32 @@ function serialize(article: Article): string {
   });
 }
 
+async function readAllArticles(): Promise<Article[]> {
+  "use cache";
+  cacheTag(ARTICLES_CACHE_TAG);
+  cacheLife("hours");
+  await ensureDir();
+  const files = (await fs.readdir(DIR)).filter((file) => file.endsWith(".md"));
+  const parsed = await Promise.all(
+    files.map(async (file) => {
+      const raw = await fs.readFile(path.join(DIR, file), "utf8");
+      const matterFile = matter(raw);
+      return toArticle(matterFile.data, matterFile.content, file);
+    }),
+  );
+  return parsed
+    .filter((article): article is Article => article !== null)
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+}
+
 export async function listArticles(options?: {
   includeDrafts?: boolean;
   category?: CategorySlug | "all";
   tag?: string;
 }): Promise<Article[]> {
-  await ensureDir();
-  const files = (await fs.readdir(DIR)).filter((file) => file.endsWith(".md"));
-  const articles: Article[] = [];
-  for (const file of files) {
-    const raw = await fs.readFile(path.join(DIR, file), "utf8");
-    const parsed = matter(raw);
-    const article = toArticle(parsed.data, parsed.content, file);
-    if (article) articles.push(article);
-  }
+  const articles = await readAllArticles();
   const tag = options?.tag?.toLowerCase();
-  const visible = articles
+  return articles
     .filter((article) => options?.includeDrafts || !article.draft)
     .filter((article) =>
       !options?.category || options.category === "all"
@@ -102,16 +115,25 @@ export async function listArticles(options?: {
     .filter((article) =>
       !tag ? true : article.tags.map((t) => t.toLowerCase()).includes(tag),
     );
-  return visible.sort(
-    (a, b) =>
-      new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
-  );
+}
+
+async function readArticleFile(slug: string): Promise<Article | null> {
+  try {
+    const filename = `${slug}.md`;
+    const raw = await fs.readFile(path.join(DIR, filename), "utf8");
+    const parsed = matter(raw);
+    return toArticle(parsed.data, parsed.content, filename);
+  } catch {
+    return null;
+  }
 }
 
 export async function getArticle(
   slug: string,
   options?: { includeDrafts?: boolean },
 ): Promise<Article | null> {
+  const direct = await readArticleFile(slug);
+  if (direct && (options?.includeDrafts || !direct.draft)) return direct;
   const articles = await listArticles({
     includeDrafts: options?.includeDrafts ?? false,
   });

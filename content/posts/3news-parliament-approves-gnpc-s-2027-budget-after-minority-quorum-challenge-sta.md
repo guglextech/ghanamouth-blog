@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/gnpc-2027-budget-approved-quorum-row'
 sourceName: 3News
 publishedAt: '2026-12-17T15:57:34.000Z'
-updatedAt: '2026-12-17T17:23:36.970Z'
+updatedAt: '2026-12-17T17:39:08.163Z'
 draft: false
 ---
 

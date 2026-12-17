@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/korle-bu-moves-to-ease-no-bed-crisis-with-80-new-beds-for-emergency-and-medical-block/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:33:57.000Z'
-updatedAt: '2026-12-17T17:23:22.358Z'
+updatedAt: '2026-12-17T17:38:52.329Z'
 draft: false
 ---
 

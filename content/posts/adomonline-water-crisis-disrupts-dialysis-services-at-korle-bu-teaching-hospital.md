@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/water-crisis-disrupts-dialysis-services-at-korle-bu-teaching-hospital-as-patients-left-waiting-for-hours/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T16:00:53.000Z'
-updatedAt: '2026-12-17T17:23:29.341Z'
+updatedAt: '2026-12-17T17:38:59.240Z'
 draft: false
 ---
 

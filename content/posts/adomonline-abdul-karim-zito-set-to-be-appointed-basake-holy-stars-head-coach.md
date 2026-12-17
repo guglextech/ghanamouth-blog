@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/abdul-karim-zito-set-to-be-appointed-basake-holy-stars-head-coach/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:38:50.000Z'
-updatedAt: '2026-12-17T17:23:33.110Z'
+updatedAt: '2026-12-17T17:39:03.588Z'
 draft: false
 ---
 

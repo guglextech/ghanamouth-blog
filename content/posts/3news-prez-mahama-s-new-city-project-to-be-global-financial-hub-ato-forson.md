@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/1f0b4e4f-c165-43d1-b735-73a967addda9-1-800x1199.
 sourceUrl: 'https://3news.com/news/prez-mahamas-new-city-project-global-financial-hub'
 sourceName: 3News
 publishedAt: '2026-12-17T10:46:05.000Z'
-updatedAt: '2026-12-17T17:23:40.006Z'
+updatedAt: '2026-12-17T17:39:11.318Z'
 draft: false
 ---
 

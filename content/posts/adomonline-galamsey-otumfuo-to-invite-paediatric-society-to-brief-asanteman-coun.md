@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/galamsey-otumfuo-to-invite-paediatric-society-to-brief-asanteman-council-on-health-risks/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T10:15:10.000Z'
-updatedAt: '2026-12-17T17:23:34.150Z'
+updatedAt: '2026-12-17T17:39:04.809Z'
 draft: false
 ---
 

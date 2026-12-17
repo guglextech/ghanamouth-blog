@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/tawila-displaced-woman-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/us-ends-sudan-deportation-protection'
 sourceName: 3News
 publishedAt: '2026-12-17T10:02:19.000Z'
-updatedAt: '2026-12-17T17:23:41.112Z'
+updatedAt: '2026-12-17T17:39:12.301Z'
 draft: false
 ---
 

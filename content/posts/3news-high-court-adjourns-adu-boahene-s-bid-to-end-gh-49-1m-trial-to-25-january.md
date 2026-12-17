@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp-Image-2025-03-24-at-14.11.13-1200x675.w
 sourceUrl: 'https://3news.com/news/crime/adu-boahene-discontinue-motion-adjourned'
 sourceName: 3News
 publishedAt: '2026-12-17T14:57:00.000Z'
-updatedAt: '2026-12-17T17:23:37.518Z'
+updatedAt: '2026-12-17T17:39:08.767Z'
 draft: false
 ---
 

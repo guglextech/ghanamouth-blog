@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/elvis-soldier-boxer-ahorgah-faces-off-with-jonathan-worldwide-tetteh-ahead-of-sundays-the-showdown-ii/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:28:54.000Z'
-updatedAt: '2026-12-17T17:23:27.213Z'
+updatedAt: '2026-12-17T17:38:57.076Z'
 draft: false
 ---
 

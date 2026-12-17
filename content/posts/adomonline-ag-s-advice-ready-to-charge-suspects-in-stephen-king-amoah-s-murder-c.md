@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ags-advice-ready-to-charge-suspects-in-stephen-king-amoahs-murder-case/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:18:14.000Z'
-updatedAt: '2026-12-17T17:23:33.447Z'
+updatedAt: '2026-12-17T17:39:04.063Z'
 draft: false
 ---
 

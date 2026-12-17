@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/media-coalition-against-galamsey-demands-action-on-yammin-allegations/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T14:51:31.000Z'
-updatedAt: '2026-12-17T17:23:23.477Z'
+updatedAt: '2026-12-17T17:38:53.561Z'
 draft: false
 ---
 

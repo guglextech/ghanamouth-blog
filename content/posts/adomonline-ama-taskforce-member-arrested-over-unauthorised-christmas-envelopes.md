@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/ama-taskforce-member-arrested-over-unauthorised-christmas-envelopes/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T14:45:03.000Z'
-updatedAt: '2026-12-17T17:23:30.482Z'
+updatedAt: '2026-12-17T17:39:00.431Z'
 draft: false
 ---
 

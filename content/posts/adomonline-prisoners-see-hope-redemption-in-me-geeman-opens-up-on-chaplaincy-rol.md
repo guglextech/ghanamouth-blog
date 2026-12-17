@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/prisoners-see-hope-redemption-in-me-geeman-opens-up-on-chaplaincy-role/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:32:46.000Z'
-updatedAt: '2026-12-17T17:23:32.130Z'
+updatedAt: '2026-12-17T17:39:02.261Z'
 draft: false
 ---
 

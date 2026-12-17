@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/vulnerable-girls-groomed-by-russia-to-poison-soldiers-in-ukraine/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:31:09.000Z'
-updatedAt: '2026-12-17T17:23:32.238Z'
+updatedAt: '2026-12-17T17:39:02.379Z'
 draft: false
 ---
 

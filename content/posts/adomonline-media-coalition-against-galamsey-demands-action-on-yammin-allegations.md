@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/media-coalition-against-galamsey-demands-action-on-yammin-allegations/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:13:50.000Z'
-updatedAt: '2026-12-17T17:23:29.899Z'
+updatedAt: '2026-12-17T17:38:59.839Z'
 draft: false
 ---
 

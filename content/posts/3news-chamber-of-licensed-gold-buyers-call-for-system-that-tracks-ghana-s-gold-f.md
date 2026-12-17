@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/chamber-licensed-gold-buyers-call-system-tracks-ghanas
 sourceName: 3News
 publishedAt: '2026-12-17T15:54:37.000Z'
-updatedAt: '2026-12-17T17:23:37.079Z'
+updatedAt: '2026-12-17T17:39:08.282Z'
 draft: false
 ---
 

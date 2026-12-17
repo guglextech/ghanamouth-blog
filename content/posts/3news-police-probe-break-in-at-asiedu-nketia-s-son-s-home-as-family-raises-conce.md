@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/politics/police-probe-break-ndc-chairmans-sons-home-family
 sourceName: 3News
 publishedAt: '2026-12-17T13:24:15.000Z'
-updatedAt: '2026-12-17T17:23:39.480Z'
+updatedAt: '2026-12-17T17:39:10.847Z'
 draft: false
 ---
 

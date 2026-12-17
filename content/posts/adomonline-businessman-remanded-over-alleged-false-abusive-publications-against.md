@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/businessman-remanded-over-alleged-false-abusive-publications-against-agradaa/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:39:12.000Z'
-updatedAt: '2026-12-17T17:23:32.023Z'
+updatedAt: '2026-12-17T17:39:02.143Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/new-atom-innovation-offers-hope-in-ghanas-fight-against-fuel-explosions/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:38:11.000Z'
-updatedAt: '2026-12-17T17:23:29.560Z'
+updatedAt: '2026-12-17T17:38:59.484Z'
 draft: false
 ---
 

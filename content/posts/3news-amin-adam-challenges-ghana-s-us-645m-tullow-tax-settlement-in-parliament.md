@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/amin-adam-challenges-tullow-tax-settlement'
 sourceName: 3News
 publishedAt: '2026-12-17T09:58:19.000Z'
-updatedAt: '2026-12-17T17:23:41.594Z'
+updatedAt: '2026-12-17T17:39:13.044Z'
 draft: false
 ---
 

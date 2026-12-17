@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/simon-essilfie-assumes-office-as-acting-managing-director-of-gnpc-explorco/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T11:29:01.000Z'
-updatedAt: '2026-12-17T17:23:33.338Z'
+updatedAt: '2026-12-17T17:39:03.844Z'
 draft: false
 ---
 

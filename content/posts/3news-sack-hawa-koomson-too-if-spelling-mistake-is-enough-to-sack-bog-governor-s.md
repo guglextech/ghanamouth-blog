@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/politics/sack-hawa-koomson-too-if-spelling-mistake-enough
 sourceName: 3News
 publishedAt: '2026-12-17T10:22:44.000Z'
-updatedAt: '2026-12-17T17:23:40.120Z'
+updatedAt: '2026-12-17T17:39:11.433Z'
 draft: false
 ---
 

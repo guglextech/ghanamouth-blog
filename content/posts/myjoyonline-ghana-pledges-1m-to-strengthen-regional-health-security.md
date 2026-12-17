@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-pledges-1m-to-strengthen-regional-health-security/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:33:10.000Z'
-updatedAt: '2026-12-17T17:23:25.837Z'
+updatedAt: '2026-12-17T17:38:55.611Z'
 draft: false
 ---
 

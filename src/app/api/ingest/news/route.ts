@@ -1,4 +1,5 @@
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
+import { ARTICLES_CACHE_TAG } from "@/lib/content/repository";
 import { connection } from "next/server";
 import { NextResponse } from "next/server";
 import { ingestGhanaNews } from "@/lib/ingest/publish";
@@ -24,6 +25,7 @@ async function run(request: Request) {
   const result = await ingestGhanaNews({ dryRun });
 
   if (!dryRun && result.published.length > 0) {
+    revalidateTag(ARTICLES_CACHE_TAG, "max");
     revalidatePath("/");
     revalidatePath("/explore");
     for (const item of result.published) {

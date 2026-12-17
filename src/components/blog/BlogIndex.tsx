@@ -1,5 +1,4 @@
 import { Suspense } from "react";
-import { connection } from "next/server";
 import { categoryCatalog, isCategory } from "@/lib/content/categories";
 import { listArticles } from "@/lib/content/repository";
 import { searchArticles } from "@/lib/content/search";
@@ -25,7 +24,6 @@ export async function BlogIndex({
   title = SITE_NAME,
   lockedCategory,
 }: Props) {
-  await connection();
   const params = await searchParams;
   const query = params.q?.trim() ?? "";
   const requested = lockedCategory || params.category || "all";

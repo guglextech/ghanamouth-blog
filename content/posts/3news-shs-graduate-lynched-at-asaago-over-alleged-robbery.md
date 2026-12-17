@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/shs-graduate-lynched-asaago-over-alleged-robbery'
 sourceName: 3News
 publishedAt: '2026-12-17T12:38:31.000Z'
-updatedAt: '2026-12-17T17:23:39.701Z'
+updatedAt: '2026-12-17T17:39:11.082Z'
 draft: false
 ---
 

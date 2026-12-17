@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ndc-announces-protocols-for-december-19-national-executive-elections/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T09:56:30.000Z'
-updatedAt: '2026-12-17T17:23:34.383Z'
+updatedAt: '2026-12-17T17:39:05.049Z'
 draft: false
 ---
 

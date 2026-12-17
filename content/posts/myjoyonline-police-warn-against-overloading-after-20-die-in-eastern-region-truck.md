@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-warn-against-overloading-after-20-die-in-eastern-region-truck-crash/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:43:37.000Z'
-updatedAt: '2026-12-17T17:23:25.363Z'
+updatedAt: '2026-12-17T17:38:55.261Z'
 draft: false
 ---
 

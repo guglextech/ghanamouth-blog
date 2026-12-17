@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T10:41:47.000Z'
-updatedAt: '2026-12-17T17:23:33.793Z'
+updatedAt: '2026-12-17T17:39:04.442Z'
 draft: false
 ---
 

@@ -1,7 +1,8 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { revalidatePath } from "next/cache";
+import { revalidatePath, updateTag } from "next/cache";
+import { ARTICLES_CACHE_TAG } from "@/lib/content/repository";
 import {
   checkStudioPassword,
   clearStudioSession,
@@ -56,6 +57,7 @@ export async function saveArticleAction(formData: FormData) {
     String(formData.get("currentSlug") ?? "") || undefined,
   );
 
+  updateTag(ARTICLES_CACHE_TAG);
   revalidatePath("/");
   revalidatePath("/explore");
   revalidatePath("/studio");
@@ -69,6 +71,7 @@ export async function deleteArticleAction(formData: FormData) {
   await guard();
   const slug = String(formData.get("slug") ?? "");
   if (slug) await deleteArticle(slug);
+  updateTag(ARTICLES_CACHE_TAG);
   revalidatePath("/");
   revalidatePath("/explore");
   revalidatePath("/studio");

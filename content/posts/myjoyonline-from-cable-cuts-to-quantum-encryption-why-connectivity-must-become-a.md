@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/from-cable-cuts-to-quantum-encryption-why-connectivity-must-become-africas-next-basic-utility/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T17:08:34.000Z'
-updatedAt: '2026-12-17T17:23:21.795Z'
+updatedAt: '2026-12-17T17:38:51.480Z'
 draft: false
 ---
 

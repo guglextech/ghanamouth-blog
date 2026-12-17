@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/over-4000-people-join-woso-woho-health-walk-in-kumasi/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T14:53:00.000Z'
-updatedAt: '2026-12-17T17:23:23.369Z'
+updatedAt: '2026-12-17T17:38:53.434Z'
 draft: false
 ---
 

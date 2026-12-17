@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/eu-fines-tiktok-addictive-features'
 sourceName: 3News
 publishedAt: '2026-12-17T13:49:21.000Z'
-updatedAt: '2026-12-17T17:23:38.136Z'
+updatedAt: '2026-12-17T17:39:09.354Z'
 draft: false
 ---
 

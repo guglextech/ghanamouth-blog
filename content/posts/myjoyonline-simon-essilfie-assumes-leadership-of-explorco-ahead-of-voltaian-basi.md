@@ -27,7 +27,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/simon-essilfie-assumes-leadership-of-explorco-ahead-of-voltaian-basin-exploration-well/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:49:26.000Z'
-updatedAt: '2026-12-17T17:23:24.879Z'
+updatedAt: '2026-12-17T17:38:54.910Z'
 draft: false
 ---
 

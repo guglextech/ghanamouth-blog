@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/maxbuy-ghana-working-with-authorities-to-establish-cause-of-circle-store-fire/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:22:30.000Z'
-updatedAt: '2026-12-17T17:23:22.678Z'
+updatedAt: '2026-12-17T17:38:52.699Z'
 draft: false
 ---
 

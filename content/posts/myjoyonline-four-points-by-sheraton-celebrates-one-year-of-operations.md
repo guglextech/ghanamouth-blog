@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/four-points-by-sheraton-celebrates-one-year-of-operations/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:40:01.000Z'
-updatedAt: '2026-12-17T17:23:22.252Z'
+updatedAt: '2026-12-17T17:38:52.206Z'
 draft: false
 ---
 

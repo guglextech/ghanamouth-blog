@@ -39,7 +39,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/korle-bu-dialysis-services-disrupted-by-water-shortage-at-urology-and-nephrology-centre/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:51:52.000Z'
-updatedAt: '2026-12-17T17:23:21.926Z'
+updatedAt: '2026-12-17T17:38:51.834Z'
 draft: false
 ---
 

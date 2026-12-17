@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/ndc-ready-peaceful-orderly-national-executive-elections-fifi
 sourceName: 3News
 publishedAt: '2026-12-17T16:17:56.000Z'
-updatedAt: '2026-12-17T17:23:36.750Z'
+updatedAt: '2026-12-17T17:39:07.910Z'
 draft: false
 ---
 

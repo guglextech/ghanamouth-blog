@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/twenty-three-years-of-postponement-amin-adam-questions-eco-currency-plan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:08:17.000Z'
-updatedAt: '2026-12-17T17:23:26.214Z'
+updatedAt: '2026-12-17T17:38:55.958Z'
 draft: false
 ---
 

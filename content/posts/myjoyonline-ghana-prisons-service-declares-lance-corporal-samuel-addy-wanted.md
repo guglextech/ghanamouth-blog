@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-prisons-service-declares-lance-corporal-samuel-addy-wanted/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T16:58:37.000Z'
-updatedAt: '2026-12-17T17:23:21.797Z'
+updatedAt: '2026-12-17T17:38:51.601Z'
 draft: false
 ---
 

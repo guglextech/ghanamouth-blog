@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/local-government-ministry-transfers-32-staff-in-major-reshuffle-of-traditional-councils/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:02:02.000Z'
-updatedAt: '2026-12-17T17:23:26.324Z'
+updatedAt: '2026-12-17T17:38:56.075Z'
 draft: false
 ---
 

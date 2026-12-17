@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/geemans-one-on-one-interview-on-adom-fms-dwaso-nsem-full-video/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T10:13:05.000Z'
-updatedAt: '2026-12-17T17:23:34.275Z'
+updatedAt: '2026-12-17T17:39:04.930Z'
 draft: false
 ---
 

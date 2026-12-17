@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/nkaseim-sompahene-commissions-clinic-school-and-other-facilities-to-support-the-responsible-mining-initiative/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T13:22:08.000Z'
-updatedAt: '2026-12-17T17:23:31.485Z'
+updatedAt: '2026-12-17T17:39:01.555Z'
 draft: false
 ---
 

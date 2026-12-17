@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { connection } from "next/server";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { ArrowLeft01Icon } from "@hugeicons/core-free-icons";
@@ -20,6 +20,7 @@ import {
   ussdEmbedHint,
 } from "@/components/article/UssdEmbed";
 import { SITE_NAME, siteUrl } from "@/lib/site";
+import type { CategorySlug } from "@/types/blog";
 
 function hostLabel() {
   try {
@@ -29,14 +30,34 @@ function hostLabel() {
   }
 }
 
+async function RelatedStories({
+  slug,
+  category,
+}: {
+  slug: string;
+  category: CategorySlug;
+}) {
+  const related = (await listArticles({ category }))
+    .filter((item) => item.slug !== slug)
+    .slice(0, 3);
+  if (related.length === 0) return null;
+
+  return (
+    <section className="related">
+      <h2 className="section-title">More like this</h2>
+      <div className="result-list related-panel">
+        {related.map((item) => (
+          <PostListItem key={item.slug} article={item} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export async function ArticleGuide({ slug }: { slug: string }) {
-  await connection();
   const article = await getArticle(slug);
   if (!article) notFound();
 
-  const related = (await listArticles({ category: article.category }))
-    .filter((item) => item.slug !== article.slug)
-    .slice(0, 3);
   const jsonLd = articleJsonLd(article, articlePath(article.slug));
   const minutes = readingMinutes(article.body);
   const label = categoryLabel(article.category);
@@ -118,16 +139,9 @@ export async function ArticleGuide({ slug }: { slug: string }) {
           <MarkdownBody source={article.body} />
         </div>
 
-        {related.length > 0 ? (
-          <section className="related">
-            <h2 className="section-title">More like this</h2>
-            <div className="result-list related-panel">
-              {related.map((item) => (
-                <PostListItem key={item.slug} article={item} />
-              ))}
-            </div>
-          </section>
-        ) : null}
+        <Suspense fallback={null}>
+          <RelatedStories slug={article.slug} category={article.category} />
+        </Suspense>
       </article>
     </div>
   );

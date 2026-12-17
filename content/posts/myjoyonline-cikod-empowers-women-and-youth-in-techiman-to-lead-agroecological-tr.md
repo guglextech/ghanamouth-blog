@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cikod-empowers-women-and-youth-in-techiman-to-lead-agroecological-transition/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T13:50:11.000Z'
-updatedAt: '2026-12-17T17:23:24.766Z'
+updatedAt: '2026-12-17T17:38:54.789Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mahama-north-south-gap-farming'
 sourceName: 3News
 publishedAt: '2026-12-17T13:37:21.000Z'
-updatedAt: '2026-12-17T17:23:38.931Z'
+updatedAt: '2026-12-17T17:39:10.265Z'
 draft: false
 ---
 

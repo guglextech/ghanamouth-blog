@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/marriage-should-be-about-mutual-gain-not-societal-expectations-alex-king-nartey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:28:38.000Z'
-updatedAt: '2026-12-17T17:23:27.319Z'
+updatedAt: '2026-12-17T17:38:57.196Z'
 draft: false
 ---
 

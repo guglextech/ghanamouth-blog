@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/salaga-municipal-hospital-workers-threaten-strike-over-unpaid-13th-month-allowance/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T09:53:40.000Z'
-updatedAt: '2026-12-17T17:23:34.497Z'
+updatedAt: '2026-12-17T17:39:05.167Z'
 draft: false
 ---
 

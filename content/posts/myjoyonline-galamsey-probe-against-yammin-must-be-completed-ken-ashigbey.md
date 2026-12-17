@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-probe-against-yammin-must-be-completed-ken-ashigbey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-17T12:47:32.000Z'
-updatedAt: '2026-12-17T17:23:26.753Z'
+updatedAt: '2026-12-17T17:38:56.607Z'
 draft: false
 ---
 
