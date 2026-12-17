@@ -25,11 +25,12 @@ export function formatGuideDate(iso: string): string {
 }
 
 /** Relative label for feed rows (request-time; use under connection()). */
-export function formatRelativeDate(iso: string, now = Date.now()): string {
+export function formatRelativeDate(iso: string, now?: number): string {
   const stamp = new Date(iso).getTime();
   if (!Number.isFinite(stamp)) return formatGuideDate(iso);
 
-  const diffMs = Math.max(0, now - stamp);
+  // Avoid defaulting Date.now() in the signature — Next treats that as unstable during prerender.
+  const diffMs = Math.max(0, (now ?? Date.now()) - stamp);
   const minutes = Math.floor(diffMs / 60_000);
   if (minutes < 1) return "Just now";
   if (minutes < 60) return `${minutes} min ago`;

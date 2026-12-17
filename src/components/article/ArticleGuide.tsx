@@ -8,10 +8,7 @@ import { getArticle, listArticles } from "@/lib/content/repository";
 import { articlePath } from "@/lib/content/paths";
 import { buildArticleSummary, buildKeyPoints } from "@/lib/content/search";
 import { articleJsonLd } from "@/lib/seo/jsonld";
-import {
-  formatRelativeDate,
-  readingMinutes,
-} from "@/components/TimeAgo";
+import { formatGuideDate, readingMinutes } from "@/components/TimeAgo";
 import { MarkdownBody } from "@/components/article/MarkdownBody";
 import { AiTools } from "@/components/article/AiTools";
 import { PostListItem } from "@/components/blog/PostListItem";
@@ -50,11 +47,11 @@ export async function ArticleGuide({ slug }: { slug: string }) {
       />
 
       <article className="article-wrap">
-        <div className="article-topbar">
+        <div className="blog-header-row article-topbar">
           <Link href="/" className="blog-brand">
             {SITE_NAME}
           </Link>
-          <div className="article-topbar-actions">
+          <div className="blog-header-actions article-topbar-actions">
             <Link href="/" className="article-back" aria-label="Back to results">
               <HugeiconsIcon icon={ArrowLeft01Icon} size={18} strokeWidth={1.8} />
               <span>Results</span>
@@ -76,7 +73,7 @@ export async function ArticleGuide({ slug }: { slug: string }) {
           <span>{article.author}</span>
           <span aria-hidden>·</span>
           <time dateTime={article.publishedAt}>
-            {formatRelativeDate(article.publishedAt)}
+            {formatGuideDate(article.publishedAt)}
           </time>
           <span aria-hidden>·</span>
           <span>{minutes} min read</span>

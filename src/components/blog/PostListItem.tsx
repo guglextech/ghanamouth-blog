@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Article } from "@/lib/content/types";
 import { categoryLabel } from "@/lib/content/categories";
 import { articlePath } from "@/lib/content/paths";
-import { formatRelativeDate, readingMinutes } from "@/components/TimeAgo";
+import { formatGuideDate, readingMinutes } from "@/components/TimeAgo";
 import { CoverImage } from "@/components/media/CoverImage";
 import { SITE_NAME, siteUrl } from "@/lib/site";
 
@@ -55,7 +55,7 @@ export function PostListItem({ article }: { article: Article }) {
             <span>{category}</span>
             <span aria-hidden>·</span>
             <time dateTime={article.publishedAt}>
-              {formatRelativeDate(article.publishedAt)}
+              {formatGuideDate(article.publishedAt)}
             </time>
           </p>
         </div>

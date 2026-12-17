@@ -39,7 +39,7 @@ function toArticle(
   const slug = asString(data.slug) || filename.replace(/\.md$/, "");
   const title = asString(data.title);
   if (!title) return null;
-  const publishedAt = asString(data.publishedAt, new Date().toISOString());
+  const publishedAt = asString(data.publishedAt, "1970-01-01T00:00:00.000Z");
   const cover = asString(data.cover) || undefined;
   const sourceUrl = asString(data.sourceUrl) || undefined;
   const sourceName = asString(data.sourceName) || undefined;

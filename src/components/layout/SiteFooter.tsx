@@ -3,8 +3,6 @@ import { categoryCatalog } from "@/lib/content/categories";
 import { SITE_NAME } from "@/lib/site";
 
 export function SiteFooter() {
-  const year = new Date().getFullYear();
-
   return (
     <footer className="site-footer">
       <div className="footer-inner">
@@ -27,7 +25,7 @@ export function SiteFooter() {
           ))}
         </nav>
 
-        <p className="footer-copy">© {year} {SITE_NAME}</p>
+        <p className="footer-copy">© 2026 {SITE_NAME}</p>
       </div>
     </footer>
   );
