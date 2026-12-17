@@ -54,10 +54,10 @@ export function ThemeToggle() {
       data-ready={ready}
     >
       <span className="theme-icon theme-icon-sun" aria-hidden>
-        <HugeiconsIcon icon={Sun03Icon} size={20} strokeWidth={1.8} />
+        <HugeiconsIcon icon={Sun03Icon} size={18} strokeWidth={1.7} />
       </span>
       <span className="theme-icon theme-icon-moon" aria-hidden>
-        <HugeiconsIcon icon={Moon02Icon} size={20} strokeWidth={1.8} />
+        <HugeiconsIcon icon={Moon02Icon} size={18} strokeWidth={1.7} />
       </span>
     </button>
   );

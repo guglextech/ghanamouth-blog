@@ -52,11 +52,22 @@ export async function BlogIndex({
   return (
     <div className="blog-page">
       <header className="blog-hero">
-        <div className="blog-hero-bar">
+        <div className="blog-chrome">
           <Link href="/" className="blog-brand">
             {SITE_NAME}
           </Link>
-          <ThemeToggle />
+
+          <Suspense fallback={<div className="blog-search" />}>
+            <SearchForm
+              initialQuery={query}
+              actionPath={lockedCategory ? `/category/${lockedCategory}` : "/"}
+              category={lockedCategory}
+            />
+          </Suspense>
+
+          <div className="blog-chrome-actions">
+            <ThemeToggle />
+          </div>
         </div>
 
         {lockedCategory ? (
@@ -64,14 +75,6 @@ export async function BlogIndex({
         ) : (
           <h1 className="sr-only">{SITE_NAME}</h1>
         )}
-
-        <Suspense fallback={<div className="blog-search" />}>
-          <SearchForm
-            initialQuery={query}
-            actionPath={lockedCategory ? `/category/${lockedCategory}` : "/"}
-            category={lockedCategory}
-          />
-        </Suspense>
 
         {!lockedCategory ? (
           <CategoryFilter active={category} query={query} />

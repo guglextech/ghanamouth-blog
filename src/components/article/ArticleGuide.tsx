@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { connection } from "next/server";
 import { notFound } from "next/navigation";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ArrowLeft01Icon } from "@hugeicons/core-free-icons";
 import { categoryLabel } from "@/lib/content/categories";
 import { getArticle, listArticles } from "@/lib/content/repository";
 import { articlePath } from "@/lib/content/paths";
@@ -53,8 +55,9 @@ export async function ArticleGuide({ slug }: { slug: string }) {
             {SITE_NAME}
           </Link>
           <div className="article-topbar-actions">
-            <Link href="/" className="article-back">
-              Results
+            <Link href="/" className="article-back" aria-label="Back to results">
+              <HugeiconsIcon icon={ArrowLeft01Icon} size={18} strokeWidth={1.8} />
+              <span>Results</span>
             </Link>
             <ThemeToggle />
           </div>

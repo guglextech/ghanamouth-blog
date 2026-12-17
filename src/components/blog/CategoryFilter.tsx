@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ArrowDown01Icon } from "@hugeicons/core-free-icons";
 import { categoryCatalog } from "@/lib/content/categories";
 
 type Props = {
@@ -19,7 +21,11 @@ export function CategoryFilter({ active = "all", query }: Props) {
 
   return (
     <div className="blog-filters" role="navigation" aria-label="Categories">
-      <Link href={hrefFor("all")} className="blog-filter" data-active={active === "all"}>
+      <Link
+        href={hrefFor("all")}
+        className="blog-filter"
+        data-active={active === "all"}
+      >
         All
       </Link>
       {categoryCatalog.map((category) => (
@@ -32,6 +38,10 @@ export function CategoryFilter({ active = "all", query }: Props) {
           {category.name}
         </Link>
       ))}
+      <span className="blog-filter blog-filter-more" aria-hidden>
+        More
+        <HugeiconsIcon icon={ArrowDown01Icon} size={14} strokeWidth={2} />
+      </span>
     </div>
   );
 }
