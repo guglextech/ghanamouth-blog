@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/court-orders-lighthouse-chapel-director-to-testify-in-manasseh-azures-contempt-case/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:06:37.000Z'
-updatedAt: '2026-12-17T17:39:02.729Z'
+updatedAt: '2026-12-18T05:17:04.609Z'
 draft: false
 ---
 

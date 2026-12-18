@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/nii-armah-ashietey-ndc-campaign-cost'
 sourceName: 3News
 publishedAt: '2026-12-17T17:38:06.000Z'
-updatedAt: '2026-12-17T17:39:07.123Z'
+updatedAt: '2026-12-18T05:17:05.813Z'
 draft: false
 ---
 

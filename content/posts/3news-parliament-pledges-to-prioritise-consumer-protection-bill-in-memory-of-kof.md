@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/parliament-consumer-protection-bill-kapito'
 sourceName: 3News
 publishedAt: '2026-12-17T17:23:25.000Z'
-updatedAt: '2026-12-17T17:39:07.125Z'
+updatedAt: '2026-12-18T05:17:05.814Z'
 draft: false
 ---
 

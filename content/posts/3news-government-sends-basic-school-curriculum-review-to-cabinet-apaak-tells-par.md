@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/education/basic-school-curriculum-review-cabinet'
 sourceName: 3News
 publishedAt: '2026-12-17T17:21:25.000Z'
-updatedAt: '2026-12-17T17:39:07.256Z'
+updatedAt: '2026-12-18T05:17:05.818Z'
 draft: false
 ---
 

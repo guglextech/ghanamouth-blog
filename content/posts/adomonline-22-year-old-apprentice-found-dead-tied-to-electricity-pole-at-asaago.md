@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/22-year-old-apprentice-found-dead-tied-to-electricity-pole-at-asaago/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T13:25:49.000Z'
-updatedAt: '2026-12-17T17:39:01.187Z'
+updatedAt: '2026-12-18T05:17:04.605Z'
 draft: false
 ---
 

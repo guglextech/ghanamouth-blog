@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/basiera-saankara-begins-nationwide-distribution-of-828-motorbikes-to-ndc-youth-organisers/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T14:49:09.000Z'
-updatedAt: '2026-12-17T17:39:00.316Z'
+updatedAt: '2026-12-18T05:17:04.602Z'
 draft: false
 ---
 

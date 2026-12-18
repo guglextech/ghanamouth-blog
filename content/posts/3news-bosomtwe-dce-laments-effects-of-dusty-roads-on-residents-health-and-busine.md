@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/bosomtwe-dce-laments-effects-dusty-roads-residents-health
 sourceName: 3News
 publishedAt: '2026-12-17T16:55:18.000Z'
-updatedAt: '2026-12-17T17:39:07.673Z'
+updatedAt: '2026-12-18T05:17:05.820Z'
 draft: false
 ---
 

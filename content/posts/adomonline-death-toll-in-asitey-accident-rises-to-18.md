@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/death-toll-in-asitey-accident-rises-to-18/'
 sourceName: AdomOnline
 publishedAt: '2026-12-17T12:21:42.000Z'
-updatedAt: '2026-12-17T17:39:02.609Z'
+updatedAt: '2026-12-18T05:17:04.609Z'
 draft: false
 ---
 

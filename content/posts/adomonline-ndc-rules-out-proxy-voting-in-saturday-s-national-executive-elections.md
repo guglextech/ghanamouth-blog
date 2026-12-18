@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ndc-rules-out-proxy-voting-in-saturdays-national-executive-elections/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T16:20:32.000Z'
-updatedAt: '2026-12-17T17:38:59.119Z'
+updatedAt: '2026-12-18T05:17:04.598Z'
 draft: false
 ---
 

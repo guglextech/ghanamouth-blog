@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/amin-adam-backs-bawumias-call-for-ecowas-to-prioritise-papss-over-eco-currency/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T14:34:39.000Z'
-updatedAt: '2026-12-17T17:39:00.546Z'
+updatedAt: '2026-12-18T05:17:04.603Z'
 draft: false
 ---
 

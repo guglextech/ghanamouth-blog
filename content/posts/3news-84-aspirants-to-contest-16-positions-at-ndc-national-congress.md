@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/NDC Kwetey-800x431.webp'
 sourceUrl: 'https://3news.com/news/84-aspirants-contest-16-positions-ndc-national-congress'
 sourceName: 3News
 publishedAt: '2026-12-17T16:00:23.000Z'
-updatedAt: '2026-12-17T17:39:08.029Z'
+updatedAt: '2026-12-18T05:17:05.821Z'
 draft: false
 ---
 

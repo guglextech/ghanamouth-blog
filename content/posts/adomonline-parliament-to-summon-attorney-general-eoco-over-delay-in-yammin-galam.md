@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/parliament-to-summon-attorney-general-eoco-over-delay-in-yammin-galamsey-probe/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:40:59.000Z'
-updatedAt: '2026-12-17T17:38:59.356Z'
+updatedAt: '2026-12-18T05:17:04.599Z'
 draft: false
 ---
 

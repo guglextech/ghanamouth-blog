@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/music/adomako-nyamekye-asantehene-tribute-song'
 sourceName: 3News
 publishedAt: '2026-12-17T13:50:22.000Z'
-updatedAt: '2026-12-17T17:39:09.118Z'
+updatedAt: '2026-12-18T05:17:05.827Z'
 draft: false
 ---
 

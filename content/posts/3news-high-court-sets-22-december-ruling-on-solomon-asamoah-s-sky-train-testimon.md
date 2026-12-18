@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/solomon-asamoah-srem-sai-sky-train-trial-1200x67
 sourceUrl: 'https://3news.com/news/crime/sky-train-asamoah-testimony-ruling'
 sourceName: 3News
 publishedAt: '2026-12-17T15:01:23.000Z'
-updatedAt: '2026-12-17T17:39:08.517Z'
+updatedAt: '2026-12-18T05:17:05.825Z'
 draft: false
 ---
 

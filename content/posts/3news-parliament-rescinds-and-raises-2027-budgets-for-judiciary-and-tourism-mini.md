@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/parliament-revises-judiciary-tourism-budgets'
 sourceName: 3News
 publishedAt: '2026-12-17T17:24:25.000Z'
-updatedAt: '2026-12-17T17:39:07.124Z'
+updatedAt: '2026-12-18T05:17:05.813Z'
 draft: false
 ---
 

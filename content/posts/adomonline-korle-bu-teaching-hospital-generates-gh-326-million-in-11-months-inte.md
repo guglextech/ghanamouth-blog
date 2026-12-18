@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/korle-bu-teaching-hospital-generates-gh%c2%a2326-million-in-11-months-intensifies-efforts-to-tackle-overcrowding/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T14:32:00.000Z'
-updatedAt: '2026-12-17T17:39:00.909Z'
+updatedAt: '2026-12-18T05:17:04.604Z'
 draft: false
 ---
 

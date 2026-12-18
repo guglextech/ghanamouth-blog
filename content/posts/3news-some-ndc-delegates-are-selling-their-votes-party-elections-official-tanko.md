@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/rashid-tanko-computer-ndc-news-central-1200x675.
 sourceUrl: 'https://3news.com/news/politics/ndc-vote-buying-selling-sanctions'
 sourceName: 3News
 publishedAt: '2026-12-17T17:20:25.000Z'
-updatedAt: '2026-12-17T17:39:07.381Z'
+updatedAt: '2026-12-18T05:17:05.819Z'
 draft: false
 ---
 

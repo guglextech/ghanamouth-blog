@@ -80,10 +80,7 @@ function serialize(article: Article): string {
   });
 }
 
-async function readAllArticles(): Promise<Article[]> {
-  "use cache";
-  cacheTag(ARTICLES_CACHE_TAG);
-  cacheLife("hours");
+async function loadArticlesFromDisk(): Promise<Article[]> {
   await ensureDir();
   const files = (await fs.readdir(DIR)).filter((file) => file.endsWith(".md"));
   const parsed = await Promise.all(
@@ -96,6 +93,21 @@ async function readAllArticles(): Promise<Article[]> {
   return parsed
     .filter((article): article is Article => article !== null)
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+}
+
+async function readAllArticlesCached(): Promise<Article[]> {
+  "use cache";
+  cacheTag(ARTICLES_CACHE_TAG);
+  cacheLife("hours");
+  return loadArticlesFromDisk();
+}
+
+async function readAllArticles(): Promise<Article[]> {
+  // Ingest CLI runs via tsx, outside Next — cacheTag() is Next-only.
+  if (process.env.NEXT_RUNTIME) {
+    return readAllArticlesCached();
+  }
+  return loadArticlesFromDisk();
 }
 
 export async function listArticles(options?: {

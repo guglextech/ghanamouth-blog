@@ -1,0 +1,87 @@
+---
+title: Belgian FA considers legal action against Fifa over Balogun
+description: >-
+  The Belgian FA says it will "seek external legal expertise" after failing to
+  receive answers over the suspended ban for United States striker Folarin
+  Balogun at the World Cup.
+slug: myjoyonline-belgian-fa-considers-legal-action-against-fifa-over-balogun
+category: news
+tags:
+  - world
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/07/1-2.webp'
+sourceUrl: >-
+  https://www.myjoyonline.com/belgian-fa-considers-legal-action-against-fifa-over-balogun/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-18T02:24:00.000Z'
+updatedAt: '2026-12-18T05:17:03.026Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/belgian-fa-considers-legal-action-against-fifa-over-balogun/). Full feed content with attribution.
+The Belgian FA says it will “seek external legal expertise” after failing to receive answers over the suspended ban for United States striker Folarin Balogun at the World Cup.
+
+The Belgian FA said on Thursday that it had decided to take the step after the matter was not resolved at Wednesday’s Fifa Council meeting in Doha, Qatar.
+
+However, Fifa said it was “surprised” by the move, and that it had provided “an update on the ongoing work” to potentially amend its regulations.
+
+Balogun, who was his country’s top scorer in this year’s tournament, was shown a straight red card for a foul on Bosnia-Herzegovina defender Tarik Muharemovic as United States won their last-32 tie 2-0.
+
+Balogun should have been banned for the last-16 tie against Belgium, but [his automatic one-game ban was controversially suspended by Fifa](https://www.bbc.com/sport/football/articles/cewqq5q8v41o) under Article 27 of its statutes following an intervention by US President Donald Trump.
+
+Trump said [football’s world governing body “made the right decision”,](https://www.bbc.com/sport/football/articles/c1myykx0gmxo) adding it would have left a “big stain” on the tournament had the ban been implemented.
+
+The move was unprecedented, the first time Article 27 – which allows Fifa’s disciplinary committee to suspend punishment – had ever been used to effectively remove a red card at the World Cup.
+
+## ‘We now expect concrete answers’
+
+At its Council meeting in October, Fifa committed to examining an amendment to Article 27 which would have prevented it being used to suspended an automatic one-game ban.
+
+But at Wednesday’s meeting in Doha, Qatar, the Belgian FA says “no final decision was taken” and there was “no guarantee” it would be any time soon.
+
+The Belgian FA said “possible legal remedies” will now be explored.
+
+“We now expect concrete answers and decisions,” said Pascale Van Damme, the president of the Belgian FA and a member of the Fifa Council.
+
+“We want to ensure transparency, legal certainty and equal treatment. This is not just about the interests of Belgian football, but those of international football as a whole.”
+
+The Belgian FA added that amendments are “needed to ensure respect for general principles of law during the final stages of future international competitions”.
+
+But Fifa has rejected this, with the suggestion being that the delay is being caused by a number of European member associations requesting additional time.
+
+“Fifa is surprised by the statement of the Royal Belgian Football Association (RBFA) in relation to ongoing discussions about potential amendments to the disciplinary framework,” a Fifa spokesperson said.
+
+“The Fifa Council received an update on the ongoing work by the Fifa legal committee, which had agreed at its last meeting that further analysis and deliberations were required to fully assess the implications before any decision could be taken.
+
+“The Fifa legal committee will continue its discussions and will take a decision in due course.”
+
+![](https://ichef.bbci.co.uk/ace/standard/819/cpsprodpb/b83e/live/32610bb0-fa04-11f1-8fa1-a54610e984de.jpg)
+
+Fifa president Gianni Infantino and Pascale Van Damme sat next to each other as Belgium beat United States 4-1 in Seattle on 6 July
+
+The decision to suspend Balogun’s ban incensed the Belgian FA when it happened in July, saying it was “astonished” and was “investigating all potential options”.
+
+Fifa released an 871-word statement to stress the ban was suspended after “considering all of the specific circumstances surrounding the incident and evidence available” – but without actually detailing what had been taken into account.
+
+Balogun started the last-16 tie, but the furore died down when Belgium won the game 4-1.
+
+However, senior figures within the Uefa and the Fifa Council continued to demand answers about the process and potential political interference.
+
+After the matter was raised at October’s Fifa Council meeting, European governing body Uefa wrote to Fifa president Gianni Infantino [demanding answers for a number of controversies,](https://www.bbc.com/sport/football/articles/cq398rkpjljlo) including the Balogun case.
+
+Uefa demanded that “all correspondence and other communications” between the chair of the disciplinary committee and the Fifa administration should be released.
+
+“President Trump publicly acknowledged having called the Fifa president to request a review of the Balogun disciplinary case. What exactly did he ask him to do, and what was his response?”, Uefa had asked. “Would the case have been reviewed in the absence of his intervention?”
+
+Uefa also asked for details about Infantino’s role, with the Fifa president having grown close to Trump in recent years.
+
+On Wednesday, the Fifa Council decided that [the Fifa Peace Prize would not be awarded this year](https://www.bbc.com/sport/football/articles/cm0ev00gwz47o) and it is to be reimagined after being controversially given to Trump 12 months ago.
+
+The next Fifa Council meeting will be held in March before the presidential election, with Infantino the firm favourite to be elected for a fourth time on 18 March.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/07/1-2.webp)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/belgian-fa-considers-legal-action-against-fifa-over-balogun/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/belgian-fa-considers-legal-action-against-fifa-over-balogun/)

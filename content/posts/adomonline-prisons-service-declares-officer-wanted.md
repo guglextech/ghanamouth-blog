@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/prisons-service-declares-officer-wanted/'
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:06:43.000Z'
-updatedAt: '2026-12-17T17:38:59.956Z'
+updatedAt: '2026-12-18T05:17:04.601Z'
 draft: false
 ---
 

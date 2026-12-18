@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west
 sourceName: 3News
 publishedAt: '2026-12-17T17:18:34.000Z'
-updatedAt: '2026-12-17T17:39:07.531Z'
+updatedAt: '2026-12-18T05:17:05.819Z'
 draft: false
 ---
 

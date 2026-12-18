@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/kwame opokuu-800x450.webp'
 sourceUrl: 'https://3news.com/sports/kwame-opoku-named-gpl-matchweek-14-fans-choice'
 sourceName: 3News
 publishedAt: '2026-12-17T17:35:02.000Z'
-updatedAt: '2026-12-17T17:39:07.124Z'
+updatedAt: '2026-12-18T05:17:05.813Z'
 draft: false
 ---
 

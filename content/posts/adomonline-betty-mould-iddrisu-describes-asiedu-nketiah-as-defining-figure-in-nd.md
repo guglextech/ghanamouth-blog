@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/betty-mould-iddrisu-describes-asiedu-nketiah-as-defining-figure-in-ndcs-history/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T15:32:37.000Z'
-updatedAt: '2026-12-17T17:38:59.601Z'
+updatedAt: '2026-12-18T05:17:04.600Z'
 draft: false
 ---
 

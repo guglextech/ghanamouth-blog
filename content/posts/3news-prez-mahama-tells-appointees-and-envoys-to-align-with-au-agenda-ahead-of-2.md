@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/mahama-appointees-envoys-au-agenda'
 sourceName: 3News
 publishedAt: '2026-12-17T13:49:54.000Z'
-updatedAt: '2026-12-17T17:39:09.238Z'
+updatedAt: '2026-12-18T05:17:05.827Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/kma-arrests-144-sanitation-offenders-plans-to-intensify-enforcement-in-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T13:23:33.000Z'
-updatedAt: '2026-12-17T17:39:01.320Z'
+updatedAt: '2026-12-18T05:17:04.605Z'
 draft: false
 ---
 
