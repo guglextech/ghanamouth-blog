@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/ecg-not-for-sale-energy-ministry'
 sourceName: 3News
 publishedAt: '2026-12-18T13:16:19.000Z'
-updatedAt: '2026-12-18T16:46:25.091Z'
+updatedAt: '2026-12-18T18:17:39.472Z'
 draft: false
 ---
 

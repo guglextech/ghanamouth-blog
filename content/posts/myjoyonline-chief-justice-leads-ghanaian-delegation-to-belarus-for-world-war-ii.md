@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chief-justice-leads-ghanaian-delegation-to-belarus-for-world-war-ii-commemoration/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T13:44:20.000Z'
-updatedAt: '2026-12-18T16:46:22.001Z'
+updatedAt: '2026-12-18T18:17:38.349Z'
 draft: false
 ---
 

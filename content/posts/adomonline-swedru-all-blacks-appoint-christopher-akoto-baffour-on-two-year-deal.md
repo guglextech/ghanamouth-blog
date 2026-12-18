@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/swedru-all-blacks-appoint-christopher-akoto-baffour-on-two-year-deal/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T09:57:00.000Z'
-updatedAt: '2026-12-18T16:46:23.417Z'
+updatedAt: '2026-12-18T18:17:38.600Z'
 draft: false
 ---
 

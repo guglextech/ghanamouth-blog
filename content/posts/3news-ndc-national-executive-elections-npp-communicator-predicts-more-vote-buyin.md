@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/ndc-national-executive-elections-npp-communicator-predicts
 sourceName: 3News
 publishedAt: '2026-12-18T12:29:15.000Z'
-updatedAt: '2026-12-18T16:46:25.092Z'
+updatedAt: '2026-12-18T18:17:39.473Z'
 draft: false
 ---
 

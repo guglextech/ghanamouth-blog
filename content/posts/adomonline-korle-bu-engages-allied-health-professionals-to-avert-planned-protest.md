@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/korle-bu-engages-allied-health-professionals-to-avert-planned-protest/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T07:57:02.000Z'
-updatedAt: '2026-12-18T16:46:23.422Z'
+updatedAt: '2026-12-18T18:17:38.610Z'
 draft: false
 ---
 

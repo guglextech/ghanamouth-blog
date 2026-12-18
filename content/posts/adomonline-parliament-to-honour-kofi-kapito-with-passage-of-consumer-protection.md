@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/parliament-to-honour-kofi-kapito-with-passage-of-consumer-protection-bill/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T07:58:15.000Z'
-updatedAt: '2026-12-18T16:46:23.422Z'
+updatedAt: '2026-12-18T18:17:38.609Z'
 draft: false
 ---
 

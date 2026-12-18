@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/national-house-of-chiefs-worried-over-deteriorating-water-bodies-calls-for-strengthened-fight-against-galamsey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T13:05:49.000Z'
-updatedAt: '2026-12-18T16:46:22.003Z'
+updatedAt: '2026-12-18T18:17:38.352Z'
 draft: false
 ---
 

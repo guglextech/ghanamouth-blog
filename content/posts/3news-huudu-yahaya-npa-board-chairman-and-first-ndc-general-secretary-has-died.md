@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/huudu-yahaya-dies-sammy-gyamfi'
 sourceName: 3News
 publishedAt: '2026-12-18T13:44:54.000Z'
-updatedAt: '2026-12-18T16:46:25.090Z'
+updatedAt: '2026-12-18T18:17:39.471Z'
 draft: false
 ---
 

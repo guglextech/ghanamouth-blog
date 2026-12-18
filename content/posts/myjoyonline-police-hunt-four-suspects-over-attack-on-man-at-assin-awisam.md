@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-hunt-four-suspects-over-attack-on-man-at-assin-awisam/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T14:42:48.000Z'
-updatedAt: '2026-12-18T16:46:21.999Z'
+updatedAt: '2026-12-18T18:17:38.344Z'
 draft: false
 ---
 

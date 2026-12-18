@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/h4p-organisation-provides-free-healthcare-for-women-children-with-disabilities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:57:22.000Z'
-updatedAt: '2026-12-18T16:46:22.004Z'
+updatedAt: '2026-12-18T18:17:38.358Z'
 draft: false
 ---
 

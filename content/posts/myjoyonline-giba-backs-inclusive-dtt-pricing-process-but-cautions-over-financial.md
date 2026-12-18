@@ -32,7 +32,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/giba-backs-inclusive-dtt-pricing-process-but-cautions-over-financial-burden-on-broadcasters/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T11:04:43.000Z'
-updatedAt: '2026-12-18T16:46:22.007Z'
+updatedAt: '2026-12-18T18:17:38.362Z'
 draft: false
 ---
 

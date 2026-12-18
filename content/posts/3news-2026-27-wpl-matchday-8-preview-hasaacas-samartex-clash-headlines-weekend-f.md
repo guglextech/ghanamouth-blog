@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Hasaacas Ladies-1200x675.webp'
 sourceUrl: 'https://3news.com/sports/2026-27-wpl-matchday-8-preview-hasaacas-samartex'
 sourceName: 3News
 publishedAt: '2026-12-18T11:48:49.000Z'
-updatedAt: '2026-12-18T16:46:25.096Z'
+updatedAt: '2026-12-18T18:17:39.475Z'
 draft: false
 ---
 

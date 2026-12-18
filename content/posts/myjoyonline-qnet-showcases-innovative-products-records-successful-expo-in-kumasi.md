@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/qnet-showcases-its-innovative-products-records-successful-expo-in-kumasi-announces-koforidua-edition/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:20:00.000Z'
-updatedAt: '2026-12-18T16:46:22.006Z'
+updatedAt: '2026-12-18T18:17:38.361Z'
 draft: false
 ---
 

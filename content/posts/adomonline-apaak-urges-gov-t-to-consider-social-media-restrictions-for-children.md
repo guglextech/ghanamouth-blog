@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/apaak-urges-govt-to-consider-social-media-restrictions-for-children-under-16/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T09:43:29.000Z'
-updatedAt: '2026-12-18T16:46:23.417Z'
+updatedAt: '2026-12-18T18:17:38.601Z'
 draft: false
 ---
 

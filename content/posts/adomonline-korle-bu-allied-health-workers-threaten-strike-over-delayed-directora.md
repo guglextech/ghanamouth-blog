@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/korle-bu-allied-health-workers-threaten-strike-over-delayed-directorate/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T07:53:37.000Z'
-updatedAt: '2026-12-18T16:46:23.422Z'
+updatedAt: '2026-12-18T18:17:38.610Z'
 draft: false
 ---
 

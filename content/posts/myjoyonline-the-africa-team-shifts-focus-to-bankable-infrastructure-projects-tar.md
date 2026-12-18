@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-africa-team-shifts-focus-to-bankable-infrastructure-projects-targets-investor-capital/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:57:35.000Z'
-updatedAt: '2026-12-18T16:46:22.004Z'
+updatedAt: '2026-12-18T18:17:38.357Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/adolf-tetteh-adjei-elected-ghana-hockey-association-president/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T15:44:15.000Z'
-updatedAt: '2026-12-18T16:46:21.996Z'
+updatedAt: '2026-12-18T18:17:38.339Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/aw18m-ks-kemi-seba-800x450.webp'
 sourceUrl: 'https://3news.com/news/world/kemi-seba-hearing-judge-steps-down'
 sourceName: 3News
 publishedAt: '2026-12-18T16:13:23.000Z'
-updatedAt: '2026-12-18T16:46:25.080Z'
+updatedAt: '2026-12-18T18:17:39.464Z'
 draft: false
 ---
 

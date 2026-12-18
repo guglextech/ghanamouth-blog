@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/four-arrested-as-police-foil-planned-robbery-at-wassa-akropong-mining-site/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T10:10:35.000Z'
-updatedAt: '2026-12-18T16:46:23.416Z'
+updatedAt: '2026-12-18T18:17:38.599Z'
 draft: false
 ---
 

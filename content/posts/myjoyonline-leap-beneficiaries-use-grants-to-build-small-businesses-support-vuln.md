@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/leap-beneficiaries-use-grants-to-build-small-businesses-support-vulnerable-families-gender-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:57:53.000Z'
-updatedAt: '2026-12-18T16:46:22.003Z'
+updatedAt: '2026-12-18T18:17:38.354Z'
 draft: false
 ---
 

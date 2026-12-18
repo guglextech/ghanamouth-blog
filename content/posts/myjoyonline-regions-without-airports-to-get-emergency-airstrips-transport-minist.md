@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/regions-without-airports-to-get-emergency-airstrips-transport-minister/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:54:26.000Z'
-updatedAt: '2026-12-18T16:46:22.005Z'
+updatedAt: '2026-12-18T18:17:38.358Z'
 draft: false
 ---
 

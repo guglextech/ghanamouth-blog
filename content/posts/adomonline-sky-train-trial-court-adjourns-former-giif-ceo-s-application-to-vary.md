@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/sky-train-trial-court-adjourns-former-giif-ceos-application-to-vary-defence-order/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T11:57:21.000Z'
-updatedAt: '2026-12-18T16:46:23.415Z'
+updatedAt: '2026-12-18T18:17:38.595Z'
 draft: false
 ---
 

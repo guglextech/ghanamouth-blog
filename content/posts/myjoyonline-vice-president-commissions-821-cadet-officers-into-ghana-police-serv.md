@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vice-president-commissions-821-cadet-officers-into-ghana-police-service/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T13:45:13.000Z'
-updatedAt: '2026-12-18T16:46:22.001Z'
+updatedAt: '2026-12-18T18:17:38.348Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/comac-accuses-npa-of-weak-enforcement-of-petroleum-price-floors/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T07:35:08.000Z'
-updatedAt: '2026-12-18T16:46:23.423Z'
+updatedAt: '2026-12-18T18:17:38.612Z'
 draft: false
 ---
 

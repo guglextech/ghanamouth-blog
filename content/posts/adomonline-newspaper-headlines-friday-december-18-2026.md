@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/newspaper-headlines-friday-december-18-2026/'
 sourceName: AdomOnline
 publishedAt: '2026-12-18T06:29:29.000Z'
-updatedAt: '2026-12-18T16:46:23.425Z'
+updatedAt: '2026-12-18T18:17:38.615Z'
 draft: false
 ---
 

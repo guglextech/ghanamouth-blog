@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/it-was-a-learning-process-for-me-i-gave-my-life-to-christ-at-tesano-police-station-geeman-reflects-on-prison-experience/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T06:39:59.000Z'
-updatedAt: '2026-12-18T16:46:23.424Z'
+updatedAt: '2026-12-18T18:17:38.614Z'
 draft: false
 ---
 

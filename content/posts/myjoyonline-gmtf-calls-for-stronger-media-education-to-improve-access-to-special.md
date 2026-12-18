@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gmtf-calls-for-stronger-media-education-to-improve-access-to-specialised-healthcare-support/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T13:30:54.000Z'
-updatedAt: '2026-12-18T16:46:22.002Z'
+updatedAt: '2026-12-18T18:17:38.351Z'
 draft: false
 ---
 

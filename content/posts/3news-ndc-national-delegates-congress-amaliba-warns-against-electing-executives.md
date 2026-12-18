@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ndc-national-delegates-congress-amaliba-warns-against
 sourceName: 3News
 publishedAt: '2026-12-18T12:03:00.000Z'
-updatedAt: '2026-12-18T16:46:25.094Z'
+updatedAt: '2026-12-18T18:17:39.475Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/trader-remanded-over-alleged-gh%c2%a233170-robbery-at-amasaman/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T07:42:46.000Z'
-updatedAt: '2026-12-18T16:46:23.423Z'
+updatedAt: '2026-12-18T18:17:38.611Z'
 draft: false
 ---
 

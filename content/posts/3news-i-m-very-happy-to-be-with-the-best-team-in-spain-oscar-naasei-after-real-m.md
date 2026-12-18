@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Oscar Naasei-800x1067.webp'
 sourceUrl: 'https://3news.com/sports/im-very-happy-best-team-spain-oscar-naasei'
 sourceName: 3News
 publishedAt: '2026-12-18T12:08:36.000Z'
-updatedAt: '2026-12-18T16:46:25.093Z'
+updatedAt: '2026-12-18T18:17:39.474Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/israel-ghana-can-manage-differences-through-dialogue-ambassador-roey-gilad/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T13:30:49.000Z'
-updatedAt: '2026-12-18T16:46:22.002Z'
+updatedAt: '2026-12-18T18:17:38.352Z'
 draft: false
 ---
 

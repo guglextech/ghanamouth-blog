@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/ecg-nedco-workers-protest-proposed-privatisation-electricity
 sourceName: 3News
 publishedAt: '2026-12-18T11:47:57.000Z'
-updatedAt: '2026-12-18T16:46:25.097Z'
+updatedAt: '2026-12-18T18:17:39.476Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/acherensua-residents-urge-new-omanhene-to-prioritize-diaspora-local-inclusion-to-drive-development/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:51:38.000Z'
-updatedAt: '2026-12-18T16:46:22.005Z'
+updatedAt: '2026-12-18T18:17:38.359Z'
 draft: false
 ---
 

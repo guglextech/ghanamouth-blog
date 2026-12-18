@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/belgian-fa-considers-legal-action-against-fifa-over-balogun/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T08:12:26.000Z'
-updatedAt: '2026-12-18T16:46:23.421Z'
+updatedAt: '2026-12-18T18:17:38.608Z'
 draft: false
 ---
 

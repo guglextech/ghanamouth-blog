@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/pesa-secures-bank-ghana-approval-international-money
 sourceName: 3News
 publishedAt: '2026-12-18T15:35:27.000Z'
-updatedAt: '2026-12-18T16:46:25.081Z'
+updatedAt: '2026-12-18T18:17:39.466Z'
 draft: false
 ---
 

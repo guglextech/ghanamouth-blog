@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/aw18m-vb-vincent-bollor-1200x900.webp'
 sourceUrl: 'https://3news.com/news/world/bollore-togo-trial-acquittal-plea'
 sourceName: 3News
 publishedAt: '2026-12-18T16:21:23.000Z'
-updatedAt: '2026-12-18T16:46:25.077Z'
+updatedAt: '2026-12-18T18:17:39.462Z'
 draft: false
 ---
 

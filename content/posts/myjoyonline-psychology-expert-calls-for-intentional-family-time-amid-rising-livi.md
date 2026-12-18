@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/psychology-expert-calls-for-intentional-family-time-amid-rising-living-costs/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:59:03.000Z'
-updatedAt: '2026-12-18T16:46:22.003Z'
+updatedAt: '2026-12-18T18:17:38.353Z'
 draft: false
 ---
 

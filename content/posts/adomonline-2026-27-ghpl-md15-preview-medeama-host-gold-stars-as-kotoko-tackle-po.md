@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/2026-27-ghpl-md15-preview-medeama-host-gold-stars-as-kotoko-tackle-port-city/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T09:38:18.000Z'
-updatedAt: '2026-12-18T16:46:23.418Z'
+updatedAt: '2026-12-18T18:17:38.602Z'
 draft: false
 ---
 

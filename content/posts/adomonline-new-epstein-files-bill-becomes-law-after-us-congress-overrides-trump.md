@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/new-epstein-files-bill-becomes-law-after-us-congress-overrides-trump-veto/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T09:02:06.000Z'
-updatedAt: '2026-12-18T16:46:23.419Z'
+updatedAt: '2026-12-18T18:17:38.604Z'
 draft: false
 ---
 

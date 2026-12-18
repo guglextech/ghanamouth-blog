@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gnfs-promotes-three-officers-for-role-in-jema-explosion/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T09:40:39.000Z'
-updatedAt: '2026-12-18T16:46:23.418Z'
+updatedAt: '2026-12-18T18:17:38.601Z'
 draft: false
 ---
 

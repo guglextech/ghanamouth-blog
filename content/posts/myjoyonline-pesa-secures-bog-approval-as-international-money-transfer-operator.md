@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/pesa-secures-bog-approval-as-international-money-transfer-operator/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T14:00:00.000Z'
-updatedAt: '2026-12-18T16:46:22.000Z'
+updatedAt: '2026-12-18T18:17:38.347Z'
 draft: false
 ---
 

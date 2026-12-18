@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/NACOC grants licenses-675x385.webp'
 sourceUrl: 'https://3news.com/news/nacoc-grants-six-companies-licences-cultivate-cannabis'
 sourceName: 3News
 publishedAt: '2026-12-18T12:56:39.000Z'
-updatedAt: '2026-12-18T16:46:25.092Z'
+updatedAt: '2026-12-18T18:17:39.473Z'
 draft: false
 ---
 

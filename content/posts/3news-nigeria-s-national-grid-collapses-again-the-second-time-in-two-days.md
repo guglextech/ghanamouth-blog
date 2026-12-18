@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/nigeria-grid-collapses-again'
 sourceName: 3News
 publishedAt: '2026-12-18T16:09:11.000Z'
-updatedAt: '2026-12-18T16:46:25.081Z'
+updatedAt: '2026-12-18T18:17:39.465Z'
 draft: false
 ---
 

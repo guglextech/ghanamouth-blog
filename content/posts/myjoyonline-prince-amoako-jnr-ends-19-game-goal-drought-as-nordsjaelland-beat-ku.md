@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/prince-amoako-jnr-ends-19-game-goal-drought-as-nordsjaelland-beat-kups-in-conference-league-win/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:22:42.000Z'
-updatedAt: '2026-12-18T16:46:22.006Z'
+updatedAt: '2026-12-18T18:17:38.360Z'
 draft: false
 ---
 

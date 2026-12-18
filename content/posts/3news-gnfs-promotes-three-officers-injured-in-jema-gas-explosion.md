@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-14 at 12.33.47 PM-800x572
 sourceUrl: 'https://3news.com/news/gnfs-promotes-three-officers-injured-jema-gas-explosion'
 sourceName: 3News
 publishedAt: '2026-12-18T13:45:43.000Z'
-updatedAt: '2026-12-18T16:46:25.084Z'
+updatedAt: '2026-12-18T18:17:39.470Z'
 draft: false
 ---
 

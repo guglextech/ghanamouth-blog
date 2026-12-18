@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/oforikrom-municipal-assembly-commissions-long-abandoned-circuit-court-judges-bungalow/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T07:24:13.000Z'
-updatedAt: '2026-12-18T16:46:23.424Z'
+updatedAt: '2026-12-18T18:17:38.613Z'
 draft: false
 ---
 

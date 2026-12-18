@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wa-turns-red-as-vra-nedco-workers-reject-privatisation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T12:50:46.000Z'
-updatedAt: '2026-12-18T16:46:22.005Z'
+updatedAt: '2026-12-18T18:17:38.360Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/five-banks-tighten-grip-on-lending-as-gcb-surges/'
 sourceName: AdomOnline
 publishedAt: '2026-12-18T06:48:17.000Z'
-updatedAt: '2026-12-18T16:46:23.424Z'
+updatedAt: '2026-12-18T18:17:38.613Z'
 draft: false
 ---
 

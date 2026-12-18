@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/17-years-as-general-secretary-4-as-chairman-asiedu-nketiahs-long-road-to-a-short-goodbye/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T15:46:23.000Z'
-updatedAt: '2026-12-18T16:46:23.412Z'
+updatedAt: '2026-12-18T18:17:38.589Z'
 draft: false
 ---
 

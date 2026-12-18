@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ashanti-police-national-service-christmas'
 sourceName: 3News
 publishedAt: '2026-12-18T13:51:22.000Z'
-updatedAt: '2026-12-18T16:46:25.083Z'
+updatedAt: '2026-12-18T18:17:39.468Z'
 draft: false
 ---
 
