@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ndc-threatens-sanctions-against-delegates-aspirants-involved-in-vote-buying/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T20:27:52.000Z'
-updatedAt: '2026-12-18T05:17:04.587Z'
+updatedAt: '2026-12-18T16:46:23.428Z'
 draft: false
 ---
 

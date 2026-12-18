@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/saint-chicago-withdraws-northern-ghana-music-awards
 sourceName: 3News
 publishedAt: '2026-12-17T23:10:31.000Z'
-updatedAt: '2026-12-18T05:17:05.801Z'
+updatedAt: '2026-12-18T16:46:25.104Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-undp-sign-mou-to-support-2027-african-union-chairmanship/
 sourceName: AdomOnline
 publishedAt: '2026-12-17T20:34:27.000Z'
-updatedAt: '2026-12-18T05:17:04.584Z'
+updatedAt: '2026-12-18T16:46:23.427Z'
 draft: false
 ---
 
