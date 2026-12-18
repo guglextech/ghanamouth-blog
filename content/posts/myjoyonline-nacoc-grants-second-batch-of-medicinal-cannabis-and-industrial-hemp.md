@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nacoc-grants-second-batch-of-medicinal-cannabis-and-industrial-hemp-licences-to-six-companies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T14:07:38.000Z'
-updatedAt: '2026-12-18T18:17:38.346Z'
+updatedAt: '2026-12-18T22:18:45.503Z'
 draft: false
 ---
 

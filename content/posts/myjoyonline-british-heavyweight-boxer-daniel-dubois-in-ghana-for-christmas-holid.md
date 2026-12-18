@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/british-heavyweight-boxer-daniel-dubois-in-ghana-for-christmas-holidays/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T13:36:14.000Z'
-updatedAt: '2026-12-18T18:17:38.349Z'
+updatedAt: '2026-12-18T22:18:45.530Z'
 draft: false
 ---
 

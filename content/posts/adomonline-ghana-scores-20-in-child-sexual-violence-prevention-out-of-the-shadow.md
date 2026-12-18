@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-scores-20-in-child-sexual-violence-prevention-out-of-the-shadows-index-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T17:43:04.000Z'
-updatedAt: '2026-12-18T18:17:38.584Z'
+updatedAt: '2026-12-18T22:18:45.821Z'
 draft: false
 ---
 

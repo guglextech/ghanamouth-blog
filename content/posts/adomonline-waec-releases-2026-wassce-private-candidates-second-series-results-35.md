@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/waec-releases-2026-wassce-private-candidates-second-series-results-354-results-cancelled/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T18:16:07.000Z'
-updatedAt: '2026-12-18T18:17:38.582Z'
+updatedAt: '2026-12-18T22:18:45.819Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/images-19.jpeg'
 sourceUrl: 'https://www.adomonline.com/netflix-wins-us-rights-for-2030-2034-world-cups/'
 sourceName: AdomOnline
 publishedAt: '2026-12-18T08:17:19.000Z'
-updatedAt: '2026-12-18T18:17:38.607Z'
+updatedAt: '2026-12-18T22:18:45.895Z'
 draft: false
 ---
 

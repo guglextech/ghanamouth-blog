@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/next-ndc-chairman-must-remain-neutral-in-flagbearer-contest-oppong-fosu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T17:51:26.000Z'
-updatedAt: '2026-12-18T18:17:38.328Z'
+updatedAt: '2026-12-18T22:18:45.409Z'
 draft: false
 ---
 

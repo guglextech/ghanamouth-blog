@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/unemployed-man-jailed-12-years-for-posing-as-a-police-officer/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T14:40:42.000Z'
-updatedAt: '2026-12-18T18:17:38.345Z'
+updatedAt: '2026-12-18T22:18:45.502Z'
 draft: false
 ---
 

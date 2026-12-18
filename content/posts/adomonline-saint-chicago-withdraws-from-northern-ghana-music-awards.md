@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/saint-chicago-withdraws-from-northern-ghana-music-awards/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T17:54:32.000Z'
-updatedAt: '2026-12-18T18:17:38.582Z'
+updatedAt: '2026-12-18T22:18:45.820Z'
 draft: false
 ---
 

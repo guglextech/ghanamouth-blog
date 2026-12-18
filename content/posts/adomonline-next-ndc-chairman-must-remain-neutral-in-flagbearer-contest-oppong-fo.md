@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/next-ndc-chairman-must-remain-neutral-in-flagbearer-contest-oppong-fosu/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T16:54:12.000Z'
-updatedAt: '2026-12-18T18:17:38.585Z'
+updatedAt: '2026-12-18T22:18:45.831Z'
 draft: false
 ---
 

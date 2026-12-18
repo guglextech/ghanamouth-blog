@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ntim-fordjour-celebrates-two-assin-south-beneficiaries-who-graduate-as-medical-doctors/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T16:00:00.000Z'
-updatedAt: '2026-12-18T18:17:38.336Z'
+updatedAt: '2026-12-18T22:18:45.421Z'
 draft: false
 ---
 

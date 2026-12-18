@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/wontumi-calls-for-unity-forgiveness-in-christmas-message-from-prison/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T13:11:30.000Z'
-updatedAt: '2026-12-18T18:17:38.592Z'
+updatedAt: '2026-12-18T22:18:45.861Z'
 draft: false
 ---
 

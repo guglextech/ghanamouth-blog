@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/habib-iddrisu-24-hour-borrowing'
 sourceName: 3News
 publishedAt: '2026-12-18T17:43:24.000Z'
-updatedAt: '2026-12-18T18:17:39.455Z'
+updatedAt: '2026-12-18T22:18:47.455Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-leads-au-preparations-ahead-of-assuming-chairmanship-in-february/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T10:02:30.000Z'
-updatedAt: '2026-12-18T18:17:38.599Z'
+updatedAt: '2026-12-18T22:18:45.872Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://3news.com/news/health/medication-errors-medical-director-kath-calls-collaboration
 sourceName: 3News
 publishedAt: '2026-12-18T16:13:08.000Z'
-updatedAt: '2026-12-18T18:17:39.465Z'
+updatedAt: '2026-12-18T22:18:47.461Z'
 draft: false
 ---
 

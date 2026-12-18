@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/supreme-court-judge-enstooled-as-acherensua-paramount-chief-pledges-to-drive-development/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T13:00:46.000Z'
-updatedAt: '2026-12-18T18:17:38.592Z'
+updatedAt: '2026-12-18T22:18:45.861Z'
 draft: false
 ---
 

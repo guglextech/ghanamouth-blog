@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/cdd-ghana-osp-in-constitution'
 sourceName: 3News
 publishedAt: '2026-12-18T13:47:22.000Z'
-updatedAt: '2026-12-18T18:17:39.470Z'
+updatedAt: '2026-12-18T22:18:47.533Z'
 draft: false
 ---
 

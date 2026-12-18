@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/speed-up-prosecution-and-sanctioning-of-attacks-on-forestry-personnel-gif/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T18:04:40.000Z'
-updatedAt: '2026-12-18T18:17:38.327Z'
+updatedAt: '2026-12-18T22:18:45.401Z'
 draft: false
 ---
 

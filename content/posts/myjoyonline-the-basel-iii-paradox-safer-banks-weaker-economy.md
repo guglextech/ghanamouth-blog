@@ -12,11 +12,11 @@ tags:
   - wire
   - myjoyonline
 author: MyJoyOnline via GhanaMouth
-cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/images-18.jpg'
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/ghana-flag.jpg'
 sourceUrl: 'https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T17:51:38.000Z'
-updatedAt: '2026-12-18T18:17:38.327Z'
+updatedAt: '2026-12-18T22:18:45.401Z'
 draft: false
 ---
 
@@ -392,6 +392,6 @@ Financial stability must be a foundation for economic transformation, not an obs
 *His multidisciplinary professional background spans banking, law and corporate governance. He has a keen interest in corporate governance, strategy, finance and risk management, particularly their intersection in promoting institutional resilience, sustainable business performance and economic development.*
 
 
-![](https://www.myjoyonline.com/wp-content/uploads/2026/12/images-18.jpg)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/ghana-flag.jpg)
 **Source:** [MyJoyOnline](https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/)
 [Read on MyJoyOnline](https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/)

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/gwl-shutdown-barekese-water-treatment-plant-maintenance'
 sourceName: 3News
 publishedAt: '2026-12-18T14:44:00.000Z'
-updatedAt: '2026-12-18T18:17:39.467Z'
+updatedAt: '2026-12-18T22:18:47.531Z'
 draft: false
 ---
 

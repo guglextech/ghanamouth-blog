@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/gta-launches-training-programme-to-secure-6000-cruise-ship-jobs-for-ghanaians-by-2029/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T08:52:56.000Z'
-updatedAt: '2026-12-18T18:17:38.606Z'
+updatedAt: '2026-12-18T22:18:45.890Z'
 draft: false
 ---
 

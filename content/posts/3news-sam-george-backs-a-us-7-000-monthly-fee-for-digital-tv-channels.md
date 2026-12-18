@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/radio-tv/digital-tv-channel-fee'
 sourceName: 3News
 publishedAt: '2026-12-18T17:52:24.000Z'
-updatedAt: '2026-12-18T18:17:39.448Z'
+updatedAt: '2026-12-18T22:18:47.440Z'
 draft: false
 ---
 

@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/tpmc-arrests-operators-of-chinese-massage-facility-for-reopening-sealed-premises/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T12:57:52.000Z'
-updatedAt: '2026-12-18T18:17:38.593Z'
+updatedAt: '2026-12-18T22:18:45.862Z'
 draft: false
 ---
 

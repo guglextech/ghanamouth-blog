@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/nca-tighten-tower-company-licences'
 sourceName: 3News
 publishedAt: '2026-12-18T17:51:24.000Z'
-updatedAt: '2026-12-18T18:17:39.448Z'
+updatedAt: '2026-12-18T22:18:47.450Z'
 draft: false
 ---
 

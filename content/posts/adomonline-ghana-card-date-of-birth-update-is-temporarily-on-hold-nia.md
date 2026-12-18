@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-card-date-of-birth-update-is-temporarily-on-hold-nia/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T11:13:30.000Z'
-updatedAt: '2026-12-18T18:17:38.596Z'
+updatedAt: '2026-12-18T22:18:45.869Z'
 draft: false
 ---
 

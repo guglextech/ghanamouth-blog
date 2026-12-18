@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/haruna-iddrisu-mourns-hudu-yahaya-credits-him-for-rise-of-ndc-leaders-from-north/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T15:29:09.000Z'
-updatedAt: '2026-12-18T18:17:38.341Z'
+updatedAt: '2026-12-18T22:18:45.431Z'
 draft: false
 ---
 

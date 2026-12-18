@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/suspend-traffitech-fines-on-roads-without-proper-signage-bibiani-mp/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T17:45:28.000Z'
-updatedAt: '2026-12-18T18:17:38.583Z'
+updatedAt: '2026-12-18T22:18:45.820Z'
 draft: false
 ---
 

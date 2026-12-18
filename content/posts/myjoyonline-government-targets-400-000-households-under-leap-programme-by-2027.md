@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-targets-400000-households-under-leap-programme-by-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T13:52:27.000Z'
-updatedAt: '2026-12-18T18:17:38.347Z'
+updatedAt: '2026-12-18T22:18:45.510Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/KOTOKO VS HEARTS GAME-768x512.webp'
 sourceUrl: 'https://3news.com/sports/gpl-matchweek-15-preview-5-hearts-chase-leaders'
 sourceName: 3News
 publishedAt: '2026-12-18T17:30:38.000Z'
-updatedAt: '2026-12-18T18:17:39.457Z'
+updatedAt: '2026-12-18T22:18:47.456Z'
 draft: false
 ---
 

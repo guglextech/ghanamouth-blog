@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gfza-approves-gomoa-special-economic-zone-as-free-zones-developer/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T18:11:28.000Z'
-updatedAt: '2026-12-18T18:17:38.321Z'
+updatedAt: '2026-12-18T22:18:45.396Z'
 draft: false
 ---
 
