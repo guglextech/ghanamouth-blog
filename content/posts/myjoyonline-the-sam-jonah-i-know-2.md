@@ -16,7 +16,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/Sam.jpg'
 sourceUrl: 'https://www.myjoyonline.com/the-sam-jonah-i-know-2/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T18:04:47.000Z'
-updatedAt: '2026-12-19T01:30:40.675Z'
+updatedAt: '2026-12-19T07:31:15.773Z'
 draft: false
 ---
 

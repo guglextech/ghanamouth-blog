@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gladnet-honours-hr-leaders-launches-five-committees-to-advance-workplace-learning/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T23:02:00.000Z'
-updatedAt: '2026-12-19T01:30:40.618Z'
+updatedAt: '2026-12-19T07:31:15.762Z'
 draft: false
 ---
 

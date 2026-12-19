@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ivor-greenstreet-describes-asiedu-nketiah-as-a-political-colossus/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T08:55:25.000Z'
-updatedAt: '2026-12-19T01:30:41.430Z'
+updatedAt: '2026-12-19T07:31:16.128Z'
 draft: false
 ---
 

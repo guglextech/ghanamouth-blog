@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-16 at 15.11.05 (1)-600x40
 sourceUrl: 'https://3news.com/news/gpha-unions-ask-mahama-halt-mps'
 sourceName: 3News
 publishedAt: '2026-12-18T17:45:24.000Z'
-updatedAt: '2026-12-19T01:30:42.910Z'
+updatedAt: '2026-12-19T07:31:17.466Z'
 draft: false
 ---
 

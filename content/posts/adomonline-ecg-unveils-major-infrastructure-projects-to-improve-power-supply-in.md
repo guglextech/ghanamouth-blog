@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/ecg-unveils-major-infrastructure-projects-to-improve-power-supply-in-volta-oti-regions/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T19:39:11.000Z'
-updatedAt: '2026-12-19T01:30:41.173Z'
+updatedAt: '2026-12-19T07:31:16.107Z'
 draft: false
 ---
 

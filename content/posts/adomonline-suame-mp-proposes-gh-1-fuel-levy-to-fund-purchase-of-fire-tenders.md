@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/suame-mp-proposes-gh%c2%a21-fuel-levy-to-fund-purchase-of-fire-tenders/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T16:55:25.000Z'
-updatedAt: '2026-12-19T01:30:41.283Z'
+updatedAt: '2026-12-19T07:31:16.111Z'
 draft: false
 ---
 

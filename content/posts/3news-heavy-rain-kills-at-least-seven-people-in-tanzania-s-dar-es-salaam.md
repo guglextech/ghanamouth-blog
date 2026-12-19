@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/aw18m-tz-floodwater-in-dar-es-salaam-800x450.web
 sourceUrl: 'https://3news.com/news/world/dar-es-salaam-floods'
 sourceName: 3News
 publishedAt: '2026-12-18T16:17:23.000Z'
-updatedAt: '2026-12-19T01:30:42.917Z'
+updatedAt: '2026-12-19T07:31:17.475Z'
 draft: false
 ---
 

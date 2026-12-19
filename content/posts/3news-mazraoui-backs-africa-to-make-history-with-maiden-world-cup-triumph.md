@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Maza-1200x800.webp'
 sourceUrl: 'https://3news.com/sports/mazraoui-backs-africa-make-history-maiden-world-cup'
 sourceName: 3News
 publishedAt: '2026-12-18T22:35:14.000Z'
-updatedAt: '2026-12-19T01:30:42.890Z'
+updatedAt: '2026-12-19T07:31:17.451Z'
 draft: false
 ---
 

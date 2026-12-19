@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/barekese-water-treatment-plant-to-shut-down-for-maintenance/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T15:50:44.000Z'
-updatedAt: '2026-12-19T01:30:41.323Z'
+updatedAt: '2026-12-19T07:31:16.116Z'
 draft: false
 ---
 

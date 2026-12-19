@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Volivo Bridge-750x375.webp'
 sourceUrl: 'https://3news.com/news/parliament-volivo-bridge-loan-approved'
 sourceName: 3News
 publishedAt: '2026-12-18T16:53:38.000Z'
-updatedAt: '2026-12-19T01:30:42.915Z'
+updatedAt: '2026-12-19T07:31:17.472Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/showbiz/movies/avengers-doomsday-sold-out-accra-mall'
 sourceName: 3News
 publishedAt: '2026-12-18T17:55:24.000Z'
-updatedAt: '2026-12-19T01:30:42.905Z'
+updatedAt: '2026-12-19T07:31:17.461Z'
 draft: false
 ---
 

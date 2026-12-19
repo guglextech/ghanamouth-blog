@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/how-afeez-adetunjis-pheizy-puts-ghanas-businesses-online-in-5-minutes/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T11:06:02.000Z'
-updatedAt: '2026-12-19T01:30:41.417Z'
+updatedAt: '2026-12-19T07:31:16.122Z'
 draft: false
 ---
 

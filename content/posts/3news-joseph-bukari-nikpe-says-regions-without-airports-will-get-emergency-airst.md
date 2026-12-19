@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/nikpe-emergency-airstrips-regions'
 sourceName: 3News
 publishedAt: '2026-12-18T17:46:24.000Z'
-updatedAt: '2026-12-19T01:30:42.909Z'
+updatedAt: '2026-12-19T07:31:17.466Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/asiedu-nketiah-has-stood-up-for-ndc-fearlessly-over-the-years-betty-mould-iddrisu/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T09:05:55.000Z'
-updatedAt: '2026-12-19T01:30:41.428Z'
+updatedAt: '2026-12-19T07:31:16.127Z'
 draft: false
 ---
 

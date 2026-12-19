@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/re-the-economics-of-confusion-when-momo-becomes-monetary-policy/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T19:11:40.000Z'
-updatedAt: '2026-12-19T01:30:40.672Z'
+updatedAt: '2026-12-19T07:31:15.771Z'
 draft: false
 ---
 

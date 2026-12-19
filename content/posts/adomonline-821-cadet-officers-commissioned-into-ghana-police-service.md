@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/821-cadet-officers-commissioned-into-ghana-police-service/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T15:59:01.000Z'
-updatedAt: '2026-12-19T01:30:41.293Z'
+updatedAt: '2026-12-19T07:31:16.115Z'
 draft: false
 ---
 

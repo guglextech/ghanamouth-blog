@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/kofi-totobi-quakyi-writes-on-huudu-yahaya/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T22:01:00.000Z'
-updatedAt: '2026-12-19T01:30:40.619Z'
+updatedAt: '2026-12-19T07:31:15.763Z'
 draft: false
 ---
 

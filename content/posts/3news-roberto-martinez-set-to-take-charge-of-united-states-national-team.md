@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/sports/football/roberto-martinez-set-take-charge-united-states-national
 sourceName: 3News
 publishedAt: '2026-12-18T21:59:35.000Z'
-updatedAt: '2026-12-19T01:30:42.891Z'
+updatedAt: '2026-12-19T07:31:17.452Z'
 draft: false
 ---
 

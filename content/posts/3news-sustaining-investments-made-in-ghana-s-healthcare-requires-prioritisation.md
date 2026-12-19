@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/sustaining-investments-made-ghanas-healthcare-requires
 sourceName: 3News
 publishedAt: '2026-12-18T19:22:51.000Z'
-updatedAt: '2026-12-19T01:30:42.893Z'
+updatedAt: '2026-12-19T07:31:17.456Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/health/nhis-pays-ghc81-outpatient-visit'
 sourceName: 3News
 publishedAt: '2026-12-18T17:48:24.000Z'
-updatedAt: '2026-12-19T01:30:42.909Z'
+updatedAt: '2026-12-19T07:31:17.465Z'
 draft: false
 ---
 

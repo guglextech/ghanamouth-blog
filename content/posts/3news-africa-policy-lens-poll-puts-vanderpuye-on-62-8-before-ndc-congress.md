@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-05 at 16.08.42-1200x675.w
 sourceUrl: 'https://3news.com/news/politics/vanderpuye-apl-ndc-chairman-poll'
 sourceName: 3News
 publishedAt: '2026-12-18T17:47:24.000Z'
-updatedAt: '2026-12-19T01:30:42.909Z'
+updatedAt: '2026-12-19T07:31:17.465Z'
 draft: false
 ---
 

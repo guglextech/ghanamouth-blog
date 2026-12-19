@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/credit-to-gdp-remains-negative-macro-financial-risks-moderate-bog/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T22:52:41.000Z'
-updatedAt: '2026-12-19T01:30:40.618Z'
+updatedAt: '2026-12-19T07:31:15.762Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T23:39:16.000Z'
-updatedAt: '2026-12-19T01:30:40.616Z'
+updatedAt: '2026-12-19T07:31:15.761Z'
 draft: false
 ---
 

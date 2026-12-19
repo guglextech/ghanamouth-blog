@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/un-experts-urge-mahama-to-withhold-assent-to-discriminatory-anti-lgbtq-bill/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T20:10:05.000Z'
-updatedAt: '2026-12-19T01:30:40.669Z'
+updatedAt: '2026-12-19T07:31:15.768Z'
 draft: false
 ---
 

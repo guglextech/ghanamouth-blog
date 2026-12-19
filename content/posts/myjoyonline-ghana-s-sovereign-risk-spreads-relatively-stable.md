@@ -18,7 +18,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/01/download-41.jpg'
 sourceUrl: 'https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T23:53:20.000Z'
-updatedAt: '2026-12-19T01:30:40.613Z'
+updatedAt: '2026-12-19T07:31:15.760Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/health/mdc-inducts-783-doctors-dentists'
 sourceName: 3News
 publishedAt: '2026-12-18T17:49:24.000Z'
-updatedAt: '2026-12-19T01:30:42.908Z'
+updatedAt: '2026-12-19T07:31:17.464Z'
 draft: false
 ---
 

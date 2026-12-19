@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/vra-nedco-and-ecg-workers-protest-proposed-private-sector-participation/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T11:15:25.000Z'
-updatedAt: '2026-12-19T01:30:41.415Z'
+updatedAt: '2026-12-19T07:31:16.121Z'
 draft: false
 ---
 

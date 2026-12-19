@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kennedy-osei-nyarko-denies-being-attacked-during-visit-to-aduasa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T19:41:00.000Z'
-updatedAt: '2026-12-19T01:30:40.670Z'
+updatedAt: '2026-12-19T07:31:15.769Z'
 draft: false
 ---
 

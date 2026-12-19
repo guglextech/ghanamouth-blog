@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/john-darko-petrol-levy-fire-tenders'
 sourceName: 3News
 publishedAt: '2026-12-18T19:05:24.000Z'
-updatedAt: '2026-12-19T01:30:42.900Z'
+updatedAt: '2026-12-19T07:31:17.458Z'
 draft: false
 ---
 

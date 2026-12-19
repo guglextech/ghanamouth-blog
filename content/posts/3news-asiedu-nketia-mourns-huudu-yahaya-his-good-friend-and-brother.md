@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/asiedu-nketia-mourns-huudu-yahaya'
 sourceName: 3News
 publishedAt: '2026-12-18T17:03:23.000Z'
-updatedAt: '2026-12-19T01:30:42.913Z'
+updatedAt: '2026-12-19T07:31:17.470Z'
 draft: false
 ---
 

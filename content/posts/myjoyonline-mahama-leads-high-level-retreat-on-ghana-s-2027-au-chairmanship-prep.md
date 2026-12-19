@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-leads-high-level-retreat-on-ghanas-2027-au-chairmanship-preparations/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T18:59:28.000Z'
-updatedAt: '2026-12-19T01:30:40.674Z'
+updatedAt: '2026-12-19T07:31:15.772Z'
 draft: false
 ---
 

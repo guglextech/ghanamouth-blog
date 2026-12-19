@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/drinkingtech-bar-owners-introduce-fines-bans-to-curb-excessive-drinking-during-christmas-festivities/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T15:51:44.000Z'
-updatedAt: '2026-12-19T01:30:41.323Z'
+updatedAt: '2026-12-19T07:31:16.116Z'
 draft: false
 ---
 

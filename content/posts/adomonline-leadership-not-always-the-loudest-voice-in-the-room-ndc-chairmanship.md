@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.adomonline.com/leadership-not-always-the-loudest-voice-in-the-room-ndc-chairmanship-aspirant-opong-fosu/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T19:38:43.000Z'
-updatedAt: '2026-12-19T01:30:41.174Z'
+updatedAt: '2026-12-19T07:31:16.108Z'
 draft: false
 ---
 

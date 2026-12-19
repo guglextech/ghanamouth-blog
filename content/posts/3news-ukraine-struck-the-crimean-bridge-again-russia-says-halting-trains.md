@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/ukraine-strikes-crimea-bridge'
 sourceName: 3News
 publishedAt: '2026-12-18T16:19:23.000Z'
-updatedAt: '2026-12-19T01:30:42.916Z'
+updatedAt: '2026-12-19T07:31:17.474Z'
 draft: false
 ---
 

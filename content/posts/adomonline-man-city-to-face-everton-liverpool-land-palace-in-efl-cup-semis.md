@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/man-city-to-face-everton-liverpool-land-palace-in-efl-cup-semis/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T08:20:20.000Z'
-updatedAt: '2026-12-19T01:30:41.431Z'
+updatedAt: '2026-12-19T07:31:16.129Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/sammy-gyamfi-mourns-ndc-founding-general-secretary-huudu-yahaya/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T13:26:49.000Z'
-updatedAt: '2026-12-19T01:30:41.366Z'
+updatedAt: '2026-12-19T07:31:16.118Z'
 draft: false
 ---
 

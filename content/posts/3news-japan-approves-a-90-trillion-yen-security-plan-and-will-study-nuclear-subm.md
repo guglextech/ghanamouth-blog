@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/japan-90-trillion-yen-security-plan'
 sourceName: 3News
 publishedAt: '2026-12-18T17:54:24.000Z'
-updatedAt: '2026-12-19T01:30:42.906Z'
+updatedAt: '2026-12-19T07:31:17.462Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/ghana-institute-foresters-calls-paramilitary-status-forestry
 sourceName: 3News
 publishedAt: '2026-12-18T17:24:11.000Z'
-updatedAt: '2026-12-19T01:30:42.912Z'
+updatedAt: '2026-12-19T07:31:17.469Z'
 draft: false
 ---
 

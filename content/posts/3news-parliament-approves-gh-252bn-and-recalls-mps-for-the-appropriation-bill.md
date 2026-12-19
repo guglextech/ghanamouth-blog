@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/parliament-approves-252bn-other-obligations'
 sourceName: 3News
 publishedAt: '2026-12-18T17:44:24.000Z'
-updatedAt: '2026-12-19T01:30:42.910Z'
+updatedAt: '2026-12-19T07:31:17.467Z'
 draft: false
 ---
 

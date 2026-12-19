@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/showdown-ii-eddie-hearn-arrives-in-accra-for-matchrooms-second-promotion-in-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T19:22:12.000Z'
-updatedAt: '2026-12-19T01:30:40.671Z'
+updatedAt: '2026-12-19T07:31:15.770Z'
 draft: false
 ---
 

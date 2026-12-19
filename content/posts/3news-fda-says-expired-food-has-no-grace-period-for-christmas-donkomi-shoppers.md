@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/lifestyle/home-living/fda-expired-food-no-grace-period'
 sourceName: 3News
 publishedAt: '2026-12-18T17:50:24.000Z'
-updatedAt: '2026-12-19T01:30:42.908Z'
+updatedAt: '2026-12-19T07:31:17.464Z'
 draft: false
 ---
 

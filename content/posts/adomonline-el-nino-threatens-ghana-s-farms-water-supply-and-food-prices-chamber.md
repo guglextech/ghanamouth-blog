@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T09:18:29.000Z'
-updatedAt: '2026-12-19T01:30:41.422Z'
+updatedAt: '2026-12-19T07:31:16.127Z'
 draft: false
 ---
 

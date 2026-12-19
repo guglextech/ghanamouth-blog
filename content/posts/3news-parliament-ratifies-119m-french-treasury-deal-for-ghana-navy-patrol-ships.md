@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/parliament-navy-patrol-vessels'
 sourceName: 3News
 publishedAt: '2026-12-18T17:01:23.000Z'
-updatedAt: '2026-12-19T01:30:42.914Z'
+updatedAt: '2026-12-19T07:31:17.471Z'
 draft: false
 ---
 
