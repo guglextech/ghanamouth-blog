@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/NACOC grants licenses-675x385.webp'
 sourceUrl: 'https://3news.com/news/nacoc-officers-escort-licensed-cannabis'
 sourceName: 3News
 publishedAt: '2026-12-18T17:05:23.000Z'
-updatedAt: '2026-12-18T22:18:47.456Z'
+updatedAt: '2026-12-19T01:30:42.913Z'
 draft: false
 ---
 

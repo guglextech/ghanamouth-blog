@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/aayalolo-to-receive-over-50-buses-to-ease-congestion/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T10:21:10.000Z'
-updatedAt: '2026-12-18T22:18:45.871Z'
+updatedAt: '2026-12-19T01:30:41.418Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mauvie-the-motivator-fetes-william-willberforce-students/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T15:36:56.000Z'
-updatedAt: '2026-12-18T22:18:45.430Z'
+updatedAt: '2026-12-19T01:30:40.752Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/huudu-yahayas-death-on-eve-of-ndc-congress-full-of-symbolic-meaning-haruna-iddrisu/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T13:59:41.000Z'
-updatedAt: '2026-12-18T22:18:45.860Z'
+updatedAt: '2026-12-19T01:30:41.364Z'
 draft: false
 ---
 

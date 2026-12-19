@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/karaga-npp-accuses-ndc-supporters-of-attacking-assembly-staff-demands-police-probe/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T18:58:09.000Z'
-updatedAt: '2026-12-18T22:18:45.395Z'
+updatedAt: '2026-12-19T01:30:40.674Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/ablakwa-hosts-elba-pan-african-projects'
 sourceName: 3News
 publishedAt: '2026-12-18T18:29:21.000Z'
-updatedAt: '2026-12-18T22:18:47.204Z'
+updatedAt: '2026-12-19T01:30:42.902Z'
 draft: false
 ---
 

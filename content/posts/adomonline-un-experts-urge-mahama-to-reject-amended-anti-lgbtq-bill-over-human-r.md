@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/un-experts-urge-mahama-to-reject-amended-anti-lgbtq-bill-over-human-rights-concerns/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T20:39:23.000Z'
-updatedAt: '2026-12-18T22:18:45.816Z'
+updatedAt: '2026-12-19T01:30:40.961Z'
 draft: false
 ---
 

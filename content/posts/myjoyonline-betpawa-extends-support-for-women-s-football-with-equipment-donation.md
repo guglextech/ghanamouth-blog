@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/betpawa-extends-support-for-womens-football-with-equipment-donation-to-dreamz-ladies-and-jonina-ladies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T17:32:14.000Z'
-updatedAt: '2026-12-18T22:18:45.411Z'
+updatedAt: '2026-12-19T01:30:40.678Z'
 draft: false
 ---
 

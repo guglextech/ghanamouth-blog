@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/barekese-water-treatment-plant-to-shut-down-for-12-hour-maintenance-on-december-21/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T15:04:50.000Z'
-updatedAt: '2026-12-18T22:18:45.500Z'
+updatedAt: '2026-12-19T01:30:40.756Z'
 draft: false
 ---
 

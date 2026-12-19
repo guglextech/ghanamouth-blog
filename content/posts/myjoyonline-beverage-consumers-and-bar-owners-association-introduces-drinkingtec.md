@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/beverage-consumers-and-bar-owners-association-introduces-drinkingtech-to-regulate-alcohol-consumption-this-christmas/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T15:08:38.000Z'
-updatedAt: '2026-12-18T22:18:45.480Z'
+updatedAt: '2026-12-19T01:30:40.755Z'
 draft: false
 ---
 

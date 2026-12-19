@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ecg-announces-power-outage-in-parts-of-ashanti-region-over-technical-fault-at-kaase-substation/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T20:14:21.000Z'
-updatedAt: '2026-12-18T22:18:45.817Z'
+updatedAt: '2026-12-19T01:30:41.074Z'
 draft: false
 ---
 

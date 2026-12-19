@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-17 at 18.18.52-1200x964.w
 sourceUrl: 'https://3news.com/business/energy/kaase-substation-fault-cuts-kumasi-power'
 sourceName: 3News
 publishedAt: '2026-12-18T17:42:24.000Z'
-updatedAt: '2026-12-18T22:18:47.455Z'
+updatedAt: '2026-12-19T01:30:42.911Z'
 draft: false
 ---
 

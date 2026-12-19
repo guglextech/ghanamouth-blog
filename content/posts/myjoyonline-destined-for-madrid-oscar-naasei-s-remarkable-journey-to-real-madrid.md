@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/destined-for-madrid-oscar-naaseis-remarkable-journey-to-real-madrid/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T19:40:09.000Z'
-updatedAt: '2026-12-18T22:18:45.392Z'
+updatedAt: '2026-12-19T01:30:40.671Z'
 draft: false
 ---
 

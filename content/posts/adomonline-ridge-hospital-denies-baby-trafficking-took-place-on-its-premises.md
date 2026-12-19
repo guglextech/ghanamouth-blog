@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ridge-hospital-denies-baby-trafficking-took-place-on-its-premises/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T20:57:16.000Z'
-updatedAt: '2026-12-18T22:18:45.816Z'
+updatedAt: '2026-12-19T01:30:40.961Z'
 draft: false
 ---
 

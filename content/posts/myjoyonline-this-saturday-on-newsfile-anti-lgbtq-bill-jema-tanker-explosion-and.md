@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/this-saturday-on-newsfile-anti-lgbtq-bill-jema-tanker-explosion-and-mtn-outage/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T20:54:42.000Z'
-updatedAt: '2026-12-18T22:18:45.386Z'
+updatedAt: '2026-12-19T01:30:40.620Z'
 draft: false
 ---
 

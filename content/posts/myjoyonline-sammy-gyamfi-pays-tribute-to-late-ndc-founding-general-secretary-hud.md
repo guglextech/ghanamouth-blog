@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sammy-gyamfi-pays-tribute-to-late-ndc-founding-general-secretary-hudu-yahaya/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T14:37:15.000Z'
-updatedAt: '2026-12-18T22:18:45.502Z'
+updatedAt: '2026-12-19T01:30:40.758Z'
 draft: false
 ---
 

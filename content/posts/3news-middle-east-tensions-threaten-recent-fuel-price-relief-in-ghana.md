@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/energy/middle-east-tensions-threaten-recent-fuel-price-relief
 sourceName: 3News
 publishedAt: '2026-12-18T18:18:20.000Z'
-updatedAt: '2026-12-18T22:18:47.205Z'
+updatedAt: '2026-12-19T01:30:42.903Z'
 draft: false
 ---
 

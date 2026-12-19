@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/marriage-does-not-make-an-irresponsible-man-responsible-noeili-e-a-yehoussi/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T15:48:26.000Z'
-updatedAt: '2026-12-18T22:18:45.422Z'
+updatedAt: '2026-12-19T01:30:40.694Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/foreign-affairs-ministry-seeks-public-help-to-locate-families-of-three-ghanaians/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T20:35:00.000Z'
-updatedAt: '2026-12-18T22:18:45.817Z'
+updatedAt: '2026-12-19T01:30:40.962Z'
 draft: false
 ---
 

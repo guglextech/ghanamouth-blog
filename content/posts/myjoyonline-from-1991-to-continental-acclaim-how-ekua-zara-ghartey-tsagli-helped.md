@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/from-1991-to-continental-acclaim-how-ekua-zara-ghartey-tsagli-helped-define-five-star-hospitality-in-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T16:17:47.000Z'
-updatedAt: '2026-12-18T22:18:45.413Z'
+updatedAt: '2026-12-19T01:30:40.680Z'
 draft: false
 ---
 

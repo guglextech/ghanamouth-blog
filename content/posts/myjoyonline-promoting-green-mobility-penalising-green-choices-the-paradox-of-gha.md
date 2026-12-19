@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/promoting-green-mobility-penalising-green-choices-the-paradox-of-ghanas-vehicle-import-duty-regime/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T19:03:59.000Z'
-updatedAt: '2026-12-18T22:18:45.394Z'
+updatedAt: '2026-12-19T01:30:40.673Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/deputy-ashanti-regional-npp-secretary-appeals-partys-youth
 sourceName: 3News
 publishedAt: '2026-12-18T18:03:09.000Z'
-updatedAt: '2026-12-18T22:18:47.205Z'
+updatedAt: '2026-12-19T01:30:42.903Z'
 draft: false
 ---
 

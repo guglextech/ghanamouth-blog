@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/leadership-is-not-always-the-loudest-voice-in-the-room-ndc-chairmanship-aspirant-opong-fosu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T18:09:57.000Z'
-updatedAt: '2026-12-18T22:18:45.399Z'
+updatedAt: '2026-12-19T01:30:40.675Z'
 draft: false
 ---
 

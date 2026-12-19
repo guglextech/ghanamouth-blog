@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-can-explain-ob-amponsah-returns-to-bukom-for-third-comedy-special/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T20:42:15.000Z'
-updatedAt: '2026-12-18T22:18:45.388Z'
+updatedAt: '2026-12-19T01:30:40.624Z'
 draft: false
 ---
 

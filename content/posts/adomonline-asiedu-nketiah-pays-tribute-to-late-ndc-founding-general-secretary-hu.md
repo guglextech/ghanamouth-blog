@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/asiedu-nketiah-pays-tribute-to-late-ndc-founding-general-secretary-huudu-yahaya/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T16:15:30.000Z'
-updatedAt: '2026-12-18T22:18:45.851Z'
+updatedAt: '2026-12-19T01:30:41.293Z'
 draft: false
 ---
 

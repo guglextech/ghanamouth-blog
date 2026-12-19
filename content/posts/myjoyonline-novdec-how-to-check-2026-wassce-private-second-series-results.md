@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/novdec-how-to-check-2026-wassce-private-second-series-results/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T19:55:12.000Z'
-updatedAt: '2026-12-18T22:18:45.391Z'
+updatedAt: '2026-12-19T01:30:40.670Z'
 draft: false
 ---
 

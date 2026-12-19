@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/equatorial-guineas-baltasar-engonga-released-from-prison-after-eight-year-embezzlement-sentence/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T18:33:40.000Z'
-updatedAt: '2026-12-18T22:18:45.819Z'
+updatedAt: '2026-12-19T01:30:41.235Z'
 draft: false
 ---
 

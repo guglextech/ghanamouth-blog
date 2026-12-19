@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/two-young-men-killed-in-road-crash-at-obuasi/'
 sourceName: AdomOnline
 publishedAt: '2026-12-18T10:39:46.000Z'
-updatedAt: '2026-12-18T22:18:45.870Z'
+updatedAt: '2026-12-19T01:30:41.417Z'
 draft: false
 ---
 

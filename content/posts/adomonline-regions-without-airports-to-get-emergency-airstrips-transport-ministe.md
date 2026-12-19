@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/regions-without-airports-to-get-emergency-airstrips-transport-minister/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T15:51:58.000Z'
-updatedAt: '2026-12-18T22:18:45.852Z'
+updatedAt: '2026-12-19T01:30:41.294Z'
 draft: false
 ---
 

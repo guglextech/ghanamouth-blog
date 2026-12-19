@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/deputy-foreign-affairs-minister-icrc-discuss-humanitarian-cooperation-and-regional-security/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T19:17:03.000Z'
-updatedAt: '2026-12-18T22:18:45.393Z'
+updatedAt: '2026-12-19T01:30:40.672Z'
 draft: false
 ---
 

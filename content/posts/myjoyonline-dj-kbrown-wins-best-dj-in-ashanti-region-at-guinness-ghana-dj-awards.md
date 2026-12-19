@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dj-kbrown-wins-best-dj-in-ashanti-region-at-guinness-ghana-dj-awards-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T16:16:42.000Z'
-updatedAt: '2026-12-18T22:18:45.419Z'
+updatedAt: '2026-12-19T01:30:40.681Z'
 draft: false
 ---
 

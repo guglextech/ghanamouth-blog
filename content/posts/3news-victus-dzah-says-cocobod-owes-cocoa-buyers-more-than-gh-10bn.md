@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/agribusiness/cocobod-owes-cocoa-buyers-over-ghc10bn'
 sourceName: 3News
 publishedAt: '2026-12-18T17:40:02.000Z'
-updatedAt: '2026-12-18T22:18:47.455Z'
+updatedAt: '2026-12-19T01:30:42.912Z'
 draft: false
 ---
 

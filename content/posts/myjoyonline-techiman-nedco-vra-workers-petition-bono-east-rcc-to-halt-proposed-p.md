@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/techiman-nedco-vra-workers-petition-bono-east-rcc-to-halt-proposed-power-distribution-privatisation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T17:18:42.000Z'
-updatedAt: '2026-12-18T22:18:45.412Z'
+updatedAt: '2026-12-19T01:30:40.679Z'
 draft: false
 ---
 

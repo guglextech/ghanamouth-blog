@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/parliament-approves-e33m-facility-to-equip-seven-hospitals/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T17:44:23.000Z'
-updatedAt: '2026-12-18T22:18:45.821Z'
+updatedAt: '2026-12-19T01:30:41.273Z'
 draft: false
 ---
 

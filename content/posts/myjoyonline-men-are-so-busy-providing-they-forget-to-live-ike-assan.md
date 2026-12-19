@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/men-are-so-busy-providing-they-forget-to-live-ike-assan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T15:54:42.000Z'
-updatedAt: '2026-12-18T22:18:45.422Z'
+updatedAt: '2026-12-19T01:30:40.694Z'
 draft: false
 ---
 

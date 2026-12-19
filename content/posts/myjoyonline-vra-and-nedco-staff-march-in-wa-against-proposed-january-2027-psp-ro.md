@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vra-and-nedco-staff-march-in-wa-against-proposed-january-2027-psp-rollout/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T20:25:32.000Z'
-updatedAt: '2026-12-18T22:18:45.390Z'
+updatedAt: '2026-12-19T01:30:40.666Z'
 draft: false
 ---
 

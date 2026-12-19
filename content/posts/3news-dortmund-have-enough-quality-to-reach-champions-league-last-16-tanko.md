@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/sports/dortmund-enough-quality-reach-champions-league-last-16
 sourceName: 3News
 publishedAt: '2026-12-18T21:47:22.000Z'
-updatedAt: '2026-12-18T22:18:47.201Z'
+updatedAt: '2026-12-19T01:30:42.892Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ahafo-and-bono-vra-nedco-staff-demand-stakeholder-consultation-on-governments-psp-plan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T20:41:39.000Z'
-updatedAt: '2026-12-18T22:18:45.389Z'
+updatedAt: '2026-12-19T01:30:40.665Z'
 draft: false
 ---
 

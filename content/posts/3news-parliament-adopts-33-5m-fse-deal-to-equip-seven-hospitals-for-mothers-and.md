@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Salaga hospital neonatal ward-800x414.webp'
 sourceUrl: 'https://3news.com/news/health/parliament-medical-equipment-seven-hospitals'
 sourceName: 3News
 publishedAt: '2026-12-18T16:57:23.000Z'
-updatedAt: '2026-12-18T22:18:47.458Z'
+updatedAt: '2026-12-19T01:30:42.915Z'
 draft: false
 ---
 

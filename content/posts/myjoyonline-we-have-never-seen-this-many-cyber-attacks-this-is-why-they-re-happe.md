@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T20:11:10.000Z'
-updatedAt: '2026-12-18T22:18:45.390Z'
+updatedAt: '2026-12-19T01:30:40.668Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/former-ndc-general-secretary-huudu-yahaya-reported-dead/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T12:08:49.000Z'
-updatedAt: '2026-12-18T22:18:45.863Z'
+updatedAt: '2026-12-19T01:30:41.414Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ndc-chairmanship-race-nii-armah-ashietey-predicts-60
 sourceName: 3News
 publishedAt: '2026-12-18T16:40:49.000Z'
-updatedAt: '2026-12-18T22:18:47.459Z'
+updatedAt: '2026-12-19T01:30:42.915Z'
 draft: false
 ---
 

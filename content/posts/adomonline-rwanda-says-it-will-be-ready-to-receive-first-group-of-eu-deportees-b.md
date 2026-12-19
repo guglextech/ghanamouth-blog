@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/rwanda-says-it-will-be-ready-to-receive-first-group-of-eu-deportees-by-mid-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T12:16:01.000Z'
-updatedAt: '2026-12-18T22:18:45.863Z'
+updatedAt: '2026-12-19T01:30:41.414Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/aywf-and-manhat-sign-agreement-to-expand-young-water-innovators-programme-across-africa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T17:36:35.000Z'
-updatedAt: '2026-12-18T22:18:45.411Z'
+updatedAt: '2026-12-19T01:30:40.678Z'
 draft: false
 ---
 

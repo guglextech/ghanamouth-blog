@@ -16,7 +16,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/ghana-flag.jpg'
 sourceUrl: 'https://www.myjoyonline.com/the-basel-iii-paradox-safer-banks-weaker-economy/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T17:51:38.000Z'
-updatedAt: '2026-12-18T22:18:45.401Z'
+updatedAt: '2026-12-19T01:30:40.677Z'
 draft: false
 ---
 

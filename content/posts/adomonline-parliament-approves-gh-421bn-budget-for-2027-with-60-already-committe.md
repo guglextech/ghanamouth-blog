@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/parliament-approves-gh%e2%82%b5421bn-budget-for-2027-with-60-already-committed/
 sourceName: AdomOnline
 publishedAt: '2026-12-18T20:10:04.000Z'
-updatedAt: '2026-12-18T22:18:45.818Z'
+updatedAt: '2026-12-19T01:30:41.172Z'
 draft: false
 ---
 

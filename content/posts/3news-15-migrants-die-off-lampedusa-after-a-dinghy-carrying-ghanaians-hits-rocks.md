@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/migrants-dead-dinghy-italy'
 sourceName: 3News
 publishedAt: '2026-12-18T16:15:23.000Z'
-updatedAt: '2026-12-18T22:18:47.460Z'
+updatedAt: '2026-12-19T01:30:42.917Z'
 draft: false
 ---
 

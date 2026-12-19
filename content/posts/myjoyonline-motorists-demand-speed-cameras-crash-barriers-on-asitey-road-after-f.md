@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/motorists-demand-speed-cameras-crash-barriers-on-asitey-road-after-fatal-accident/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-18T17:18:22.000Z'
-updatedAt: '2026-12-18T22:18:45.413Z'
+updatedAt: '2026-12-19T01:30:40.680Z'
 draft: false
 ---
 
