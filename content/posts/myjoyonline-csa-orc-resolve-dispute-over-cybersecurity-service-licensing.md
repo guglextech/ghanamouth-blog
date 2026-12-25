@@ -1,0 +1,43 @@
+---
+title: 'CSA, ORC resolve dispute over cybersecurity service licensing'
+description: >-
+  The Cyber Security Authority (CSA) and the Office of the Registrar of
+  Companies (ORC) have resolved regulatory issues concerning licensing
+  requirements for companies providing cybersecurity services. The two
+  institutions say the resolution follows constructive engagements to clarify
+  concerns surrounding licence fees and associated administrative requirements.
+  In a joint statement, the CSA and ORC said discussions […]
+slug: myjoyonline-csa-orc-resolve-dispute-over-cybersecurity-service-licensing
+category: news
+tags:
+  - ghana
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: >-
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-3.44.23-PM.jpeg
+sourceUrl: >-
+  https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-24T15:55:40.000Z'
+updatedAt: '2026-12-25T01:52:49.526Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/). Full feed content with attribution.
+The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity services.
+
+The two institutions say the resolution follows constructive engagements to clarify concerns surrounding licence fees and associated administrative requirements.
+
+In a joint statement, the CSA and ORC said discussions between the parties had satisfactorily addressed the regulatory concerns, reaffirming their commitment to supporting Ghana’s cybersecurity regulatory framework.
+
+The Cyber Security Authority also reiterated that its mandate extends beyond enforcing compliance to helping organisations understand and meet their regulatory obligations.
+
+It said it remains committed to building a secure, resilient and trusted digital ecosystem through effective regulation, responsible industry participation and strong enforcement of the country’s cybersecurity laws.
+
+The resolution is expected to provide greater clarity for businesses operating in Ghana’s cybersecurity services industry regarding their licensing and administrative obligations.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-3.44.23-PM.jpeg)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)

@@ -1,0 +1,121 @@
+---
+title: 'Why GNPC Explorco must drill at Chegu , even if TUA-1X finds nothing'
+description: >-
+  In Chegu, in the Mion District, the question is no longer whether oil and gas
+  might lie under the Voltaian Basin. The question is whether Ghana has the
+  courage to find out. GNPC Explorco is preparing to drill the TUA-1X
+  exploratory well at Chegu. It will be the first exploratory well in the basin
+  in about 50 years. Last week, Explorco said it had completed all land access
+  requirements for the well site. That fact alone tells us how long the North
+  has waited. Let us be honest from the start: this well may find nothing. GNPC
+  management has said plainly that moving towards drilling is not confirmation
+  that oil or gas has been found. Exploration is risky everywhere in the world,
+  and most exploratory wells do not become producing fields.
+slug: myjoyonline-why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing
+category: news
+tags:
+  - world
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: >-
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-18.37.22-1024x683.jpeg
+sourceUrl: >-
+  https://www.myjoyonline.com/why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-23T18:49:37.000Z'
+updatedAt: '2026-12-24T04:15:52.616Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing/). Full feed content with attribution.
+In Chegu, in the Mion District, the question is no longer whether oil and gas might lie under the Voltaian Basin. The question is whether Ghana has the courage to find out.
+
+GNPC Explorco is preparing to drill the TUA-1X exploratory well at Chegu. It will be the first exploratory well in the basin in about 50 years. Last week, Explorco said it had completed all land access requirements for the well site. That fact alone tells us how long the North has waited.
+
+Let us be honest from the start: this well may find nothing. GNPC management has said plainly that moving towards drilling is not confirmation that oil or gas has been found. Exploration is risky everywhere in the world, and most exploratory wells do not become producing fields.
+
+That is not a reason to stop. It is the reason to drill.
+
+- You cannot prove a basin without drilling it
+The Voltaian Basin covers about 103,600 square kilometres, roughly 40 per cent of Ghana’s land area. Yet the last exploratory well drilled there was Shell’s Premuase-1, in the 1970s.
+
+One well in a basin that size is not a verdict. It is barely a beginning.
+
+Since 2005, GNPC has completed a gravity survey of the whole basin, collected more than 6,000 line-km of 2D seismic data and taken 1,539 soil and rock samples. It reports bitumen shows and two confirmed natural oil seepages, which it describes as signs of an active petroleum system.
+
+Seismic data is like an ultrasound. It can suggest where to look. Only drilling can confirm what is really there. TUA-1X is not a gamble on a rumour. It is the next logical step after more than 20 years of structured work.
+
+- Ghana cannot depend on three ageing offshore fields forever
+Ghana’s oil production has been falling. It dropped from a peak of 71.44 million barrels in 2019 to 48.25 million barrels in 2024. GNPC’s Chief Executive, Kwame Ntow Amoah, has warned that relying on Jubilee, TEN and Sankofa alone is too risky.
+
+Every year without a new discovery makes Ghana more dependent on maturing fields. A country that does not explore is a country that is planning to decline.
+
+Chegu gives Ghana a second frontier, onshore and under Ghanaian leadership. If it works, it diversifies our production. If it does not, it still tells us where not to spend the next cedi.
+
+- A dry well is still valuable
+This is the point many people miss.
+
+Even if TUA-1X is dry, Ghana will gain something no seismic line can give: real rock, real pressure data, real fluid samples and a real calibration of the basin. Mr Amoah has said the knowledge and capabilities built through the project will endure whatever the drilling outcome.
+
+That knowledge will de-risk the next well, whether it is drilled by Explorco or by other operators already planning wells in the basin, such as Menxons and Bay Veritas. It will tell investors the basin has been tested properly, not just talked about. In frontier exploration, information is the first product. Oil, if it comes, is the second.
+
+To refuse to drill because the well might be dry is like refusing to go to hospital because the test might be negative. The test is how you find out.
+
+- This is about Ghanaian operatorship, not just oil
+Offshore, GNPC has mostly participated as a minority partner. In the Voltaian Basin, Explorco intends to act as operator. One analyst has noted that, in a successful Voltaian operation, Ghana would be the major shareholder for the first time in a significant oil project, so the returns to the national purse could be substantial.
+
+The programme is also building Ghanaian expertise in onshore operations, including logistics, engineering support, environmental management and project execution. Those skills do not disappear if one well is dry. They stay in Ghana.
+
+- The North cannot wait another 50 years
+I am writing this as a freelancer from the North, not from Accra. I have listened to the people of Chegu and to voices across the North. They are hopeful, and they are ready to support GNPC Explorco and its partners to succeed.
+
+That hope is not naive. The North has watched Ghana’s oil story from a distance for years. Jubilee brought jobs, roads, contracts and attention to the Western Region. The North got studies and promises.
+
+The 13.5-kilometre access road to the Chegu site, the rig pad, the base camp and the local hiring that comes with them are not small things in Mion. They are the first time the petroleum economy has physically arrived in our district.
+
+Even before any production, exploration brings surveyors, drivers, caterers, welders, security staff and small businesses. It gives young people a reason to stay and learn a trade.
+
+If we tell the North to wait again until someone else takes the risk, we are telling a whole region that its future is not worth testing.
+
+- Explorco is doing what a national oil company is meant to do
+Private companies rarely drill a frontier basin first. The risk is high and the payback is far away. That is exactly why national oil companies exist.
+
+Mr Amoah has said GNPC is again taking the lead in de-risking a frontier area where investor interest has historically been limited, as it did offshore decades ago. That is the mandate. A national oil company that only chases safe, proven fields is not exploring. Chegu is the test of whether Ghana still believes in exploration.
+
+- Drilling is not a blank cheque: what ACEP’s questions tell us
+Supporting the well is not the same as trusting every decision that led to it. The Africa Centre for Energy Policy (ACEP), one of Ghana’s most consistent petroleum watchdogs, has been blunt about GNPC’s record.
+
+ACEP’s petroleum lead, Kodzo Yaotse, has pointed out that GNPC spent over US$150 million gathering 2D seismic data for the basin, against an original plan of US$60 million for both data collection and drilling, and still had not drilled “a single well”. In late 2025 he added that confidence had waned and that the drilling timeline kept shifting.
+
+The record gives ACEP a point. Drilling was first promised for 2025, then the first quarter of 2026, then the third quarter. Today the plan is to have a rig on site by the end of this year.
+
+But read ACEP’s criticism carefully. As we read it, the complaint is about spending years and millions on data without ever testing it, not about the idea of drilling. The answer to “you took too long and spent too much” cannot be “so let us stop”. It has to be: drill now, and drill transparently.
+
+Other voices urge caution on expectations. The Africa Sustainable Energy Centre (ASEC) says commercial production from the basin is not feasible before 2033–2036, so it cannot solve today’s fiscal pressure. It has also raised concerns over US$488.8 million of Explorco lifting proceeds that it says were not paid into the Petroleum Holding Fund. GNPC argues those proceeds do not fall under the revenues required to be paid into that fund. Nobody should promise the North an oil boom next year. Chegu is about knowledge first, and the discipline to handle it properly.
+
+What success should mean
+Success at Chegu does not only mean oil. Success means:
+
+A well drilled safely, with proper environmental controls
+A published budget for the well, with actual costs reported against it
+A clear, honest timeline, with delays explained in public
+Data shared transparently with the Petroleum Commission and the public
+Testing and data collection planned while the rig is on site, because going back later costs more, a point ACEP has made about the Afina well
+Local people employed through official channels, not exploited by middlemen selling fake “oil jobs”
+Chiefs, farmers and families consulted before, during and after drilling
+A clear plan for the next well, whether TUA-1X is dry or not
+If TUA-1X finds commercial oil, Ghana will celebrate. If it finds only shows, Ghana will learn and drill smarter. If it finds nothing, Ghana will have finally answered a 50-year-old question with evidence, not speculation.
+
+That is why GNPC Explorco must drill at Chegu. Not because discovery is guaranteed, but because not knowing is more expensive.
+
+The North has waited long enough. Let us drill, let us learn, and let us decide our future on facts, not fear.
+
+By: Salifu Haruna
+Freelance Writer,
+[salifuharun@ymail.com](mailto:salifuharun@ymail.com)
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-18.37.22-1024x683.jpeg)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/why-gnpc-explorco-must-drill-at-chegu-even-if-tua-1x-finds-nothing/)

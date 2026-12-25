@@ -1,0 +1,60 @@
+---
+title: 'Ekitike, Bradley recovery ‘slower than expected’ – Iraola'
+description: >-
+  Andoni Iraola says the return of Hugo Ekitike and Conor Bradley after injury
+  is going “slower than expected”. Northern Ireland full-back Bradley, 23, has
+  been ruled out since January with a knee injury, but is expected to return to
+  training next month. Ekitike ruptured his right Achilles tendon in April, but
+  the 24-year-old’s comeback could […]
+slug: adomonline-ekitike-bradley-recovery-slower-than-expected-iraola
+category: news
+tags:
+  - ghana
+  - wire
+  - adomonline
+author: AdomOnline via GhanaMouth
+cover: >-
+  https://www.adomonline.com/wp-content/uploads/2026/12/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg
+sourceUrl: >-
+  https://www.adomonline.com/ekitike-bradley-recovery-slower-than-expected-iraola/
+sourceName: AdomOnline
+publishedAt: '2026-12-24T02:43:24.000Z'
+updatedAt: '2026-12-24T04:15:54.209Z'
+draft: false
+---
+
+> Via [AdomOnline](https://www.adomonline.com/ekitike-bradley-recovery-slower-than-expected-iraola/). Full feed content with attribution.
+Andoni Iraola says the return of Hugo Ekitike and Conor Bradley after injury is going “slower than expected”.
+
+Northern Ireland full-back Bradley, 23, has been ruled out since January with a knee injury, but is expected to return to training next month.
+
+Ekitike ruptured his right Achilles tendon in April, but the 24-year-old’s comeback could be in February at the earliest – and rule him out of the final two rounds of Champions League fixtures next month against Inter Milan and Lens.
+
+Iraola said of the French forward: “[It’s going] slower than we expected but not a lot. Our aim was to have him for the final two Champions League games – that’s why we put him in the squad.
+
+“Right now, if you ask me, I think it will be difficult because he hasn’t started training with us. It’s one thing to start training, another to perform at the level the competition requires.”
+
+On Bradley, the Reds boss added. “It’s gone a bit slower than we expected with Conor. Nothing wrong; the knee is fine. With getting into the rhythm of the team, he’s had some hamstring issues, which is normal after so much time out.
+
+“The aim is that he does normal training with no limitations from the beginning of January. Then he will go through the same process as Giovanni [Leoni], who is probably two or three weeks ahead of Conor.”
+
+**Leoni “not far” from getting his first minutes**
+
+Iraola, though, was hopeful Italian centre-back Leoni could make his return over the festive period.
+
+The 20-year-old suffered an ACL tear on his debut for Liverpool in September 2025 after signing from Serie A side Parma for a fee of £26m plus add-ons.
+
+With Ronald Araujo suspended for the 26 December visit to Hull City and fellow defender Virgil van Dijk a doubt with a knee injury, Leoni could be in contention to figure against the Tigers, who are five points behind fourth-placed Liverpool.
+
+Iraola added: “He (Leoni) has gone through all the processes and has already played three times for the under-21s – 45, 60 and 90 minutes the other day for the first time.
+
+“Now it’s about choosing the right moment to get his first minutes. I think he’s not far and it’s a decision we have to make, but I think in this period, he will have his first minutes.”
+
+Skipper Van Dijk has missed Liverpool’s last four games and last played in the defeat by Chelsea on December 5.
+
+The Dutchman missed training on Tuesday and Wednesday, but Iraola said there was still time to assess the 35-year-old’s situation before the Hull encounter.
+
+
+![](https://www.adomonline.com/wp-content/uploads/2026/12/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg)
+**Source:** [AdomOnline](https://www.adomonline.com/ekitike-bradley-recovery-slower-than-expected-iraola/)
+[Read on AdomOnline](https://www.adomonline.com/ekitike-bradley-recovery-slower-than-expected-iraola/)
