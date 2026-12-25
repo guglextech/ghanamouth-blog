@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/peace-council-urges-calm-in-bunkpurugu-amid-renewed-tensions/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:40:56.000Z'
-updatedAt: '2026-12-25T08:39:22.329Z'
+updatedAt: '2026-12-25T17:34:02.504Z'
 draft: false
 ---
 

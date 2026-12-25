@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/six-killed-after-lightning-strikes-soccer-game-in-south-africa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T04:31:00.000Z'
-updatedAt: '2026-12-25T08:37:17.311Z'
+updatedAt: '2026-12-25T17:32:01.970Z'
 draft: false
 ---
 

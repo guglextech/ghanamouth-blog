@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/tv3-christmas-films-2026-1200x629.webp'
 sourceUrl: 'https://3news.com/showbiz/movies/tv3-christmas-films-2026'
 sourceName: 3News
 publishedAt: '2026-12-25T08:04:20.000Z'
-updatedAt: '2026-12-25T08:39:23.886Z'
+updatedAt: '2026-12-25T17:34:06.318Z'
 draft: false
 ---
 

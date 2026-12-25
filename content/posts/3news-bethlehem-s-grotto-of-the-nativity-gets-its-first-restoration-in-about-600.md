@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/grotto-nativity-silver-star-2016-1200x800.webp'
 sourceUrl: 'https://3news.com/news/world/bethlehem-nativity-grotto-restoration-600-years'
 sourceName: 3News
 publishedAt: '2026-12-25T08:07:20.000Z'
-updatedAt: '2026-12-25T08:39:23.885Z'
+updatedAt: '2026-12-25T17:34:06.317Z'
 draft: false
 ---
 

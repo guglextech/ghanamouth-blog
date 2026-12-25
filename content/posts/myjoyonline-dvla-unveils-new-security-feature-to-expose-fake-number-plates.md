@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dvla-unveils-new-security-feature-to-expose-fake-number-plates/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T04:59:00.000Z'
-updatedAt: '2026-12-25T08:37:17.310Z'
+updatedAt: '2026-12-25T17:32:01.969Z'
 draft: false
 ---
 

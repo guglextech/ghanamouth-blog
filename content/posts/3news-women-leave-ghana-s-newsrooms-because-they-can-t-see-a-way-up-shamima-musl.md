@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/shamima-muslim-government-pr-awards-1200x675.web
 sourceUrl: 'https://3news.com/news/shamima-muslim-women-leave-newsrooms'
 sourceName: 3News
 publishedAt: '2026-12-25T08:02:20.000Z'
-updatedAt: '2026-12-25T08:39:23.887Z'
+updatedAt: '2026-12-25T17:34:06.319Z'
 draft: false
 ---
 

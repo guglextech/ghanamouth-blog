@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-vehicle-number-plates-meet-international-standards-dvla-ceo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T03:55:00.000Z'
-updatedAt: '2026-12-25T08:37:17.313Z'
+updatedAt: '2026-12-25T17:32:01.971Z'
 draft: false
 ---
 

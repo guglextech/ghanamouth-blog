@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/service-excellence-critical-to-ghanas-global-competitiveness-chief-of-staff/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T05:32:00.000Z'
-updatedAt: '2026-12-25T08:37:17.306Z'
+updatedAt: '2026-12-25T17:32:01.968Z'
 draft: false
 ---
 

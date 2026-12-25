@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-judge-blocks-trump-policy-that-removed-migrant-detainees-location-data/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T03:29:00.000Z'
-updatedAt: '2026-12-25T08:37:17.314Z'
+updatedAt: '2026-12-25T17:32:01.972Z'
 draft: false
 ---
 

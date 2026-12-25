@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/importers-free-days-weekends-holidays-freight-forwarders
 sourceName: 3News
 publishedAt: '2026-12-25T08:06:20.000Z'
-updatedAt: '2026-12-25T08:39:23.885Z'
+updatedAt: '2026-12-25T17:34:06.318Z'
 draft: false
 ---
 

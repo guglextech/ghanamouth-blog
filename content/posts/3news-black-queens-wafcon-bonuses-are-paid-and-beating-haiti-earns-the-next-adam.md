@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Ghana Black Queens-1200x615.webp'
 sourceUrl: 'https://3news.com/sports/football/black-queens-wafcon-bonuses-paid-haiti'
 sourceName: 3News
 publishedAt: '2026-12-25T08:03:20.000Z'
-updatedAt: '2026-12-25T08:39:23.887Z'
+updatedAt: '2026-12-25T17:34:06.319Z'
 draft: false
 ---
 

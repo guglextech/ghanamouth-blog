@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/nana-aba-appiah-amfo-2020-1200x750.webp'
 sourceUrl: 'https://3news.com/news/news-cards-misinformation-nana-aba-appiah-amfo'
 sourceName: 3News
 publishedAt: '2026-12-25T08:08:20.000Z'
-updatedAt: '2026-12-25T08:39:23.884Z'
+updatedAt: '2026-12-25T17:34:06.317Z'
 draft: false
 ---
 

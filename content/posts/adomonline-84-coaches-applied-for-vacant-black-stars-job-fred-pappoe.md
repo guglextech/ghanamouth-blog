@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/84-coaches-applied-for-vacant-black-stars-job-fred-pappoe/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T08:10:31.000Z'
-updatedAt: '2026-12-25T08:39:22.318Z'
+updatedAt: '2026-12-25T17:34:02.497Z'
 draft: false
 ---
 

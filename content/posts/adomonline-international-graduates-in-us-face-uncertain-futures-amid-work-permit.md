@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/international-graduates-in-us-face-uncertain-futures-amid-work-permit-delays/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:43:30.000Z'
-updatedAt: '2026-12-25T08:39:22.328Z'
+updatedAt: '2026-12-25T17:34:02.504Z'
 draft: false
 ---
 

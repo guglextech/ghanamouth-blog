@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/sinach-johannesburg-2016-704x541.webp'
 sourceUrl: 'https://3news.com/showbiz/celebrities/sinach-twin-boys-zac-zar'
 sourceName: 3News
 publishedAt: '2026-12-25T08:09:20.000Z'
-updatedAt: '2026-12-25T08:39:23.884Z'
+updatedAt: '2026-12-25T17:34:06.316Z'
 draft: false
 ---
 

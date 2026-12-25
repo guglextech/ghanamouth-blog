@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/stonebwoy-bhim-festival-2026-1200x630.webp'
 sourceUrl: 'https://3news.com/showbiz/music/bhim-festival-2026-stonebwoy-christmas-morning'
 sourceName: 3News
 publishedAt: '2026-12-25T08:05:20.000Z'
-updatedAt: '2026-12-25T08:39:23.886Z'
+updatedAt: '2026-12-25T17:34:06.318Z'
 draft: false
 ---
 

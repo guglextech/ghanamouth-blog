@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/telecel-foundation-transforms-kumasi-south-hospitals-mother-and-baby-unit/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T05:43:00.000Z'
-updatedAt: '2026-12-25T08:37:17.303Z'
+updatedAt: '2026-12-25T17:32:01.968Z'
 draft: false
 ---
 

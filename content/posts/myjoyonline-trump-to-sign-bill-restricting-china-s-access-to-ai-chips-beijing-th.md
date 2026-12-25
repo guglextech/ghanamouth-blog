@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T03:07:00.000Z'
-updatedAt: '2026-12-25T08:37:17.314Z'
+updatedAt: '2026-12-25T17:32:01.973Z'
 draft: false
 ---
 

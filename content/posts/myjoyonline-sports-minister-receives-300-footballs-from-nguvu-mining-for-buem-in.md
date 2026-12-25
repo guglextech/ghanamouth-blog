@@ -1,0 +1,60 @@
+---
+title: Sports Minister receives 300 footballs from Nguvu Mining for Buem initiative
+description: >-
+  The donation, which forms part of the company's corporate social
+  responsibility (CSR) programme, is aimed at strengthening grassroots football,
+  promoting sporting participation among young people and creating opportunities
+  for emerging talents to develop their abilities through sports.
+slug: >-
+  myjoyonline-sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-in
+category: sports
+tags:
+  - ghana-sports
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: >-
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-14.55.51-1024x768.jpeg
+sourceUrl: >-
+  https://www.myjoyonline.com/sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-initiative/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-25T16:05:01.000Z'
+updatedAt: '2026-12-25T17:32:01.952Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-initiative/). Full feed content with attribution.
+Nguvu Mining Limited has reaffirmed its commitment to the development of sports in Ghana with the donation of 300 footballs to the Minister for Sports and Recreation, Hon. Kofi Adams, to support his grassroots sports development initiative in the Buem Constituency.
+
+The donation, which forms part of the company’s corporate social responsibility (CSR) programme, is aimed at strengthening grassroots football, promoting sporting participation among young people and creating opportunities for emerging talents to develop their abilities through sports.
+
+The presentation ceremony, held in Accra, was led by the company’s Chief Executive Officer, Angela Attieh, and attended by CEO of Danny List Foundation, as she reiterated Nguvu Mining Limited’s determination to contribute meaningfully to the growth of sports in Ghana.
+
+The latest gesture represents another significant step in the company’s growing involvement in football development, particularly at the grassroots level, where access to basic sporting equipment remains an important factor in encouraging participation and nurturing young talents.
+
+The 300 footballs are expected to support the Sports Minister’s initiative in the Buem Constituency by providing essential equipment to individuals, groups and communities interested in football and other sporting activities.
+
+Receiving the items, the Minister for Sports and Recreation, Hon. Kofi Adams, expressed his excitement and appreciation to Nguvu Mining Limited for the timely intervention, describing the donation as an important contribution towards efforts to promote sports development within the constituency.
+
+According to the Minister, the footballs would go a long way in supporting sporting activities and benefiting several groups across the Buem Constituency.
+
+He noted that access to basic sporting equipment was essential to encouraging young people to participate in organized sports, particularly football, which continues to enjoy widespread popularity among Ghanaian communities.
+
+Hon. Kofi Adams also commended the management of Nguvu Mining Limited for recognising the importance of grassroots sports development and responding positively to initiatives designed to create opportunities for young people.
+
+He further called on other corporate organisations, businesses and private-sector institutions to emulate the company’s example by investing in sports development.
+
+The Minister’s appeal highlights the important role corporate Ghana can play in complementing government efforts to develop sports infrastructure, provide equipment and create an enabling environment for young athletes to discover and nurture their talents.
+
+Nguvu Mining’s growing contribution to three football clubs.
+
+The donation of 300 footballs to the Sports Minister follows another major intervention by Nguvu Mining Limited, which previously distributed more than 500 quality footballs to three prominent women’s football clubs in Ghana. 
+
+The beneficiaries of that earlier donation were Asante Kotoko, Basake Holy Stars FC and Hasaacas Ladies. 
+
+The support for the three clubs demonstrated the company’s interest in contributing to the development of women’s football, a sector that continues to play an important role in Ghana’s sporting landscape.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-14.55.51-1024x768.jpeg)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-initiative/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-initiative/)
