@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/abena-osei-asare-donates-truck-to-market-women-in-atiwa-east/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:47:05.000Z'
-updatedAt: '2026-12-25T01:52:50.907Z'
+updatedAt: '2026-12-25T07:49:08.584Z'
 draft: false
 ---
 

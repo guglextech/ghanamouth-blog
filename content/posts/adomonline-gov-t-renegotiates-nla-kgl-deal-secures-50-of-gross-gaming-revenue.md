@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/govt-renegotiates-nla-kgl-deal-secures-50-of-gross-gaming-revenue/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T09:30:34.000Z'
-updatedAt: '2026-12-25T01:52:50.922Z'
+updatedAt: '2026-12-25T07:49:08.598Z'
 draft: false
 ---
 

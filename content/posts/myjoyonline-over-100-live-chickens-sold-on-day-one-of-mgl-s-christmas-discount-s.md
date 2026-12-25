@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/over-100-birds-sold-on-day-one-of-mgls-xmas-live-chicken-discount-sales/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T16:39:43.000Z'
-updatedAt: '2026-12-25T01:52:49.524Z'
+updatedAt: '2026-12-25T07:46:29.326Z'
 draft: false
 ---
 

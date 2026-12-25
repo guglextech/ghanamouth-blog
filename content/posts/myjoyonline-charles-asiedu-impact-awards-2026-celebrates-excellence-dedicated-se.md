@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/charles-asiedu-impact-awards-2026-celebrates-excellence-dedicated-service-in-tano-south/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T16:24:41.000Z'
-updatedAt: '2026-12-25T01:52:49.525Z'
+updatedAt: '2026-12-25T07:46:29.326Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/resurfaced-ambulance-video-misleading-public-nas-cautions/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T21:04:43.000Z'
-updatedAt: '2026-12-25T01:52:50.905Z'
+updatedAt: '2026-12-25T07:49:08.583Z'
 draft: false
 ---
 

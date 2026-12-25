@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/national-peace-council-calls-for-calm-in-bunkpurugu-as-christmas-approaches/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T19:24:04.000Z'
-updatedAt: '2026-12-25T01:52:49.518Z'
+updatedAt: '2026-12-25T07:46:29.320Z'
 draft: false
 ---
 

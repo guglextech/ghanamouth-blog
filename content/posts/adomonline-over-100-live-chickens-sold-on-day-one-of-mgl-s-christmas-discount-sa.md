@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/over-100-live-chickens-sold-on-day-one-of-mgls-christmas-discount-sales/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:21:41.000Z'
-updatedAt: '2026-12-25T01:52:50.909Z'
+updatedAt: '2026-12-25T07:49:08.586Z'
 draft: false
 ---
 

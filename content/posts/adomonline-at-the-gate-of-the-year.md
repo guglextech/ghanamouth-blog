@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/at-the-gate-of-the-year/'
 sourceName: AdomOnline
 publishedAt: '2026-12-24T15:39:13.000Z'
-updatedAt: '2026-12-25T01:52:50.912Z'
+updatedAt: '2026-12-25T07:49:08.591Z'
 draft: false
 ---
 

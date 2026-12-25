@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-24 at 11.34.53-800x535.we
 sourceUrl: 'https://3news.com/news/akoma-87-9-fm-puts-smiles-faces-persons'
 sourceName: 3News
 publishedAt: '2026-12-24T19:11:00.000Z'
-updatedAt: '2026-12-25T01:52:52.433Z'
+updatedAt: '2026-12-25T07:49:10.283Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/dvla-to-begin-issuing-rfid-enabled-number-plates-from-february-1-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:21:37.000Z'
-updatedAt: '2026-12-25T01:52:50.917Z'
+updatedAt: '2026-12-25T07:49:08.594Z'
 draft: false
 ---
 

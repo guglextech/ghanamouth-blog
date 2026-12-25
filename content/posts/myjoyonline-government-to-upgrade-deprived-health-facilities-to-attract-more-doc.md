@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-to-upgrade-deprived-health-facilities-to-attract-more-doctors-akandoh/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T18:51:47.000Z'
-updatedAt: '2026-12-25T01:52:49.519Z'
+updatedAt: '2026-12-25T07:46:29.321Z'
 draft: false
 ---
 

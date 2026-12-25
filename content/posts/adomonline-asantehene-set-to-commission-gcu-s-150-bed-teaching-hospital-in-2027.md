@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/asantehene-set-to-commission-gcus-150-bed-teaching-hospital-in-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:27:54.000Z'
-updatedAt: '2026-12-25T01:52:50.909Z'
+updatedAt: '2026-12-25T07:49:08.586Z'
 draft: false
 ---
 

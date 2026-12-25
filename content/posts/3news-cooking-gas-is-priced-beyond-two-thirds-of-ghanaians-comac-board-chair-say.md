@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/gabriel-kumi-comac-business-focus-1200x630.webp'
 sourceUrl: 'https://3news.com/business/energy/comac-gabriel-kumi-lpg-price-65-per-cent'
 sourceName: 3News
 publishedAt: '2026-12-24T20:35:15.000Z'
-updatedAt: '2026-12-25T01:52:52.432Z'
+updatedAt: '2026-12-25T07:49:10.281Z'
 draft: false
 ---
 

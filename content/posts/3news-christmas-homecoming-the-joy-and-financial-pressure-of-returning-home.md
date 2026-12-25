@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/christmas-homecoming-joy-financial-pressure-returning-home
 sourceName: 3News
 publishedAt: '2026-12-24T19:18:52.000Z'
-updatedAt: '2026-12-25T01:52:52.432Z'
+updatedAt: '2026-12-25T07:49:10.283Z'
 draft: false
 ---
 

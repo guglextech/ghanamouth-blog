@@ -1,0 +1,69 @@
+---
+title: Sale of Meta smart glasses banned in Netherlands
+description: >-
+  Meta must immediately stop selling its smart glasses in the Netherlands, a
+  court has ruled.
+slug: myjoyonline-sale-of-meta-smart-glasses-banned-in-netherlands
+category: news
+tags:
+  - ghana
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2674-1024x576.png'
+sourceUrl: 'https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/'
+sourceName: MyJoyOnline
+publishedAt: '2026-12-24T23:06:00.000Z'
+updatedAt: '2026-12-25T07:46:29.316Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/). Full feed content with attribution.
+Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.
+
+The tech giant was “responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,” Amsterdam District Court said.
+
+The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.
+
+Meta said it would appeal the interim decision, which it said was “based on an incorrect assessment of how our products and privacy protections work”.
+
+The ruling also bans Meta from using videos of people who live in the Netherlands to train AI.
+
+In a statement, Meta added: “Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR.”
+
+GDPR is the privacy law which governs how companies can use people’s data in the EU.
+
+The case was brought to the court by the consumer association Consumentenbond and rights groups Offlimits and The Firewall.
+
+Consumentenbond spokeswoman Mirjam de Witte called the ruling “fantastic news” for the Netherlands.
+
+“It tells us that the camera glasses are a threat to society, to the privacy of everybody,” she told Reuters.
+
+Reuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.
+
+While the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.
+
+The ruling “represents an upswell in public sentiment against smart glasses from a privacy standpoint,” said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.
+
+“That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware,” he added.
+
+“By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands.”
+
+In November, the [Dutch privacy watchdog told people not to buy smart glasses](https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o), but did not specifically name Meta and did not call for a ban.
+
+It said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.
+
+Meta’s smart glasses, made with the Ray-Ban and Oakley brands**,** have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.
+
+But they have been at the centre of privacy concerns **–** in particular, the misuse of the tech to [film women without consent](https://www.bbc.co.uk/news/articles/cx23ke7rm7go), or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.
+
+Meta recently [released a version without a camera](https://www.bbc.co.uk/news/articles/cwp80l0my1x2o), with some commentators suggesting this was a response to the privacy backlash.
+
+But some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer’s environment or to read text.
+
+Snap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2674-1024x576.png)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/)

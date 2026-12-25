@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/csir-cri-evaluates-four-promising-okra-varieties-to-identify-climate-resilient-farmer-preferred-options-for-ghana/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:17:27.000Z'
-updatedAt: '2026-12-25T01:52:50.917Z'
+updatedAt: '2026-12-25T07:49:08.594Z'
 draft: false
 ---
 

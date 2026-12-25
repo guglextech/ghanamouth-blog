@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ndc-community-chairman-two-others-shot-dead-in-renewed-violence-near-tatale/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T15:35:52.000Z'
-updatedAt: '2026-12-25T01:52:50.913Z'
+updatedAt: '2026-12-25T07:49:08.591Z'
 draft: false
 ---
 

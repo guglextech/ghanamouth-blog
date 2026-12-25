@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/saudi-arabia-lifts-exit-ban-on-7-ghanaians-over-unauthorised-hajj-pilgrimage-ablakwa/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:51:03.000Z'
-updatedAt: '2026-12-25T01:52:50.914Z'
+updatedAt: '2026-12-25T07:49:08.593Z'
 draft: false
 ---
 

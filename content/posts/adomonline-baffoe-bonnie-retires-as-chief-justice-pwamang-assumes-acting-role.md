@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/baffoe-bonnie-retires-as-chief-justice-pwamang-assumes-acting-role/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T12:34:10.000Z'
-updatedAt: '2026-12-25T01:52:50.919Z'
+updatedAt: '2026-12-25T07:49:08.596Z'
 draft: false
 ---
 

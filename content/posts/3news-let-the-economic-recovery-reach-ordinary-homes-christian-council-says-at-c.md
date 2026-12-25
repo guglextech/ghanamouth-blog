@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-18 at 12.53.30-800x450.we
 sourceUrl: 'https://3news.com/news/christian-council-methodist-christmas-message-2026'
 sourceName: 3News
 publishedAt: '2026-12-24T20:37:15.000Z'
-updatedAt: '2026-12-25T01:52:52.431Z'
+updatedAt: '2026-12-25T07:49:10.280Z'
 draft: false
 ---
 

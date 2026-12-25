@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/Screenshot 2026-12-24 195103-800x500.webp'
 sourceUrl: 'https://3news.com/sports/port-city-target-home-record-against-swedru-all'
 sourceName: 3News
 publishedAt: '2026-12-24T19:50:47.000Z'
-updatedAt: '2026-12-25T01:52:52.432Z'
+updatedAt: '2026-12-25T07:49:10.282Z'
 draft: false
 ---
 

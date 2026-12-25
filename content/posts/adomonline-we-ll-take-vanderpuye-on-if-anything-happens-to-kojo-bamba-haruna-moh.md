@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/well-take-vanderpuye-on-if-anything-happens-to-kojo-bamba-haruna-mohammed/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T08:48:42.000Z'
-updatedAt: '2026-12-25T01:52:50.923Z'
+updatedAt: '2026-12-25T07:49:08.599Z'
 draft: false
 ---
 

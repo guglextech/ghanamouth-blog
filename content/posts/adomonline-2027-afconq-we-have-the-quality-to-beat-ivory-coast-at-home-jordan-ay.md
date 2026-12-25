@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-afconq-we-have-the-quality-to-beat-ivory-coast-at-home-jordan-ayew/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T10:58:18.000Z'
-updatedAt: '2026-12-25T01:52:50.921Z'
+updatedAt: '2026-12-25T07:49:08.597Z'
 draft: false
 ---
 

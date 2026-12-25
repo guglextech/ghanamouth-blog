@@ -12,7 +12,7 @@ cover: 'https://media.3news.com/HaUw9jHXIAA424W-1200x799.webp'
 sourceUrl: 'https://3news.com/sports/i-received-final-report-black-stars-coaching-search'
 sourceName: 3News
 publishedAt: '2026-12-24T19:19:12.000Z'
-updatedAt: '2026-12-25T01:52:52.432Z'
+updatedAt: '2026-12-25T07:49:10.282Z'
 draft: false
 ---
 

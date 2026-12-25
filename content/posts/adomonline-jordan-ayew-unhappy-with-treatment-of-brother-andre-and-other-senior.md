@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/jordan-ayew-unhappy-with-treatment-of-brother-andre-and-other-senior-black-stars-players/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T11:27:56.000Z'
-updatedAt: '2026-12-25T01:52:50.920Z'
+updatedAt: '2026-12-25T07:49:08.597Z'
 draft: false
 ---
 

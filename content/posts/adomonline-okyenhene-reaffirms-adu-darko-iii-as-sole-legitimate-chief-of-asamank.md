@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/okyenhene-reaffirms-adu-darko-iii-as-sole-legitimate-chief-of-asamankese/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T08:49:46.000Z'
-updatedAt: '2026-12-25T01:52:50.922Z'
+updatedAt: '2026-12-25T07:49:08.599Z'
 draft: false
 ---
 

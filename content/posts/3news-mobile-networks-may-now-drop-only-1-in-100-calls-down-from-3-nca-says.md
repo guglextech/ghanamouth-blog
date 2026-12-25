@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/telecom/nca-call-drop-rate-one-per-cent'
 sourceName: 3News
 publishedAt: '2026-12-24T20:33:15.000Z'
-updatedAt: '2026-12-25T01:52:52.432Z'
+updatedAt: '2026-12-25T07:49:10.281Z'
 draft: false
 ---
 

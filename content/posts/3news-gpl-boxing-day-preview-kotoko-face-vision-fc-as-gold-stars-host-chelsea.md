@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Screenshot 2026-12-24 195507-800x441.webp'
 sourceUrl: 'https://3news.com/sports/gpl-boxing-day-preview-kotoko-face-vision-fc'
 sourceName: 3News
 publishedAt: '2026-12-24T20:47:25.000Z'
-updatedAt: '2026-12-25T01:52:52.431Z'
+updatedAt: '2026-12-25T07:49:10.280Z'
 draft: false
 ---
 

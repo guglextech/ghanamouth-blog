@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/be-anti-fire-ambassadors-tema-ecg-boss-to-staff/'
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:38:32.000Z'
-updatedAt: '2026-12-25T01:52:50.916Z'
+updatedAt: '2026-12-25T07:49:08.593Z'
 draft: false
 ---
 

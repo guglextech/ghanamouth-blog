@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/jordan-ayew-opens-up-on-past-tensions-with-former-black-stars-coaches/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T11:12:33.000Z'
-updatedAt: '2026-12-25T01:52:50.921Z'
+updatedAt: '2026-12-25T07:49:08.597Z'
 draft: false
 ---
 

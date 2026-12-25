@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/korle-bu-allied-health-workers-threaten-christmas-day-strike-over-leadership-concerns/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T19:02:26.000Z'
-updatedAt: '2026-12-25T01:52:50.906Z'
+updatedAt: '2026-12-25T07:49:08.583Z'
 draft: false
 ---
 

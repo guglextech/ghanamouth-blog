@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/black-stars-kofi-adams-expects-head-coach-search-committee-report-soon/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:58:43.000Z'
-updatedAt: '2026-12-25T01:52:50.906Z'
+updatedAt: '2026-12-25T07:49:08.584Z'
 draft: false
 ---
 

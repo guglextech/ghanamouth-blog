@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/tamale-ghanim-factory-fire-dec2026-1200x630.webp
 sourceUrl: 'https://3news.com/news/tamale-ghanim-plastic-factory-fire'
 sourceName: 3News
 publishedAt: '2026-12-24T22:45:00.000Z'
-updatedAt: '2026-12-25T01:52:52.431Z'
+updatedAt: '2026-12-25T07:49:10.280Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ecg-begins-connecting-17m-katamanso-substation-to-power-network/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T15:17:59.000Z'
-updatedAt: '2026-12-25T01:52:50.913Z'
+updatedAt: '2026-12-25T07:49:08.592Z'
 draft: false
 ---
 

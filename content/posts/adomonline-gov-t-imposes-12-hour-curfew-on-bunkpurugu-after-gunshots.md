@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/govt-imposes-12-hour-curfew-on-bunkpurugu-after-gunshots/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:33:28.000Z'
-updatedAt: '2026-12-25T01:52:50.908Z'
+updatedAt: '2026-12-25T07:49:08.585Z'
 draft: false
 ---
 

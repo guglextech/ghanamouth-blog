@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/ashanti-region-lands-commission-intensifies-digital-drive-to-simplify-land-registration-curb-disputes/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T12:27:23.000Z'
-updatedAt: '2026-12-25T01:52:50.920Z'
+updatedAt: '2026-12-25T07:49:08.597Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/strikes-scandals-and-results-ghanas-education-in-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T12:31:16.000Z'
-updatedAt: '2026-12-25T01:52:50.919Z'
+updatedAt: '2026-12-25T07:49:08.596Z'
 draft: false
 ---
 

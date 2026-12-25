@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-arrest-17-year-old-retrieve-firearm-at-new-longoro/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T08:59:29.000Z'
-updatedAt: '2026-12-25T01:52:50.922Z'
+updatedAt: '2026-12-25T07:49:08.598Z'
 draft: false
 ---
 
