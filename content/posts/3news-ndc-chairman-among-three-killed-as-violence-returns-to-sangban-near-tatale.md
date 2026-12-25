@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/sangban-recovered-guns-dec2026-1200x630.webp'
 sourceUrl: 'https://3news.com/news/sangban-tatale-three-killed-chieftaincy'
 sourceName: 3News
 publishedAt: '2026-12-24T22:48:00.000Z'
-updatedAt: '2026-12-25T07:49:10.279Z'
+updatedAt: '2026-12-25T08:39:23.911Z'
 draft: false
 ---
 

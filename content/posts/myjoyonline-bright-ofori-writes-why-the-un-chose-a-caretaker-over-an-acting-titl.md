@@ -35,7 +35,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bright-ofori-writes-why-the-un-chose-a-caretaker-over-an-acting-title-for-the-first-woman-to-lead-the-un/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T18:32:47.000Z'
-updatedAt: '2026-12-25T07:46:29.323Z'
+updatedAt: '2026-12-25T08:37:17.325Z'
 draft: false
 ---
 

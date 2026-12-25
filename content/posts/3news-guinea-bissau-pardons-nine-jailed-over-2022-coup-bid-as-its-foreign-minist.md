@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/world/guinea-bissau-pardons-2022-coup-foreign-minister-resigns
 sourceName: 3News
 publishedAt: '2026-12-25T06:00:17.000Z'
-updatedAt: '2026-12-25T07:49:10.273Z'
+updatedAt: '2026-12-25T08:39:23.902Z'
 draft: false
 ---
 

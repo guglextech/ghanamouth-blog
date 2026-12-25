@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/images-2-9.jpeg'
 sourceUrl: 'https://www.adomonline.com/liverpool-favour-fajardo-as-new-technical-director/'
 sourceName: AdomOnline
 publishedAt: '2026-12-25T05:23:41.000Z'
-updatedAt: '2026-12-25T07:49:08.581Z'
+updatedAt: '2026-12-25T08:39:22.325Z'
 draft: false
 ---
 

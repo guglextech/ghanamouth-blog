@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/eu-ukraine-commons-1200x800.webp'
 sourceUrl: 'https://3news.com/news/world/ukraine-russia-christmas-truce-two-weeks'
 sourceName: 3News
 publishedAt: '2026-12-25T06:56:19.000Z'
-updatedAt: '2026-12-25T07:49:10.271Z'
+updatedAt: '2026-12-25T08:39:23.898Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/trump-palmbeach-20261212-1200x800.webp'
 sourceUrl: 'https://3news.com/news/world/trump-cuba-military-decision-weeks'
 sourceName: 3News
 publishedAt: '2026-12-25T07:09:19.000Z'
-updatedAt: '2026-12-25T07:49:10.263Z'
+updatedAt: '2026-12-25T08:39:23.889Z'
 draft: false
 ---
 

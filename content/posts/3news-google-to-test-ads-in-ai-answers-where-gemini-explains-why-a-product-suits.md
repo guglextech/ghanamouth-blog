@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/google-office-chapel-hill-1200x675.webp'
 sourceUrl: 'https://3news.com/tech/google-ai-search-sponsored-gemini-ads'
 sourceName: 3News
 publishedAt: '2026-12-25T07:03:19.000Z'
-updatedAt: '2026-12-25T07:49:10.268Z'
+updatedAt: '2026-12-25T08:39:23.893Z'
 draft: false
 ---
 

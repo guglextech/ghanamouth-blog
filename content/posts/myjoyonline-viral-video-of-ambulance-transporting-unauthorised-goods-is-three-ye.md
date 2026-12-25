@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/viral-video-of-ambulance-transporting-unauthorised-goods-is-three-years-old-ambulance-service-clarifies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T20:33:41.000Z'
-updatedAt: '2026-12-25T07:46:29.320Z'
+updatedAt: '2026-12-25T08:37:17.322Z'
 draft: false
 ---
 

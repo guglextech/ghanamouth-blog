@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/10000-seater-stadiums-can-host-caf-competitions-kofi-adams/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T05:53:29.000Z'
-updatedAt: '2026-12-25T07:49:08.577Z'
+updatedAt: '2026-12-25T08:39:22.322Z'
 draft: false
 ---
 

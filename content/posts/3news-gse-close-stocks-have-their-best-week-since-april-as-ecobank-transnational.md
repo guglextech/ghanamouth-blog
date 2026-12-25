@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/gse-close-week-24-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-25T06:52:19.000Z'
-updatedAt: '2026-12-25T07:49:10.272Z'
+updatedAt: '2026-12-25T08:39:23.900Z'
 draft: false
 ---
 

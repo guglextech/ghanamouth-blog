@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/roblox-headquarters-san-mateo-1200x629.webp'
 sourceUrl: 'https://3news.com/tech/roblox-75-million-texas-child-safety-settlement'
 sourceName: 3News
 publishedAt: '2026-12-25T05:58:17.000Z'
-updatedAt: '2026-12-25T07:49:10.274Z'
+updatedAt: '2026-12-25T08:39:23.903Z'
 draft: false
 ---
 

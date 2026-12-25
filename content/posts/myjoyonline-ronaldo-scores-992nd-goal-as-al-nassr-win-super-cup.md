@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T21:28:00.000Z'
-updatedAt: '2026-12-25T07:46:29.318Z'
+updatedAt: '2026-12-25T08:37:17.322Z'
 draft: false
 ---
 

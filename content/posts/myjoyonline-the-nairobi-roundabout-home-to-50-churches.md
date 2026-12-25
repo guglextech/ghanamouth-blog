@@ -15,7 +15,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2678-1024x5
 sourceUrl: 'https://www.myjoyonline.com/the-nairobi-roundabout-home-to-50-churches/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T02:15:00.000Z'
-updatedAt: '2026-12-25T07:46:29.314Z'
+updatedAt: '2026-12-25T08:37:17.317Z'
 draft: false
 ---
 

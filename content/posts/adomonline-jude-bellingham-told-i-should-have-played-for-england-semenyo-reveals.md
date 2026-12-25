@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/jude-bellingham-told-i-should-have-played-for-england-semenyo-reveals/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T10:42:39.000Z'
-updatedAt: '2026-12-25T07:49:08.598Z'
+updatedAt: '2026-12-25T08:39:22.342Z'
 draft: false
 ---
 

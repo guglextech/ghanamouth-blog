@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/galamsey-is-like-armed-robbery-you-cant-eradicate-it-naimos-spokesperson/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:44:55.000Z'
-updatedAt: '2026-12-25T07:49:08.593Z'
+updatedAt: '2026-12-25T08:39:22.337Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/liverpool-favour-fajardo-as-new-technical-director/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T21:40:00.000Z'
-updatedAt: '2026-12-25T07:46:29.318Z'
+updatedAt: '2026-12-25T08:37:17.321Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jazzin-africa-festival-launches-togo-edition-in-lome/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T17:47:34.000Z'
-updatedAt: '2026-12-25T07:46:29.325Z'
+updatedAt: '2026-12-25T08:37:17.327Z'
 draft: false
 ---
 

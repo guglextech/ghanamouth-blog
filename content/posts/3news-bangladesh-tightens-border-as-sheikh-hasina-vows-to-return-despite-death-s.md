@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/hasina-parl-20240703-1200x885.webp'
 sourceUrl: 'https://3news.com/news/world/sheikh-hasina-return-bangladesh-death-sentence'
 sourceName: 3News
 publishedAt: '2026-12-25T07:00:19.000Z'
-updatedAt: '2026-12-25T07:49:10.269Z'
+updatedAt: '2026-12-25T08:39:23.895Z'
 draft: false
 ---
 

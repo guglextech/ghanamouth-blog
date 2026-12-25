@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dvla-directors-were-deeply-divided-when-i-took-office-julius-kotey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T23:24:00.000Z'
-updatedAt: '2026-12-25T07:46:29.316Z'
+updatedAt: '2026-12-25T08:37:17.319Z'
 draft: false
 ---
 

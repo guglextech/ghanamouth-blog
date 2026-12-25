@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mocaad-render-b-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/art-design/miami-jail-museum-african-diaspora-art'
 sourceName: 3News
 publishedAt: '2026-12-25T07:06:19.000Z'
-updatedAt: '2026-12-25T07:49:10.265Z'
+updatedAt: '2026-12-25T08:39:23.891Z'
 draft: false
 ---
 

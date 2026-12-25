@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/charlotte-village-200808-1200x706.webp'
 sourceUrl: 'https://3news.com/news/world/australia-christmas-snow-sydney-storm'
 sourceName: 3News
 publishedAt: '2026-12-25T07:05:19.000Z'
-updatedAt: '2026-12-25T07:49:10.266Z'
+updatedAt: '2026-12-25T08:39:23.892Z'
 draft: false
 ---
 

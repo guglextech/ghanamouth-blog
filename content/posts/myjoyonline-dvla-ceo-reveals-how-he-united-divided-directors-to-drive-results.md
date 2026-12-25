@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dvla-ceo-reveals-how-he-united-divided-directors-to-drive-results/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T23:46:00.000Z'
-updatedAt: '2026-12-25T07:46:29.315Z'
+updatedAt: '2026-12-25T08:37:17.319Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/real-estate/rent-commissioner-tenant-owes-one-month-eviction
 sourceName: 3News
 publishedAt: '2026-12-25T05:30:17.000Z'
-updatedAt: '2026-12-25T07:49:10.277Z'
+updatedAt: '2026-12-25T08:39:23.910Z'
 draft: false
 ---
 

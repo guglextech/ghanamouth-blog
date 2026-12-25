@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/justice-for-all-programme-sits-at-kumasi-central-and-obuasi-prisons/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T22:53:00.000Z'
-updatedAt: '2026-12-25T07:46:29.316Z'
+updatedAt: '2026-12-25T08:37:17.320Z'
 draft: false
 ---
 

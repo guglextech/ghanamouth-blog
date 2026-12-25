@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T02:06:00.000Z'
-updatedAt: '2026-12-25T07:46:29.315Z'
+updatedAt: '2026-12-25T08:37:17.318Z'
 draft: false
 ---
 

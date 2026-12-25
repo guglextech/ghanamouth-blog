@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/sports/football/gfa-nsa-stadium-stand-closed-festive-matches'
 sourceName: 3News
 publishedAt: '2026-12-25T05:46:17.000Z'
-updatedAt: '2026-12-25T07:49:10.276Z'
+updatedAt: '2026-12-25T08:39:23.909Z'
 draft: false
 ---
 

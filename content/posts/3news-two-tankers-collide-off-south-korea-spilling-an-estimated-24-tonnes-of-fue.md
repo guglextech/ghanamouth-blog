@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/kcg-3006-2007-1200x731.webp'
 sourceUrl: 'https://3news.com/news/world/south-korea-tankers-collide-jindo-oil-spill'
 sourceName: 3News
 publishedAt: '2026-12-25T07:07:19.000Z'
-updatedAt: '2026-12-25T07:49:10.264Z'
+updatedAt: '2026-12-25T08:39:23.890Z'
 draft: false
 ---
 

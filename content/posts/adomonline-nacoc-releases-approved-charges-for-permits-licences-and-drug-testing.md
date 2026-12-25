@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/nacoc-releases-approved-charges-for-permits-licences-and-drug-testing-services/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T18:15:12.000Z'
-updatedAt: '2026-12-25T07:49:08.587Z'
+updatedAt: '2026-12-25T08:39:22.331Z'
 draft: false
 ---
 

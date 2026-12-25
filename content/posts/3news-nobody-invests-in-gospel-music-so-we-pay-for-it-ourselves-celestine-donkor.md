@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/celestine-donkor-todays-woman-dec2026-1200x630.w
 sourceUrl: 'https://3news.com/showbiz/music/celestine-donkor-gospel-music-no-investors'
 sourceName: 3News
 publishedAt: '2026-12-24T22:21:00.000Z'
-updatedAt: '2026-12-25T07:49:10.280Z'
+updatedAt: '2026-12-25T08:39:23.912Z'
 draft: false
 ---
 

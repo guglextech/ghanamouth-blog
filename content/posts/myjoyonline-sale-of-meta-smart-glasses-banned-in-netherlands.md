@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2674-1024x5
 sourceUrl: 'https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T23:06:00.000Z'
-updatedAt: '2026-12-25T07:46:29.316Z'
+updatedAt: '2026-12-25T08:37:17.319Z'
 draft: false
 ---
 

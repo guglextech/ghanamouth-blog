@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/cairo-nile-smog-2008-1200x629.webp'
 sourceUrl: 'https://3news.com/news/world/cairo-most-polluted-major-city-iqair'
 sourceName: 3News
 publishedAt: '2026-12-25T05:56:17.000Z'
-updatedAt: '2026-12-25T07:49:10.274Z'
+updatedAt: '2026-12-25T08:39:23.904Z'
 draft: false
 ---
 

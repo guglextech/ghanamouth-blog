@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/central-gonja-youth-demand-dces-removal-over-three-missing-farmers/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T17:34:43.000Z'
-updatedAt: '2026-12-25T07:49:08.589Z'
+updatedAt: '2026-12-25T08:39:22.332Z'
 draft: false
 ---
 

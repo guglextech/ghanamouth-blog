@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/kofi-adams-names-venues-to-host-2027-u-20-afcon-tournament/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T05:58:09.000Z'
-updatedAt: '2026-12-25T07:49:08.577Z'
+updatedAt: '2026-12-25T08:39:22.322Z'
 draft: false
 ---
 

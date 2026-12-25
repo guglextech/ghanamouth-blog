@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/former-nhia-board-chair-dr-ernest-kwarko-honoured-for-expanding-access-to-specialist-medical-training/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T18:56:30.000Z'
-updatedAt: '2026-12-25T07:46:29.321Z'
+updatedAt: '2026-12-25T08:37:17.323Z'
 draft: false
 ---
 

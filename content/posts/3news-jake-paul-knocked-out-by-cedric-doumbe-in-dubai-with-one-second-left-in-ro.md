@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/doumbe-paul-pair-1200x675.webp'
 sourceUrl: 'https://3news.com/sports/jake-paul-knocked-out-cedric-doumbe-dubai'
 sourceName: 3News
 publishedAt: '2026-12-25T06:59:19.000Z'
-updatedAt: '2026-12-25T07:49:10.270Z'
+updatedAt: '2026-12-25T08:39:23.896Z'
 draft: false
 ---
 

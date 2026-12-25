@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/gmet-impact-forecast-25-december-2026-1200x1698.
 sourceUrl: 'https://3news.com/news/ghana-weather-forecast-friday-25-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-25T05:55:17.000Z'
-updatedAt: '2026-12-25T07:49:10.275Z'
+updatedAt: '2026-12-25T08:39:23.904Z'
 draft: false
 ---
 

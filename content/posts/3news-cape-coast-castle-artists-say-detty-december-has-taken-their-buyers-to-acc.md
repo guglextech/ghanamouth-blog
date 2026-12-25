@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/showbiz/art-design/cape-coast-castle-artists-christmas-sales-detty-december
 sourceName: 3News
 publishedAt: '2026-12-25T06:54:19.000Z'
-updatedAt: '2026-12-25T07:49:10.271Z'
+updatedAt: '2026-12-25T08:39:23.899Z'
 draft: false
 ---
 

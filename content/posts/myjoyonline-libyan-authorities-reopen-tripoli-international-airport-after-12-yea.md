@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T04:25:00.000Z'
-updatedAt: '2026-12-25T07:46:29.309Z'
+updatedAt: '2026-12-25T08:37:17.312Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/finance/selling-crypto-ghana-bank-of-ghana-rules'
 sourceName: 3News
 publishedAt: '2026-12-25T05:48:17.000Z'
-updatedAt: '2026-12-25T07:49:10.276Z'
+updatedAt: '2026-12-25T08:39:23.908Z'
 draft: false
 ---
 

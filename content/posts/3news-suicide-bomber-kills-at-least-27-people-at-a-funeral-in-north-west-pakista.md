@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/khyber-pass-pakistan-2004-800x420.webp'
 sourceUrl: 'https://3news.com/news/world/pakistan-funeral-suicide-bombing-khyber'
 sourceName: 3News
 publishedAt: '2026-12-25T06:02:17.000Z'
-updatedAt: '2026-12-25T07:49:10.273Z'
+updatedAt: '2026-12-25T08:39:23.902Z'
 draft: false
 ---
 

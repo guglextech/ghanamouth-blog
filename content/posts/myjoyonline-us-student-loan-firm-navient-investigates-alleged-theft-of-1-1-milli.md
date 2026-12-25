@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-student-loan-firm-navient-investigates-alleged-theft-of-1-1-million-records/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T02:52:00.000Z'
-updatedAt: '2026-12-25T07:46:29.313Z'
+updatedAt: '2026-12-25T08:37:17.315Z'
 draft: false
 ---
 

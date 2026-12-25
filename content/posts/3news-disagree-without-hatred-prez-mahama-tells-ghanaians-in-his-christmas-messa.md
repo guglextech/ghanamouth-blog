@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/mahama-lordina-nine-lessons-carols-2026-1200x799
 sourceUrl: 'https://3news.com/news/mahama-christmas-message-disagree-without-hatred'
 sourceName: 3News
 publishedAt: '2026-12-25T05:20:17.000Z'
-updatedAt: '2026-12-25T07:49:10.278Z'
+updatedAt: '2026-12-25T08:39:23.911Z'
 draft: false
 ---
 

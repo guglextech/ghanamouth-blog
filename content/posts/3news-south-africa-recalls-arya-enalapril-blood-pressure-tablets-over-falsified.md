@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/south-africa-recall-arya-pharma-falsified-enalapril
 sourceName: 3News
 publishedAt: '2026-12-25T07:08:19.000Z'
-updatedAt: '2026-12-25T07:49:10.263Z'
+updatedAt: '2026-12-25T08:39:23.890Z'
 draft: false
 ---
 

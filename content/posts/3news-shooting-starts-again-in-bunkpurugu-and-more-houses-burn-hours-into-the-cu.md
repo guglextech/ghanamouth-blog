@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/bunkpurugu-burned-house-24-dec-2026-1200x675.web
 sourceUrl: 'https://3news.com/news/bunkpurugu-shooting-resumes-during-curfew'
 sourceName: 3News
 publishedAt: '2026-12-24T22:46:00.000Z'
-updatedAt: '2026-12-25T07:49:10.279Z'
+updatedAt: '2026-12-25T08:39:23.911Z'
 draft: false
 ---
 

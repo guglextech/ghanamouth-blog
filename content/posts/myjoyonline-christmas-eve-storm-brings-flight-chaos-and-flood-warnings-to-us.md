@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/christmas-eve-storm-brings-flight-chaos-and-flood-warnings-to-us/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T00:05:00.000Z'
-updatedAt: '2026-12-25T07:46:29.315Z'
+updatedAt: '2026-12-25T08:37:17.318Z'
 draft: false
 ---
 

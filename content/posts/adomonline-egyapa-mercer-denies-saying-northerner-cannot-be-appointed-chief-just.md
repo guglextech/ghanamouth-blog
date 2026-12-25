@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/egyapa-mercer-denies-saying-northerner-cannot-be-appointed-chief-justice/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T02:30:50.000Z'
-updatedAt: '2026-12-25T07:49:08.582Z'
+updatedAt: '2026-12-25T08:39:22.326Z'
 draft: false
 ---
 

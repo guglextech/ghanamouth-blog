@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/heart-lake-openai-800x514.webp'
 sourceUrl: 'https://3news.com/tech/openai-ai-agents-wedding-report'
 sourceName: 3News
 publishedAt: '2026-12-25T06:57:19.000Z'
-updatedAt: '2026-12-25T07:49:10.270Z'
+updatedAt: '2026-12-25T08:39:23.897Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/eschew-insults-lies-violence-and-tribalism-catholic-bishops-tell-politicians/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T16:25:23.000Z'
-updatedAt: '2026-12-25T07:46:29.326Z'
+updatedAt: '2026-12-25T08:37:17.328Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/ebola-burial-team-2026-1200x800.webp'
 sourceUrl: 'https://3news.com/news/world/congo-ebola-rebel-held-cases-official-count'
 sourceName: 3News
 publishedAt: '2026-12-25T07:04:19.000Z'
-updatedAt: '2026-12-25T07:49:10.267Z'
+updatedAt: '2026-12-25T08:39:23.892Z'
 draft: false
 ---
 

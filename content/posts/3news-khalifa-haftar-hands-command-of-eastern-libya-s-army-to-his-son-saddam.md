@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/haftar-father-son-2024-1200x858.webp'
 sourceUrl: 'https://3news.com/news/world/haftar-hands-command-son-saddam'
 sourceName: 3News
 publishedAt: '2026-12-25T06:58:19.000Z'
-updatedAt: '2026-12-25T07:49:10.270Z'
+updatedAt: '2026-12-25T08:39:23.896Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/macaw-1200x800.webp'
 sourceUrl: 'https://3news.com/news/odd-but-true/odd-but-true-friday-25-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-25T07:10:19.000Z'
-updatedAt: '2026-12-25T07:49:10.262Z'
+updatedAt: '2026-12-25T08:39:23.889Z'
 draft: false
 ---
 

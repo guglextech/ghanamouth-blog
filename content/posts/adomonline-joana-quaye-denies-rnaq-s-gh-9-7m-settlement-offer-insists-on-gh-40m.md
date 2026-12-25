@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/joana-quaye-denies-rnaqs-gh%c2%a29-7m-settlement-offer-insists-on-gh%c2%a240m-counterproposal/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T02:44:52.000Z'
-updatedAt: '2026-12-25T07:49:08.582Z'
+updatedAt: '2026-12-25T08:39:22.326Z'
 draft: false
 ---
 

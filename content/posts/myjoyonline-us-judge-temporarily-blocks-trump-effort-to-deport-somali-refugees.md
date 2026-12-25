@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T03:15:00.000Z'
-updatedAt: '2026-12-25T07:46:29.311Z'
+updatedAt: '2026-12-25T08:37:17.314Z'
 draft: false
 ---
 

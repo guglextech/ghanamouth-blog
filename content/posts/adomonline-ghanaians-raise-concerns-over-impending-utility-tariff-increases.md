@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanaians-raise-concerns-over-impending-utility-tariff-increases/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T16:12:58.000Z'
-updatedAt: '2026-12-25T07:49:08.590Z'
+updatedAt: '2026-12-25T08:39:22.333Z'
 draft: false
 ---
 

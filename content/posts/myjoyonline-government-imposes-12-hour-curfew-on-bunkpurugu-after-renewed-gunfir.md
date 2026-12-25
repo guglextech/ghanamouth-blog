@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-imposes-12-hour-curfew-on-bunkpurugu-after-renewed-gunfire/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T18:24:17.000Z'
-updatedAt: '2026-12-25T07:46:29.324Z'
+updatedAt: '2026-12-25T08:37:17.326Z'
 draft: false
 ---
 

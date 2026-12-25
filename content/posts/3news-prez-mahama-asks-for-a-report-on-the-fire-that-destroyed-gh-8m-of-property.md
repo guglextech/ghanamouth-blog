@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/moonlight-fresco-farms-fire-south-tongu
 sourceName: 3News
 publishedAt: '2026-12-25T06:51:19.000Z'
-updatedAt: '2026-12-25T07:49:10.272Z'
+updatedAt: '2026-12-25T08:39:23.901Z'
 draft: false
 ---
 

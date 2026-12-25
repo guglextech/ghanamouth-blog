@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/nca-urges-event-organisers-to-arrange-temporary-network-sites-ahead-of-festive-season/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:33:39.000Z'
-updatedAt: '2026-12-25T07:49:08.594Z'
+updatedAt: '2026-12-25T08:39:22.337Z'
 draft: false
 ---
 

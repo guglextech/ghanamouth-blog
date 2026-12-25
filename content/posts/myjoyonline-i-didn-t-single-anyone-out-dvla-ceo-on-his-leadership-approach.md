@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-didnt-single-anyone-out-dvla-ceo-on-his-leadership-approach/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T02:40:00.000Z'
-updatedAt: '2026-12-25T07:46:29.313Z'
+updatedAt: '2026-12-25T08:37:17.316Z'
 draft: false
 ---
 

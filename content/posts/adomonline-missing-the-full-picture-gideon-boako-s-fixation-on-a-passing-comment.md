@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/missing-the-full-picture-gideon-boakos-fixation-on-a-passing-comment-about-ato-forson/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T12:55:54.000Z'
-updatedAt: '2026-12-25T07:49:08.595Z'
+updatedAt: '2026-12-25T08:39:22.339Z'
 draft: false
 ---
 

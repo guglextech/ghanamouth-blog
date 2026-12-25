@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/edem-agbana-engages-constituents-to-address-local-development-needs/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T18:26:31.000Z'
-updatedAt: '2026-12-25T07:46:29.324Z'
+updatedAt: '2026-12-25T08:37:17.326Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/christmas-outfits-lose-appeal-as-kumasi-tailors-turn-to-sewing-school-uniforms/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T17:39:36.000Z'
-updatedAt: '2026-12-25T07:49:08.588Z'
+updatedAt: '2026-12-25T08:39:22.332Z'
 draft: false
 ---
 

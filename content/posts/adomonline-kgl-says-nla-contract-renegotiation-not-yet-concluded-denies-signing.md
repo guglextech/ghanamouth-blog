@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/kgl-says-nla-contract-renegotiation-not-yet-concluded-denies-signing-new-deal/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:59:46.000Z'
-updatedAt: '2026-12-25T07:49:08.592Z'
+updatedAt: '2026-12-25T08:39:22.335Z'
 draft: false
 ---
 

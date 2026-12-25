@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/sonko-pm-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/senegal-sonko-bribe-offer-ofnac-probe'
 sourceName: 3News
 publishedAt: '2026-12-25T07:01:19.000Z'
-updatedAt: '2026-12-25T07:49:10.269Z'
+updatedAt: '2026-12-25T08:39:23.894Z'
 draft: false
 ---
 

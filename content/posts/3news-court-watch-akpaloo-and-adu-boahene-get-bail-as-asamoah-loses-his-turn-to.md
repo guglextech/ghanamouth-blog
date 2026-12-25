@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/law-court-complex-accra-high-court-1200x675.webp
 sourceUrl: 'https://3news.com/news/court-watch-25-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-25T06:53:19.000Z'
-updatedAt: '2026-12-25T07:49:10.271Z'
+updatedAt: '2026-12-25T08:39:23.899Z'
 draft: false
 ---
 

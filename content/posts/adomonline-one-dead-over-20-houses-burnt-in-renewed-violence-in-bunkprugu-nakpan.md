@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/one-dead-over-20-houses-burnt-in-renewed-violence-in-bunkprugu-nakpanduri/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T14:51:30.000Z'
-updatedAt: '2026-12-25T07:49:08.592Z'
+updatedAt: '2026-12-25T08:39:22.335Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/korle-bu-allied-health-workers-threaten-christmas-day-strike-over-leadership-concerns/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T18:31:55.000Z'
-updatedAt: '2026-12-25T07:46:29.324Z'
+updatedAt: '2026-12-25T08:37:17.326Z'
 draft: false
 ---
 

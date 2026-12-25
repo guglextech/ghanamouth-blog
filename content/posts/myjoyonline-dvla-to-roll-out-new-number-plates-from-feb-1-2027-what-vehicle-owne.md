@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dvla-to-roll-out-new-number-plates-from-feb-1-2027-what-vehicle-owners-need-to-know/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T22:30:00.000Z'
-updatedAt: '2026-12-25T07:46:29.317Z'
+updatedAt: '2026-12-25T08:37:17.321Z'
 draft: false
 ---
 

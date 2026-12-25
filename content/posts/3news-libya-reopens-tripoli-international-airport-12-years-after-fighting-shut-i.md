@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/tripoli-airport-2012-1200x676.webp'
 sourceUrl: 'https://3news.com/news/world/tripoli-international-airport-reopens-12-years'
 sourceName: 3News
 publishedAt: '2026-12-25T06:55:19.000Z'
-updatedAt: '2026-12-25T07:49:10.271Z'
+updatedAt: '2026-12-25T08:39:23.898Z'
 draft: false
 ---
 

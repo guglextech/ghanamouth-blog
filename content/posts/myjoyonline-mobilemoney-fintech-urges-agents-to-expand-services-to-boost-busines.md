@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T17:39:04.000Z'
-updatedAt: '2026-12-25T07:46:29.325Z'
+updatedAt: '2026-12-25T08:37:17.327Z'
 draft: false
 ---
 

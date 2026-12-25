@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/politics/peace-council-parties-disown-violent-members-2028
 sourceName: 3News
 publishedAt: '2026-12-25T05:40:17.000Z'
-updatedAt: '2026-12-25T07:49:10.277Z'
+updatedAt: '2026-12-25T08:39:23.910Z'
 draft: false
 ---
 

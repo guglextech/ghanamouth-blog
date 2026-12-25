@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ndc-distributes-christmas-hampers-to-party-members-nationwide/
 sourceName: AdomOnline
 publishedAt: '2026-12-24T17:42:59.000Z'
-updatedAt: '2026-12-25T07:49:08.588Z'
+updatedAt: '2026-12-25T08:39:22.331Z'
 draft: false
 ---
 

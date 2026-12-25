@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/pezeshkian-20261112-crop-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/iran-france-supermarket-fridges-cyberattack'
 sourceName: 3News
 publishedAt: '2026-12-25T07:02:19.000Z'
-updatedAt: '2026-12-25T07:49:10.268Z'
+updatedAt: '2026-12-25T08:39:23.894Z'
 draft: false
 ---
 

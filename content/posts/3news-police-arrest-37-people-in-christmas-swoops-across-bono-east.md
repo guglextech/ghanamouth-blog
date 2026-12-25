@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/bono-east-police-swoop-suspects-800x420.webp'
 sourceUrl: 'https://3news.com/news/crime/bono-east-police-37-arrests'
 sourceName: 3News
 publishedAt: '2026-12-25T05:44:17.000Z'
-updatedAt: '2026-12-25T07:49:10.276Z'
+updatedAt: '2026-12-25T08:39:23.909Z'
 draft: false
 ---
 

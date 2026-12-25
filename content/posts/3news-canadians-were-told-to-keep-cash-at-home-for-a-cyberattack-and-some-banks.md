@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/canada-banks-cash-short-cyberattack-warning'
 sourceName: 3News
 publishedAt: '2026-12-25T05:52:17.000Z'
-updatedAt: '2026-12-25T07:49:10.275Z'
+updatedAt: '2026-12-25T08:39:23.906Z'
 draft: false
 ---
 

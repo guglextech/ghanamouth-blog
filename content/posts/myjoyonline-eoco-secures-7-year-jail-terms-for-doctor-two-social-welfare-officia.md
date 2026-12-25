@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/eoco-secures-7-year-jail-terms-for-doctor-two-social-welfare-officials-in-baby-harvesting-case/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T20:11:34.000Z'
-updatedAt: '2026-12-25T07:46:29.320Z'
+updatedAt: '2026-12-25T08:37:17.323Z'
 draft: false
 ---
 

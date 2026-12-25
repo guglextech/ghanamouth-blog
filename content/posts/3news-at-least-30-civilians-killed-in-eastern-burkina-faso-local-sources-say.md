@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/fada-ngourma-burkina-faso-2005-800x420.webp'
 sourceUrl: 'https://3news.com/news/world/burkina-faso-villages-killings-fada-ngourma'
 sourceName: 3News
 publishedAt: '2026-12-25T05:54:17.000Z'
-updatedAt: '2026-12-25T07:49:10.275Z'
+updatedAt: '2026-12-25T08:39:23.905Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghana-road-deaths-january-november-2026'
 sourceName: 3News
 publishedAt: '2026-12-25T05:42:17.000Z'
-updatedAt: '2026-12-25T07:49:10.277Z'
+updatedAt: '2026-12-25T08:39:23.909Z'
 draft: false
 ---
 

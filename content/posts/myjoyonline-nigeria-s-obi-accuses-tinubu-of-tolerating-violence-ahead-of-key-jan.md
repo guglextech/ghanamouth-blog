@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nigerias-obi-accuses-tinubu-of-tolerating-violence-ahead-of-key-january-vote/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T04:40:00.000Z'
-updatedAt: '2026-12-25T07:46:29.308Z'
+updatedAt: '2026-12-25T08:37:17.311Z'
 draft: false
 ---
 

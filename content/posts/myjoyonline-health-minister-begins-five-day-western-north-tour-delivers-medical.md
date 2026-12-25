@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/health-minister-begins-five-day-western-north-tour-delivers-medical-equipment-to-health-facilities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-24T17:03:40.000Z'
-updatedAt: '2026-12-25T07:46:29.325Z'
+updatedAt: '2026-12-25T08:37:17.327Z'
 draft: false
 ---
 
