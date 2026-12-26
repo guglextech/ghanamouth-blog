@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/akandoh-urges-health-workers-to-treat-patients-with-dignity-and-respect/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T09:05:46.000Z'
-updatedAt: '2026-12-26T11:29:05.980Z'
+updatedAt: '2026-12-26T15:51:18.880Z'
 draft: false
 ---
 

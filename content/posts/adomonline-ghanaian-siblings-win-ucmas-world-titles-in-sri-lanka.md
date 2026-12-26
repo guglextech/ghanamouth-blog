@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanaian-siblings-win-ucmas-world-titles-in-sri-lanka/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T14:15:43.000Z'
-updatedAt: '2026-12-26T11:29:05.990Z'
+updatedAt: '2026-12-26T15:51:18.895Z'
 draft: false
 ---
 

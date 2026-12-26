@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/christmas-gifts-wrapped-table-1200x675.webp'
 sourceUrl: 'https://3news.com/business/finance/gra-gift-tax-christmas-gifts-ghana'
 sourceName: 3News
 publishedAt: '2026-12-26T10:50:47.000Z'
-updatedAt: '2026-12-26T11:29:07.804Z'
+updatedAt: '2026-12-26T15:51:20.281Z'
 draft: false
 ---
 

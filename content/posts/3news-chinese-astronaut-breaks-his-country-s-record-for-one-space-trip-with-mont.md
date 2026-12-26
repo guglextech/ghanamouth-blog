@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/tiangong-space-station-2023-1200x674.webp'
 sourceUrl: 'https://3news.com/tech/zhu-yangzhu-215-days-orbit-china-record'
 sourceName: 3News
 publishedAt: '2026-12-26T07:31:10.000Z'
-updatedAt: '2026-12-26T11:29:07.812Z'
+updatedAt: '2026-12-26T15:51:20.293Z'
 draft: false
 ---
 

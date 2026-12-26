@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/health/mahamacares-brain-tumour-survivor-thanks-mahama-jubilee-house
 sourceName: 3News
 publishedAt: '2026-12-26T09:32:38.000Z'
-updatedAt: '2026-12-26T11:29:07.807Z'
+updatedAt: '2026-12-26T15:51:20.288Z'
 draft: false
 ---
 

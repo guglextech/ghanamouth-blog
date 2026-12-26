@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/world/dr-congo-christmas-floods-ebola-war-kinshasa-beni-uvira
 sourceName: 3News
 publishedAt: '2026-12-26T07:32:00.000Z'
-updatedAt: '2026-12-26T11:29:07.811Z'
+updatedAt: '2026-12-26T15:51:20.292Z'
 draft: false
 ---
 

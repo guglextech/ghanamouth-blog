@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/peace-council-records-585-conflict-cases-across-ghanas-16-regions-in-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:59:24.000Z'
-updatedAt: '2026-12-26T11:29:04.680Z'
+updatedAt: '2026-12-26T15:51:18.655Z'
 draft: false
 ---
 

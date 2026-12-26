@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/constitution-amendment-bill-awaits-secret-ballot-for-passage-bagbin/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T09:10:12.000Z'
-updatedAt: '2026-12-26T11:29:05.979Z'
+updatedAt: '2026-12-26T15:51:18.879Z'
 draft: false
 ---
 

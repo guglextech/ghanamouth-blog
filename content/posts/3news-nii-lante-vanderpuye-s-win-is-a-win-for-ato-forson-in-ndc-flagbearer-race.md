@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/martin-kpebu-keypoints-5-dec-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/nii-lante-vanderpuyes-win-win-ato-forson-ndc'
 sourceName: 3News
 publishedAt: '2026-12-26T08:11:23.000Z'
-updatedAt: '2026-12-26T11:29:07.811Z'
+updatedAt: '2026-12-26T15:51:20.291Z'
 draft: false
 ---
 

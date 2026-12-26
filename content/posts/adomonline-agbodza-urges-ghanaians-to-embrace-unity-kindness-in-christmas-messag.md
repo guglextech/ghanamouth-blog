@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/agbodza-urges-ghanaians-to-embrace-unity-kindness-in-christmas-message/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T16:10:37.000Z'
-updatedAt: '2026-12-26T11:29:05.988Z'
+updatedAt: '2026-12-26T15:51:18.891Z'
 draft: false
 ---
 

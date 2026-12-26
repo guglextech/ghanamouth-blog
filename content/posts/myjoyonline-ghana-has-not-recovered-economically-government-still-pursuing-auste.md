@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-has-not-recovered-economically-government-still-pursuing-austerity-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:58:00.000Z'
-updatedAt: '2026-12-26T11:29:04.688Z'
+updatedAt: '2026-12-26T15:51:18.684Z'
 draft: false
 ---
 

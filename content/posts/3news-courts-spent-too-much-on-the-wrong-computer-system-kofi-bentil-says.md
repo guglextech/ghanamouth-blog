@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/court-computer-system-kofi-bentil-overspent'
 sourceName: 3News
 publishedAt: '2026-12-26T10:50:28.000Z'
-updatedAt: '2026-12-26T11:29:07.805Z'
+updatedAt: '2026-12-26T15:51:20.282Z'
 draft: false
 ---
 

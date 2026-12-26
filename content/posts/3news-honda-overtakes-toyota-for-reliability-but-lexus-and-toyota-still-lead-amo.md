@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/honda-civic-hybrid-2025-1200x677.webp'
 sourceUrl: 'https://3news.com/business/honda-toyota-most-reliable-car-brand-used-cars'
 sourceName: 3News
 publishedAt: '2026-12-26T09:22:11.000Z'
-updatedAt: '2026-12-26T11:29:07.810Z'
+updatedAt: '2026-12-26T15:51:20.289Z'
 draft: false
 ---
 

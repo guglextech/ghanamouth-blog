@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-looks-attractive-ahead-of-2028-presidential-race-prof-gyampo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:54:28.000Z'
-updatedAt: '2026-12-26T11:29:04.685Z'
+updatedAt: '2026-12-26T15:51:18.675Z'
 draft: false
 ---
 

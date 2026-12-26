@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2027-budget-to-bring-significant-changes-development-agalga/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:27:00.000Z'
-updatedAt: '2026-12-26T11:29:04.689Z'
+updatedAt: '2026-12-26T15:51:18.689Z'
 draft: false
 ---
 

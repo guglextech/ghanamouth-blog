@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T11:13:40.000Z'
-updatedAt: '2026-12-26T11:29:04.677Z'
+updatedAt: '2026-12-26T15:51:18.653Z'
 draft: false
 ---
 

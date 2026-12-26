@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/new-rfid-number-plates-to-cost-gh%c2%a2400-from-february-2027-dvla/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T21:17:30.000Z'
-updatedAt: '2026-12-26T11:29:05.983Z'
+updatedAt: '2026-12-26T15:51:18.885Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tariff-hikes-without-improved-service-delivery-amount-to-nuisance-taxation-gyampo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:58:10.000Z'
-updatedAt: '2026-12-26T11:29:04.684Z'
+updatedAt: '2026-12-26T15:51:18.672Z'
 draft: false
 ---
 

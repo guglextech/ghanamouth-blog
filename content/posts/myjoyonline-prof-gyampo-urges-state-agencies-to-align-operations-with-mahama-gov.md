@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/prof-gyampo-urges-state-agencies-to-align-operations-with-mahama-governments-commitment-to-easing-hardship/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:34:00.000Z'
-updatedAt: '2026-12-26T11:29:04.689Z'
+updatedAt: '2026-12-26T15:51:18.688Z'
 draft: false
 ---
 

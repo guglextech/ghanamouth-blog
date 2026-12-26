@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tuc-declares-galamsey-a-national-emergency-vows-decisive-action-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T07:02:00.000Z'
-updatedAt: '2026-12-26T11:29:04.690Z'
+updatedAt: '2026-12-26T15:51:18.693Z'
 draft: false
 ---
 

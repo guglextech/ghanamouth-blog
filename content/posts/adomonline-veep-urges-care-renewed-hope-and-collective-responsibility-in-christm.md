@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/veep-urges-care-renewed-hope-and-collective-responsibility-in-christmas-message-to-ghanaians/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T13:20:36.000Z'
-updatedAt: '2026-12-26T11:29:05.992Z'
+updatedAt: '2026-12-26T15:51:18.898Z'
 draft: false
 ---
 

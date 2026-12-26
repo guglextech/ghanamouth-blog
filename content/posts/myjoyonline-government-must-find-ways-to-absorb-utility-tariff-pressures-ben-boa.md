@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-must-find-ways-to-absorb-utility-tariff-pressures-ben-boakye/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:53:26.000Z'
-updatedAt: '2026-12-26T11:29:04.689Z'
+updatedAt: '2026-12-26T15:51:18.687Z'
 draft: false
 ---
 

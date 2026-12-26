@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/jomoro-mp-joins-thousands-for-2026-awiane-soh-soh-doh-festival-in-half-assini/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T09:51:44.000Z'
-updatedAt: '2026-12-26T11:29:05.977Z'
+updatedAt: '2026-12-26T15:51:18.853Z'
 draft: false
 ---
 

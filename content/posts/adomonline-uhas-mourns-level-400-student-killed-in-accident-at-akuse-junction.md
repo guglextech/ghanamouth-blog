@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/uhas-mourns-level-400-student-killed-in-accident-at-akuse-junction/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T13:03:53.000Z'
-updatedAt: '2026-12-26T11:29:05.992Z'
+updatedAt: '2026-12-26T15:51:18.900Z'
 draft: false
 ---
 

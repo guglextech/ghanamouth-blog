@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/politics/president-should-no-role-appointing-chief-justice-martin
 sourceName: 3News
 publishedAt: '2026-12-26T09:23:57.000Z'
-updatedAt: '2026-12-26T11:29:07.809Z'
+updatedAt: '2026-12-26T15:51:20.288Z'
 draft: false
 ---
 

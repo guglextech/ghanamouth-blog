@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tariff-hikes-could-breed-public-disaffection-towards-government-gyampo-warns/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:09:42.000Z'
-updatedAt: '2026-12-26T11:29:04.687Z'
+updatedAt: '2026-12-26T15:51:18.683Z'
 draft: false
 ---
 

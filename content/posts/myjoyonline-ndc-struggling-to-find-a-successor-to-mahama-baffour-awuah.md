@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-struggling-to-find-a-successor-to-mahama-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:13:54.000Z'
-updatedAt: '2026-12-26T11:29:04.684Z'
+updatedAt: '2026-12-26T15:51:18.662Z'
 draft: false
 ---
 

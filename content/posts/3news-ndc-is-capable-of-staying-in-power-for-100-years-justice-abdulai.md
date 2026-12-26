@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ndc-capable-staying-power-100-years-justice-abdulai
 sourceName: 3News
 publishedAt: '2026-12-26T07:52:50.000Z'
-updatedAt: '2026-12-26T11:29:07.811Z'
+updatedAt: '2026-12-26T15:51:20.292Z'
 draft: false
 ---
 

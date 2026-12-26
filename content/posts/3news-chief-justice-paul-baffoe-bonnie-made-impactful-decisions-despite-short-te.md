@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/chief-justice-paul-baffoe-bonnie-made-impactful-decisions
 sourceName: 3News
 publishedAt: '2026-12-26T09:44:13.000Z'
-updatedAt: '2026-12-26T11:29:07.806Z'
+updatedAt: '2026-12-26T15:51:20.285Z'
 draft: false
 ---
 

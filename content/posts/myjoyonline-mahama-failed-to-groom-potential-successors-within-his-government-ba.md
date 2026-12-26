@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-failed-to-groom-potential-successors-within-his-government-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:35:59.000Z'
-updatedAt: '2026-12-26T11:29:04.682Z'
+updatedAt: '2026-12-26T15:51:18.658Z'
 draft: false
 ---
 

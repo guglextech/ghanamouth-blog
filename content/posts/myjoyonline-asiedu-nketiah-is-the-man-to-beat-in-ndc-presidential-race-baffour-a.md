@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/asiedu-nketiah-is-the-man-to-beat-in-ndc-presidential-race-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:15:03.000Z'
-updatedAt: '2026-12-26T11:29:04.684Z'
+updatedAt: '2026-12-26T15:51:18.661Z'
 draft: false
 ---
 

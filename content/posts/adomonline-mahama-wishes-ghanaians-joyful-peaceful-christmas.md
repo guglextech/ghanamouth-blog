@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/mahama-wishes-ghanaians-joyful-peaceful-christmas/'
 sourceName: AdomOnline
 publishedAt: '2026-12-25T11:38:00.000Z'
-updatedAt: '2026-12-26T11:29:05.994Z'
+updatedAt: '2026-12-26T15:51:18.903Z'
 draft: false
 ---
 

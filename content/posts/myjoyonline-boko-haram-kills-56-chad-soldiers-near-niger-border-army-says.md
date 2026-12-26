@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/boko-haram-kills-56-chad-soldiers-near-niger-border-army-says/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:56:00.000Z'
-updatedAt: '2026-12-26T11:29:04.689Z'
+updatedAt: '2026-12-26T15:51:18.686Z'
 draft: false
 ---
 

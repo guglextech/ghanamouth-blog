@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/esther-gyimah-tetteh-earns-phd-with-research-into-justice-for-campus-sexual-assault-survivors/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:21:04.000Z'
-updatedAt: '2026-12-26T11:29:04.686Z'
+updatedAt: '2026-12-26T15:51:18.680Z'
 draft: false
 ---
 

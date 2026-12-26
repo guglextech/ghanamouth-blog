@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/rawlings-influence-still-haunts-ghanas-1992-constitution
 sourceName: 3News
 publishedAt: '2026-12-26T10:05:26.000Z'
-updatedAt: '2026-12-26T11:29:07.806Z'
+updatedAt: '2026-12-26T15:51:20.284Z'
 draft: false
 ---
 

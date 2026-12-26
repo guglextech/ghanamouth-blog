@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/purc-appears-tilted-towards-service-providers-at-expense-of-consumers-prof-gyampo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:56:18.000Z'
-updatedAt: '2026-12-26T11:29:04.688Z'
+updatedAt: '2026-12-26T15:51:18.685Z'
 draft: false
 ---
 

@@ -1,0 +1,59 @@
+---
+title: >-
+  Sights and sounds: Music, laughter, games and family fun take over Joy FM
+  Family Party in the Park
+description: >-
+  The sights and sounds of Christmas came alive at the Aburi Botanical Gardens
+  as Joy FM hosted the 2026 edition of its Family Party in the Park, bringing
+  families together for a Boxing Day celebration filled with entertainment,
+  games and shared experiences.
+slug: >-
+  myjoyonline-sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy
+category: sports
+tags:
+  - ghana-sports
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_1118-1024x576.jpg'
+sourceUrl: >-
+  https://www.myjoyonline.com/sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy-fm-family-party-in-the-park/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-26T15:40:42.000Z'
+updatedAt: '2026-12-26T15:51:18.635Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy-fm-family-party-in-the-park/). Full feed content with attribution.
+The sights and sounds of Christmas came alive at the Aburi Botanical Gardens as Joy FM hosted the 2026 edition of its Family Party in the Park, bringing families together for a Boxing Day celebration filled with entertainment, games and shared experiences.
+
+From the music and lively conversations to the excitement surrounding the various activity areas, the event offered a festive outdoor atmosphere for parents, children, young adults and grandparents.
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_1131-1-1024x576.jpg)
+
+The gathering was held under the theme “*Celebrating Family. Creating Memories. Building Connections*.”
+
+Music formed an important part of the day’s attractions, with the Kwanpa Band bringing its live music experience to the entertainment programme.
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_1065-1.jpg)
+
+Beyond the musical performances, the Games Village provided another dimension to the celebration, offering opportunities for patrons to participate in recreational activities and enjoy moments of friendly competition.
+
+Children also had a dedicated space to explore and enjoy themselves at the Children’s Paradise, while Daddy’s Corner and designated family areas added to the range of experiences available to patrons.
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_1102-1024x683.jpg)
+
+The event’s atmosphere reflected its central message of togetherness, with activities designed to encourage families to step away from their everyday routines and enjoy one another’s company.
+
+Product giveaways and other interactive experiences further added to the day’s programme, creating opportunities for patrons to engage with participating brands and enjoy the festivities.
+
+Set against the natural surroundings of the Aburi Botanical Gardens, Joy FM’s Family Party in the Park offered a different way for families to celebrate the Christmas season.
+
+The annual gathering continues to provide the radio station with an opportunity to connect with its audience beyond the airwaves, using entertainment and shared experiences to strengthen relationships with listeners.
+
+With its combination of music, recreation and family-oriented activities, the 2026 edition stayed true to its promise of celebrating family, creating memories and building connections.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/IMG_1118-1024x576.jpg)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy-fm-family-party-in-the-park/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy-fm-family-party-in-the-park/)

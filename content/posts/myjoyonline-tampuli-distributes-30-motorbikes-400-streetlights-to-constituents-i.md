@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tampuli-distributes-30-motorbikes-400-streetlights-to-constituents-in-gushegu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:35:36.000Z'
-updatedAt: '2026-12-26T11:29:04.683Z'
+updatedAt: '2026-12-26T15:51:18.659Z'
 draft: false
 ---
 

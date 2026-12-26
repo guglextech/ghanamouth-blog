@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sulemana-briamah-questions-higher-utility-tariffs-amid-concerns-over-unreliable-electricity-water-supply/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:29:21.000Z'
-updatedAt: '2026-12-26T11:29:04.686Z'
+updatedAt: '2026-12-26T15:51:18.677Z'
 draft: false
 ---
 

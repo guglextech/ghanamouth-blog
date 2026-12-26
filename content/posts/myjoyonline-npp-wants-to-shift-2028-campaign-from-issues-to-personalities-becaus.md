@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npp-wants-to-shift-2028-campaign-from-issues-to-personalities-because-it-lacks-message-tony-aidoo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:25:33.000Z'
-updatedAt: '2026-12-26T11:29:04.683Z'
+updatedAt: '2026-12-26T15:51:18.660Z'
 draft: false
 ---
 

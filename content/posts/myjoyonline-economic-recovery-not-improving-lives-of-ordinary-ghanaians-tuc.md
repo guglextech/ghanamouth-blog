@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T07:37:00.000Z'
-updatedAt: '2026-12-26T11:29:04.690Z'
+updatedAt: '2026-12-26T15:51:18.692Z'
 draft: false
 ---
 

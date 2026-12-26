@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/kpebu-courts-bailiffs-hire-graduates'
 sourceName: 3News
 publishedAt: '2026-12-26T10:47:27.000Z'
-updatedAt: '2026-12-26T11:29:07.805Z'
+updatedAt: '2026-12-26T15:51:20.283Z'
 draft: false
 ---
 

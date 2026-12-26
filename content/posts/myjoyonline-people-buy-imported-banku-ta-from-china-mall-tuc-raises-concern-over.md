@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/people-buy-imported-banku-ta-from-china-mall-tuc-raises-concern-over-imports/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:27:39.000Z'
-updatedAt: '2026-12-26T11:29:04.686Z'
+updatedAt: '2026-12-26T15:51:18.679Z'
 draft: false
 ---
 

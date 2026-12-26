@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ampofo-adjei-lives-concert-takes-centre-stage-tonight-in-asante-mampong/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T09:23:57.000Z'
-updatedAt: '2026-12-26T11:29:05.979Z'
+updatedAt: '2026-12-26T15:51:18.878Z'
 draft: false
 ---
 

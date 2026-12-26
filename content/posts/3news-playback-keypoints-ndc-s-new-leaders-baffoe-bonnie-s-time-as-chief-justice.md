@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-25 at 22.13.42-1200x1021.
 sourceUrl: 'https://3news.com/news/ndcs-new-executives-cj-baffoe-bonnie-retires-galamsey'
 sourceName: 3News
 publishedAt: '2026-12-26T07:28:39.000Z'
-updatedAt: '2026-12-26T11:29:07.813Z'
+updatedAt: '2026-12-26T15:51:20.294Z'
 draft: false
 ---
 

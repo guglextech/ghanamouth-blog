@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sulemana-briamah-calls-for-fairness-and-efficiency-in-utility-tariff-adjustments/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:57:24.000Z'
-updatedAt: '2026-12-26T11:29:04.685Z'
+updatedAt: '2026-12-26T15:51:18.673Z'
 draft: false
 ---
 

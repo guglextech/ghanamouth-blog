@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-struggling-to-transition-from-mahama-due-partly-to-his-actions-inactions-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:11:48.000Z'
-updatedAt: '2026-12-26T11:29:04.684Z'
+updatedAt: '2026-12-26T15:51:18.671Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/zulu-wedding-celebration-2021-1200x800.webp'
 sourceUrl: 'https://3news.com/news/world/love-is-blind-south-africa-lobola-bride-price'
 sourceName: 3News
 publishedAt: '2026-12-26T09:39:27.000Z'
-updatedAt: '2026-12-26T11:29:07.807Z'
+updatedAt: '2026-12-26T15:51:20.286Z'
 draft: false
 ---
 

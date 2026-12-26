@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/business/telecom/ato-forson-rural-2g-to-4g-national-ai-centre
 sourceName: 3News
 publishedAt: '2026-12-26T09:37:27.000Z'
-updatedAt: '2026-12-26T11:29:07.807Z'
+updatedAt: '2026-12-26T15:51:20.287Z'
 draft: false
 ---
 

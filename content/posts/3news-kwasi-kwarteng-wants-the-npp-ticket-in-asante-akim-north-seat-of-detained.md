@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/keypoints-kwasi-kwarteng-26-dec-2026-1200x673.we
 sourceUrl: 'https://3news.com/news/politics/kwasi-kwarteng-npp-asante-akim-north-bid'
 sourceName: 3News
 publishedAt: '2026-12-26T10:11:55.000Z'
-updatedAt: '2026-12-26T11:29:07.805Z'
+updatedAt: '2026-12-26T15:51:20.283Z'
 draft: false
 ---
 

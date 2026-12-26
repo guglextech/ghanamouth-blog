@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/rural-mothers-become-their-childrens-first-teachers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:51:24.000Z'
-updatedAt: '2026-12-26T11:29:04.689Z'
+updatedAt: '2026-12-26T15:51:18.688Z'
 draft: false
 ---
 

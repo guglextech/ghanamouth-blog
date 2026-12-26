@@ -1,12 +1,12 @@
 ---
 title: >-
-  Livestream: Newsfile discusses new utility tariffs, NDC flagbearer race and
+  Playback: Newsfile discussed new utility tariffs, NDC flagbearer race and
   Baffoe-Bonnie’s retirement
 description: >-
   As Ghanaians prepare to enter 2027, the prospect of paying more for
   electricity and water, the race to lead the National Democratic Congress (NDC)
   into the 2028 elections and the question of who succeeds Chief Justice Paul
-  Baffoe-Bonnie will take centre stage on JoyNews’ Newsfile this Saturday.
+  Baffoe-Bonnie took centre stage on JoyNews’ Newsfile this morning.
 slug: >-
   myjoyonline-livestream-newsfile-discusses-new-utility-tariffs-ndc-flagbearer-rac
 category: news
@@ -20,12 +20,12 @@ sourceUrl: >-
   https://www.myjoyonline.com/livestream-newsfile-discusses-new-utility-tariffs-ndc-flagbearer-race-and-baffoe-bonnies-retirement/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T07:57:00.000Z'
-updatedAt: '2026-12-26T11:29:04.690Z'
+updatedAt: '2026-12-26T15:51:18.691Z'
 draft: false
 ---
 
 > Via [MyJoyOnline](https://www.myjoyonline.com/livestream-newsfile-discusses-new-utility-tariffs-ndc-flagbearer-race-and-baffoe-bonnies-retirement/). Full feed content with attribution.
-As Ghanaians prepare to enter 2027, the prospect of paying more for electricity and water, the race to lead the National Democratic Congress (NDC) into the 2028 elections and the question of who succeeds Chief Justice Paul Baffoe-Bonnie will take centre stage on JoyNews’ Newsfile this morning.
+As Ghanaians prepare to enter 2027, the prospect of paying more for electricity and water, the race to lead the National Democratic Congress (NDC) into the 2028 elections and the question of who succeeds Chief Justice Paul Baffoe-Bonnie took centre stage on JoyNews’ Newsfile this morning.
 
 Hosted by Samson Lardy Anyenini, the programme brings these major national conversations into focus on Saturday, December 26, 2026, from 8 am to noon.
 
@@ -53,7 +53,7 @@ The discussion will interrogate the conflicting accounts, the proposed financial
 
 Join Samson Lardy Anyenini on Joy FM, JoyNews and Luv FM this Saturday for an engaging discussion on the issues shaping Ghana’s political and economic future.
 
-*Watch the livestream below:*
+*Watch the playback below:*
 
 
 ![](https://www.youtube.com/embed/AgDGvGiI3ms)

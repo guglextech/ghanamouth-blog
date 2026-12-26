@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/state-economy-ghanaians-will-final-2028-npps-kwasi
 sourceName: 3News
 publishedAt: '2026-12-26T08:42:04.000Z'
-updatedAt: '2026-12-26T11:29:07.811Z'
+updatedAt: '2026-12-26T15:51:20.291Z'
 draft: false
 ---
 

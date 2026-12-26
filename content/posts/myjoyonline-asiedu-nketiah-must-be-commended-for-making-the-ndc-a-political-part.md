@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/asiedu-nketiah-must-be-commended-for-making-the-ndc-a-political-party-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:36:57.000Z'
-updatedAt: '2026-12-26T11:29:04.682Z'
+updatedAt: '2026-12-26T15:51:18.657Z'
 draft: false
 ---
 

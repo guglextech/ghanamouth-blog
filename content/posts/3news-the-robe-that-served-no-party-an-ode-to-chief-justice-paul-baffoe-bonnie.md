@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/opinion/robe-served-no-party-ode-chief-justice-paul'
 sourceName: 3News
 publishedAt: '2026-12-26T08:57:01.000Z'
-updatedAt: '2026-12-26T11:29:07.810Z'
+updatedAt: '2026-12-26T15:51:20.290Z'
 draft: false
 ---
 

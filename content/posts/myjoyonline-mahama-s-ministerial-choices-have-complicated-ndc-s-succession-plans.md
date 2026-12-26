@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahamas-ministerial-choices-have-complicated-ndcs-succession-plans-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T10:50:19.000Z'
-updatedAt: '2026-12-26T11:29:04.681Z'
+updatedAt: '2026-12-26T15:51:18.656Z'
 draft: false
 ---
 

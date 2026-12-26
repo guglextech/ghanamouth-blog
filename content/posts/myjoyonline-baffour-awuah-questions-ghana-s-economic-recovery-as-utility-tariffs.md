@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/baffour-awuah-questions-ghanas-economic-recovery-as-utility-tariffs-rise/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:14:50.000Z'
-updatedAt: '2026-12-26T11:29:04.687Z'
+updatedAt: '2026-12-26T15:51:18.682Z'
 draft: false
 ---
 

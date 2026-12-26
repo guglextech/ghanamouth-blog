@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T05:56:00.000Z'
-updatedAt: '2026-12-26T11:29:04.691Z'
+updatedAt: '2026-12-26T15:51:18.696Z'
 draft: false
 ---
 

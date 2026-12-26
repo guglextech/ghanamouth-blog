@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gender-ministry-advisory-board-pledges-continued-support-for-ministrys-mandate/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T08:08:47.000Z'
-updatedAt: '2026-12-26T11:29:04.690Z'
+updatedAt: '2026-12-26T15:51:18.690Z'
 draft: false
 ---
 

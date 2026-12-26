@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/chadian-soldiers-sudan-border-2023-1200x675.webp
 sourceUrl: 'https://3news.com/news/world/boko-haram-kills-56-chad-soldiers-niger-border'
 sourceName: 3News
 publishedAt: '2026-12-26T10:02:28.000Z'
-updatedAt: '2026-12-26T11:29:07.806Z'
+updatedAt: '2026-12-26T15:51:20.284Z'
 draft: false
 ---
 

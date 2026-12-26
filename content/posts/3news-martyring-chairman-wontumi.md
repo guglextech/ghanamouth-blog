@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/martyring-chairman-wontumi-1200x675.webp'
 sourceUrl: 'https://3news.com/opinion/martyring-chairman-wontumi'
 sourceName: 3News
 publishedAt: '2026-12-26T09:04:13.000Z'
-updatedAt: '2026-12-26T11:29:07.810Z'
+updatedAt: '2026-12-26T15:51:20.289Z'
 draft: false
 ---
 

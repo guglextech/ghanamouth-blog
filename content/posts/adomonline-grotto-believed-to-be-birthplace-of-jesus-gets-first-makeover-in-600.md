@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/grotto-believed-to-be-birthplace-of-jesus-gets-first-makeover-in-600-years/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T11:15:28.000Z'
-updatedAt: '2026-12-26T11:29:05.994Z'
+updatedAt: '2026-12-26T15:51:18.905Z'
 draft: false
 ---
 

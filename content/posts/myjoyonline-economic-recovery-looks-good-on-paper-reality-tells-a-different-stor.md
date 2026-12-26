@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/economic-recovery-looks-good-on-paper-reality-tells-a-different-story-baffour-awuah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:19:13.000Z'
-updatedAt: '2026-12-26T11:29:04.687Z'
+updatedAt: '2026-12-26T15:51:18.681Z'
 draft: false
 ---
 

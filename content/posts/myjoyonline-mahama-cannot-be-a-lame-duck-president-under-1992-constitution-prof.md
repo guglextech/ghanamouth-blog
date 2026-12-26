@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-cannot-be-a-lame-duck-president-under-1992-constitution-prof-gyampo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T09:49:00.000Z'
-updatedAt: '2026-12-26T11:29:04.686Z'
+updatedAt: '2026-12-26T15:51:18.676Z'
 draft: false
 ---
 
