@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/sickle_nd-800x380.webp'
 sourceUrl: 'https://3news.com/news/health/genotype-test-eight-minutes-gh150-winneba'
 sourceName: 3News
 publishedAt: '2026-12-26T05:19:26.000Z'
-updatedAt: '2026-12-26T06:35:53.746Z'
+updatedAt: '2026-12-26T11:29:07.820Z'
 draft: false
 ---
 

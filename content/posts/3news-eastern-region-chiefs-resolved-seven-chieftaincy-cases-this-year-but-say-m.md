@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/eastern-regional-house-chiefs-seven-cases-2026'
 sourceName: 3News
 publishedAt: '2026-12-26T05:21:26.000Z'
-updatedAt: '2026-12-26T06:35:53.746Z'
+updatedAt: '2026-12-26T11:29:07.819Z'
 draft: false
 ---
 

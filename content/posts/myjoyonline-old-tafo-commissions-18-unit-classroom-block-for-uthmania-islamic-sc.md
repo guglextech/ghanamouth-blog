@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/old-tafo-commissions-18-unit-classroom-block-for-uthmania-islamic-school/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T04:04:00.000Z'
-updatedAt: '2026-12-26T06:35:50.625Z'
+updatedAt: '2026-12-26T11:29:04.694Z'
 draft: false
 ---
 

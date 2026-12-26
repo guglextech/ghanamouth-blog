@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/uss-hershel-woody-williams-2019-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/us-warship-ghana-navy-cuba-woody-williams'
 sourceName: 3News
 publishedAt: '2026-12-26T06:34:00.000Z'
-updatedAt: '2026-12-26T06:35:53.736Z'
+updatedAt: '2026-12-26T11:29:07.817Z'
 draft: false
 ---
 

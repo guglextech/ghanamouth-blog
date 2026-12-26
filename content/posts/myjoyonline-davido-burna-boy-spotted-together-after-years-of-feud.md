@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/davido-burna-boy-spotted-together-after-years-of-feud/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T05:27:00.000Z'
-updatedAt: '2026-12-26T06:35:50.620Z'
+updatedAt: '2026-12-26T11:29:04.692Z'
 draft: false
 ---
 

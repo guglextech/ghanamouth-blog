@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/drive-safely-check-on-a-neighbour-bawumia-urges-ghanaians-in-christmas-message/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T13:07:59.000Z'
-updatedAt: '2026-12-26T06:35:52.141Z'
+updatedAt: '2026-12-26T11:29:05.992Z'
 draft: false
 ---
 

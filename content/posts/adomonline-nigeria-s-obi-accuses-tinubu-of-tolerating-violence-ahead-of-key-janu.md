@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/nigerias-obi-accuses-tinubu-of-tolerating-violence-ahead-of-key-january-vote/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T11:07:19.000Z'
-updatedAt: '2026-12-26T06:35:52.143Z'
+updatedAt: '2026-12-26T11:29:05.995Z'
 draft: false
 ---
 

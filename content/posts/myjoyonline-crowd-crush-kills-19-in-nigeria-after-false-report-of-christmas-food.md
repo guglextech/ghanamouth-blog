@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T04:46:00.000Z'
-updatedAt: '2026-12-26T06:35:50.622Z'
+updatedAt: '2026-12-26T11:29:04.693Z'
 draft: false
 ---
 

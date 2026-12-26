@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/korle-bu-xrays-scans-lab-tests-allied-health-strike
 sourceName: 3News
 publishedAt: '2026-12-26T05:58:00.000Z'
-updatedAt: '2026-12-26T06:35:53.743Z'
+updatedAt: '2026-12-26T11:29:07.818Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/sekondi-takoradi-water-cut-ecg-cable-fault'
 sourceName: 3News
 publishedAt: '2026-12-26T05:54:07.000Z'
-updatedAt: '2026-12-26T06:35:53.743Z'
+updatedAt: '2026-12-26T11:29:07.818Z'
 draft: false
 ---
 

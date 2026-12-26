@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/tech/south-korea-customs-ai-hack-860000-travellers'
 sourceName: 3News
 publishedAt: '2026-12-26T06:14:34.000Z'
-updatedAt: '2026-12-26T06:35:53.741Z'
+updatedAt: '2026-12-26T11:29:07.817Z'
 draft: false
 ---
 

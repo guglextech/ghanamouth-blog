@@ -15,7 +15,7 @@ cover: ''
 sourceUrl: 'https://www.myjoyonline.com/what-do-you-know-rnaq-slams-critics/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T05:35:00.000Z'
-updatedAt: '2026-12-26T06:35:50.620Z'
+updatedAt: '2026-12-26T11:29:04.692Z'
 draft: false
 ---
 

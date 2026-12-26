@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T09:08:18.000Z'
-updatedAt: '2026-12-26T06:35:52.147Z'
+updatedAt: '2026-12-26T11:29:05.998Z'
 draft: false
 ---
 

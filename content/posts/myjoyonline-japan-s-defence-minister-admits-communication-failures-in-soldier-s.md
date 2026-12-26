@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/japans-defence-minister-admits-communication-failures-in-soldiers-death/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T04:58:00.000Z'
-updatedAt: '2026-12-26T06:35:50.622Z'
+updatedAt: '2026-12-26T11:29:04.693Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/king-fahd-industrial-port-jubail-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/tanker-hit-saudi-arabia-yemen-port-strike-oil'
 sourceName: 3News
 publishedAt: '2026-12-26T05:29:26.000Z'
-updatedAt: '2026-12-26T06:35:53.744Z'
+updatedAt: '2026-12-26T11:29:07.819Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T04:34:00.000Z'
-updatedAt: '2026-12-26T06:35:50.623Z'
+updatedAt: '2026-12-26T11:29:04.693Z'
 draft: false
 ---
 

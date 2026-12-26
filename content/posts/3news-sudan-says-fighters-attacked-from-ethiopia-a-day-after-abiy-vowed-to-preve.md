@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/sudan-rsf-attack-from-ethiopia-gedaref'
 sourceName: 3News
 publishedAt: '2026-12-26T06:17:45.000Z'
-updatedAt: '2026-12-26T06:35:53.738Z'
+updatedAt: '2026-12-26T11:29:07.817Z'
 draft: false
 ---
 

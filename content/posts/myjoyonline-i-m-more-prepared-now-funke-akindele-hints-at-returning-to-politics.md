@@ -14,7 +14,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/im-more-prepared-now-funke-akindele-hints-at-returning-to-politics/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T05:15:00.000Z'
-updatedAt: '2026-12-26T06:35:50.621Z'
+updatedAt: '2026-12-26T11:29:04.692Z'
 draft: false
 ---
 

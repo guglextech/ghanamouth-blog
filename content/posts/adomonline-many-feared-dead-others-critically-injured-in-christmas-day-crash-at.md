@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/many-feared-dead-others-critically-injured-in-christmas-day-crash-at-kintampo-south/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T10:00:46.000Z'
-updatedAt: '2026-12-26T06:35:52.147Z'
+updatedAt: '2026-12-26T11:29:05.998Z'
 draft: false
 ---
 

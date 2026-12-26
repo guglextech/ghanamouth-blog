@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/fire-breaks-out-at-plastic-manufacturing-factory-in-tamale/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T10:46:35.000Z'
-updatedAt: '2026-12-26T06:35:52.145Z'
+updatedAt: '2026-12-26T11:29:05.996Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wizkid-doesnt-want-people-to-know-hes-kind-tiwa-savage/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T05:44:00.000Z'
-updatedAt: '2026-12-26T06:35:50.619Z'
+updatedAt: '2026-12-26T11:29:04.691Z'
 draft: false
 ---
 

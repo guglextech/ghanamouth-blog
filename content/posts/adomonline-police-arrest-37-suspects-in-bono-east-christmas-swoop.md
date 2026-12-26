@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-arrest-37-suspects-in-bono-east-christmas-swoop/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T10:52:55.000Z'
-updatedAt: '2026-12-26T06:35:52.144Z'
+updatedAt: '2026-12-26T11:29:05.995Z'
 draft: false
 ---
 

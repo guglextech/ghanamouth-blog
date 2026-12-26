@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/adjoa-andoh-other-uk-stars-back-appeal-so-no-one-dies-alone-in-hospital/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T03:45:00.000Z'
-updatedAt: '2026-12-26T06:35:50.626Z'
+updatedAt: '2026-12-26T11:29:04.695Z'
 draft: false
 ---
 

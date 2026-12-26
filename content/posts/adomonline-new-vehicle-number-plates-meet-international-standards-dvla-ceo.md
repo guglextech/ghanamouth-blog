@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/new-vehicle-number-plates-meet-international-standards-dvla-ceo/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T08:43:21.000Z'
-updatedAt: '2026-12-26T06:35:52.148Z'
+updatedAt: '2026-12-26T11:29:05.999Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/multimedia-group-wraps-up-two-day-christmas-live-chicken-discount-sales/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T18:14:19.000Z'
-updatedAt: '2026-12-26T06:35:52.136Z'
+updatedAt: '2026-12-26T11:29:05.988Z'
 draft: false
 ---
 

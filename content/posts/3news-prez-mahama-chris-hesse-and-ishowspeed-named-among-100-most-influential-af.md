@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghanaians-100-most-influential-africans-2026'
 sourceName: 3News
 publishedAt: '2026-12-26T06:08:28.000Z'
-updatedAt: '2026-12-26T06:35:53.742Z'
+updatedAt: '2026-12-26T11:29:07.817Z'
 draft: false
 ---
 

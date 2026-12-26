@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/wilfred-zuri-kintampo-south-dce-1200x629.webp'
 sourceUrl: 'https://3news.com/news/health/kintampo-south-crash-ambulance-delay'
 sourceName: 3News
 publishedAt: '2026-12-26T06:00:26.000Z'
-updatedAt: '2026-12-26T06:35:53.742Z'
+updatedAt: '2026-12-26T11:29:07.818Z'
 draft: false
 ---
 

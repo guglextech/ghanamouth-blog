@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T03:56:00.000Z'
-updatedAt: '2026-12-26T06:35:50.625Z'
+updatedAt: '2026-12-26T11:29:04.695Z'
 draft: false
 ---
 

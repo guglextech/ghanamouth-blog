@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/rnaqs-office-names-ga-mantses-secretariat-as-witness-to-joana-coffies-rejection-of-gh%e2%82%b54m-house-and-car-offer/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T21:01:19.000Z'
-updatedAt: '2026-12-26T06:35:52.133Z'
+updatedAt: '2026-12-26T11:29:05.985Z'
 draft: false
 ---
 

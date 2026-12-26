@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-25 at 14.48.55-1200x675.w
 sourceUrl: 'https://3news.com/news/health/akontombra-hospital-doctors-nurses-akandoh'
 sourceName: 3News
 publishedAt: '2026-12-26T06:16:26.000Z'
-updatedAt: '2026-12-26T06:35:53.741Z'
+updatedAt: '2026-12-26T11:29:07.817Z'
 draft: false
 ---
 

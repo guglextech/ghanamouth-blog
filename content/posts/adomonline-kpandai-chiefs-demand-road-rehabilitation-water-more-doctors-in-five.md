@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/kpandai-chiefs-demand-road-rehabilitation-water-more-doctors-in-five-point-appeal-to-regional-minister/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T12:42:05.000Z'
-updatedAt: '2026-12-26T06:35:52.142Z'
+updatedAt: '2026-12-26T11:29:05.993Z'
 draft: false
 ---
 

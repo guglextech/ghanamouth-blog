@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/finnish-air-force-f18-hornet-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/finland-russian-cruise-missile-shot-down'
 sourceName: 3News
 publishedAt: '2026-12-26T05:25:26.000Z'
-updatedAt: '2026-12-26T06:35:53.745Z'
+updatedAt: '2026-12-26T11:29:07.819Z'
 draft: false
 ---
 

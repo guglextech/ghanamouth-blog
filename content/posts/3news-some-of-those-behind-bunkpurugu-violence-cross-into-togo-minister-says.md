@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/bunkpurugu-market-ibrahim-tia-2026-1200x675.webp
 sourceUrl: 'https://3news.com/news/bunkpurugu-attackers-togo-ibrahim-tia'
 sourceName: 3News
 publishedAt: '2026-12-26T05:23:26.000Z'
-updatedAt: '2026-12-26T06:35:53.746Z'
+updatedAt: '2026-12-26T11:29:07.819Z'
 draft: false
 ---
 

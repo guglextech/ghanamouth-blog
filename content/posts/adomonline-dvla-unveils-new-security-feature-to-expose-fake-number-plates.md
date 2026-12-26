@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/dvla-unveils-new-security-feature-to-expose-fake-number-plates/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T10:33:07.000Z'
-updatedAt: '2026-12-26T06:35:52.146Z'
+updatedAt: '2026-12-26T11:29:05.997Z'
 draft: false
 ---
 

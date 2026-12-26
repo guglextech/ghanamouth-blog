@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-01 at 22.26.11-1200x800.w
 sourceUrl: 'https://3news.com/news/dvla-offices-24-hours-january-2027'
 sourceName: 3News
 publishedAt: '2026-12-26T05:17:26.000Z'
-updatedAt: '2026-12-26T06:35:53.747Z'
+updatedAt: '2026-12-26T11:29:07.820Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/enam-showbiz-360-christmas-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/music/enam-spirituality-hate-debut-album'
 sourceName: 3News
 publishedAt: '2026-12-26T05:31:26.000Z'
-updatedAt: '2026-12-26T06:35:53.744Z'
+updatedAt: '2026-12-26T11:29:07.819Z'
 draft: false
 ---
 

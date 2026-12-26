@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/pope-leo-xiv-st-peters-balcony-1200x674.webp'
 sourceUrl: 'https://3news.com/news/world/pope-leo-christmas-message-sudan-gaza-ukraine'
 sourceName: 3News
 publishedAt: '2026-12-26T05:27:26.000Z'
-updatedAt: '2026-12-26T06:35:53.745Z'
+updatedAt: '2026-12-26T11:29:07.819Z'
 draft: false
 ---
 

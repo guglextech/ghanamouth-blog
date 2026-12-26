@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/kyiv-firefighters-before-christmas-truce-800x533
 sourceUrl: 'https://3news.com/news/world/russia-missiles-kyiv-christmas-truce-ends'
 sourceName: 3News
 publishedAt: '2026-12-26T06:33:12.000Z'
-updatedAt: '2026-12-26T06:35:53.737Z'
+updatedAt: '2026-12-26T11:29:07.817Z'
 draft: false
 ---
 

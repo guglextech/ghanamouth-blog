@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ecuador-landslides-triggered-by-heavy-rains-kill-17/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T04:25:00.000Z'
-updatedAt: '2026-12-26T06:35:50.623Z'
+updatedAt: '2026-12-26T11:29:04.694Z'
 draft: false
 ---
 

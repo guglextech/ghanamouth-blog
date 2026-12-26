@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/asunafo-north-assembly-donates-100-waste-bins-two-tricycles-to-goaso-assembly-members/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T18:36:07.000Z'
-updatedAt: '2026-12-26T06:35:52.135Z'
+updatedAt: '2026-12-26T11:29:05.986Z'
 draft: false
 ---
 
