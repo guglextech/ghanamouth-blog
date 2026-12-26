@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/energy/ecowas-bank-50-million-sentuo-refinery-tema'
 sourceName: 3News
 publishedAt: '2026-12-25T15:39:22.000Z'
-updatedAt: '2026-12-25T17:34:06.299Z'
+updatedAt: '2026-12-26T06:35:53.753Z'
 draft: false
 ---
 

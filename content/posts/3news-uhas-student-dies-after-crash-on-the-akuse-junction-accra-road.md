@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/uhas-campus-buildings-1200x625.webp'
 sourceUrl: 'https://3news.com/news/uhas-student-dies-akuse-junction-accra-road-crash'
 sourceName: 3News
 publishedAt: '2026-12-25T16:26:41.000Z'
-updatedAt: '2026-12-25T17:34:06.297Z'
+updatedAt: '2026-12-26T06:35:53.752Z'
 draft: false
 ---
 

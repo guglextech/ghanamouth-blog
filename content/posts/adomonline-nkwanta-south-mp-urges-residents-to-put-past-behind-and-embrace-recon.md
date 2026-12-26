@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/nkwanta-south-mp-urges-residents-to-put-past-behind-and-embrace-reconciliation-for-development/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T14:30:25.000Z'
-updatedAt: '2026-12-25T17:34:02.477Z'
+updatedAt: '2026-12-26T06:35:52.138Z'
 draft: false
 ---
 

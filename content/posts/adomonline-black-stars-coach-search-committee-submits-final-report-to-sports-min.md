@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/black-stars-coach-search-committee-submits-final-report-to-sports-ministry-and-gfa/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T06:06:37.000Z'
-updatedAt: '2026-12-25T17:34:02.497Z'
+updatedAt: '2026-12-26T06:35:52.149Z'
 draft: false
 ---
 

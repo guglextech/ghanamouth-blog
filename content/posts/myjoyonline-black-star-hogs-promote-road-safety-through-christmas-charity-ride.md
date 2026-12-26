@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/black-star-hogs-promote-road-safety-through-christmas-charity-ride/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T16:48:53.000Z'
-updatedAt: '2026-12-25T17:32:01.949Z'
+updatedAt: '2026-12-26T06:35:50.633Z'
 draft: false
 ---
 

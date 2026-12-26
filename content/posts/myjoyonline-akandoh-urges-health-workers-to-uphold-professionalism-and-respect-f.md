@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/akandoh-urges-health-workers-to-uphold-professionalism-and-respect-for-patients/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T15:25:49.000Z'
-updatedAt: '2026-12-25T17:32:01.953Z'
+updatedAt: '2026-12-26T06:35:50.634Z'
 draft: false
 ---
 

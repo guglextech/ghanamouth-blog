@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/sports/football/bernardo-silva-backs-real-madrid-fight-back-la
 sourceName: 3News
 publishedAt: '2026-12-25T13:41:35.000Z'
-updatedAt: '2026-12-25T17:34:06.304Z'
+updatedAt: '2026-12-26T06:35:53.755Z'
 draft: false
 ---
 

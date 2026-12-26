@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/multimedia-group-wraps-up-two-day-christmas-live-chicken-discount-sales/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T16:16:33.000Z'
-updatedAt: '2026-12-25T17:32:01.952Z'
+updatedAt: '2026-12-26T06:35:50.633Z'
 draft: false
 ---
 

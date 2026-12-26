@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/akandoh-enchi-hospital-equipment-2026-800x420.we
 sourceUrl: 'https://3news.com/news/health/akandoh-enchi-attacks-health-workers-criminal'
 sourceName: 3News
 publishedAt: '2026-12-25T15:25:22.000Z'
-updatedAt: '2026-12-25T17:34:06.302Z'
+updatedAt: '2026-12-26T06:35:53.754Z'
 draft: false
 ---
 

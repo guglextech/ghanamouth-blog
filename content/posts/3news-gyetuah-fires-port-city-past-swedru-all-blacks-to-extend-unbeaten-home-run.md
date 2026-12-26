@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/HaZTIm-WUAAPqNS-800x733.webp'
 sourceUrl: 'https://3news.com/sports/gyetuah-fires-port-city-past-swedru-all-blacks'
 sourceName: 3News
 publishedAt: '2026-12-25T17:05:53.000Z'
-updatedAt: '2026-12-25T17:34:06.296Z'
+updatedAt: '2026-12-26T06:35:53.752Z'
 draft: false
 ---
 

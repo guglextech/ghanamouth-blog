@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghana-weather-harmattan-outlook-29-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-25T15:37:22.000Z'
-updatedAt: '2026-12-25T17:34:06.299Z'
+updatedAt: '2026-12-26T06:35:53.753Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-football-is-not-in-a-good-spot-black-stars-captain-jordan-ayew/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T05:44:27.000Z'
-updatedAt: '2026-12-25T17:34:02.499Z'
+updatedAt: '2026-12-26T06:35:52.150Z'
 draft: false
 ---
 

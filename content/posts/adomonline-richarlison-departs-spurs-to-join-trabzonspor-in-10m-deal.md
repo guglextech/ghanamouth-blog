@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/richarlison-departs-spurs-to-join-trabzonspor-in-10m-deal/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T05:20:42.000Z'
-updatedAt: '2026-12-25T17:34:02.501Z'
+updatedAt: '2026-12-26T06:35:52.151Z'
 draft: false
 ---
 

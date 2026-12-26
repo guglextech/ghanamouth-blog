@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/black-stars-players-yet-to-be-paid-2026-world-cup-round-of-32-bonuses-kofi-adams/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T05:39:26.000Z'
-updatedAt: '2026-12-25T17:34:02.499Z'
+updatedAt: '2026-12-26T06:35:52.150Z'
 draft: false
 ---
 

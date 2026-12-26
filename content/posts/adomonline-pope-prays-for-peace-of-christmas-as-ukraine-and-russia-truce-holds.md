@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T10:02:04.000Z'
-updatedAt: '2026-12-25T17:34:02.493Z'
+updatedAt: '2026-12-26T06:35:52.146Z'
 draft: false
 ---
 

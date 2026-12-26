@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/kofi-adams-confirms-payment-of-black-queens-wafcon-bonuses/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T05:33:59.000Z'
-updatedAt: '2026-12-25T17:34:02.499Z'
+updatedAt: '2026-12-26T06:35:52.150Z'
 draft: false
 ---
 

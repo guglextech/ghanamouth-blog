@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/we-have-not-signed-a-new-five-year-deal-with-nla-kgl-consultant-denies-ags-statement/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T13:57:28.000Z'
-updatedAt: '2026-12-25T17:32:01.960Z'
+updatedAt: '2026-12-26T06:35:50.638Z'
 draft: false
 ---
 

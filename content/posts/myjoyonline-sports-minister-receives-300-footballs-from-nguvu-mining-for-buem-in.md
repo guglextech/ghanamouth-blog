@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sports-minister-receives-300-footballs-from-nguvu-mining-for-buem-initiative/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T16:05:01.000Z'
-updatedAt: '2026-12-25T17:32:01.952Z'
+updatedAt: '2026-12-26T06:35:50.634Z'
 draft: false
 ---
 

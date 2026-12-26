@@ -17,7 +17,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/1-60.jpg'
 sourceUrl: 'https://www.myjoyonline.com/christmas-beyond-the-decorations/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T14:36:26.000Z'
-updatedAt: '2026-12-25T17:32:01.957Z'
+updatedAt: '2026-12-26T06:35:50.636Z'
 draft: false
 ---
 

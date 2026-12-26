@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/uniting-the-past-with-the-present-to-create-the-future-ghana-deserves-with-johnson-asiedu-nketiah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T14:05:27.000Z'
-updatedAt: '2026-12-25T17:32:01.959Z'
+updatedAt: '2026-12-26T06:35:50.638Z'
 draft: false
 ---
 

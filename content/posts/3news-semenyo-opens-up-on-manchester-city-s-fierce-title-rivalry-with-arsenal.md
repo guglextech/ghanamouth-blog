@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/sports/football/semenyo-opens-up-manchester-citys-fierce-title-rivalry
 sourceName: 3News
 publishedAt: '2026-12-25T14:04:37.000Z'
-updatedAt: '2026-12-25T17:34:06.304Z'
+updatedAt: '2026-12-26T06:35:53.755Z'
 draft: false
 ---
 

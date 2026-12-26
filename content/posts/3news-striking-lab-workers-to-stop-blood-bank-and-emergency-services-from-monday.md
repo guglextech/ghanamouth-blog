@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/melpwu-microscope-red-cloth-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/news/health/lab-workers-strike-blood-banks-monday'
 sourceName: 3News
 publishedAt: '2026-12-25T16:59:08.000Z'
-updatedAt: '2026-12-25T17:34:06.296Z'
+updatedAt: '2026-12-26T06:35:53.752Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/kpandai-residents-mango-tree-signal-2026-800x450
 sourceUrl: 'https://3news.com/news/kpandai-town-hall-salaga-road-water-doctors'
 sourceName: 3News
 publishedAt: '2026-12-25T17:18:29.000Z'
-updatedAt: '2026-12-25T17:34:06.295Z'
+updatedAt: '2026-12-26T06:35:53.752Z'
 draft: false
 ---
 

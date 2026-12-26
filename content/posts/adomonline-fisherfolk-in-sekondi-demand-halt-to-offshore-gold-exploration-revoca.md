@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/fisherfolk-in-sekondi-demand-halt-to-offshore-gold-exploration-revocation-of-licence/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T10:37:48.000Z'
-updatedAt: '2026-12-25T17:34:02.492Z'
+updatedAt: '2026-12-26T06:35:52.145Z'
 draft: false
 ---
 

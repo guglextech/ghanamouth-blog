@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/melpwu-embarks-on-strike-over-korle-bu-laboratory-dispute/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T14:39:37.000Z'
-updatedAt: '2026-12-25T17:32:01.956Z'
+updatedAt: '2026-12-26T06:35:50.636Z'
 draft: false
 ---
 

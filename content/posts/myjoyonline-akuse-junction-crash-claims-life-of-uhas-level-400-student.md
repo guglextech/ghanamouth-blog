@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/akuse-junction-crash-claims-life-of-uhas-level-400-student/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T15:23:20.000Z'
-updatedAt: '2026-12-25T17:32:01.954Z'
+updatedAt: '2026-12-26T06:35:50.635Z'
 draft: false
 ---
 

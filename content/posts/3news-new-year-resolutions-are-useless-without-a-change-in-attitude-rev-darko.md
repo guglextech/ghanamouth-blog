@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/new-year-resolutions-useless-without-change-attitude-rev
 sourceName: 3News
 publishedAt: '2026-12-25T17:28:04.000Z'
-updatedAt: '2026-12-25T17:34:06.294Z'
+updatedAt: '2026-12-26T06:35:53.751Z'
 draft: false
 ---
 

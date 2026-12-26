@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/kpandai-dce-distributes-10000-nkoko-nketenkete-birds-to-200-residents/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T12:37:02.000Z'
-updatedAt: '2026-12-25T17:34:02.486Z'
+updatedAt: '2026-12-26T06:35:52.142Z'
 draft: false
 ---
 

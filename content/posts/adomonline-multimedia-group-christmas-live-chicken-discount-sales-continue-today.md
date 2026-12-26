@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/multimedia-group-christmas-live-chicken-discount-sales-continue-today-as-exercise-enters-final-day/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T11:00:31.000Z'
-updatedAt: '2026-12-25T17:34:02.489Z'
+updatedAt: '2026-12-26T06:35:52.144Z'
 draft: false
 ---
 

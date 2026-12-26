@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/bawumia-wontumi-camilla-alhassan-nsawam-christmas
 sourceName: 3News
 publishedAt: '2026-12-25T15:23:22.000Z'
-updatedAt: '2026-12-25T17:34:06.303Z'
+updatedAt: '2026-12-26T06:35:53.754Z'
 draft: false
 ---
 

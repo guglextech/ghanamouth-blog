@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dr-bawumia-spends-christmas-with-wontumi-and-other-inmates-at-nsawam-prison/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T14:30:36.000Z'
-updatedAt: '2026-12-25T17:32:01.957Z'
+updatedAt: '2026-12-26T06:35:50.637Z'
 draft: false
 ---
 

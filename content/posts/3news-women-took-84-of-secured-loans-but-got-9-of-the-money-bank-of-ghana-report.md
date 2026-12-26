@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/makola-market-street-accra-1200x800.webp'
 sourceUrl: 'https://3news.com/business/banking/women-secured-loans-9-percent-bank-of-ghana'
 sourceName: 3News
 publishedAt: '2026-12-25T15:21:33.000Z'
-updatedAt: '2026-12-25T17:34:06.303Z'
+updatedAt: '2026-12-26T06:35:53.755Z'
 draft: false
 ---
 

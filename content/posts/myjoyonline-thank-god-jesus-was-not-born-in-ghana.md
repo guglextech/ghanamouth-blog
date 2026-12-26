@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/thank-god-jesus-was-not-born-in-ghana/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T14:09:26.000Z'
-updatedAt: '2026-12-25T17:32:01.958Z'
+updatedAt: '2026-12-26T06:35:50.637Z'
 draft: false
 ---
 

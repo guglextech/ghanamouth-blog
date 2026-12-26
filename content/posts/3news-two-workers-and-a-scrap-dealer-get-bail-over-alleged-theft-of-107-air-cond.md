@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/crime/107-air-conditioners-alleged-theft-warehouse-spintex-bail
 sourceName: 3News
 publishedAt: '2026-12-25T15:40:22.000Z'
-updatedAt: '2026-12-25T17:34:06.298Z'
+updatedAt: '2026-12-26T06:35:53.753Z'
 draft: false
 ---
 

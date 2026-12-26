@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/melpwu-begins-strike-over-korle-bu-lab-dispute/'
 sourceName: AdomOnline
 publishedAt: '2026-12-25T14:27:39.000Z'
-updatedAt: '2026-12-25T17:34:02.478Z'
+updatedAt: '2026-12-26T06:35:52.138Z'
 draft: false
 ---
 

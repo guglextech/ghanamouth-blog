@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/christmas-message-catholic-bishops-caution-against-price-inflation-expired-goods-and-fake-news/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T13:58:58.000Z'
-updatedAt: '2026-12-25T17:32:01.959Z'
+updatedAt: '2026-12-26T06:35:50.638Z'
 draft: false
 ---
 

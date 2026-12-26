@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawumia-calls-for-safe-driving-as-ghanaians-celebrate-christmas/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T13:43:58.000Z'
-updatedAt: '2026-12-25T17:32:01.960Z'
+updatedAt: '2026-12-26T06:35:50.639Z'
 draft: false
 ---
 

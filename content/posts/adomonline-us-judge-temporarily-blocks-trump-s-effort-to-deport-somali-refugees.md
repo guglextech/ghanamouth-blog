@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/us-judge-temporarily-blocks-trumps-effort-to-deport-somali-refugees/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T10:15:54.000Z'
-updatedAt: '2026-12-25T17:34:02.493Z'
+updatedAt: '2026-12-26T06:35:52.146Z'
 draft: false
 ---
 

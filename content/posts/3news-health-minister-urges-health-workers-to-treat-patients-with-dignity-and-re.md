@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/health-minister-urges-health-workers-treat-patients-dignity
 sourceName: 3News
 publishedAt: '2026-12-25T14:57:30.000Z'
-updatedAt: '2026-12-25T17:34:06.303Z'
+updatedAt: '2026-12-26T06:35:53.755Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/1-3-1024x528.png'
 sourceUrl: 'https://www.myjoyonline.com/from-the-screen-to-the-soil-borteyman-is-closer/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-25T14:25:11.000Z'
-updatedAt: '2026-12-25T17:32:01.958Z'
+updatedAt: '2026-12-26T06:35:50.637Z'
 draft: false
 ---
 

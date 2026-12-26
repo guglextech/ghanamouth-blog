@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/kpandai-dce-commissions-two-chps-compounds-to-boost-healthcare-access-in-wuyubo-meme/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T12:52:48.000Z'
-updatedAt: '2026-12-25T17:34:02.485Z'
+updatedAt: '2026-12-26T06:35:52.142Z'
 draft: false
 ---
 
