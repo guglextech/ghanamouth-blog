@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/concert-crowd-hands-raised-1200x675.webp'
 sourceUrl: 'https://3news.com/news/how-to-survive-crowd-crush'
 sourceName: 3News
 publishedAt: '2026-12-27T06:18:04.000Z'
-updatedAt: '2026-12-27T06:31:44.645Z'
+updatedAt: '2026-12-27T11:05:06.093Z'
 draft: false
 ---
 

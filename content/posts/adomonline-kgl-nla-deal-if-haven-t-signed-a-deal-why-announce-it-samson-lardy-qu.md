@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/kgl-nla-deal-if-havent-signed-a-deal-why-announce-it-samson-lardy-questions-attorney-general/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T15:39:07.000Z'
-updatedAt: '2026-12-27T06:31:42.323Z'
+updatedAt: '2026-12-27T11:05:03.851Z'
 draft: false
 ---
 

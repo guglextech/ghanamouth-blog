@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/aban-band-thrills-patrons-with-highlife-hiplife-and-afrobeats-at-joy-fm-family-party-in-the-park/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T17:33:20.000Z'
-updatedAt: '2026-12-27T06:31:40.974Z'
+updatedAt: '2026-12-27T11:05:02.426Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/webb-first-deep-field-galaxies-1200x675.webp'
 sourceUrl: 'https://3news.com/tech/ai-models-made-up-universes-physics-test'
 sourceName: 3News
 publishedAt: '2026-12-27T05:45:04.000Z'
-updatedAt: '2026-12-27T06:31:44.647Z'
+updatedAt: '2026-12-27T11:05:06.095Z'
 draft: false
 ---
 

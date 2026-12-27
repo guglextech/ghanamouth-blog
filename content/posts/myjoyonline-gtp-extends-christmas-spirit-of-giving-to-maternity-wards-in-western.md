@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gtp-extends-christmas-spirit-of-giving-to-maternity-wards-in-western-and-central-ghana-supporting-399-beds/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T18:37:40.000Z'
-updatedAt: '2026-12-27T06:31:40.973Z'
+updatedAt: '2026-12-27T11:05:02.424Z'
 draft: false
 ---
 

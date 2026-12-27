@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T21:20:21.000Z'
-updatedAt: '2026-12-27T06:31:42.338Z'
+updatedAt: '2026-12-27T11:05:03.859Z'
 draft: false
 ---
 

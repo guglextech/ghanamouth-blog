@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/jordan-ayew-sets-up-winner-as-sheffield-united-stun-championship-leaders-middlesbrough/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T21:16:14.000Z'
-updatedAt: '2026-12-27T06:31:40.970Z'
+updatedAt: '2026-12-27T11:05:02.419Z'
 draft: false
 ---
 

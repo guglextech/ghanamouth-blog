@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/photos-joy-fm-family-party-in-the-park-brings-families-together-for-a-day-of-fun-music-and-memories/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T17:48:13.000Z'
-updatedAt: '2026-12-27T06:31:40.973Z'
+updatedAt: '2026-12-27T11:05:02.424Z'
 draft: false
 ---
 

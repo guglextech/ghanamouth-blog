@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/lifestyle/food-drink/how-long-leftover-jollof-safe'
 sourceName: 3News
 publishedAt: '2026-12-27T06:20:04.000Z'
-updatedAt: '2026-12-27T06:31:44.645Z'
+updatedAt: '2026-12-27T11:05:06.093Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/ablakwa-20261209-1200x675.webp'
 sourceUrl: 'https://3news.com/news/diaspora/latvia-closes-nana-agyei-ahyia-case'
 sourceName: 3News
 publishedAt: '2026-12-26T20:42:36.000Z'
-updatedAt: '2026-12-27T06:31:44.653Z'
+updatedAt: '2026-12-27T11:05:06.099Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/asantehene-christmas-sitting-2026-1200x674.webp'
 sourceUrl: 'https://3news.com/showbiz/art-design/asantehene-christmas-sitting-manhyia'
 sourceName: 3News
 publishedAt: '2026-12-27T05:29:04.000Z'
-updatedAt: '2026-12-27T06:31:44.650Z'
+updatedAt: '2026-12-27T11:05:06.097Z'
 draft: false
 ---
 

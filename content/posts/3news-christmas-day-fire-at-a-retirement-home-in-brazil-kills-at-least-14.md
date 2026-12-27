@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/porto-belo-bay-brazil-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/brazil-retirement-home-fire-porto-belo'
 sourceName: 3News
 publishedAt: '2026-12-27T05:47:04.000Z'
-updatedAt: '2026-12-27T06:31:44.647Z'
+updatedAt: '2026-12-27T11:05:06.094Z'
 draft: false
 ---
 

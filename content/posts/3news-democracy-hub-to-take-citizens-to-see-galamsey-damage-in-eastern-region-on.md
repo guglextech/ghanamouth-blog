@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/democracy-hub-galamsey-tour-eastern-region'
 sourceName: 3News
 publishedAt: '2026-12-27T06:02:00.000Z'
-updatedAt: '2026-12-27T06:31:44.646Z'
+updatedAt: '2026-12-27T11:05:06.093Z'
 draft: false
 ---
 

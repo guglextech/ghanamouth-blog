@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-ayariga-urges-ghanaians-to-strengthen-unity-at-christmas/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T12:43:26.000Z'
-updatedAt: '2026-12-27T06:31:42.331Z'
+updatedAt: '2026-12-27T11:05:03.854Z'
 draft: false
 ---
 

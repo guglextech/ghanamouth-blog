@@ -15,7 +15,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2635-1024x5
 sourceUrl: 'https://www.myjoyonline.com/congo-says-ebola-outbreak-death-toll-tops-7000/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-27T02:50:00.000Z'
-updatedAt: '2026-12-27T06:31:40.965Z'
+updatedAt: '2026-12-27T11:05:02.411Z'
 draft: false
 ---
 

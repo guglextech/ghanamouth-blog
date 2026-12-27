@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/oforikrom-mp-commits-to-more-scholarships-for-constituents-400-tertiary-students-already-in-the-scheme/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T19:56:04.000Z'
-updatedAt: '2026-12-27T06:31:40.972Z'
+updatedAt: '2026-12-27T11:05:02.423Z'
 draft: false
 ---
 

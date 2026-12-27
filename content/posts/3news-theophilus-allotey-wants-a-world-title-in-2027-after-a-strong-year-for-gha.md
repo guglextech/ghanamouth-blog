@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/theophilus-allotey-wbo-global-2026-1200x674.webp
 sourceUrl: 'https://3news.com/sports/boxing/ghana-boxing-2026-allotey-world-title-2027'
 sourceName: 3News
 publishedAt: '2026-12-27T05:33:04.000Z'
-updatedAt: '2026-12-27T06:31:44.649Z'
+updatedAt: '2026-12-27T11:05:06.096Z'
 draft: false
 ---
 

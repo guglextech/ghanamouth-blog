@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawumia-celebrates-christmas-with-wontumi-other-inmates-at-nsawam-prisons/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T14:40:32.000Z'
-updatedAt: '2026-12-27T06:31:42.341Z'
+updatedAt: '2026-12-27T11:05:03.864Z'
 draft: false
 ---
 

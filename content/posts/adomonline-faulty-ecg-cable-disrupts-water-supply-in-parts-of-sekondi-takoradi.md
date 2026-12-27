@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/faulty-ecg-cable-disrupts-water-supply-in-parts-of-sekondi-takoradi/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T08:17:15.000Z'
-updatedAt: '2026-12-27T06:31:42.338Z'
+updatedAt: '2026-12-27T11:05:03.859Z'
 draft: false
 ---
 

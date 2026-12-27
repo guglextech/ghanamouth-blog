@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/another-huge-mistake-even-maresca-says-donnarumma-may-need-rest/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T22:41:00.000Z'
-updatedAt: '2026-12-27T06:31:40.968Z'
+updatedAt: '2026-12-27T11:05:02.416Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/pochettino-suffering-man-utd-players-believe-club-can-avoid-relegation/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T17:51:11.000Z'
-updatedAt: '2026-12-27T06:31:42.321Z'
+updatedAt: '2026-12-27T11:05:03.848Z'
 draft: false
 ---
 

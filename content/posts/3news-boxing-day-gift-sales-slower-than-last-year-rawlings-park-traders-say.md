@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/rawlings-park-market-2026-1200x676.webp'
 sourceUrl: 'https://3news.com/business/economy/boxing-day-gift-sales-rawlings-park-traders'
 sourceName: 3News
 publishedAt: '2026-12-27T05:31:04.000Z'
-updatedAt: '2026-12-27T06:31:44.650Z'
+updatedAt: '2026-12-27T11:05:06.096Z'
 draft: false
 ---
 

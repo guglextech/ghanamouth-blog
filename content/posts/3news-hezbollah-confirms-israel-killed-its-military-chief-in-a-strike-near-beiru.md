@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/beirut-airport-southern-suburbs-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/israel-strike-hezbollah-chief-abu-issa'
 sourceName: 3News
 publishedAt: '2026-12-27T05:49:04.000Z'
-updatedAt: '2026-12-27T06:31:44.647Z'
+updatedAt: '2026-12-27T11:05:06.094Z'
 draft: false
 ---
 

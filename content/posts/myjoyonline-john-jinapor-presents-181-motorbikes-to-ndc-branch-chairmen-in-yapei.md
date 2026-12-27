@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/john-jinapor-presents-181-motorbikes-to-ndc-branch-chairmen-in-yapei-kusawgu/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-27T06:11:55.000Z'
-updatedAt: '2026-12-27T06:31:40.960Z'
+updatedAt: '2026-12-27T11:05:02.405Z'
 draft: false
 ---
 

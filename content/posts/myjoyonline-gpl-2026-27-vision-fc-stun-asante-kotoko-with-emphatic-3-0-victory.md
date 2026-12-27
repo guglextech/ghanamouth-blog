@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gpl-2026-27-vision-fc-stun-asante-kotoko-with-emphatic-3-0-victory/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T17:46:19.000Z'
-updatedAt: '2026-12-27T06:31:40.973Z'
+updatedAt: '2026-12-27T11:05:02.425Z'
 draft: false
 ---
 

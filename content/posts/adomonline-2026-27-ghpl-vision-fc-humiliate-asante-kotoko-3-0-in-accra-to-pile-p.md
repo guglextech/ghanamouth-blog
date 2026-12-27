@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/2026-27-ghpl-vision-fc-humiliate-asante-kotoko-3-0-in-accra-to-pile-pressure-on-stanley-menzo/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T18:03:04.000Z'
-updatedAt: '2026-12-27T06:31:42.320Z'
+updatedAt: '2026-12-27T11:05:03.846Z'
 draft: false
 ---
 

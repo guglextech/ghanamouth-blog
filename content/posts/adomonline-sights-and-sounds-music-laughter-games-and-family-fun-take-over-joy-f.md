@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/sights-and-sounds-music-laughter-games-and-family-fun-take-over-joy-fm-family-party-in-the-park/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T17:50:02.000Z'
-updatedAt: '2026-12-27T06:31:42.321Z'
+updatedAt: '2026-12-27T11:05:03.849Z'
 draft: false
 ---
 

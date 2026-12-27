@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gta-ceo-urges-hostel-owners-to-renovate-facilities-ahead-of-students-return/
 sourceName: AdomOnline
 publishedAt: '2026-12-27T05:59:16.000Z'
-updatedAt: '2026-12-27T06:31:42.316Z'
+updatedAt: '2026-12-27T11:05:03.843Z'
 draft: false
 ---
 

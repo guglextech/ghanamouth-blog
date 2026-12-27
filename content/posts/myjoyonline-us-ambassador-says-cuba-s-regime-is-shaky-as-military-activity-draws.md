@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-ambassador-says-cubas-regime-is-shaky-as-military-activity-draws-attention/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T22:30:00.000Z'
-updatedAt: '2026-12-27T06:31:40.968Z'
+updatedAt: '2026-12-27T11:05:02.416Z'
 draft: false
 ---
 

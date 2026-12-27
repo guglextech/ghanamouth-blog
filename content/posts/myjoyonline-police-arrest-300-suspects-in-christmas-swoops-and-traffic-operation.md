@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-arrest-300-suspects-in-christmas-swoops-and-traffic-operations-across-accra/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T20:31:01.000Z'
-updatedAt: '2026-12-27T06:31:40.971Z'
+updatedAt: '2026-12-27T11:05:02.421Z'
 draft: false
 ---
 

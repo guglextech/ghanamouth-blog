@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/nkwanta-south-reesidents-celebrate-first-curfew-free-christmas-in-three-years/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T12:41:48.000Z'
-updatedAt: '2026-12-27T06:31:42.332Z'
+updatedAt: '2026-12-27T11:05:03.854Z'
 draft: false
 ---
 

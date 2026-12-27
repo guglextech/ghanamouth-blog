@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/foreign-affairs-ministry-demands-evidence-of-bribery-allegations-in-nana-agyei-ahyia-case-by-december-29/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T20:35:48.000Z'
-updatedAt: '2026-12-27T06:31:42.319Z'
+updatedAt: '2026-12-27T11:05:03.845Z'
 draft: false
 ---
 

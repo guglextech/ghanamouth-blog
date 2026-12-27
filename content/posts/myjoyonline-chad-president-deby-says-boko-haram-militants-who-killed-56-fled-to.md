@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chad-president-deby-says-boko-haram-militants-who-killed-56-fled-to-niger/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-27T00:05:00.000Z'
-updatedAt: '2026-12-27T06:31:40.966Z'
+updatedAt: '2026-12-27T11:05:02.413Z'
 draft: false
 ---
 

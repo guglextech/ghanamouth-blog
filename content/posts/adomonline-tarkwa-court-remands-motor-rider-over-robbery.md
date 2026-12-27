@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/tarkwa-court-remands-motor-rider-over-robbery/'
 sourceName: AdomOnline
 publishedAt: '2026-12-26T13:14:35.000Z'
-updatedAt: '2026-12-27T06:31:42.325Z'
+updatedAt: '2026-12-27T11:05:03.853Z'
 draft: false
 ---
 

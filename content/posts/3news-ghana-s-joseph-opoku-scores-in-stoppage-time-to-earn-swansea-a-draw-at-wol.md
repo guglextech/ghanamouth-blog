@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/sports/football/joseph-opoku-stoppage-time-goal-wolves-swansea
 sourceName: 3News
 publishedAt: '2026-12-27T06:24:04.000Z'
-updatedAt: '2026-12-27T06:31:44.645Z'
+updatedAt: '2026-12-27T11:05:06.092Z'
 draft: false
 ---
 

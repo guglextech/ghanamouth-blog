@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ablakwa-to-take-right-hand-drive-vehicle-import-ban-petition-to-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T23:54:00.000Z'
-updatedAt: '2026-12-27T06:31:40.967Z'
+updatedAt: '2026-12-27T11:05:02.414Z'
 draft: false
 ---
 

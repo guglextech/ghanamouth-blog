@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/yaounde-briqueterie-view-cameroon-1200x739.webp'
 sourceUrl: 'https://3news.com/news/world/cameroon-tiakola-concert-crush-yaounde'
 sourceName: 3News
 publishedAt: '2026-12-27T05:57:04.000Z'
-updatedAt: '2026-12-27T06:31:44.646Z'
+updatedAt: '2026-12-27T11:05:06.093Z'
 draft: false
 ---
 

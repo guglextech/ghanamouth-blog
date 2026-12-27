@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-24 at 16.01.41-1200x675.w
 sourceUrl: 'https://3news.com/news/health/health-facilities-client-service-unit-akandoh'
 sourceName: 3News
 publishedAt: '2026-12-27T05:19:04.000Z'
-updatedAt: '2026-12-27T06:31:44.651Z'
+updatedAt: '2026-12-27T11:05:06.098Z'
 draft: false
 ---
 

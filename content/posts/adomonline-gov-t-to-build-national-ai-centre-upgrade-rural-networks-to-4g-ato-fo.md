@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/govt-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T12:59:23.000Z'
-updatedAt: '2026-12-27T06:31:42.325Z'
+updatedAt: '2026-12-27T11:05:03.853Z'
 draft: false
 ---
 

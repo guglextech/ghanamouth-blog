@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/gmet-impact-map-27-december-2026-1200x1698.webp'
 sourceUrl: 'https://3news.com/news/ghana-weather-forecast-sunday-27-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-27T05:51:04.000Z'
-updatedAt: '2026-12-27T06:31:44.646Z'
+updatedAt: '2026-12-27T11:05:06.094Z'
 draft: false
 ---
 

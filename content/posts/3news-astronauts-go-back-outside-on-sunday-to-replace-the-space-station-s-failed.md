@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/anil-menon-joshua-kutryk-nasa-1200x675.webp'
 sourceUrl: 'https://3news.com/tech/space-station-second-spacewalk-replace-pump'
 sourceName: 3News
 publishedAt: '2026-12-27T05:39:04.000Z'
-updatedAt: '2026-12-27T06:31:44.648Z'
+updatedAt: '2026-12-27T11:05:06.095Z'
 draft: false
 ---
 

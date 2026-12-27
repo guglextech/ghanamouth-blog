@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/nla-boss-confirms-kgls-position-that-no-new-contract-has-been-signed/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T15:43:02.000Z'
-updatedAt: '2026-12-27T06:31:42.323Z'
+updatedAt: '2026-12-27T11:05:03.851Z'
 draft: false
 ---
 

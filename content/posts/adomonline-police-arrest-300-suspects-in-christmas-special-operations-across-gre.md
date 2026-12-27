@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-arrest-300-suspects-in-christmas-special-operations-across-greater-accra/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T17:53:15.000Z'
-updatedAt: '2026-12-27T06:31:42.320Z'
+updatedAt: '2026-12-27T11:05:03.847Z'
 draft: false
 ---
 

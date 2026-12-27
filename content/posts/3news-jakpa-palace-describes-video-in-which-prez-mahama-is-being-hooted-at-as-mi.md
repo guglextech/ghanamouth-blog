@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-26 at 21.13.29 (1)-678x45
 sourceUrl: 'https://3news.com/news/jakpa-palace-describes-video-which-prez-mahama-hooted'
 sourceName: 3News
 publishedAt: '2026-12-26T21:49:11.000Z'
-updatedAt: '2026-12-27T06:31:44.652Z'
+updatedAt: '2026-12-27T11:05:06.098Z'
 draft: false
 ---
 

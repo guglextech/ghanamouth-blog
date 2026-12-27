@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/goldbod-gold-tablets-jewellery-2026-1200x800.web
 sourceUrl: 'https://3news.com/business/goldbod-jewellery-fake-website-warning'
 sourceName: 3News
 publishedAt: '2026-12-26T20:53:13.000Z'
-updatedAt: '2026-12-27T06:31:44.653Z'
+updatedAt: '2026-12-27T11:05:06.099Z'
 draft: false
 ---
 

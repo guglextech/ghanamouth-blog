@@ -15,7 +15,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/01/Remanded-1.jpg'
 sourceUrl: 'https://www.myjoyonline.com/commercial-motor-rider-remanded-over-robbery/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T22:07:00.000Z'
-updatedAt: '2026-12-27T06:31:40.969Z'
+updatedAt: '2026-12-27T11:05:02.418Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/nkwanta-south-mp-mce-connect-kpandja-akura-to-national-grid/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T17:39:16.000Z'
-updatedAt: '2026-12-27T06:31:42.322Z'
+updatedAt: '2026-12-27T11:05:03.850Z'
 draft: false
 ---
 

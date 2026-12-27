@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/joseph-opoku-strikes-late-as-swansea-city-snatch-draw-at-wolves/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T21:04:36.000Z'
-updatedAt: '2026-12-27T06:31:40.971Z'
+updatedAt: '2026-12-27T11:05:02.420Z'
 draft: false
 ---
 

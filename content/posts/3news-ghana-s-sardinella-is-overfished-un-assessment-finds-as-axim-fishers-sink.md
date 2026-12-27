@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/sardinella-overfished-axim-fishers-debt
 sourceName: 3News
 publishedAt: '2026-12-27T05:15:04.000Z'
-updatedAt: '2026-12-27T06:31:44.652Z'
+updatedAt: '2026-12-27T11:05:06.098Z'
 draft: false
 ---
 

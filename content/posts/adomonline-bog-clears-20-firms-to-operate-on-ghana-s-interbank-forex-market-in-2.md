@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T08:19:03.000Z'
-updatedAt: '2026-12-27T06:31:42.336Z'
+updatedAt: '2026-12-27T11:05:03.858Z'
 draft: false
 ---
 
