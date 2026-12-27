@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/christmas-without-the-rush-how-kumasi-traders-are-counting-losses-in-a-season-meant-for-profit/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T19:59:38.000Z'
-updatedAt: '2026-12-27T05:40:39.472Z'
+updatedAt: '2026-12-27T06:31:40.972Z'
 draft: false
 ---
 

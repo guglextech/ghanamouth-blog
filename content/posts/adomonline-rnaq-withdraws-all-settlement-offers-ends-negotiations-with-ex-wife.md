@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/rnaq-withdraws-all-settlement-offers-ends-negotiations-with-ex-wife/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T20:50:26.000Z'
-updatedAt: '2026-12-27T05:40:40.827Z'
+updatedAt: '2026-12-27T06:31:42.340Z'
 draft: false
 ---
 

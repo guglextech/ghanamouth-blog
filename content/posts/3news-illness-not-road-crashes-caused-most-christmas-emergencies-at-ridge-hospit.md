@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/health/ridge-hospital-christmas-emergencies-fever-blood-pressure
 sourceName: 3News
 publishedAt: '2026-12-26T15:57:29.000Z'
-updatedAt: '2026-12-27T05:40:42.632Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

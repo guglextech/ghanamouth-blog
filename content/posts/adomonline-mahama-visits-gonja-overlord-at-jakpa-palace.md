@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/mahama-visits-gonja-overlord-at-jakpa-palace/'
 sourceName: AdomOnline
 publishedAt: '2026-12-26T08:17:21.000Z'
-updatedAt: '2026-12-27T05:40:40.826Z'
+updatedAt: '2026-12-27T06:31:42.338Z'
 draft: false
 ---
 

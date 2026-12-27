@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T20:46:52.000Z'
-updatedAt: '2026-12-27T05:40:39.470Z'
+updatedAt: '2026-12-27T06:31:40.971Z'
 draft: false
 ---
 

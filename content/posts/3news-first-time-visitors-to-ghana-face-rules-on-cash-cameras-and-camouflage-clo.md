@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/travel-leisure/visiting-ghana-first-time-rules-cash-cameras-camouflage
 sourceName: 3News
 publishedAt: '2026-12-26T19:54:00.000Z'
-updatedAt: '2026-12-27T05:40:42.626Z'
+updatedAt: '2026-12-27T06:31:44.654Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/hajj-pilgrims-affairs-office-ghana-sets-22-january'
 sourceName: 3News
 publishedAt: '2026-12-26T19:15:58.000Z'
-updatedAt: '2026-12-27T05:40:42.628Z'
+updatedAt: '2026-12-27T06:31:44.655Z'
 draft: false
 ---
 

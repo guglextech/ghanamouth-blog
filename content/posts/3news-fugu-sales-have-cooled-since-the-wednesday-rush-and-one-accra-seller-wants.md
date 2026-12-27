@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/fugu-smocks-folded-2026-1200x676.webp'
 sourceUrl: 'https://3news.com/showbiz/art-design/fugu-wednesday-sales-second-day'
 sourceName: 3News
 publishedAt: '2026-12-27T05:23:04.000Z'
-updatedAt: '2026-12-27T05:40:42.623Z'
+updatedAt: '2026-12-27T06:31:44.651Z'
 draft: false
 ---
 

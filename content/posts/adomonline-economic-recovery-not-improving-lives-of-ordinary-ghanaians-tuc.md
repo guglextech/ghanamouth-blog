@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T14:18:32.000Z'
-updatedAt: '2026-12-27T05:40:40.822Z'
+updatedAt: '2026-12-27T06:31:42.324Z'
 draft: false
 ---
 

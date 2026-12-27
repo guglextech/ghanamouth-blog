@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dps-international-ghana-and-ghana-christian-share-top-honours-at-december-inter-school-festival/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T17:37:35.000Z'
-updatedAt: '2026-12-27T05:40:39.473Z'
+updatedAt: '2026-12-27T06:31:40.974Z'
 draft: false
 ---
 

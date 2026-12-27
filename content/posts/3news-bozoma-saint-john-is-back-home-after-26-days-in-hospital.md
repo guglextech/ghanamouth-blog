@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/showbiz/celebrities/bozoma-saint-john-home-after-26-days-hospital
 sourceName: 3News
 publishedAt: '2026-12-26T17:25:48.000Z'
-updatedAt: '2026-12-27T05:40:42.630Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

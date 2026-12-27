@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-24 at 16.51.10-800x362.we
 sourceUrl: 'https://3news.com/business/energy/ecg-tema-community-6-power-cut-fault'
 sourceName: 3News
 publishedAt: '2026-12-26T18:14:08.000Z'
-updatedAt: '2026-12-27T05:40:42.628Z'
+updatedAt: '2026-12-27T06:31:44.656Z'
 draft: false
 ---
 

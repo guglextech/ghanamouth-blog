@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/justicedzamefe-653x435.webp'
 sourceUrl: 'https://3news.com/news/allow-justice-dzamefe-serve-1-year-before-pwamang'
 sourceName: 3News
 publishedAt: '2026-12-26T18:58:29.000Z'
-updatedAt: '2026-12-27T05:40:42.628Z'
+updatedAt: '2026-12-27T06:31:44.655Z'
 draft: false
 ---
 

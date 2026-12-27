@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/oil-palm-farmers-protest-smuggled-cooking-oil
 sourceName: 3News
 publishedAt: '2026-12-27T05:21:04.000Z'
-updatedAt: '2026-12-27T05:40:42.623Z'
+updatedAt: '2026-12-27T06:31:44.651Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/christmas-without-customers-kumasi-livestock-traders-blame-nkoko-nkitinkiti-frozen-imports-for-poor-sales/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T20:43:27.000Z'
-updatedAt: '2026-12-27T05:40:40.815Z'
+updatedAt: '2026-12-27T06:31:42.318Z'
 draft: false
 ---
 

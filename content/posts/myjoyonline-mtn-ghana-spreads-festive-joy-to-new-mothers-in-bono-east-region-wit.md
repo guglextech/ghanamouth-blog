@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mtn-ghana-spreads-festive-joy-to-new-mothers-in-bono-east-region-with-15th-annual-baby-hamper-initiative/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T20:44:05.000Z'
-updatedAt: '2026-12-27T05:40:39.470Z'
+updatedAt: '2026-12-27T06:31:40.971Z'
 draft: false
 ---
 

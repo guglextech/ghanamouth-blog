@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/tony-aidoo-ndc-too-much-talk-mahama-successor'
 sourceName: 3News
 publishedAt: '2026-12-26T19:49:53.000Z'
-updatedAt: '2026-12-27T05:40:42.627Z'
+updatedAt: '2026-12-27T06:31:44.654Z'
 draft: false
 ---
 

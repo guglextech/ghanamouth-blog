@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/agbodza-commends-big-push-workers-for-commitment-to-road-projects-on-christmas-day/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T16:05:46.000Z'
-updatedAt: '2026-12-27T05:40:40.828Z'
+updatedAt: '2026-12-27T06:31:42.341Z'
 draft: false
 ---
 

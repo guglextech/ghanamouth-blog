@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/technically-we-havent-signed-new-five-year-deal-with-kgl-nla-boss/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T14:10:00.000Z'
-updatedAt: '2026-12-27T05:40:39.475Z'
+updatedAt: '2026-12-27T06:31:40.975Z'
 draft: false
 ---
 

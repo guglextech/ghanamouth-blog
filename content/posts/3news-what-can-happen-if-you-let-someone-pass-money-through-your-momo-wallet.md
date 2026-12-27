@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mtn-momo-stand-korle-klottey-accra-1200x675.webp
 sourceUrl: 'https://3news.com/business/finance/momo-wallet-let-someone-pass-money-law'
 sourceName: 3News
 publishedAt: '2026-12-26T19:51:54.000Z'
-updatedAt: '2026-12-27T05:40:42.627Z'
+updatedAt: '2026-12-27T06:31:44.654Z'
 draft: false
 ---
 

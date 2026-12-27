@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/families-turn-up-for-joy-fm-family-party-in-the-park-underway-at-aburi-gardens/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T14:21:01.000Z'
-updatedAt: '2026-12-27T05:40:40.822Z'
+updatedAt: '2026-12-27T06:31:42.324Z'
 draft: false
 ---
 

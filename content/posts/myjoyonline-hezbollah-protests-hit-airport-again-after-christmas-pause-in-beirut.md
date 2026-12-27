@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T22:17:00.000Z'
-updatedAt: '2026-12-27T05:40:39.467Z'
+updatedAt: '2026-12-27T06:31:40.968Z'
 draft: false
 ---
 

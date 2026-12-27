@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/ernest-yaw-anim-celebrates-christmas-with-widows-orphans-aged-and-pwds-in-kumawu/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T13:32:32.000Z'
-updatedAt: '2026-12-27T05:40:40.830Z'
+updatedAt: '2026-12-27T06:31:42.342Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/crime/police-retrieve-military-uniform-toy-pistol-2-suspected
 sourceName: 3News
 publishedAt: '2026-12-26T18:25:57.000Z'
-updatedAt: '2026-12-27T05:40:42.628Z'
+updatedAt: '2026-12-27T06:31:44.656Z'
 draft: false
 ---
 

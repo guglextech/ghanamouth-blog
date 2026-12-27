@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/foreign-ministry-rejects-allegations-of-collusion-financial-impropriety-in-nana-agyei-ahyia-case/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T21:53:00.000Z'
-updatedAt: '2026-12-27T05:40:39.469Z'
+updatedAt: '2026-12-27T06:31:40.970Z'
 draft: false
 ---
 

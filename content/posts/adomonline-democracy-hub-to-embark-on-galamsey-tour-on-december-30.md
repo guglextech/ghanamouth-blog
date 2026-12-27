@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/democracy-hub-to-embark-on-galamsey-tour-on-december-30/
 sourceName: AdomOnline
 publishedAt: '2026-12-27T02:48:39.000Z'
-updatedAt: '2026-12-27T05:40:40.814Z'
+updatedAt: '2026-12-27T06:31:42.318Z'
 draft: false
 ---
 

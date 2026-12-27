@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/yt-h_4Iule0OHI-1200x675.webp'
 sourceUrl: 'https://3news.com/news/ghana-lost-galamsey-fight-kofi-bentil'
 sourceName: 3News
 publishedAt: '2026-12-26T18:09:18.000Z'
-updatedAt: '2026-12-27T05:40:42.629Z'
+updatedAt: '2026-12-27T06:31:44.656Z'
 draft: false
 ---
 

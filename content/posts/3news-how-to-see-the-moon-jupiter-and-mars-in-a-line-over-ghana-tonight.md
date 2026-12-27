@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/sky-accra-midnight-26-dec-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/news/moon-jupiter-mars-ghana-tonight'
 sourceName: 3News
 publishedAt: '2026-12-26T17:01:24.000Z'
-updatedAt: '2026-12-27T05:40:42.631Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

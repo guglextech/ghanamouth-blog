@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/img_forest360-800x445.webp'
 sourceUrl: 'https://3news.com/news/tony-aidoo-two-battalions-forests-galamsey'
 sourceName: 3News
 publishedAt: '2026-12-26T18:11:59.000Z'
-updatedAt: '2026-12-27T05:40:42.629Z'
+updatedAt: '2026-12-27T06:31:44.656Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/sports/football/uk-ban-unlicensed-betting-sponsors-premier-league-2027
 sourceName: 3News
 publishedAt: '2026-12-26T17:47:24.000Z'
-updatedAt: '2026-12-27T05:40:42.630Z'
+updatedAt: '2026-12-27T06:31:44.656Z'
 draft: false
 ---
 

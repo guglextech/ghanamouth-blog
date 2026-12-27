@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/health-minister-directs-hospitals-to-establish-client-service-units/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T20:17:56.000Z'
-updatedAt: '2026-12-27T05:40:39.471Z'
+updatedAt: '2026-12-27T06:31:40.972Z'
 draft: false
 ---
 

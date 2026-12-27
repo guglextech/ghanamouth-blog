@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-27T03:17:00.000Z'
-updatedAt: '2026-12-27T05:40:39.463Z'
+updatedAt: '2026-12-27T06:31:40.962Z'
 draft: false
 ---
 

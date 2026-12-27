@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/fever-vomiting-hypertension-account-for-80-of-christmas-emergencies-at-ridge-hospital/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T13:15:46.000Z'
-updatedAt: '2026-12-27T05:40:40.823Z'
+updatedAt: '2026-12-27T06:31:42.324Z'
 draft: false
 ---
 

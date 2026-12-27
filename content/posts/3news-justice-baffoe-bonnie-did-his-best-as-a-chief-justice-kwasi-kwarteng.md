@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/justice-baffoe-bonnie-best-chief-justice-kwasi-kwarteng
 sourceName: 3News
 publishedAt: '2026-12-26T19:27:36.000Z'
-updatedAt: '2026-12-27T05:40:42.627Z'
+updatedAt: '2026-12-27T06:31:44.655Z'
 draft: false
 ---
 

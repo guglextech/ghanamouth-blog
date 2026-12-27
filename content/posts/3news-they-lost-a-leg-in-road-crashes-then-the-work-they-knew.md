@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/emmanuel-hotor-sculptor-2026-1200x676.webp'
 sourceUrl: 'https://3news.com/news/road-crash-survivors-lost-leg-hotor-menjya'
 sourceName: 3News
 publishedAt: '2026-12-27T05:25:04.000Z'
-updatedAt: '2026-12-27T05:40:42.622Z'
+updatedAt: '2026-12-27T06:31:44.651Z'
 draft: false
 ---
 

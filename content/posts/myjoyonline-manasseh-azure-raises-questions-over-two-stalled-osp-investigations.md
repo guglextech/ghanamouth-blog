@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/manasseh-azure-raises-questions-over-two-stalled-osp-investigations-into-kingsley-agyemang/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-27T02:41:00.000Z'
-updatedAt: '2026-12-27T05:40:39.465Z'
+updatedAt: '2026-12-27T06:31:40.966Z'
 draft: false
 ---
 

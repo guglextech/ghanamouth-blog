@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/HaeuR4xX0AAO3mN-1200x766.webp'
 sourceUrl: 'https://3news.com/sports/bibiani-gold-stars-leave-berekum-chelsea-boxing-day'
 sourceName: 3News
 publishedAt: '2026-12-26T17:26:12.000Z'
-updatedAt: '2026-12-27T05:40:42.630Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

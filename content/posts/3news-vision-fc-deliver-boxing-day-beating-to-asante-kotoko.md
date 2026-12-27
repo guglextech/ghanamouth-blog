@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/IMG-20261226-WA0047-1200x1109.webp'
 sourceUrl: 'https://3news.com/sports/vision-fc-deliver-boxing-day-beating-asante-kotoko'
 sourceName: 3News
 publishedAt: '2026-12-26T17:15:55.000Z'
-updatedAt: '2026-12-27T05:40:42.631Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/crime/agogo-police-six-herdsmen-arrested-three-cows-shot
 sourceName: 3News
 publishedAt: '2026-12-26T16:23:29.000Z'
-updatedAt: '2026-12-27T05:40:42.631Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

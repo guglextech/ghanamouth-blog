@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T21:00:46.000Z'
-updatedAt: '2026-12-27T05:40:40.827Z'
+updatedAt: '2026-12-27T06:31:42.340Z'
 draft: false
 ---
 

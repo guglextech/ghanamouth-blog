@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kumawu-mp-spreads-christmas-cheer-to-security-health-education-workers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T13:57:00.000Z'
-updatedAt: '2026-12-27T05:40:39.475Z'
+updatedAt: '2026-12-27T06:31:40.976Z'
 draft: false
 ---
 

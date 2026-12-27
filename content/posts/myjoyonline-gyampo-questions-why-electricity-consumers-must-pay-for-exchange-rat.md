@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-26T21:31:00.000Z'
-updatedAt: '2026-12-27T05:40:39.469Z'
+updatedAt: '2026-12-27T06:31:40.970Z'
 draft: false
 ---
 

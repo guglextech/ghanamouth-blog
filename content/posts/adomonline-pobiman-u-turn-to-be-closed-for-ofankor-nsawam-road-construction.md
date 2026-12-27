@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/pobiman-u-turn-to-be-closed-for-ofankor-nsawam-road-construction/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T21:07:05.000Z'
-updatedAt: '2026-12-27T05:40:40.827Z'
+updatedAt: '2026-12-27T06:31:42.339Z'
 draft: false
 ---
 

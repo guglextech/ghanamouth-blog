@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/NLA Boss at Lottery Summit 4-1200x801.webp'
 sourceUrl: 'https://3news.com/business/economy/kgl-lotto-deal-50-50-not-signed-nla-boss'
 sourceName: 3News
 publishedAt: '2026-12-26T16:20:53.000Z'
-updatedAt: '2026-12-27T05:40:42.632Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

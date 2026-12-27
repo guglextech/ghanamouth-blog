@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/energy/ecg-ayanfuri-ashanti-planned-outage-tuesday-29-december
 sourceName: 3News
 publishedAt: '2026-12-26T16:24:29.000Z'
-updatedAt: '2026-12-27T05:40:42.631Z'
+updatedAt: '2026-12-27T06:31:44.657Z'
 draft: false
 ---
 

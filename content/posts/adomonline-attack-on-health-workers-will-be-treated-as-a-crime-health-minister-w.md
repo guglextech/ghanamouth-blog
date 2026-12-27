@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/attack-on-health-workers-will-be-treated-as-a-crime-health-minister-warns/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T12:53:01.000Z'
-updatedAt: '2026-12-27T05:40:40.823Z'
+updatedAt: '2026-12-27T06:31:42.326Z'
 draft: false
 ---
 

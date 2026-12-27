@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/kofi-adams-rejects-calls-for-government-to-dissolve-gfa/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T12:49:20.000Z'
-updatedAt: '2026-12-27T05:40:40.823Z'
+updatedAt: '2026-12-27T06:31:42.326Z'
 draft: false
 ---
 

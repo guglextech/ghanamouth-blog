@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/justice-for-all-11-remand-inmates-at-ho-prisons-receive-judgments/
 sourceName: AdomOnline
 publishedAt: '2026-12-25T13:48:26.000Z'
-updatedAt: '2026-12-27T05:40:40.829Z'
+updatedAt: '2026-12-27T06:31:42.341Z'
 draft: false
 ---
 

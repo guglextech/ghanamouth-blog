@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-afconq-jordan-ayew-questions-black-stars-players-character-after-gambia-defeat/
 sourceName: AdomOnline
 publishedAt: '2026-12-26T11:59:42.000Z'
-updatedAt: '2026-12-27T05:40:40.824Z'
+updatedAt: '2026-12-27T06:31:42.332Z'
 draft: false
 ---
 
