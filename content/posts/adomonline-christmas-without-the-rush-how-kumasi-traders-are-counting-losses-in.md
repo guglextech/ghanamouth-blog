@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/christmas-without-the-rush-how-kumasi-traders-are-counting-losses-in-a-season-meant-for-profit/
 sourceName: AdomOnline
 publishedAt: '2026-12-27T09:59:53.000Z'
-updatedAt: '2026-12-27T11:05:03.841Z'
+updatedAt: '2026-12-28T12:34:08.669Z'
 draft: false
 ---
 

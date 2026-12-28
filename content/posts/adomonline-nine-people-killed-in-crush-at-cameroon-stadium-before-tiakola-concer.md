@@ -1,0 +1,68 @@
+---
+title: Nine people killed in crush at Cameroon stadium before Tiakola concert
+description: >-
+  At least nine people are thought to have died in a crowd crush before a
+  stadium concert in Cameroon. The incident happened on Saturday night at the
+  Ngoa-Ekelle military stadium in the capital, Yaoundé, where French rapper
+  Tiakola was due to perform as part of his tour. A doctor at the city’s Central
+  Hospital said […]
+slug: >-
+  adomonline-nine-people-killed-in-crush-at-cameroon-stadium-before-tiakola-concer
+category: entertainment
+tags:
+  - music
+  - wire
+  - adomonline
+author: AdomOnline via GhanaMouth
+cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/image-548.png'
+sourceUrl: >-
+  https://www.adomonline.com/nine-people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert/
+sourceName: AdomOnline
+publishedAt: '2026-12-27T17:51:13.000Z'
+updatedAt: '2026-12-28T12:34:08.661Z'
+draft: false
+---
+
+> Via [AdomOnline](https://www.adomonline.com/nine-people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert/). Full feed content with attribution.
+At least nine people are thought to have died in a crowd crush before a stadium concert in Cameroon.
+
+The incident happened on Saturday night at the Ngoa-Ekelle military stadium in the capital, Yaoundé, where French rapper Tiakola was due to perform as part of his tour.
+
+A doctor at the city’s Central Hospital said they had received the bodies of nine women. There is no official confirmation of the death toll yet, but there are fears it could rise.
+
+Most of the victims are reported to be young women. Photos from the scene published by CRTV show pieces of clothing and shoes scattered on the ground.
+
+A crisis meeting chaired by a government minister was held early on Sunday.
+
+Cameroon’s Minister of Territorial Administration Paul Atanga Nji told a news conference that the “tragic events” were caused by a “crush at the entrance” of the stadium, but he did not confirm casualties, CRTV reported.
+
+Around 15,000 people were originally expected to attend the concert, but more turned up to see Tiakola perform, news agency AFP reported, citing an unnamed member of staff at the event.
+
+Witnesses say people ignored instructions to form a line at the entrance to the venue at around 19:00 (18:00 GMT) and started pushing each other to get in.
+
+One concertgoer described the scene at the stadium as the tragedy unfolded.
+
+“When we started entering the stadium around 7 pm, there was a crush – people were shoving and pushing each other,” Kendra Medong, 18, told AFP.
+
+“Girls with asthma were fainting everywhere – some were suffocating.”
+
+While some parents rushed to the venue to search for their children, others headed to a hospital morgue to identify bodies.
+
+Aline Fadimatou, the mother of a missing concertgoer, told AFP that she had gone to the venue to find her daughter after getting a call saying that there had been deaths.
+
+“I don’t even know where she is – her phone isn’t going through,” she said.
+
+The father of a 19-year-old woman who was trampled to death said they were all in “shock” over what had happened.
+
+Tiakola, whose real name is William Mundala, is a 27-year-old French rapper and singer, who was formerly part of the rap group 4Keus.
+
+He has released numerous gold, platinum and diamond records in France and has a growing international following.
+
+The Yaoundé concert was supposed to be the fifth of an eight-city sold-out Africa tour to promote his latest album.
+
+The artist has yet to comment following the incident.
+
+
+![](https://www.adomonline.com/wp-content/uploads/2026/12/image-548.png)
+**Source:** [AdomOnline](https://www.adomonline.com/nine-people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert/)
+[Read on AdomOnline](https://www.adomonline.com/nine-people-killed-in-crush-at-cameroon-stadium-before-tiakola-concert/)

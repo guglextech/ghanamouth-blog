@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/2028-election-npp-wants-to-shift-campaign-away-from-issues-policies-onto-personalities-tony-aidoo/
 sourceName: AdomOnline
 publishedAt: '2026-12-27T09:33:34.000Z'
-updatedAt: '2026-12-27T11:05:03.842Z'
+updatedAt: '2026-12-28T12:34:08.671Z'
 draft: false
 ---
 
