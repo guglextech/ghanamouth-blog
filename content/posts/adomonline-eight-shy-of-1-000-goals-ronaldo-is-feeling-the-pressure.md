@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/eight-shy-of-1000-goals-ronaldo-is-feeling-the-pressure/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:35:54.000Z'
-updatedAt: '2026-12-30T14:59:14.872Z'
+updatedAt: '2026-12-30T21:13:33.398Z'
 draft: false
 ---
 

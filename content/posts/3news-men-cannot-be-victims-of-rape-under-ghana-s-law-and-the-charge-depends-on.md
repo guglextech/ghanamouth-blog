@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/section-98-criminal-offences-act-ghana-1200x675.
 sourceUrl: 'https://3news.com/news/crime/men-rape-victims-ghana-law'
 sourceName: 3News
 publishedAt: '2026-12-30T13:13:00.000Z'
-updatedAt: '2026-12-30T14:59:15.497Z'
+updatedAt: '2026-12-30T21:13:34.621Z'
 draft: false
 ---
 

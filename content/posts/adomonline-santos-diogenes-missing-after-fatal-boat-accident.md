@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/santos-diogenes-missing-after-fatal-boat-accident/'
 sourceName: AdomOnline
 publishedAt: '2026-12-30T07:25:00.000Z'
-updatedAt: '2026-12-30T14:59:14.869Z'
+updatedAt: '2026-12-30T21:13:33.395Z'
 draft: false
 ---
 

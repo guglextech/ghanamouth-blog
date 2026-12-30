@@ -17,7 +17,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/04/image-2521-1024x8
 sourceUrl: 'https://www.myjoyonline.com/empires-die-when-people-stop-fearing-them/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:57:20.000Z'
-updatedAt: '2026-12-30T14:59:14.644Z'
+updatedAt: '2026-12-30T21:13:33.110Z'
 draft: false
 ---
 

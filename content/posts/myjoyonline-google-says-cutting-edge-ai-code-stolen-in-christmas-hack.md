@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/google-says-cutting-edge-ai-code-stolen-in-christmas-hack/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T12:20:07.000Z'
-updatedAt: '2026-12-30T14:59:14.641Z'
+updatedAt: '2026-12-30T21:13:33.105Z'
 draft: false
 ---
 

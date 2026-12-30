@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/dafeamekpor-kingsley-nyarko-parliament-1200x675.
 sourceUrl: 'https://3news.com/news/politics/volta-ashanti-mps-speaking-turns-parliament'
 sourceName: 3News
 publishedAt: '2026-12-30T12:28:00.000Z'
-updatedAt: '2026-12-30T14:59:15.500Z'
+updatedAt: '2026-12-30T21:13:34.623Z'
 draft: false
 ---
 

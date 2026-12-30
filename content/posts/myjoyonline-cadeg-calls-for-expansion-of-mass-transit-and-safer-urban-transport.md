@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T10:02:31.000Z'
-updatedAt: '2026-12-30T14:59:14.644Z'
+updatedAt: '2026-12-30T21:13:33.109Z'
 draft: false
 ---
 

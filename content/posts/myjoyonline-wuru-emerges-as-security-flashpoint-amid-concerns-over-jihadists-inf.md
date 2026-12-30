@@ -31,7 +31,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T12:32:04.000Z'
-updatedAt: '2026-12-30T14:59:14.640Z'
+updatedAt: '2026-12-30T21:13:33.103Z'
 draft: false
 ---
 
@@ -84,7 +84,7 @@ In a recent interview with Myjoyonline, the Fulani Chief of Wuru said he knew th
 
 “I know the man they killed. We lived here together. After he was killed, the Burkinabe army brought doctors to examine the body. They came here, searched his house and took his money, phone and other belongings to Burkina Faso.
 
-“After their examination, the Burkinabe security personnel denied their involvement and told me that the man was killed for nothing and that he was innocent. They rather accused us of killing our own brother. I conducted my own investigations but could not find any evidence linking him to jihadists.”
+“After their examination, the Burkinabe security personnel denied their involvement and told me that the man was killed for nothing and that he was innocent. They instead accused us of killing our own brother. I conducted my own investigations but could not find any evidence linking him to jihadists.”
 
 These incidents raise concerns about the risks faced by border residents, particularly those whose livelihoods depend on farming, livestock trading and access to natural resources around the forest.
 
@@ -128,7 +128,7 @@ The reported killing of residents, disappearance of a Ghanaian national, alleged
 
 The incidents point to a security environment that requires sustained intelligence gathering, effective border surveillance and stronger cooperation with local communities.
 
-Socio-economic vulnerabilities could undermine Ghana’s response
+**Socio-economic vulnerabilities could undermine Ghana’s response**
 
 Despite the growing security concerns, Wuru, Kayoro and other communities along the border continue to face significant socio-economic and infrastructural challenges that could undermine efforts to respond effectively to a potential violent extremist threat.
 

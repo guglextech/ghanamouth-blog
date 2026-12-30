@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/sports/ghana-womens-premier-league-new-sponsorship-more-investment
 sourceName: 3News
 publishedAt: '2026-12-30T12:43:41.000Z'
-updatedAt: '2026-12-30T14:59:15.499Z'
+updatedAt: '2026-12-30T21:13:34.622Z'
 draft: false
 ---
 

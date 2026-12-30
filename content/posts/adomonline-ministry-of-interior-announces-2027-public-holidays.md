@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ministry-of-interior-announces-2027-public-holidays/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T14:33:23.000Z'
-updatedAt: '2026-12-30T14:59:14.858Z'
+updatedAt: '2026-12-30T21:13:33.383Z'
 draft: false
 ---
 

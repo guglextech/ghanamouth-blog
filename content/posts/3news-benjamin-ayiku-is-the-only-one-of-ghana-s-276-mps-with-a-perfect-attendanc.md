@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/benjamin-ayiku-213-attendance-rolls-1200x675.web
 sourceUrl: 'https://3news.com/news/politics/benjamin-ayiku-perfect-attendance-parliament'
 sourceName: 3News
 publishedAt: '2026-12-30T12:33:00.000Z'
-updatedAt: '2026-12-30T14:59:15.499Z'
+updatedAt: '2026-12-30T21:13:34.623Z'
 draft: false
 ---
 

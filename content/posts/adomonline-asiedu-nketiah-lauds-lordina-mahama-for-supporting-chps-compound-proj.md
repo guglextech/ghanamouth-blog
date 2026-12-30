@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/asiedu-nketiah-lauds-lordina-mahama-for-supporting-chps-compound-project-in-honour-of-wife/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:29:52.000Z'
-updatedAt: '2026-12-30T14:59:14.873Z'
+updatedAt: '2026-12-30T21:13:33.399Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/man-arrested-in-la-with-suspected-narcotic-infused-food-products-and-drinks/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T09:37:00.000Z'
-updatedAt: '2026-12-30T14:59:14.864Z'
+updatedAt: '2026-12-30T21:13:33.390Z'
 draft: false
 ---
 

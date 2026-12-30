@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/no-ghanaian-student-reported-injured-in-cuba-strikes-nugs/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T12:21:41.000Z'
-updatedAt: '2026-12-30T14:59:14.641Z'
+updatedAt: '2026-12-30T21:13:33.104Z'
 draft: false
 ---
 

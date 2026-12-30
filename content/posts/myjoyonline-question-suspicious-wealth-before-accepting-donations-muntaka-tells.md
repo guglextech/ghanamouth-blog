@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/question-suspicious-wealth-before-accepting-donations-muntaka-tells-clergy/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T11:21:07.000Z'
-updatedAt: '2026-12-30T14:59:14.643Z'
+updatedAt: '2026-12-30T21:13:33.108Z'
 draft: false
 ---
 

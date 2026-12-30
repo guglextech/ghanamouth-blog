@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-governance-analyst/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T14:52:34.000Z'
-updatedAt: '2026-12-30T14:59:14.858Z'
+updatedAt: '2026-12-30T21:13:33.382Z'
 draft: false
 ---
 

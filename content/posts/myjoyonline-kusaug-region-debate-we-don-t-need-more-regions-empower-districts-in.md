@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kusaug-region-debate-we-dont-need-more-regions-empower-districts-instead-governance-analyst/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T12:55:53.000Z'
-updatedAt: '2026-12-30T14:59:14.639Z'
+updatedAt: '2026-12-30T21:13:33.102Z'
 draft: false
 ---
 

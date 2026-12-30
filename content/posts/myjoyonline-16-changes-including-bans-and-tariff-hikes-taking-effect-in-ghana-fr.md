@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T13:37:45.000Z'
-updatedAt: '2026-12-30T14:59:14.638Z'
+updatedAt: '2026-12-30T21:13:33.101Z'
 draft: false
 ---
 

@@ -30,7 +30,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tcda-opens-volta-regional-office-in-ho-creates-jobs-for-15-young-people/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:45:00.000Z'
-updatedAt: '2026-12-30T14:59:14.645Z'
+updatedAt: '2026-12-30T21:13:33.111Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/epa-to-allow-3-6-month-transition-for-styrofoam-ban-before-arrests/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T12:57:26.000Z'
-updatedAt: '2026-12-30T14:59:14.638Z'
+updatedAt: '2026-12-30T21:13:33.102Z'
 draft: false
 ---
 

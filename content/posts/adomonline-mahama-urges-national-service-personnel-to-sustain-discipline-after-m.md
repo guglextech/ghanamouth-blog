@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-urges-national-service-personnel-to-sustain-discipline-after-military-training/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T08:13:40.000Z'
-updatedAt: '2026-12-30T14:59:14.866Z'
+updatedAt: '2026-12-30T21:13:33.392Z'
 draft: false
 ---
 

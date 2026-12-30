@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/fameye-appeals-to-police-for-justice-after-alleged-attack-at-juaben-festival/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T10:53:40.000Z'
-updatedAt: '2026-12-30T14:59:14.863Z'
+updatedAt: '2026-12-30T21:13:33.389Z'
 draft: false
 ---
 
@@ -32,6 +32,14 @@ In a post on X, the musician, born Peter Famiyeh Bozah, said he was grateful to 
 He urged the Service to investigate the incident, expressing confidence in its ability to bring those responsible to book.
 
 “Ghana Police service , God has done His part by keeping me alive. These individuals wanted to take my life, but by His grace, I survived. Now, I leave the rest in your hands. I am pleading for justice, and I believe in your ability to deliver it,” he wrote.
+
+> @ghpoliceservice, God has done His part by keeping me alive. These individuals wanted to take my life, but by His grace, I survived. Now, I leave the rest in your hands. I am pleading for justice, and I believe in your ability to deliver it.
+
+My late parent served in the Ghana Police Service, and I believe they are watching over me. If there is anyone who should stand up and fight for me, I pray it will be the institution my parent once served. I am one of your own. Please don’t let me down.
+
+I deserve justice. 🙏🏼
+
+&mdash; PETER (@Fameye) [December 30, 2026](https://x.com/Fameye/status/2138207692304810367?ref_src=twsrc%5Etfw)
 
 Fameye also appealed to the police by highlighting his family’s connection to the institution, saying his late parent served in the Ghana Police Service.
 
