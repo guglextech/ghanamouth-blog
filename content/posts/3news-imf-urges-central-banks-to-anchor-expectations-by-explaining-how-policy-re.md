@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/imf-urges-central-banks-anchor-expectations-explaining-how
 sourceName: 3News
 publishedAt: '2026-12-30T06:25:47.000Z'
-updatedAt: '2026-12-30T06:58:12.578Z'
+updatedAt: '2026-12-30T07:04:33.025Z'
 draft: false
 ---
 

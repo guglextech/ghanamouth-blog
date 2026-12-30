@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/january-8-declared-additional-public-holiday-constitution
 sourceName: 3News
 publishedAt: '2026-12-30T06:49:08.000Z'
-updatedAt: '2026-12-30T06:58:12.572Z'
+updatedAt: '2026-12-30T07:04:33.023Z'
 draft: false
 ---
 

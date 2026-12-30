@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/ablakwa-reads-papers-desk-1200x675.webp'
 sourceUrl: 'https://3news.com/news/nana-agyei-ahyia-family-petition-latvia-case'
 sourceName: 3News
 publishedAt: '2026-12-30T06:56:00.000Z'
-updatedAt: '2026-12-30T06:58:12.571Z'
+updatedAt: '2026-12-30T07:04:33.023Z'
 draft: false
 ---
 

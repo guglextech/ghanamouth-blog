@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/showbiz/art-design/accra-free-art-shows-closing-january-2027-gallery-1957-dikan
 sourceName: 3News
 publishedAt: '2026-12-29T19:06:00.000Z'
-updatedAt: '2026-12-30T06:58:12.586Z'
+updatedAt: '2026-12-30T07:04:33.034Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/marco-rubio-state-department-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/trump-rubio-cuba-talks-havana-denies'
 sourceName: 3News
 publishedAt: '2026-12-30T06:37:00.000Z'
-updatedAt: '2026-12-30T06:58:12.575Z'
+updatedAt: '2026-12-30T07:04:33.025Z'
 draft: false
 ---
 

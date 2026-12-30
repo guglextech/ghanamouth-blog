@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/three-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T20:59:27.000Z'
-updatedAt: '2026-12-30T06:58:08.223Z'
+updatedAt: '2026-12-30T07:04:28.632Z'
 draft: false
 ---
 

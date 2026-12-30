@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/building-climate-resilience-across-cocoa-landscapes-vital
 sourceName: 3News
 publishedAt: '2026-12-30T06:50:22.000Z'
-updatedAt: '2026-12-30T06:58:12.572Z'
+updatedAt: '2026-12-30T07:04:33.023Z'
 draft: false
 ---
 

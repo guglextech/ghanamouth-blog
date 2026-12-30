@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/samuel-anim-addo-will-succeed-kurt-okraku-as-gfa-president-joseph-langabel/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T08:56:54.000Z'
-updatedAt: '2026-12-30T06:58:09.558Z'
+updatedAt: '2026-12-30T07:04:29.957Z'
 draft: false
 ---
 

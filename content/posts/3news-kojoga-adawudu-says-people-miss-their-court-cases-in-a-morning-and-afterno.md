@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/kojoga-adawudu-agenda-courts-1200x675.webp'
 sourceUrl: 'https://3news.com/news/kojoga-adawudu-morning-afternoon-courts-missed-cases'
 sourceName: 3News
 publishedAt: '2026-12-30T05:25:29.000Z'
-updatedAt: '2026-12-30T06:58:12.582Z'
+updatedAt: '2026-12-30T07:04:33.029Z'
 draft: false
 ---
 

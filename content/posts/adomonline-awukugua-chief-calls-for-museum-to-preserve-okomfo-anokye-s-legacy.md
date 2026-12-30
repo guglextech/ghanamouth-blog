@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/awukugua-chief-calls-for-museum-to-preserve-okomfo-anokyes-legacy/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:36:32.000Z'
-updatedAt: '2026-12-30T06:58:09.556Z'
+updatedAt: '2026-12-30T07:04:29.955Z'
 draft: false
 ---
 

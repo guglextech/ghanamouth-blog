@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/covid-virus-model-niaid-1200x675.webp'
 sourceUrl: 'https://3news.com/news/health/perijove-covid-variant-most-common-who'
 sourceName: 3News
 publishedAt: '2026-12-30T05:17:29.000Z'
-updatedAt: '2026-12-30T06:58:12.584Z'
+updatedAt: '2026-12-30T07:04:33.030Z'
 draft: false
 ---
 

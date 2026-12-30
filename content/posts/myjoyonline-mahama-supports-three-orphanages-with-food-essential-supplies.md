@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-supports-three-orphanages-with-food-essential-supplies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T00:13:18.000Z'
-updatedAt: '2026-12-30T06:58:08.219Z'
+updatedAt: '2026-12-30T07:04:28.628Z'
 draft: false
 ---
 

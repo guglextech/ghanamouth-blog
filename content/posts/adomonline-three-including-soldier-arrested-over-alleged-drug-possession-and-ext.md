@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/three-including-soldier-arrested-over-alleged-drug-possession-and-extortion-at-nsawam/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T19:09:05.000Z'
-updatedAt: '2026-12-30T06:58:09.548Z'
+updatedAt: '2026-12-30T07:04:29.942Z'
 draft: false
 ---
 

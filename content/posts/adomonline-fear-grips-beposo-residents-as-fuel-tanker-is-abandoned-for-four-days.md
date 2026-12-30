@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/fear-grips-beposo-residents-as-fuel-tanker-is-abandoned-for-four-days-after-accident/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T19:23:53.000Z'
-updatedAt: '2026-12-30T06:58:09.548Z'
+updatedAt: '2026-12-30T07:04:29.942Z'
 draft: false
 ---
 

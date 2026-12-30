@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/st-andrews-catholic-church-turns-christmas-celebration-into-a-night-of-love-unity-and-joy-in-toronto/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T23:16:00.000Z'
-updatedAt: '2026-12-30T06:58:08.220Z'
+updatedAt: '2026-12-30T07:04:28.629Z'
 draft: false
 ---
 

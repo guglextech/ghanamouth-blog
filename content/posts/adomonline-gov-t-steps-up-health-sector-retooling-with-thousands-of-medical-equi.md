@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/govt-steps-up-health-sector-retooling-with-thousands-of-medical-equipment/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T14:31:28.000Z'
-updatedAt: '2026-12-30T06:58:09.550Z'
+updatedAt: '2026-12-30T07:04:29.943Z'
 draft: false
 ---
 

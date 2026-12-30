@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/crime/3-arrested-posing-naimos-operatives-allegedly-extorting
 sourceName: 3News
 publishedAt: '2026-12-29T17:56:19.000Z'
-updatedAt: '2026-12-30T06:58:12.588Z'
+updatedAt: '2026-12-30T07:04:33.038Z'
 draft: false
 ---
 

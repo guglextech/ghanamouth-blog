@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vr-glasses-new-xbox-and-116-inch-tvs-five-gadgets-to-look-out-for-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T21:09:00.000Z'
-updatedAt: '2026-12-30T06:58:08.223Z'
+updatedAt: '2026-12-30T07:04:28.631Z'
 draft: false
 ---
 

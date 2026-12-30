@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/alberdi-river-paraguay-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/paraguay-floods-31-dead-river-record'
 sourceName: 3News
 publishedAt: '2026-12-30T05:15:29.000Z'
-updatedAt: '2026-12-30T06:58:12.584Z'
+updatedAt: '2026-12-30T07:04:33.030Z'
 draft: false
 ---
 

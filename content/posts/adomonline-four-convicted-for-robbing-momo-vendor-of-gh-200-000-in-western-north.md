@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/four-convicted-for-robbing-momo-vendor-of-gh%c2%a2200000-in-western-north/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T15:13:22.000Z'
-updatedAt: '2026-12-30T06:58:09.550Z'
+updatedAt: '2026-12-30T07:04:29.943Z'
 draft: false
 ---
 

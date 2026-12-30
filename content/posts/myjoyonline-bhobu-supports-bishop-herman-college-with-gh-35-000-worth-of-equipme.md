@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bhobu-supports-bishop-herman-college-with-gh%e2%82%b535000-worth-of-equipment/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T20:02:19.000Z'
-updatedAt: '2026-12-30T06:58:08.224Z'
+updatedAt: '2026-12-30T07:04:28.632Z'
 draft: false
 ---
 

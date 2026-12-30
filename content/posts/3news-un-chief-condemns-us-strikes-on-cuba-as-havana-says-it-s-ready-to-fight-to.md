@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/guterres-havana-harbour-security-council-1200x67
 sourceUrl: 'https://3news.com/news/world/guterres-us-strikes-cuba-security-council-waltz'
 sourceName: 3News
 publishedAt: '2026-12-29T18:12:00.000Z'
-updatedAt: '2026-12-30T06:58:12.588Z'
+updatedAt: '2026-12-30T07:04:33.036Z'
 draft: false
 ---
 

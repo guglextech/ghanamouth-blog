@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-and-parliament-must-be-careful-not-to-make-professor-prempeh-a-martyr-for-free-speech/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T06:09:00.000Z'
-updatedAt: '2026-12-30T06:58:08.213Z'
+updatedAt: '2026-12-30T07:04:28.624Z'
 draft: false
 ---
 

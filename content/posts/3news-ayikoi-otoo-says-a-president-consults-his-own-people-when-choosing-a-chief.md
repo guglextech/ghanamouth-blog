@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ayikoi-otoo-council-of-state-chief-justice-choice
 sourceName: 3News
 publishedAt: '2026-12-29T21:34:00.000Z'
-updatedAt: '2026-12-30T06:58:12.585Z'
+updatedAt: '2026-12-30T07:04:33.032Z'
 draft: false
 ---
 

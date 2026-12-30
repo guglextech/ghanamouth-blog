@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-12 at 21.14.30-1200x662.w
 sourceUrl: 'https://3news.com/opinion/govt-plans-build-1450-mw-power-plant-where'
 sourceName: 3News
 publishedAt: '2026-12-29T22:01:05.000Z'
-updatedAt: '2026-12-30T06:58:12.584Z'
+updatedAt: '2026-12-30T07:04:33.031Z'
 draft: false
 ---
 

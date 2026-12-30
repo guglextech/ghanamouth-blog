@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-29 at 19.48.38-789x749.we
 sourceUrl: 'https://3news.com/opinion/beyond-business-creation-why-ghana-must-give-greater'
 sourceName: 3News
 publishedAt: '2026-12-29T22:26:38.000Z'
-updatedAt: '2026-12-30T06:58:12.584Z'
+updatedAt: '2026-12-30T07:04:33.031Z'
 draft: false
 ---
 

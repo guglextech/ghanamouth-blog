@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-refers-kusaug-region-petition-to-council-of-state/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T05:51:54.000Z'
-updatedAt: '2026-12-30T06:58:09.544Z'
+updatedAt: '2026-12-30T07:04:29.940Z'
 draft: false
 ---
 

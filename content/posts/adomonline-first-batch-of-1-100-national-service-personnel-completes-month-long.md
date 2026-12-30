@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/first-batch-of-1100-national-service-personnel-completes-month-long-military-training-at-bundase/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T12:05:56.000Z'
-updatedAt: '2026-12-30T06:58:09.554Z'
+updatedAt: '2026-12-30T07:04:29.952Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/make-fire-investigation-reports-public-hold-officials-accountable-architectural-society/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T16:38:42.000Z'
-updatedAt: '2026-12-30T06:58:08.227Z'
+updatedAt: '2026-12-30T07:04:28.634Z'
 draft: false
 ---
 

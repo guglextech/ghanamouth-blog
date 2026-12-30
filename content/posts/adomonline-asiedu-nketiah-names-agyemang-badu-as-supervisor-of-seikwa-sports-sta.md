@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/asiedu-nketiah-names-agyemang-badu-as-supervisor-of-seikwa-sports-stadium-project/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:48:01.000Z'
-updatedAt: '2026-12-30T06:58:09.539Z'
+updatedAt: '2026-12-30T07:04:29.935Z'
 draft: false
 ---
 

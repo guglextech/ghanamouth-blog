@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/franklin-cudjoe-dafeamekpor-prempeh-petition-senior-persons
 sourceName: 3News
 publishedAt: '2026-12-30T05:49:00.000Z'
-updatedAt: '2026-12-30T06:58:12.581Z'
+updatedAt: '2026-12-30T07:04:33.027Z'
 draft: false
 ---
 

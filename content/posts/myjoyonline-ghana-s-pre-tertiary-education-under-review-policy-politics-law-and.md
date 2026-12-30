@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-pre-tertiary-education-under-review-policy-politics-law-and-institutional-accountability-in-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T17:00:00.000Z'
-updatedAt: '2026-12-30T06:58:08.226Z'
+updatedAt: '2026-12-30T07:04:28.633Z'
 draft: false
 ---
 

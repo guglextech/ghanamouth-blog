@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/u-20-afcon-nsa-to-begin-phased-modernisation-of-accra-sports-stadium-tourney/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:44:36.000Z'
-updatedAt: '2026-12-30T06:58:09.555Z'
+updatedAt: '2026-12-30T07:04:29.955Z'
 draft: false
 ---
 

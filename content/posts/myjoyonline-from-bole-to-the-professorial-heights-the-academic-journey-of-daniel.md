@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/from-bole-to-the-professorial-heights-the-academic-journey-of-daniel-dramani-kipo-sunyehzi/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T06:39:04.000Z'
-updatedAt: '2026-12-30T06:58:08.211Z'
+updatedAt: '2026-12-30T07:04:28.623Z'
 draft: false
 ---
 

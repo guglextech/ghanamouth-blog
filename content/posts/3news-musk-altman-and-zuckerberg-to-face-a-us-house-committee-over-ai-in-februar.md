@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/musk-altman-zuckerberg-ai-hearing-1200x675.webp'
 sourceUrl: 'https://3news.com/tech/musk-altman-zuckerberg-us-house-ai-hearing'
 sourceName: 3News
 publishedAt: '2026-12-29T17:49:00.000Z'
-updatedAt: '2026-12-30T06:58:12.590Z'
+updatedAt: '2026-12-30T07:04:33.039Z'
 draft: false
 ---
 

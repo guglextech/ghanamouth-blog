@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/we-dont-care-who-it-is-thats-trespassing-minister-vows-to-protect-csir-lands/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:07:00.000Z'
-updatedAt: '2026-12-30T06:58:09.557Z'
+updatedAt: '2026-12-30T07:04:29.956Z'
 draft: false
 ---
 

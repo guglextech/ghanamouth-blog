@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/assemblies-of-god-womens-ministries-donates-items-provides-free-medical-care-to-porters-hawkers-in-kumasi/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:12:42.000Z'
-updatedAt: '2026-12-30T06:58:09.557Z'
+updatedAt: '2026-12-30T07:04:29.956Z'
 draft: false
 ---
 

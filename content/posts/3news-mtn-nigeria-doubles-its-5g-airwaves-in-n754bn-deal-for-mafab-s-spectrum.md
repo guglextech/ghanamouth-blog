@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mtn-nigeria-mast-commons-1200x675.webp'
 sourceUrl: 'https://3news.com/business/telecom/mtn-nigeria-mafab-5g-spectrum-n754bn'
 sourceName: 3News
 publishedAt: '2026-12-29T17:50:00.000Z'
-updatedAt: '2026-12-30T06:58:12.589Z'
+updatedAt: '2026-12-30T07:04:33.039Z'
 draft: false
 ---
 

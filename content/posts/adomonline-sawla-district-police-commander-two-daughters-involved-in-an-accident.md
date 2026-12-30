@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/sawla-district-police-commander-two-daughters-involved-in-an-accident/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T17:07:06.000Z'
-updatedAt: '2026-12-30T06:58:09.549Z'
+updatedAt: '2026-12-30T07:04:29.942Z'
 draft: false
 ---
 

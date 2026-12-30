@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/kutryk-spacewalk-visor-1200x675.webp'
 sourceUrl: 'https://3news.com/tech/space-station-cooling-restored-third-spacewalk'
 sourceName: 3News
 publishedAt: '2026-12-30T05:29:29.000Z'
-updatedAt: '2026-12-30T06:58:12.582Z'
+updatedAt: '2026-12-30T07:04:33.028Z'
 draft: false
 ---
 

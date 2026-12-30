@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-refers-petition-to-create-kusaug-region-to-the-council-of-state/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T21:57:23.000Z'
-updatedAt: '2026-12-30T06:58:08.221Z'
+updatedAt: '2026-12-30T07:04:28.630Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/customs-busts-another-rubber-consignment-billed-for-export/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:07:40.000Z'
-updatedAt: '2026-12-30T06:58:09.557Z'
+updatedAt: '2026-12-30T07:04:29.956Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/jordan-ayew-scores-as-sheffield-draw-at-derby/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T22:20:33.000Z'
-updatedAt: '2026-12-30T06:58:08.221Z'
+updatedAt: '2026-12-30T07:04:28.630Z'
 draft: false
 ---
 

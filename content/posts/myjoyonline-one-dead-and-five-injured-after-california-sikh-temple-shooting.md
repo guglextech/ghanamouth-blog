@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/one-dead-and-five-injured-after-california-sikh-temple-shooting/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T17:08:40.000Z'
-updatedAt: '2026-12-30T06:58:08.226Z'
+updatedAt: '2026-12-30T07:04:28.633Z'
 draft: false
 ---
 

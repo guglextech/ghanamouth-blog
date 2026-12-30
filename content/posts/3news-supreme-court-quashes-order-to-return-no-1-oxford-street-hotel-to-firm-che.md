@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/oxford-street-supreme-court-bediako-1200x675.web
 sourceUrl: 'https://3news.com/business/supreme-court-no-1-oxford-street-hotel-cheddar'
 sourceName: 3News
 publishedAt: '2026-12-29T18:55:00.000Z'
-updatedAt: '2026-12-30T06:58:12.587Z'
+updatedAt: '2026-12-30T07:04:33.035Z'
 draft: false
 ---
 

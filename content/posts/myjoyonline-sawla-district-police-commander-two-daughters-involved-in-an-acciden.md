@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sawla-district-police-commander-two-daughters-involved-in-an-accident/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T18:23:07.000Z'
-updatedAt: '2026-12-30T06:58:08.225Z'
+updatedAt: '2026-12-30T07:04:28.632Z'
 draft: false
 ---
 

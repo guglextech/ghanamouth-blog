@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/four-dead-after-storms-in-us-northeast-as-west-coast-braces-for-more-severe-weather/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T01:11:51.000Z'
-updatedAt: '2026-12-30T06:58:08.219Z'
+updatedAt: '2026-12-30T07:04:28.628Z'
 draft: false
 ---
 

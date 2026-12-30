@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/showbiz/art-design/nkrumah-foundation-heel-the-world-clothing-range
 sourceName: 3News
 publishedAt: '2026-12-29T18:03:00.000Z'
-updatedAt: '2026-12-30T06:58:12.588Z'
+updatedAt: '2026-12-30T07:04:33.036Z'
 draft: false
 ---
 

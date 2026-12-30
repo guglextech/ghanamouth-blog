@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/cameroon-soldiers-maroua-base-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/cameroon-soldiers-killed-lake-chad-ambush'
 sourceName: 3News
 publishedAt: '2026-12-30T06:21:00.000Z'
-updatedAt: '2026-12-30T06:58:12.579Z'
+updatedAt: '2026-12-30T07:04:33.026Z'
 draft: false
 ---
 

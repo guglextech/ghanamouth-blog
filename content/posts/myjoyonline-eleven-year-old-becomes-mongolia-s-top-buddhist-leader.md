@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/eleven-year-old-becomes-mongolias-top-buddhist-leader/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T21:16:00.000Z'
-updatedAt: '2026-12-30T06:58:08.222Z'
+updatedAt: '2026-12-30T07:04:28.631Z'
 draft: false
 ---
 

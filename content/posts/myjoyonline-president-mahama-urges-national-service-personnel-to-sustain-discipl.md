@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/president-mahama-urges-national-service-personnel-to-sustain-discipline-after-military-training/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T06:00:02.000Z'
-updatedAt: '2026-12-30T06:58:08.214Z'
+updatedAt: '2026-12-30T07:04:28.625Z'
 draft: false
 ---
 

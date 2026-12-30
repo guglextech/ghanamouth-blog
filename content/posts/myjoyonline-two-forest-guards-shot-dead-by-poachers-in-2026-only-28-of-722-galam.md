@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T23:28:00.000Z'
-updatedAt: '2026-12-30T06:58:08.219Z'
+updatedAt: '2026-12-30T07:04:28.629Z'
 draft: false
 ---
 

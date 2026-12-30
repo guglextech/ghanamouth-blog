@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/three-arrested-over-alleged-military-impersonation-extortion-of-miners/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T04:01:41.000Z'
-updatedAt: '2026-12-30T06:58:08.217Z'
+updatedAt: '2026-12-30T07:04:28.627Z'
 draft: false
 ---
 

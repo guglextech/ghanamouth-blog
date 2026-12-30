@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/gandan-monastery-ulaanbaatar-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/mongolia-buddhist-leader-boy-11-us-born-china'
 sourceName: 3News
 publishedAt: '2026-12-30T06:37:00.000Z'
-updatedAt: '2026-12-30T06:58:12.574Z'
+updatedAt: '2026-12-30T07:04:33.024Z'
 draft: false
 ---
 

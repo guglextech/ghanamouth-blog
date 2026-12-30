@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/showbiz/music/stonebwoy-custom-ghana-microphone-colours-meaning
 sourceName: 3News
 publishedAt: '2026-12-29T17:55:00.000Z'
-updatedAt: '2026-12-30T06:58:12.589Z'
+updatedAt: '2026-12-30T07:04:33.038Z'
 draft: false
 ---
 

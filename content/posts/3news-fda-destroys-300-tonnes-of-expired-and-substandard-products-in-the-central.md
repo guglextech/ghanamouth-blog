@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/health/fda-destroys-300-tonnes-expired-products-central-region
 sourceName: 3News
 publishedAt: '2026-12-30T06:37:00.000Z'
-updatedAt: '2026-12-30T06:58:12.573Z'
+updatedAt: '2026-12-30T07:04:33.024Z'
 draft: false
 ---
 

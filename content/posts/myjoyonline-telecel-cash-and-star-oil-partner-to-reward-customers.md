@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/telecel-cash-and-star-oil-partner-to-reward-customers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T16:25:52.000Z'
-updatedAt: '2026-12-30T06:58:08.227Z'
+updatedAt: '2026-12-30T07:04:28.634Z'
 draft: false
 ---
 

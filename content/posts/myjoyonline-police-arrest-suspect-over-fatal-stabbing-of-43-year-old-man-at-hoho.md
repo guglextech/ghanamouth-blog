@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-arrest-suspect-over-fatal-stabbing-of-43-year-old-man-at-hohoe-zongo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T20:45:08.000Z'
-updatedAt: '2026-12-30T06:58:08.224Z'
+updatedAt: '2026-12-30T07:04:28.632Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/walewale-mp-rolls-out-gh%c2%a21-4m-empowerment-package-supports-278-students-with-scholarships/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T21:08:55.000Z'
-updatedAt: '2026-12-30T06:58:08.223Z'
+updatedAt: '2026-12-30T07:04:28.631Z'
 draft: false
 ---
 

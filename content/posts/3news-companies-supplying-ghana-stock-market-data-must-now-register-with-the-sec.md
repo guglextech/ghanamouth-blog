@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/finance/sec-ghana-stock-market-data-companies-register
 sourceName: 3News
 publishedAt: '2026-12-29T19:15:00.000Z'
-updatedAt: '2026-12-30T06:58:12.586Z'
+updatedAt: '2026-12-30T07:04:33.033Z'
 draft: false
 ---
 

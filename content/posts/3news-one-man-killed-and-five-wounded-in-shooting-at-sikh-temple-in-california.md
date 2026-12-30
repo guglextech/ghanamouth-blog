@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/french-camp-san-joaquin-county-map-1200x675.webp
 sourceUrl: 'https://3news.com/news/world/french-camp-california-sikh-temple-shooting'
 sourceName: 3News
 publishedAt: '2026-12-29T18:02:00.000Z'
-updatedAt: '2026-12-30T06:58:12.588Z'
+updatedAt: '2026-12-30T07:04:33.037Z'
 draft: false
 ---
 

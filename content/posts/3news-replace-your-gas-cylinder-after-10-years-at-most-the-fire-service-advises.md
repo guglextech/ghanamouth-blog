@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/home-living/replace-gas-cylinder-10-years-fire-service
 sourceName: 3News
 publishedAt: '2026-12-29T17:56:00.000Z'
-updatedAt: '2026-12-30T06:58:12.589Z'
+updatedAt: '2026-12-30T07:04:33.038Z'
 draft: false
 ---
 

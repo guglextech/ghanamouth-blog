@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/kath-dismisses-claims-of-proposing-15-of-basic-salary-as-13th-month-pay/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:00:22.000Z'
-updatedAt: '2026-12-30T06:58:09.543Z'
+updatedAt: '2026-12-30T07:04:29.940Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/the-chief-justice-the-constitution-and-the-limits-of-geography-what-ghanaian-law-really-requires/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T03:35:04.000Z'
-updatedAt: '2026-12-30T06:58:08.217Z'
+updatedAt: '2026-12-30T07:04:28.627Z'
 draft: false
 ---
 

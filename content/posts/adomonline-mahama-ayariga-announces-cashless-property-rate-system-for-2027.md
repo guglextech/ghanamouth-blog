@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-ayariga-announces-cashless-property-rate-system-for-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T13:31:25.000Z'
-updatedAt: '2026-12-30T06:58:09.551Z'
+updatedAt: '2026-12-30T07:04:29.944Z'
 draft: false
 ---
 

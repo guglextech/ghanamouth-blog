@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/us-defends-attack-on-cuba-after-fierce-criticism-from-china-and-russia-at-emergency-un-meeting/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T21:31:00.000Z'
-updatedAt: '2026-12-30T06:58:08.222Z'
+updatedAt: '2026-12-30T07:04:28.630Z'
 draft: false
 ---
 

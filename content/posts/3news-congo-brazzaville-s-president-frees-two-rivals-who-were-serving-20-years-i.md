@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/world/congo-brazzaville-mokoko-okombi-salissa-freed-pardon
 sourceName: 3News
 publishedAt: '2026-12-30T06:56:00.000Z'
-updatedAt: '2026-12-30T06:58:12.570Z'
+updatedAt: '2026-12-30T07:04:33.022Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/home-living/firecracker-slow-fire-31st-night-fire-service
 sourceName: 3News
 publishedAt: '2026-12-30T05:19:29.000Z'
-updatedAt: '2026-12-30T06:58:12.583Z'
+updatedAt: '2026-12-30T07:04:33.030Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/tameklo-fuel-pump-january-2027-1200x675.webp'
 sourceUrl: 'https://3news.com/business/energy/diesel-price-january-2027-cedi-npa-tameklo'
 sourceName: 3News
 publishedAt: '2026-12-30T06:02:00.000Z'
-updatedAt: '2026-12-30T06:58:12.580Z'
+updatedAt: '2026-12-30T07:04:33.027Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/edem-tsotorme-the-afternoon-show-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/music/december-concert-wristband-queues-late-starts'
 sourceName: 3News
 publishedAt: '2026-12-29T18:34:00.000Z'
-updatedAt: '2026-12-30T06:58:12.587Z'
+updatedAt: '2026-12-30T07:04:33.036Z'
 draft: false
 ---
 

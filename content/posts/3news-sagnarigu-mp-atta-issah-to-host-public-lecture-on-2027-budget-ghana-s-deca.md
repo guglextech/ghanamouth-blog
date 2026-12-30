@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/economy/sagnarigu-mp-atta-issah-host-public-lecture-2027
 sourceName: 3News
 publishedAt: '2026-12-29T19:04:03.000Z'
-updatedAt: '2026-12-30T06:58:12.587Z'
+updatedAt: '2026-12-30T07:04:33.034Z'
 draft: false
 ---
 

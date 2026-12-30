@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/komfo-anokye-teaching-hospital-kumasi-1200x675.w
 sourceUrl: 'https://3news.com/news/health/komfo-anokye-hospital-13th-month-salary-talks'
 sourceName: 3News
 publishedAt: '2026-12-30T06:37:00.000Z'
-updatedAt: '2026-12-30T06:58:12.573Z'
+updatedAt: '2026-12-30T07:04:33.024Z'
 draft: false
 ---
 

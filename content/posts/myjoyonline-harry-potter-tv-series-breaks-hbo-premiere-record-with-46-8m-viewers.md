@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/harry-potter-tv-series-breaks-hbo-premiere-record-with-46-8m-viewers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T16:44:18.000Z'
-updatedAt: '2026-12-30T06:58:08.227Z'
+updatedAt: '2026-12-30T07:04:28.634Z'
 draft: false
 ---
 

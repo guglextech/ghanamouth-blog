@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nsa-management-working-to-clear-2-3-months-national-service-allowance-arrears-naspa-president/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T20:58:25.000Z'
-updatedAt: '2026-12-30T06:58:08.224Z'
+updatedAt: '2026-12-30T07:04:28.632Z'
 draft: false
 ---
 
