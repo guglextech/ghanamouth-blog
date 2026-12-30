@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/konate-on-liverpool-exit-and-wanting-to-become-best-in-the-world/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:26:43.000Z'
-updatedAt: '2026-12-30T07:04:29.939Z'
+updatedAt: '2026-12-30T14:53:38.756Z'
 draft: false
 ---
 

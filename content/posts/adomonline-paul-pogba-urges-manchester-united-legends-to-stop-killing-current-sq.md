@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/paul-pogba-urges-manchester-united-legends-to-stop-killing-current-squad-in-the-media/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:41:05.000Z'
-updatedAt: '2026-12-30T07:04:29.937Z'
+updatedAt: '2026-12-30T14:53:38.754Z'
 draft: false
 ---
 

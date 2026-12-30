@@ -1,5 +1,5 @@
 ---
-title: Interior Minister declares January 1 and 8 public holidays
+title: Interior Minister declares January 1 and 8 as public holidays
 description: >-
   The Minister for the Interior, Muntaka Mohammed-Mubarak, has confirmed Friday,
   January 1, 2027, as a public holiday to mark New Year’s Day. He has also
@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/interior-minister-declares-january-1-and-8-public-holidays/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T02:02:31.000Z'
-updatedAt: '2026-12-30T07:04:29.941Z'
+updatedAt: '2026-12-30T14:53:38.759Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/kweku-azar-defends-csos-challenges-dafeamekpor-over-prempeh-contempt-referral/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T02:09:51.000Z'
-updatedAt: '2026-12-30T07:04:29.941Z'
+updatedAt: '2026-12-30T14:53:38.759Z'
 draft: false
 ---
 

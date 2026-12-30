@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/chawinga-to-vozinha-the-12-players-who-defined-african-football-in-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:46:57.000Z'
-updatedAt: '2026-12-30T07:04:29.936Z'
+updatedAt: '2026-12-30T14:53:38.754Z'
 draft: false
 ---
 

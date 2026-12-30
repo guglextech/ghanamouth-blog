@@ -11,11 +11,12 @@ tags:
   - wire
   - myjoyonline
 author: MyJoyOnline via GhanaMouth
-cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/images-18.jpeg'
+cover: >-
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/images-18-e1798615246666.jpeg
 sourceUrl: 'https://www.myjoyonline.com/okocha-escapes-aircraft-crash-four-killed/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T05:04:00.000Z'
-updatedAt: '2026-12-30T07:04:28.626Z'
+updatedAt: '2026-12-30T14:53:37.344Z'
 draft: false
 ---
 
@@ -67,6 +68,6 @@ Okocha, widely regarded as one of Nigeria’s most gifted footballers, captained
 He remains one of the most celebrated players in Nigerian football history and is among the notable African footballers who never won the African Footballer of the Year award.
 
 
-![](https://www.myjoyonline.com/wp-content/uploads/2026/12/images-18.jpeg)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/images-18-e1798615246666.jpeg)
 **Source:** [MyJoyOnline](https://www.myjoyonline.com/okocha-escapes-aircraft-crash-four-killed/)
 [Read on MyJoyOnline](https://www.myjoyonline.com/okocha-escapes-aircraft-crash-four-killed/)

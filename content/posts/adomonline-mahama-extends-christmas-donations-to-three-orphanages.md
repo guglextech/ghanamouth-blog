@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-extends-christmas-donations-to-three-orphanages/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T02:17:55.000Z'
-updatedAt: '2026-12-30T07:04:29.941Z'
+updatedAt: '2026-12-30T14:53:38.758Z'
 draft: false
 ---
 

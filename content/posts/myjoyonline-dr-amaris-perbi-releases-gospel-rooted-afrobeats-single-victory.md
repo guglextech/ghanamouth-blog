@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dr-amaris-perbi-releases-gospel-rooted-afrobeats-single-victory/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T05:46:04.000Z'
-updatedAt: '2026-12-30T07:04:28.625Z'
+updatedAt: '2026-12-30T14:53:37.343Z'
 draft: false
 ---
 

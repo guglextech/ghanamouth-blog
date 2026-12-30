@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/image-583.png'
 sourceUrl: 'https://www.adomonline.com/one-dead-three-missing-as-plane-crashes-in-nigeria/'
 sourceName: AdomOnline
 publishedAt: '2026-12-29T19:38:53.000Z'
-updatedAt: '2026-12-30T07:04:29.942Z'
+updatedAt: '2026-12-30T14:53:38.759Z'
 draft: false
 ---
 

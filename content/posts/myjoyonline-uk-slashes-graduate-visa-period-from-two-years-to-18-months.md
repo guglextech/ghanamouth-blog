@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/uk-slashes-graduate-visa-period-from-two-years-to-18-months/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T05:14:00.000Z'
-updatedAt: '2026-12-30T07:04:28.626Z'
+updatedAt: '2026-12-30T14:53:37.344Z'
 draft: false
 ---
 

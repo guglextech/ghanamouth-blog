@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-seek-adjournment-for-disclosure-on-bishop-obinims-cash-case/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T05:40:25.000Z'
-updatedAt: '2026-12-30T07:04:28.626Z'
+updatedAt: '2026-12-30T14:53:37.344Z'
 draft: false
 ---
 
