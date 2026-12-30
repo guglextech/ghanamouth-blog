@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/ghana-filling-station-pumps-1200x675.webp'
 sourceUrl: 'https://3news.com/business/energy/petrol-diesel-prices-1-january-2027-comac'
 sourceName: 3News
 publishedAt: '2026-12-30T09:51:00.000Z'
-updatedAt: '2026-12-30T14:53:40.865Z'
+updatedAt: '2026-12-30T14:59:15.506Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/hohoe-zongo-murder-police-arrest-suspect-seidu-majid/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T03:18:42.000Z'
-updatedAt: '2026-12-30T14:53:38.758Z'
+updatedAt: '2026-12-30T14:59:14.876Z'
 draft: false
 ---
 

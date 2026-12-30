@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/map-owerri-xejet-crash-five-dead-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/xejet-crash-survivor-benita-ndoms-dies'
 sourceName: 3News
 publishedAt: '2026-12-30T11:53:00.000Z'
-updatedAt: '2026-12-30T14:53:40.862Z'
+updatedAt: '2026-12-30T14:59:15.504Z'
 draft: false
 ---
 

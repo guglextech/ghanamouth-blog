@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/zjili-film-kayayei-head-porter-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/movies/zjili-opens-ghana-cinemas-2-january'
 sourceName: 3News
 publishedAt: '2026-12-30T09:08:00.000Z'
-updatedAt: '2026-12-30T14:53:40.867Z'
+updatedAt: '2026-12-30T14:59:15.509Z'
 draft: false
 ---
 

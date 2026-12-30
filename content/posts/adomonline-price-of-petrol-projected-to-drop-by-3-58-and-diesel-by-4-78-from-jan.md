@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/price-of-petrol-projected-to-drop-by-3-58-and-diesel-by-4-78-from-january-1-comac/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T12:41:30.000Z'
-updatedAt: '2026-12-30T14:53:38.741Z'
+updatedAt: '2026-12-30T14:59:14.860Z'
 draft: false
 ---
 

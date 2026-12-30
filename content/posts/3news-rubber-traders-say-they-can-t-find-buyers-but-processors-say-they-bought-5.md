@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/rubber-plantation-ghana-1200x675.webp'
 sourceUrl: 'https://3news.com/business/agribusiness/rubber-traders-buyers-processors-rupag'
 sourceName: 3News
 publishedAt: '2026-12-30T11:12:00.000Z'
-updatedAt: '2026-12-30T14:53:40.863Z'
+updatedAt: '2026-12-30T14:59:15.505Z'
 draft: false
 ---
 

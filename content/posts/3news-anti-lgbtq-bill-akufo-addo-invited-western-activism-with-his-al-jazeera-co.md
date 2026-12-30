@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/anti-lgbtq-bill-akufo-addo-invited-western-activism
 sourceName: 3News
 publishedAt: '2026-12-30T14:23:13.000Z'
-updatedAt: '2026-12-30T14:53:40.851Z'
+updatedAt: '2026-12-30T14:59:15.493Z'
 draft: false
 ---
 

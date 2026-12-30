@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/rubber-processors-association-of-ghana-disputes-claims-of-no-ready-market-for-local-rubber/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:55:15.000Z'
-updatedAt: '2026-12-30T14:53:37.336Z'
+updatedAt: '2026-12-30T14:59:14.645Z'
 draft: false
 ---
 

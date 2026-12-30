@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/perpetual-ofori-ampofo-grnma-nurses-1200x675.web
 sourceUrl: 'https://3news.com/news/health/nurses-rural-postings-three-years-transfer-grnma'
 sourceName: 3News
 publishedAt: '2026-12-30T14:31:00.000Z'
-updatedAt: '2026-12-30T14:53:40.851Z'
+updatedAt: '2026-12-30T14:59:15.493Z'
 draft: false
 ---
 

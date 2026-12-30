@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/fao fao-1200x800.webp'
 sourceUrl: 'https://3news.com/news/reliable-timely-statistics-essential-evidence-based'
 sourceName: 3News
 publishedAt: '2026-12-30T12:56:35.000Z'
-updatedAt: '2026-12-30T14:53:40.856Z'
+updatedAt: '2026-12-30T14:59:15.499Z'
 draft: false
 ---
 

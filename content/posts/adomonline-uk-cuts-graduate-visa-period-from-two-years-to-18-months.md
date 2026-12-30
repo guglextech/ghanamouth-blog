@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/uk-cuts-graduate-visa-period-from-two-years-to-18-months/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T11:31:10.000Z'
-updatedAt: '2026-12-30T14:53:38.745Z'
+updatedAt: '2026-12-30T14:59:14.862Z'
 draft: false
 ---
 

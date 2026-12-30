@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/Kwame Prempeh-800x430.webp'
 sourceUrl: 'https://3news.com/news/politics/anti-lgbtq-bill-ndc-watered-down-2024-version'
 sourceName: 3News
 publishedAt: '2026-12-30T08:48:10.000Z'
-updatedAt: '2026-12-30T14:53:40.868Z'
+updatedAt: '2026-12-30T14:59:15.510Z'
 draft: false
 ---
 

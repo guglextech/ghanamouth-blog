@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/national-service-poultry-farm-sells-25000-chickens-this-christmas-mahama-directs-exim-bank-to-support-expansion/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T06:32:09.000Z'
-updatedAt: '2026-12-30T14:53:37.342Z'
+updatedAt: '2026-12-30T14:59:14.655Z'
 draft: false
 ---
 

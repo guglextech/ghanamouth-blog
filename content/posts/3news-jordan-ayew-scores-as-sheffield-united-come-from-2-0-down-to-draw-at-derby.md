@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/jordan-ayew-sheffield-united-derby-1200x675.webp
 sourceUrl: 'https://3news.com/sports/football/jordan-ayew-goal-derby-sheffield-united-draw'
 sourceName: 3News
 publishedAt: '2026-12-30T12:09:00.000Z'
-updatedAt: '2026-12-30T14:53:40.860Z'
+updatedAt: '2026-12-30T14:59:15.501Z'
 draft: false
 ---
 

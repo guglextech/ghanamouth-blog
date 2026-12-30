@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/epistemic-blindness-and-fiscal-arbitrage-the-structural-perversity-of-ghanas-power-sector-reform/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T07:58:24.000Z'
-updatedAt: '2026-12-30T14:53:37.340Z'
+updatedAt: '2026-12-30T14:59:14.651Z'
 draft: false
 ---
 

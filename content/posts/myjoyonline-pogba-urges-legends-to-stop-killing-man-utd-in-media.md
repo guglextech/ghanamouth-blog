@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/pogba-urges-legends-to-stop-killing-man-utd-in-media/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:04:00.000Z'
-updatedAt: '2026-12-30T14:53:37.339Z'
+updatedAt: '2026-12-30T14:59:14.650Z'
 draft: false
 ---
 

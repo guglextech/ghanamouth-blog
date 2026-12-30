@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/energy/comac-chairman-calls-lpg-tax-cuts-enhanced-public
 sourceName: 3News
 publishedAt: '2026-12-30T10:00:00.000Z'
-updatedAt: '2026-12-30T14:53:40.864Z'
+updatedAt: '2026-12-30T14:59:15.506Z'
 draft: false
 ---
 

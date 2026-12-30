@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/interior-minister-declares-january-1-and-8-public-holidays/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T02:02:31.000Z'
-updatedAt: '2026-12-30T14:53:38.759Z'
+updatedAt: '2026-12-30T14:59:14.877Z'
 draft: false
 ---
 

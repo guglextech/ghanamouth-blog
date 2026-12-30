@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/anti-lgbtq-bill-why-invite-prempeh-expressing-opinion'
 sourceName: 3News
 publishedAt: '2026-12-30T11:06:05.000Z'
-updatedAt: '2026-12-30T14:53:40.863Z'
+updatedAt: '2026-12-30T14:59:15.505Z'
 draft: false
 ---
 

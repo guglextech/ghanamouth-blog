@@ -30,7 +30,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/several-injured-as-speaker-trusses-collapse-at-obuasi-energy-drink-carnival/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T08:55:36.000Z'
-updatedAt: '2026-12-30T14:53:37.340Z'
+updatedAt: '2026-12-30T14:59:14.650Z'
 draft: false
 ---
 

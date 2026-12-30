@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/when-parliament-demands-respect-instead-of-earning-it-ghanas-dangerous-assault-on-the-right-to-criticise/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:11:00.000Z'
-updatedAt: '2026-12-30T14:53:37.339Z'
+updatedAt: '2026-12-30T14:59:14.649Z'
 draft: false
 ---
 

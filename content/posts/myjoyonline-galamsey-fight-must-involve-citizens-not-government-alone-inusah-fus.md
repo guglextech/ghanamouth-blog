@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-fight-must-involve-citizens-not-government-alone-inusah-fuseini/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T10:46:27.000Z'
-updatedAt: '2026-12-30T14:53:37.334Z'
+updatedAt: '2026-12-30T14:59:14.643Z'
 draft: false
 ---
 

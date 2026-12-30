@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-gpha-acting-director-general-tebon-zumah-pledges-operational-reforms-as-he-assumes-office/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T14:27:29.000Z'
-updatedAt: '2026-12-30T14:53:37.325Z'
+updatedAt: '2026-12-30T14:59:14.633Z'
 draft: false
 ---
 

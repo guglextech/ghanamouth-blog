@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/aalto-university-otaniemi-campus-finland-1200x67
 sourceUrl: 'https://3news.com/news/diaspora/finland-residence-permit-fees-1-january-2027'
 sourceName: 3News
 publishedAt: '2026-12-30T12:09:04.000Z'
-updatedAt: '2026-12-30T14:53:40.859Z'
+updatedAt: '2026-12-30T14:59:15.501Z'
 draft: false
 ---
 

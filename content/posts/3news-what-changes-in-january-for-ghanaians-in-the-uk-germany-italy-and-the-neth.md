@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/january-2027-changes-ghanaians-uk-germany-italy-netherlands
 sourceName: 3News
 publishedAt: '2026-12-30T12:05:03.000Z'
-updatedAt: '2026-12-30T14:53:40.861Z'
+updatedAt: '2026-12-30T14:59:15.503Z'
 draft: false
 ---
 

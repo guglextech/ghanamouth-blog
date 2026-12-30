@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/pibor-town-south-sudan-aerial-2012-1200x675.webp
 sourceUrl: 'https://3news.com/news/world/gumuruk-clashes-greater-pibor-jonglei-death-toll'
 sourceName: 3News
 publishedAt: '2026-12-30T08:20:00.000Z'
-updatedAt: '2026-12-30T14:53:40.869Z'
+updatedAt: '2026-12-30T14:59:15.511Z'
 draft: false
 ---
 

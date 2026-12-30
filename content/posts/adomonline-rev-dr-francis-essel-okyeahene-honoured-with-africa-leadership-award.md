@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/rev-dr-francis-essel-okyeahene-honoured-with-africa-leadership-award/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T14:42:11.000Z'
-updatedAt: '2026-12-30T14:53:38.739Z'
+updatedAt: '2026-12-30T14:59:14.858Z'
 draft: false
 ---
 

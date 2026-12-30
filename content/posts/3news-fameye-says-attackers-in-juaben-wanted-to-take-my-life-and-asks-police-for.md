@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/fameye-red-jacket-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/celebrities/fameye-police-justice-juaben-attack'
 sourceName: 3News
 publishedAt: '2026-12-30T11:35:00.000Z'
-updatedAt: '2026-12-30T14:53:40.862Z'
+updatedAt: '2026-12-30T14:59:15.504Z'
 draft: false
 ---
 

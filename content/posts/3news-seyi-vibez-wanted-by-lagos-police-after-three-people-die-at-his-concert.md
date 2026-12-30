@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/seyi-vibez-tafawa-balewa-square-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/seyi-vibez-lagos-police-concert-deaths'
 sourceName: 3News
 publishedAt: '2026-12-30T11:29:00.000Z'
-updatedAt: '2026-12-30T14:53:40.863Z'
+updatedAt: '2026-12-30T14:59:15.504Z'
 draft: false
 ---
 

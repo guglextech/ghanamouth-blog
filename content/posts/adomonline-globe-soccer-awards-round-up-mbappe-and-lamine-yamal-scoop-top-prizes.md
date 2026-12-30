@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/globe-soccer-awards-round-up-mbappe-and-lamine-yamal-scoop-top-prizes-as-cristiano-ronaldo-crowned-the-greatest/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:30:45.000Z'
-updatedAt: '2026-12-30T14:53:38.755Z'
+updatedAt: '2026-12-30T14:59:14.872Z'
 draft: false
 ---
 

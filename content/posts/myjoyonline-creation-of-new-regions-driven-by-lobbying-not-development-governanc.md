@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/creation-of-new-regions-driven-by-lobbying-not-development-governance-analyst/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T13:49:04.000Z'
-updatedAt: '2026-12-30T14:53:37.329Z'
+updatedAt: '2026-12-30T14:59:14.637Z'
 draft: false
 ---
 

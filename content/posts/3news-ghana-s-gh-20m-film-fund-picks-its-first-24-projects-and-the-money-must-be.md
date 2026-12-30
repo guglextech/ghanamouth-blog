@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-16 at 12.25.27-800x600.we
 sourceUrl: 'https://3news.com/showbiz/movies/film-development-fund-24-projects-loans'
 sourceName: 3News
 publishedAt: '2026-12-30T08:38:00.000Z'
-updatedAt: '2026-12-30T14:53:40.868Z'
+updatedAt: '2026-12-30T14:59:15.510Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/img_ice_officers-1200x801.webp'
 sourceUrl: 'https://3news.com/news/diaspora/ghanaians-us-worst-of-the-worst-list-48'
 sourceName: 3News
 publishedAt: '2026-12-30T12:07:03.000Z'
-updatedAt: '2026-12-30T14:53:40.860Z'
+updatedAt: '2026-12-30T14:59:15.503Z'
 draft: false
 ---
 

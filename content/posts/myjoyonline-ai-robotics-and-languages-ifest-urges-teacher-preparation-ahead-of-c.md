@@ -33,7 +33,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ai-robotics-and-languages-ifest-urges-teacher-preparation-ahead-of-curriculum-rollout/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:28:42.000Z'
-updatedAt: '2026-12-30T14:53:37.337Z'
+updatedAt: '2026-12-30T14:59:14.647Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bernard-tekpetey-eager-to-return-to-black-stars-after-eight-year-absence/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T07:40:36.000Z'
-updatedAt: '2026-12-30T14:53:38.752Z'
+updatedAt: '2026-12-30T14:59:14.868Z'
 draft: false
 ---
 

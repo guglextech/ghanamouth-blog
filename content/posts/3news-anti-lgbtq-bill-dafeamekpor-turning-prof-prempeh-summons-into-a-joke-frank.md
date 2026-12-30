@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/politics/anti-lgbtq-bill-dafeamekpor-turning-prof-prempeh-summons
 sourceName: 3News
 publishedAt: '2026-12-30T08:54:12.000Z'
-updatedAt: '2026-12-30T14:53:40.868Z'
+updatedAt: '2026-12-30T14:59:15.509Z'
 draft: false
 ---
 

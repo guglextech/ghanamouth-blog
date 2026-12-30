@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/showbiz/celebrities/black-sherif-obuasi-show-speaker-tower-falls
 sourceName: 3News
 publishedAt: '2026-12-30T09:36:00.000Z'
-updatedAt: '2026-12-30T14:53:40.865Z'
+updatedAt: '2026-12-30T14:59:15.507Z'
 draft: false
 ---
 

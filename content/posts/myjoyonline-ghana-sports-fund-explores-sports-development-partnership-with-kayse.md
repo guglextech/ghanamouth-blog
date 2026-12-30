@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-sports-fund-explores-sports-development-partnership-with-kayseri-turkiye/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T12:34:43.000Z'
-updatedAt: '2026-12-30T14:53:37.331Z'
+updatedAt: '2026-12-30T14:59:14.639Z'
 draft: false
 ---
 

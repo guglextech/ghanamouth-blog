@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/okocha-escapes-aircraft-crash-four-killed/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T05:04:00.000Z'
-updatedAt: '2026-12-30T14:53:37.344Z'
+updatedAt: '2026-12-30T14:59:14.658Z'
 draft: false
 ---
 

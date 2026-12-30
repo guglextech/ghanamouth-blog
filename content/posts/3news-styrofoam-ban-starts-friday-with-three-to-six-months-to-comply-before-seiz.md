@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/home-living/styrofoam-ban-three-stages-seizures-arrests
 sourceName: 3News
 publishedAt: '2026-12-30T13:32:00.000Z'
-updatedAt: '2026-12-30T14:53:40.853Z'
+updatedAt: '2026-12-30T14:59:15.495Z'
 draft: false
 ---
 

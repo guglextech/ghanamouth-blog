@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/moving-truck-virginia-usa-1200x675.webp'
 sourceUrl: 'https://3news.com/news/diaspora/us-change-of-address-uscis-10-days-fine'
 sourceName: 3News
 publishedAt: '2026-12-30T12:13:04.000Z'
-updatedAt: '2026-12-30T14:53:40.859Z'
+updatedAt: '2026-12-30T14:59:15.500Z'
 draft: false
 ---
 

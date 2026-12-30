@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/price-of-petrol-projected-to-drop-by-3-58-and-diesel-by-4-78-from-january-1-comac/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:27:29.000Z'
-updatedAt: '2026-12-30T14:53:37.337Z'
+updatedAt: '2026-12-30T14:59:14.647Z'
 draft: false
 ---
 

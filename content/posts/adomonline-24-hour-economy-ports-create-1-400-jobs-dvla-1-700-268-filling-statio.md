@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T08:33:51.000Z'
-updatedAt: '2026-12-30T14:53:38.748Z'
+updatedAt: '2026-12-30T14:59:14.865Z'
 draft: false
 ---
 

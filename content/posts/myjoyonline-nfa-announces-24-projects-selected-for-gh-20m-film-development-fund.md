@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nfa-announces-24-projects-selected-for-gh%c2%a220m-film-development-fund/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T08:13:50.000Z'
-updatedAt: '2026-12-30T14:53:37.340Z'
+updatedAt: '2026-12-30T14:59:14.651Z'
 draft: false
 ---
 

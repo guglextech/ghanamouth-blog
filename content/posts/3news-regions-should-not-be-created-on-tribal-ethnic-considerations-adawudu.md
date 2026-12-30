@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/regions-should-not-created-tribal-ethnic-considerations
 sourceName: 3News
 publishedAt: '2026-12-30T11:55:24.000Z'
-updatedAt: '2026-12-30T14:53:40.861Z'
+updatedAt: '2026-12-30T14:59:15.503Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/afenyo-markin-speaking-turns-parliament-138-mps
 sourceName: 3News
 publishedAt: '2026-12-30T10:22:00.000Z'
-updatedAt: '2026-12-30T14:53:40.864Z'
+updatedAt: '2026-12-30T14:59:15.505Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/sports/dreams-beyond-viewing-centre-woledzis-special-encounter
 sourceName: 3News
 publishedAt: '2026-12-30T13:15:20.000Z'
-updatedAt: '2026-12-30T14:53:40.854Z'
+updatedAt: '2026-12-30T14:59:15.496Z'
 draft: false
 ---
 

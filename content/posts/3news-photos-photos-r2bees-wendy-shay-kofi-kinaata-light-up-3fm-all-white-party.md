@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/IMG_9983-1200x800.webp'
 sourceUrl: 'https://3news.com/gallery/r2bees-wendy-shay-kofi-kinaata-light-up-3fm'
 sourceName: 3News
 publishedAt: '2026-12-30T08:30:00.000Z'
-updatedAt: '2026-12-30T14:53:40.869Z'
+updatedAt: '2026-12-30T14:59:15.511Z'
 draft: false
 ---
 

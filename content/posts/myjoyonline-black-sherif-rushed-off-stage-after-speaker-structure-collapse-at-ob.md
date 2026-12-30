@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/black-sherif-rushed-off-stage-after-speaker-structure-collapse-at-obuasi-carnival/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:10:44.000Z'
-updatedAt: '2026-12-30T14:53:37.339Z'
+updatedAt: '2026-12-30T14:59:14.649Z'
 draft: false
 ---
 

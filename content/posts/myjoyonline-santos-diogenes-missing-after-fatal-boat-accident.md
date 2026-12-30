@@ -14,7 +14,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/image-2895.png'
 sourceUrl: 'https://www.myjoyonline.com/santos-diogenes-missing-after-fatal-boat-accident/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:13:00.000Z'
-updatedAt: '2026-12-30T14:53:37.338Z'
+updatedAt: '2026-12-30T14:59:14.649Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/russia-and-ukraine-carry-out-deadly-strikes-ahead-of-new-year-ceasefire/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T14:10:23.000Z'
-updatedAt: '2026-12-30T14:53:37.328Z'
+updatedAt: '2026-12-30T14:59:14.636Z'
 draft: false
 ---
 

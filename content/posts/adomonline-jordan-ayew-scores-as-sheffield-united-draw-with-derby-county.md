@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/jordan-ayew-scores-as-sheffield-united-draw-with-derby-county/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T07:05:16.000Z'
-updatedAt: '2026-12-30T14:53:38.753Z'
+updatedAt: '2026-12-30T14:59:14.870Z'
 draft: false
 ---
 

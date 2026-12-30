@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/politicians-know-how-to-fix-accra-flooding-but-lack-commitment-nana-akomea/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:30:35.000Z'
-updatedAt: '2026-12-30T14:53:37.337Z'
+updatedAt: '2026-12-30T14:59:14.646Z'
 draft: false
 ---
 

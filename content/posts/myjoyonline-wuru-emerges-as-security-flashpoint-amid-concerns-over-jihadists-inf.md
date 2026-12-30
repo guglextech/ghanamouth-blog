@@ -31,7 +31,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T12:32:04.000Z'
-updatedAt: '2026-12-30T14:53:37.331Z'
+updatedAt: '2026-12-30T14:59:14.640Z'
 draft: false
 ---
 

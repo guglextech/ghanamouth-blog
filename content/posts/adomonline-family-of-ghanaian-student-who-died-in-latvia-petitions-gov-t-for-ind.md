@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/family-of-ghanaian-student-who-died-in-latvia-petitions-govt-for-independent-review-of-case/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:22:31.000Z'
-updatedAt: '2026-12-30T14:53:38.756Z'
+updatedAt: '2026-12-30T14:59:14.874Z'
 draft: false
 ---
 

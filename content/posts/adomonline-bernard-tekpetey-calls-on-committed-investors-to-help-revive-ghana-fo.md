@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bernard-tekpetey-calls-on-committed-investors-to-help-revive-ghana-football/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T07:39:29.000Z'
-updatedAt: '2026-12-30T14:53:38.752Z'
+updatedAt: '2026-12-30T14:59:14.869Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/kusaug-region-lasting-peace-bawku-must-precede-creation
 sourceName: 3News
 publishedAt: '2026-12-30T12:14:24.000Z'
-updatedAt: '2026-12-30T14:53:40.858Z'
+updatedAt: '2026-12-30T14:59:15.500Z'
 draft: false
 ---
 

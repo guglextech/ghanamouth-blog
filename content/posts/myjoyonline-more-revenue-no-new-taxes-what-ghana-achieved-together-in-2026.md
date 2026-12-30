@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:40:01.000Z'
-updatedAt: '2026-12-30T14:53:37.336Z'
+updatedAt: '2026-12-30T14:59:14.646Z'
 draft: false
 ---
 

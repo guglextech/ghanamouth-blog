@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/kryvyi-rih-mine-night-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/kryvyi-rih-miners-trapped-russia-strikes-truce'
 sourceName: 3News
 publishedAt: '2026-12-30T09:28:00.000Z'
-updatedAt: '2026-12-30T14:53:40.866Z'
+updatedAt: '2026-12-30T14:59:15.508Z'
 draft: false
 ---
 

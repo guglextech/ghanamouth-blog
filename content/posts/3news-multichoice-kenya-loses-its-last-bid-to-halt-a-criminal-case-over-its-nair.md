@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/showbiz/radio-tv/multichoice-kenya-supreme-court-nairobi-office-block
 sourceName: 3News
 publishedAt: '2026-12-30T09:08:00.000Z'
-updatedAt: '2026-12-30T14:53:40.867Z'
+updatedAt: '2026-12-30T14:59:15.509Z'
 draft: false
 ---
 

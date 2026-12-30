@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/prof-prempeh-case-beneath-parliament-should-focus-serious
 sourceName: 3News
 publishedAt: '2026-12-30T08:35:05.000Z'
-updatedAt: '2026-12-30T14:53:40.868Z'
+updatedAt: '2026-12-30T14:59:15.510Z'
 draft: false
 ---
 

@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/review-getfund-funding-for-free-shs-to-protect-infrastructure-spending-ifest/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T09:20:08.000Z'
-updatedAt: '2026-12-30T14:53:37.338Z'
+updatedAt: '2026-12-30T14:59:14.648Z'
 draft: false
 ---
 

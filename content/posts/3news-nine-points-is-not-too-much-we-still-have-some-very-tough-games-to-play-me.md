@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/Benjamin Graham-1-800x635.webp'
 sourceUrl: 'https://3news.com/sports/nine-points-not-too-much-still-some-very'
 sourceName: 3News
 publishedAt: '2026-12-30T13:14:51.000Z'
-updatedAt: '2026-12-30T14:53:40.854Z'
+updatedAt: '2026-12-30T14:59:15.497Z'
 draft: false
 ---
 

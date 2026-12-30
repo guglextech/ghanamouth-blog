@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/kano-city-road-nigeria-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/kano-tinubu-must-go-attack-atiku-supporters'
 sourceName: 3News
 publishedAt: '2026-12-30T09:28:00.000Z'
-updatedAt: '2026-12-30T14:53:40.867Z'
+updatedAt: '2026-12-30T14:59:15.508Z'
 draft: false
 ---
 

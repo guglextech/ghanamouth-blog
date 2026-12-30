@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-to-cut-sod-for-1450-mw-thermal-power-facility-in-central-region/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T11:36:10.000Z'
-updatedAt: '2026-12-30T14:53:38.742Z'
+updatedAt: '2026-12-30T14:59:14.861Z'
 draft: false
 ---
 

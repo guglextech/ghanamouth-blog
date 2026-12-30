@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/miscarriage-of-logic-law-and-language-cences-criticises-dafeamekpors-reaction-to-csos-call-to-drop-contempt-proceedings-against-prof-prempeh/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T06:15:06.000Z'
-updatedAt: '2026-12-30T14:53:38.757Z'
+updatedAt: '2026-12-30T14:59:14.874Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/H-Kwesi-Prempeh-1-640x426.webp'
 sourceUrl: 'https://3news.com/news/politics/kwasi-prempeh-should-apologise-when-appears'
 sourceName: 3News
 publishedAt: '2026-12-30T09:29:24.000Z'
-updatedAt: '2026-12-30T14:53:40.866Z'
+updatedAt: '2026-12-30T14:59:15.507Z'
 draft: false
 ---
 

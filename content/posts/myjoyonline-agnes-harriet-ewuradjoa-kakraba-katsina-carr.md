@@ -17,7 +17,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2026/12/1-70-682x1024.jpg
 sourceUrl: 'https://www.myjoyonline.com/agnes-harriet-ewuradjoa-kakraba-katsina-carr/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T14:39:15.000Z'
-updatedAt: '2026-12-30T14:53:37.324Z'
+updatedAt: '2026-12-30T14:59:14.632Z'
 draft: false
 ---
 

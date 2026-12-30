@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/ghana-immigration-service-border-patrols-surveillance-2027
 sourceName: 3News
 publishedAt: '2026-12-30T13:48:00.000Z'
-updatedAt: '2026-12-30T14:53:40.852Z'
+updatedAt: '2026-12-30T14:59:15.495Z'
 draft: false
 ---
 
