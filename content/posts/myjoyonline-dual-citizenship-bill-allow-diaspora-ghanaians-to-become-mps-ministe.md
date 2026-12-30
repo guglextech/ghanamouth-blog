@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dual-citizenship-bill-allow-diaspora-ghanaians-to-become-mps-ministers-dennis-ampofo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T16:08:48.000Z'
-updatedAt: '2026-12-29T16:16:37.092Z'
+updatedAt: '2026-12-30T06:58:08.228Z'
 draft: false
 ---
 

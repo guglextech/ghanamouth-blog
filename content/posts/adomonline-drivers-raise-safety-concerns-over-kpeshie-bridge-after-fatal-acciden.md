@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/drivers-raise-safety-concerns-over-kpeshie-bridge-after-fatal-accident/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T13:08:31.000Z'
-updatedAt: '2026-12-29T16:16:38.545Z'
+updatedAt: '2026-12-30T06:58:09.552Z'
 draft: false
 ---
 

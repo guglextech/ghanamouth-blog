@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.adomonline.com/from-junes-floods-to-jemas-flames-ghanas-2026-disasters/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T12:36:38.000Z'
-updatedAt: '2026-12-29T16:16:38.546Z'
+updatedAt: '2026-12-30T06:58:09.552Z'
 draft: false
 ---
 

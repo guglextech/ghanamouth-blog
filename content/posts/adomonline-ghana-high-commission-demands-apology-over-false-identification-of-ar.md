@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-high-commission-demands-apology-over-false-identification-of-arrested-man-in-south-africa/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T14:10:53.000Z'
-updatedAt: '2026-12-29T16:16:38.542Z'
+updatedAt: '2026-12-30T06:58:09.551Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/cedi-takes-shine-off-global-fuel-price-reductions-npa-ceo/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T12:21:47.000Z'
-updatedAt: '2026-12-29T16:16:38.547Z'
+updatedAt: '2026-12-30T06:58:09.553Z'
 draft: false
 ---
 

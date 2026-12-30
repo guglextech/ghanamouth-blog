@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/hearts-of-oak-face-fc-armour-as-kotoko-host-droman-united-in-fa-cup-round-of-32/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T08:22:00.000Z'
-updatedAt: '2026-12-29T16:16:38.554Z'
+updatedAt: '2026-12-30T06:58:09.558Z'
 draft: false
 ---
 

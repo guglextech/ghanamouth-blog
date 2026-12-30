@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-raises-national-service-allowance-to-gh%c2%a21200-from-january-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T12:55:22.000Z'
-updatedAt: '2026-12-29T16:16:38.545Z'
+updatedAt: '2026-12-30T06:58:09.552Z'
 draft: false
 ---
 

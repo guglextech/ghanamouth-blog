@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/headmaster-appeals-for-support-as-77-year-old-oda-presby-boys-jhs-block-turns-into-death-trap/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:47:34.000Z'
-updatedAt: '2026-12-29T16:16:38.549Z'
+updatedAt: '2026-12-30T06:58:09.555Z'
 draft: false
 ---
 

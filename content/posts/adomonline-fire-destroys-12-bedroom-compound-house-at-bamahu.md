@@ -17,7 +17,7 @@ cover: 'https://www.adomonline.com/wp-content/uploads/2026/12/image-581.png'
 sourceUrl: 'https://www.adomonline.com/fire-destroys-12-bedroom-compound-house-at-bamahu/'
 sourceName: AdomOnline
 publishedAt: '2026-12-29T15:55:25.000Z'
-updatedAt: '2026-12-29T16:16:38.541Z'
+updatedAt: '2026-12-30T06:58:09.550Z'
 draft: false
 ---
 

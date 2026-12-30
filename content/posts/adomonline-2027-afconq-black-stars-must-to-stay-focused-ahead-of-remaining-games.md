@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/2027-afconq-black-stars-must-to-stay-focused-ahead-of-remaining-games-derek-boateng/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T08:32:16.000Z'
-updatedAt: '2026-12-29T16:16:38.553Z'
+updatedAt: '2026-12-30T06:58:09.558Z'
 draft: false
 ---
 

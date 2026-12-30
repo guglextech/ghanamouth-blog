@@ -1,0 +1,70 @@
+---
+title: >-
+  Kwadwo Safo Kantanka alleges armed land guards have disrupted Kantanka
+  operations at Mpota
+description: >-
+  Nana Kwadwo Safo Akofena, leader of the Kristo Asafo Mission of Ghana, has
+  alleged that armed land guards have disrupted operations at the Kantanka
+  industrial facility at Mpota following the death of his father, Apostle Kwadwo
+  Safo.
+slug: >-
+  myjoyonline-kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantan
+category: news
+tags:
+  - ghana
+  - wire
+  - myjoyonline
+author: MyJoyOnline via GhanaMouth
+cover: >-
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.00.19.jpeg
+sourceUrl: >-
+  https://www.myjoyonline.com/kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantanka-operations-at-mpota/
+sourceName: MyJoyOnline
+publishedAt: '2026-12-29T21:32:12.000Z'
+updatedAt: '2026-12-30T06:58:08.221Z'
+draft: false
+---
+
+> Via [MyJoyOnline](https://www.myjoyonline.com/kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantanka-operations-at-mpota/). Full feed content with attribution.
+The leader of the Kristo Asafo Mission of Ghana, Nana Kwadwo Safo Akofena, has alleged that armed land guards have disrupted operations at the Kantanka industrial facility at Mpota following the death of his father, Apostle Kwadwo Safo Kantanka.
+
+Speaking in an interview with Joy Prime’s Israel Laryea, Nana Akofena claimed that the individuals had prevented workers from operating at the facility, removed property and subjected some employees to physical abuse.
+
+He said the alleged invasion, which began about three months after his father’s death, had affected the operations of Kantanka Automobile and Kantanka Pharmaceuticals, both of which operate from the Mpota facility.
+
+“They’ve been able to stop operations. They are taking property out of the place. They’re stealing. They are handcuffing people and beating them. They’ve been able to sack most of the workforce out of Mpota,” he said.
+
+Nana Akofena further alleged that the actions were being carried out on the instructions of his sister, although he did not provide further details or evidence to support the claim during the interview.
+
+He also expressed fears for his personal safety, suggesting that returning to the facility could put his life at risk.
+
+“If I go there today, orders are they should put me down,” he said.
+
+**Akofena rules out violence in family dispute**
+
+The allegations come amid tensions within the family following the death of the founder of the Kristo Asafo Mission and an ensuing dispute over succession and leadership.
+
+Nana Akofena, however, said he was determined to prevent violence in resolving the disagreements, warning that any church member who resorted to violence would face suspension or excommunication.
+
+He said his position was guided by instructions from his late father, who had advised him to remain calm and avoid retaliation, irrespective of the circumstances.
+
+According to him, he had deliberately exercised restraint to protect his father’s legacy, noting that his responsibility extended beyond the immediate family to the church and its wider membership.
+
+**Akofena hopeful of reconciliation with sister**
+
+Despite the tensions, Nana Akofena expressed optimism about reconciling with his sister, Adwoa Safo, describing their relationship before their father’s death as a close one.
+
+He said he had always looked up to her while growing up and was finding the current situation difficult.
+
+“Anybody in Ghana, they know the romance between my sister and me. But nobody knows tomorrow. Things change people with time,” he said.
+
+Nana Akofena disclosed that he had sought the intervention of several prominent personalities, including former Presidents John Agyekum Kufuor and Nana Addo Dankwa Akufo-Addo, as well as the Asantehene, Otumfuo Osei Tutu II, to help resolve the disagreement.
+
+Although he acknowledged that his sister had issued a letter recognising him as the leader of the church and head of the family, he said he was still hoping she would initiate direct communication with him.
+
+“I just want her to reach out. That’s all,” he added.
+
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-11.00.19.jpeg)
+**Source:** [MyJoyOnline](https://www.myjoyonline.com/kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantanka-operations-at-mpota/)
+[Read on MyJoyOnline](https://www.myjoyonline.com/kwadwo-safo-kantanka-alleges-armed-land-guards-have-disrupted-kantanka-operations-at-mpota/)

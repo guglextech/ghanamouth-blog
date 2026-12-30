@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/stonebwoy-explains-symbolism-behind-ghana-themed-microphone-used-at-bhim-fest-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T12:18:32.000Z'
-updatedAt: '2026-12-29T16:16:38.547Z'
+updatedAt: '2026-12-30T06:58:09.554Z'
 draft: false
 ---
 

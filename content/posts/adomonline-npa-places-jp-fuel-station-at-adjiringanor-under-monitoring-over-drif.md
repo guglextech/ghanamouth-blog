@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/npa-places-jp-fuel-station-at-adjiringanor-under-monitoring-over-drifting-incident/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:30:58.000Z'
-updatedAt: '2026-12-29T16:16:38.550Z'
+updatedAt: '2026-12-30T06:58:09.556Z'
 draft: false
 ---
 

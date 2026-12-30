@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/national-teams-must-have-a-dedicated-stadium-nsa-dg-emmanuel-osei-sarpong/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:50:03.000Z'
-updatedAt: '2026-12-29T16:16:38.549Z'
+updatedAt: '2026-12-30T06:58:09.555Z'
 draft: false
 ---
 

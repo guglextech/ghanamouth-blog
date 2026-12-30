@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gh%e2%82%b521-77-daily-minimum-wage-cannot-meet-workers-basic-needs-tuc-official/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T13:19:42.000Z'
-updatedAt: '2026-12-29T16:16:38.544Z'
+updatedAt: '2026-12-30T06:58:09.551Z'
 draft: false
 ---
 

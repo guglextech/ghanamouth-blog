@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gnfs-warns-against-unattended-cooking-fireworks-ahead-of-december-31-night/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-29T15:53:13.000Z'
-updatedAt: '2026-12-29T16:16:37.093Z'
+updatedAt: '2026-12-30T06:58:08.229Z'
 draft: false
 ---
 

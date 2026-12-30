@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/akyemansa-assembly-empowers-over-360-pwds-with-start-up-kits-allocates-gh%c2%a249000-for-surgeries/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:29:45.000Z'
-updatedAt: '2026-12-29T16:16:38.550Z'
+updatedAt: '2026-12-30T06:58:09.556Z'
 draft: false
 ---
 

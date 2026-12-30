@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/npa-to-introduce-digital-tanker-verification-system-in-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-29T11:19:05.000Z'
-updatedAt: '2026-12-29T16:16:38.551Z'
+updatedAt: '2026-12-30T06:58:09.556Z'
 draft: false
 ---
 
