@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/watch-night-ashanti-police-step-up-patrols-to-protect-homes-worshippers/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T23:12:00.000Z'
-updatedAt: '2026-12-31T09:00:23.789Z'
+updatedAt: '2026-12-31T17:06:23.083Z'
 draft: false
 ---
 

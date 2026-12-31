@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/arsenal-move-six-points-clear-to-heap-pressure-on-arbeloa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T22:38:03.000Z'
-updatedAt: '2026-12-31T09:00:23.791Z'
+updatedAt: '2026-12-31T17:06:23.084Z'
 draft: false
 ---
 

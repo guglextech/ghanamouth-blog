@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-ratifies-host-country-agreement-with-holy-see/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T06:48:16.000Z'
-updatedAt: '2026-12-31T09:00:23.963Z'
+updatedAt: '2026-12-31T17:06:23.333Z'
 draft: false
 ---
 

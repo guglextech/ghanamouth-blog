@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanaian-medical-students-in-cuba-owed-12-months-stipends-six-years-book-allowances/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T17:31:20.000Z'
-updatedAt: '2026-12-31T09:00:23.975Z'
+updatedAt: '2026-12-31T17:06:23.342Z'
 draft: false
 ---
 

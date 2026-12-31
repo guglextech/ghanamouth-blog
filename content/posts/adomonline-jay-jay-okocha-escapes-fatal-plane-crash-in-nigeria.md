@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/jay-jay-okocha-escapes-fatal-plane-crash-in-nigeria/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T23:00:00.000Z'
-updatedAt: '2026-12-31T09:00:23.970Z'
+updatedAt: '2026-12-31T17:06:23.338Z'
 draft: false
 ---
 

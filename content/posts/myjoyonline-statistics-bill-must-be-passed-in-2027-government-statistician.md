@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/statistics-bill-must-be-passed-in-2027-government-statistician/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T22:55:54.000Z'
-updatedAt: '2026-12-31T09:00:23.790Z'
+updatedAt: '2026-12-31T17:06:23.084Z'
 draft: false
 ---
 

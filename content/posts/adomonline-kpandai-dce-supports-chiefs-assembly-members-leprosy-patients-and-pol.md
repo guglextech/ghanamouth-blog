@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/kpandai-dce-supports-chiefs-assembly-members-leprosy-patients-and-police-with-rice-cash-and-a-cow/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T16:46:35.000Z'
-updatedAt: '2026-12-31T09:00:23.975Z'
+updatedAt: '2026-12-31T17:06:23.342Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bournemouth-end-winless-run-at-struggling-crystal-palace/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T22:31:01.000Z'
-updatedAt: '2026-12-31T09:00:23.974Z'
+updatedAt: '2026-12-31T17:06:23.341Z'
 draft: false
 ---
 

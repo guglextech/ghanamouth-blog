@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T06:05:28.000Z'
-updatedAt: '2026-12-31T09:00:23.965Z'
+updatedAt: '2026-12-31T17:06:23.335Z'
 draft: false
 ---
 

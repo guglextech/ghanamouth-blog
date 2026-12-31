@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/nhyira-fm-brings-christmas-cheer-to-300-children-from-25-ashanti-region-orphanages-at-2026-aboodoo/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T15:37:40.000Z'
-updatedAt: '2026-12-31T09:00:23.978Z'
+updatedAt: '2026-12-31T17:06:23.344Z'
 draft: false
 ---
 

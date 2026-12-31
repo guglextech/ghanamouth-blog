@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/chelsea-end-41-year-wait-for-top-flight-win-at-ipswich/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T22:47:28.000Z'
-updatedAt: '2026-12-31T09:00:23.972Z'
+updatedAt: '2026-12-31T17:06:23.339Z'
 draft: false
 ---
 

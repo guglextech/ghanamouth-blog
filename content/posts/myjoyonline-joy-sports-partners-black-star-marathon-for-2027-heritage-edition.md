@@ -14,12 +14,12 @@ tags:
   - myjoyonline
 author: MyJoyOnline via GhanaMouth
 cover: >-
-  https://www.myjoyonline.com/wp-content/uploads/2026/12/Joy-Sports-partners-Black-Star-Marathon-for-2027-Heritage-Edition.jpg
+  https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.35.54-PM-817x1024.jpeg
 sourceUrl: >-
   https://www.myjoyonline.com/joy-sports-partners-black-star-marathon-for-2027-heritage-edition/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T06:30:08.000Z'
-updatedAt: '2026-12-31T09:00:23.784Z'
+updatedAt: '2026-12-31T17:06:23.081Z'
 draft: false
 ---
 
@@ -49,6 +49,6 @@ The 2027 Black Star Marathon, supported by Rexona, will also feature a 10km mass
 There will also be a 10km wheelchair competition for both men and women.
 
 
-![](https://www.myjoyonline.com/wp-content/uploads/2026/12/Joy-Sports-partners-Black-Star-Marathon-for-2027-Heritage-Edition.jpg)
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.35.54-PM-817x1024.jpeg)
 **Source:** [MyJoyOnline](https://www.myjoyonline.com/joy-sports-partners-black-star-marathon-for-2027-heritage-edition/)
 [Read on MyJoyOnline](https://www.myjoyonline.com/joy-sports-partners-black-star-marathon-for-2027-heritage-edition/)

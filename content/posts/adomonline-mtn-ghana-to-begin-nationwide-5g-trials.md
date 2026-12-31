@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/mtn-ghana-to-begin-nationwide-5g-trials/'
 sourceName: AdomOnline
 publishedAt: '2026-12-31T05:47:30.000Z'
-updatedAt: '2026-12-31T09:00:23.967Z'
+updatedAt: '2026-12-31T17:06:23.337Z'
 draft: false
 ---
 

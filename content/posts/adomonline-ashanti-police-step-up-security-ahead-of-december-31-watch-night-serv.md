@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ashanti-police-step-up-security-ahead-of-december-31-watch-night-service/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T06:39:50.000Z'
-updatedAt: '2026-12-31T09:00:23.964Z'
+updatedAt: '2026-12-31T17:06:23.334Z'
 draft: false
 ---
 

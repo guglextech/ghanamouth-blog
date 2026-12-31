@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-wish-ghanaians-were-paying-more-for-water-to-improve-supply-stanley-martey/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T16:02:01.000Z'
-updatedAt: '2026-12-31T09:00:23.977Z'
+updatedAt: '2026-12-31T17:06:23.343Z'
 draft: false
 ---
 
