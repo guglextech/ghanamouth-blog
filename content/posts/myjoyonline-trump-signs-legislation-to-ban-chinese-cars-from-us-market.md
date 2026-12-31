@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trump-signs-legislation-to-ban-chinese-cars-from-us-market/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T14:49:32.000Z'
-updatedAt: '2026-12-31T17:06:23.069Z'
+updatedAt: '2026-12-31T22:47:24.310Z'
 draft: false
 ---
 

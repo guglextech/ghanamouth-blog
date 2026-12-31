@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/sydney-puts-on-record-fireworks-display-as-countries-welcome-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T16:40:45.000Z'
-updatedAt: '2026-12-31T17:06:23.059Z'
+updatedAt: '2026-12-31T22:47:24.300Z'
 draft: false
 ---
 

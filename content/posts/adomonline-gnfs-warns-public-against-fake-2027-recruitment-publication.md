@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/gnfs-warns-public-against-fake-2027-recruitment-publication/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T07:39:00.000Z'
-updatedAt: '2026-12-31T17:06:23.332Z'
+updatedAt: '2026-12-31T22:47:24.607Z'
 draft: false
 ---
 

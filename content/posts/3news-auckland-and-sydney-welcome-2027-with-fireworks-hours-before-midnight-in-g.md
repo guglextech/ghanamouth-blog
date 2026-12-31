@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/auckland-sydney-new-year-2027-fireworks'
 sourceName: 3News
 publishedAt: '2026-12-31T14:16:00.000Z'
-updatedAt: '2026-12-31T17:06:25.313Z'
+updatedAt: '2026-12-31T22:47:25.747Z'
 draft: false
 ---
 

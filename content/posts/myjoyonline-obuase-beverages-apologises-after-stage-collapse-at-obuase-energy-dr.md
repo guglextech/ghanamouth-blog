@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/obuase-beverages-apologises-after-stage-collapse-at-obuase-energy-drink-carnival-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T11:59:43.000Z'
-updatedAt: '2026-12-31T17:06:23.074Z'
+updatedAt: '2026-12-31T22:47:24.317Z'
 draft: false
 ---
 

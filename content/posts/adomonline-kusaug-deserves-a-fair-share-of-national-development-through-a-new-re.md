@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/kusaug-deserves-a-fair-share-of-national-development-through-a-new-region-overlords-spokesperson/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T05:59:13.000Z'
-updatedAt: '2026-12-31T17:06:23.335Z'
+updatedAt: '2026-12-31T22:47:24.610Z'
 draft: false
 ---
 

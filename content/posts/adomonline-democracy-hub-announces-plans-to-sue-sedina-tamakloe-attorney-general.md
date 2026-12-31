@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/democracy-hub-announces-plans-to-sue-sedina-tamakloe-attorney-general/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T16:37:52.000Z'
-updatedAt: '2026-12-31T17:06:23.322Z'
+updatedAt: '2026-12-31T22:47:24.588Z'
 draft: false
 ---
 

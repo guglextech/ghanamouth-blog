@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gnfs-warns-public-against-fake-2027-recruitment-publication/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T16:07:16.000Z'
-updatedAt: '2026-12-31T17:06:23.060Z'
+updatedAt: '2026-12-31T22:47:24.301Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/why-i-was-not-impressed-with-baffoe-bonnies-performance-as-chief-justice-atta-akyea-explains/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T13:43:00.000Z'
-updatedAt: '2026-12-31T17:06:23.071Z'
+updatedAt: '2026-12-31T22:47:24.313Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T12:53:10.000Z'
-updatedAt: '2026-12-31T17:06:23.073Z'
+updatedAt: '2026-12-31T22:47:24.317Z'
 draft: false
 ---
 

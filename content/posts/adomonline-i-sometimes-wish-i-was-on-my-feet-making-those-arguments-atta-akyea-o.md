@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-sometimes-wish-i-was-on-my-feet-making-those-arguments-atta-akyea-on-life-after-parliament/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T12:41:19.000Z'
-updatedAt: '2026-12-31T17:06:23.327Z'
+updatedAt: '2026-12-31T22:47:24.597Z'
 draft: false
 ---
 

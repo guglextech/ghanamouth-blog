@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/ben-boakye-writes-mr-dafeamekpor-part-one/'
 sourceName: AdomOnline
 publishedAt: '2026-12-31T06:46:18.000Z'
-updatedAt: '2026-12-31T17:06:23.333Z'
+updatedAt: '2026-12-31T22:47:24.608Z'
 draft: false
 ---
 

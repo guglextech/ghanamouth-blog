@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ablakwa-meets-ghanas-top-un-diplomat-kiki-gbeho-over-sudan-south-sudan-conflicts/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T11:38:28.000Z'
-updatedAt: '2026-12-31T17:06:23.329Z'
+updatedAt: '2026-12-31T22:47:24.601Z'
 draft: false
 ---
 

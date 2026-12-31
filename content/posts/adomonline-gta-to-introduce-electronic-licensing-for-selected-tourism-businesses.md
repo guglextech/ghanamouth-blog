@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gta-to-introduce-electronic-licensing-for-selected-tourism-businesses-in-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T14:36:02.000Z'
-updatedAt: '2026-12-31T17:06:23.324Z'
+updatedAt: '2026-12-31T22:47:24.592Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/parker-more-the-young-ghanaian-model-making-his-own-way-into-fashion/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T12:47:21.000Z'
-updatedAt: '2026-12-31T17:06:23.326Z'
+updatedAt: '2026-12-31T22:47:24.596Z'
 draft: false
 ---
 

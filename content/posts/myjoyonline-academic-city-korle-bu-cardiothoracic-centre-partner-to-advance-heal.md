@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/academic-city-korle-bu-cardiothoracic-centre-partner-to-advance-healthcare-innovation/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T10:50:50.000Z'
-updatedAt: '2026-12-31T17:06:23.076Z'
+updatedAt: '2026-12-31T22:47:24.320Z'
 draft: false
 ---
 

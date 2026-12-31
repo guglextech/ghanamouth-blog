@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/support-us-well-fight-galamsey-in-six-months-progressive-small-scale-miners-to-govt/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T11:35:16.000Z'
-updatedAt: '2026-12-31T17:06:23.330Z'
+updatedAt: '2026-12-31T22:47:24.603Z'
 draft: false
 ---
 

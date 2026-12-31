@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghanas-local-paper-packaging-industry-ready-for-the-styrofoam-ban/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T11:05:04.000Z'
-updatedAt: '2026-12-31T17:06:23.331Z'
+updatedAt: '2026-12-31T22:47:24.605Z'
 draft: false
 ---
 

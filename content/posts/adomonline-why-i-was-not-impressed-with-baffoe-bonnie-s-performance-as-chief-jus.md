@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/why-i-was-not-impressed-with-baffoe-bonnies-performance-as-chief-justice-atta-akyea-explains/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T12:21:23.000Z'
-updatedAt: '2026-12-31T17:06:23.327Z'
+updatedAt: '2026-12-31T22:47:24.597Z'
 draft: false
 ---
 

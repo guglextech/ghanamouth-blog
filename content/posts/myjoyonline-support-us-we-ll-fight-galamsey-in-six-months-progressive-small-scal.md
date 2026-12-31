@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/support-us-well-fight-galamsey-in-six-months-progressive-small-scale-miners-to-govt/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T13:19:55.000Z'
-updatedAt: '2026-12-31T17:06:23.072Z'
+updatedAt: '2026-12-31T22:47:24.315Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/former-liberia-vice-president-ordered-back-to-prison-over-drug-charges/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:10:23.000Z'
-updatedAt: '2026-12-31T17:06:23.062Z'
+updatedAt: '2026-12-31T22:47:24.303Z'
 draft: false
 ---
 

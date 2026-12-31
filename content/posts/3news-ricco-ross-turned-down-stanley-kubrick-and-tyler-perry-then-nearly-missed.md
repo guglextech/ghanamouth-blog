@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/showbiz/movies/ricco-ross-roles-turned-down-kubrick-tyler-perry
 sourceName: 3News
 publishedAt: '2026-12-31T17:04:00.000Z'
-updatedAt: '2026-12-31T17:06:25.304Z'
+updatedAt: '2026-12-31T22:47:25.736Z'
 draft: false
 ---
 

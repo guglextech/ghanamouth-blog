@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/education/free-shs-2027-budget-getfund-feeding-rate'
 sourceName: 3News
 publishedAt: '2026-12-31T14:53:00.000Z'
-updatedAt: '2026-12-31T17:06:25.309Z'
+updatedAt: '2026-12-31T22:47:25.743Z'
 draft: false
 ---
 

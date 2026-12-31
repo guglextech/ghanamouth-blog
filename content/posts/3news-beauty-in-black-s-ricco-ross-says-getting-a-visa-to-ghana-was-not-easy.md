@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/ricco-ross-afternoon-show-visa-1200x675.webp'
 sourceUrl: 'https://3news.com/news/diaspora/ricco-ross-ghana-visa-not-easy'
 sourceName: 3News
 publishedAt: '2026-12-31T16:57:00.000Z'
-updatedAt: '2026-12-31T17:06:25.306Z'
+updatedAt: '2026-12-31T22:47:25.738Z'
 draft: false
 ---
 

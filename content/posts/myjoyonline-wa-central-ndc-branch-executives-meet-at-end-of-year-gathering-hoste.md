@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/wa-central-ndc-branch-executives-meet-at-end-of-year-gathering-hosted-by-dr-froko/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T11:36:10.000Z'
-updatedAt: '2026-12-31T17:06:23.075Z'
+updatedAt: '2026-12-31T22:47:24.319Z'
 draft: false
 ---
 

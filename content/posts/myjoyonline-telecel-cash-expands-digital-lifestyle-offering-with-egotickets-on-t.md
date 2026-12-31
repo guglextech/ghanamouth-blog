@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel-play-app/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T11:07:48.000Z'
-updatedAt: '2026-12-31T17:06:23.076Z'
+updatedAt: '2026-12-31T22:47:24.319Z'
 draft: false
 ---
 

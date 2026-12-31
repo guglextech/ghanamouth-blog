@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-sometimes-wish-i-was-on-my-feet-making-those-arguments-atta-akyea-on-life-after-parliament/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T13:28:35.000Z'
-updatedAt: '2026-12-31T17:06:23.071Z'
+updatedAt: '2026-12-31T22:47:24.313Z'
 draft: false
 ---
 

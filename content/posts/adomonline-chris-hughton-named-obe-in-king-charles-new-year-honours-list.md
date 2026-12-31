@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/chris-hughton-named-obe-in-king-charles-new-year-honours-list/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T11:24:46.000Z'
-updatedAt: '2026-12-31T17:06:23.330Z'
+updatedAt: '2026-12-31T22:47:24.604Z'
 draft: false
 ---
 

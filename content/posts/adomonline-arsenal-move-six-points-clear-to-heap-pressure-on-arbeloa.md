@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/arsenal-move-six-points-clear-to-heap-pressure-on-arbeloa/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T22:38:43.000Z'
-updatedAt: '2026-12-31T17:06:23.340Z'
+updatedAt: '2026-12-31T22:47:24.615Z'
 draft: false
 ---
 

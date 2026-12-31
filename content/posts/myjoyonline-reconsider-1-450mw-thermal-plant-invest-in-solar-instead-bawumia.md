@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T11:52:24.000Z'
-updatedAt: '2026-12-31T17:06:23.074Z'
+updatedAt: '2026-12-31T22:47:24.318Z'
 draft: false
 ---
 

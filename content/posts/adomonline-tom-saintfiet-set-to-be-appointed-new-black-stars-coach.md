@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/tom-saintfiet-set-to-be-appointed-new-black-stars-coach/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T12:09:00.000Z'
-updatedAt: '2026-12-31T17:06:23.328Z'
+updatedAt: '2026-12-31T22:47:24.599Z'
 draft: false
 ---
 

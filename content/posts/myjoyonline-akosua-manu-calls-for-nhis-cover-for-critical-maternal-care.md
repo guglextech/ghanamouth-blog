@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/akosua-manu-calls-for-nhis-cover-for-critical-maternal-care/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T14:50:13.000Z'
-updatedAt: '2026-12-31T17:06:23.069Z'
+updatedAt: '2026-12-31T22:47:24.309Z'
 draft: false
 ---
 

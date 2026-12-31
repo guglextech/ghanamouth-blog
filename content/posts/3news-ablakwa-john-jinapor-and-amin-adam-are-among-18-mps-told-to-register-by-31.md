@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/18-mps-biometric-names'
 sourceName: 3News
 publishedAt: '2026-12-31T15:58:00.000Z'
-updatedAt: '2026-12-31T17:06:25.306Z'
+updatedAt: '2026-12-31T22:47:25.740Z'
 draft: false
 ---
 

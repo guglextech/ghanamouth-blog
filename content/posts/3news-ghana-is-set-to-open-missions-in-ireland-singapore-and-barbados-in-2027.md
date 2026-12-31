@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/ghana-new-missions-ireland-singapore-barbados-2027
 sourceName: 3News
 publishedAt: '2026-12-31T13:53:00.000Z'
-updatedAt: '2026-12-31T17:06:25.314Z'
+updatedAt: '2026-12-31T22:47:25.749Z'
 draft: false
 ---
 

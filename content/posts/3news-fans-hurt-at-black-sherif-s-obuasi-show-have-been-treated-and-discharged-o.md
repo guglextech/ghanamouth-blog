@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/showbiz/celebrities/black-sherif-obuasi-show-organiser-apology
 sourceName: 3News
 publishedAt: '2026-12-31T14:44:00.000Z'
-updatedAt: '2026-12-31T17:06:25.310Z'
+updatedAt: '2026-12-31T22:47:25.744Z'
 draft: false
 ---
 

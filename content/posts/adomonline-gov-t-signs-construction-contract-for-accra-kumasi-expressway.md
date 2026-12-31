@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/govt-signs-construction-contract-for-accra-kumasi-expressway/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T14:10:28.000Z'
-updatedAt: '2026-12-31T17:06:23.325Z'
+updatedAt: '2026-12-31T22:47:24.594Z'
 draft: false
 ---
 

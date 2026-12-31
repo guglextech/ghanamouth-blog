@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/sedina-tamakloe-dominic-ayine-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/democracy-hub-sue-sedina-tamakloe-january'
 sourceName: 3News
 publishedAt: '2026-12-31T15:03:00.000Z'
-updatedAt: '2026-12-31T17:06:25.308Z'
+updatedAt: '2026-12-31T22:47:25.742Z'
 draft: false
 ---
 

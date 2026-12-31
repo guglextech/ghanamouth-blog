@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nigerian-singer-surrenders-to-police-after-concert-no-show-sparks-deadly-rampage/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:04:38.000Z'
-updatedAt: '2026-12-31T17:06:23.065Z'
+updatedAt: '2026-12-31T22:47:24.305Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/prominent-personalities-ghana-lost-in-2026/'
 sourceName: AdomOnline
 publishedAt: '2026-12-31T16:10:03.000Z'
-updatedAt: '2026-12-31T17:06:23.324Z'
+updatedAt: '2026-12-31T22:47:24.591Z'
 draft: false
 ---
 

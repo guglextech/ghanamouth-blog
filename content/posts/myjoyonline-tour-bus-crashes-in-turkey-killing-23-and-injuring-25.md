@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/tour-bus-crashes-in-turkey-killing-23-and-injuring-25/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:01:37.000Z'
-updatedAt: '2026-12-31T17:06:23.067Z'
+updatedAt: '2026-12-31T22:47:24.307Z'
 draft: false
 ---
 

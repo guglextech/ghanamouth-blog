@@ -25,7 +25,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gta-to-introduce-electronic-licensing-for-selected-tourism-businesses-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T10:34:31.000Z'
-updatedAt: '2026-12-31T17:06:23.077Z'
+updatedAt: '2026-12-31T22:47:24.321Z'
 draft: false
 ---
 

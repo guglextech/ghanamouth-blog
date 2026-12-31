@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/slick-liverpool-fight-back-to-thrash-10-man-villa/'
 sourceName: AdomOnline
 publishedAt: '2026-12-30T22:42:15.000Z'
-updatedAt: '2026-12-31T17:06:23.340Z'
+updatedAt: '2026-12-31T22:47:24.614Z'
 draft: false
 ---
 

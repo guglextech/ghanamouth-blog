@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chamber-of-local-governance-warns-creation-of-kusaug-region-over-bawku-conflict-could-set-dangerous-precedent/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T11:40:33.000Z'
-updatedAt: '2026-12-31T17:06:23.075Z'
+updatedAt: '2026-12-31T22:47:24.318Z'
 draft: false
 ---
 

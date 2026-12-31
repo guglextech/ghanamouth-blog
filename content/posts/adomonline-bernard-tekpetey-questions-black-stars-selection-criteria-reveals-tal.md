@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/bernard-tekpetey-questions-black-stars-selection-criteria-reveals-talks-over-bulgaria-switch/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T22:55:00.000Z'
-updatedAt: '2026-12-31T17:06:23.339Z'
+updatedAt: '2026-12-31T22:47:24.613Z'
 draft: false
 ---
 

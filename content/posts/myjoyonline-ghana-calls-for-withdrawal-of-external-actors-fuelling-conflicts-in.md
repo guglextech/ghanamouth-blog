@@ -30,7 +30,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-calls-for-withdrawal-of-external-actors-fuelling-conflicts-in-sudan-south-sudan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T13:18:53.000Z'
-updatedAt: '2026-12-31T17:06:23.073Z'
+updatedAt: '2026-12-31T22:47:24.316Z'
 draft: false
 ---
 

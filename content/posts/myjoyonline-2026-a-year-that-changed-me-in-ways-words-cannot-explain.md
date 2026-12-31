@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/2026-a-year-that-changed-me-in-ways-words-cannot-explain/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:03:50.000Z'
-updatedAt: '2026-12-31T17:06:23.066Z'
+updatedAt: '2026-12-31T22:47:24.306Z'
 draft: false
 ---
 

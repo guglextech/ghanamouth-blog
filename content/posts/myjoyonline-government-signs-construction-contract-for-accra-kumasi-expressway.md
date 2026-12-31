@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/government-signs-construction-contract-for-accra-kumasi-expressway/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T13:46:28.000Z'
-updatedAt: '2026-12-31T17:06:23.070Z'
+updatedAt: '2026-12-31T22:47:24.312Z'
 draft: false
 ---
 

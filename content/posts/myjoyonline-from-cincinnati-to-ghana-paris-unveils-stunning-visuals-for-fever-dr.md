@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/from-cincinnati-to-ghana-paris-unveils-stunning-visuals-for-fever-dream/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T14:56:05.000Z'
-updatedAt: '2026-12-31T17:06:23.068Z'
+updatedAt: '2026-12-31T22:47:24.308Z'
 draft: false
 ---
 

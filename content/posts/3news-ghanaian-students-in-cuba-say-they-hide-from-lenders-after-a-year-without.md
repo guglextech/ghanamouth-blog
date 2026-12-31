@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/calixto-garcia-teaching-hospital-havana-1200x675
 sourceUrl: 'https://3news.com/news/diaspora/ghanaian-students-cuba-hide-lenders-stipends'
 sourceName: 3News
 publishedAt: '2026-12-31T14:42:00.000Z'
-updatedAt: '2026-12-31T17:06:25.311Z'
+updatedAt: '2026-12-31T22:47:25.744Z'
 draft: false
 ---
 

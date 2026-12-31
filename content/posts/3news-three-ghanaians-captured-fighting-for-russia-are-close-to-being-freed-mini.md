@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/ghanaian-prisoners-of-war-ukraine-close-to-release
 sourceName: 3News
 publishedAt: '2026-12-31T13:54:00.000Z'
-updatedAt: '2026-12-31T17:06:25.314Z'
+updatedAt: '2026-12-31T22:47:25.748Z'
 draft: false
 ---
 

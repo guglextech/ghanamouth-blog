@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/free-shs-zero-mentions-in-2027-budget-and-still-no-full-year-bill-for-2025-and-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T14:15:18.000Z'
-updatedAt: '2026-12-31T17:06:23.070Z'
+updatedAt: '2026-12-31T22:47:24.311Z'
 draft: false
 ---
 
