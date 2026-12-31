@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/labour-minister-agyekum-nine-mps-no-recorded-speech
 sourceName: 3News
 publishedAt: '2026-12-30T19:32:00.000Z'
-updatedAt: '2026-12-30T21:13:34.610Z'
+updatedAt: '2026-12-31T01:50:50.027Z'
 draft: false
 ---
 

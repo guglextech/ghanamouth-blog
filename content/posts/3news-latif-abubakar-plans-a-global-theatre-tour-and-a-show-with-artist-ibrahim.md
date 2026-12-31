@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/showbiz/art-design/latif-abubakar-2027-global-tour-ibrahim-mahama-birth-of-a-nation
 sourceName: 3News
 publishedAt: '2026-12-30T17:02:00.000Z'
-updatedAt: '2026-12-30T21:13:34.615Z'
+updatedAt: '2026-12-31T01:50:50.032Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/bank-of-ghana-bank-square-towers-night-1200x675.
 sourceUrl: 'https://3news.com/business/economy/dollar-biggest-rise-since-january-2023-cedi'
 sourceName: 3News
 publishedAt: '2026-12-30T19:59:00.000Z'
-updatedAt: '2026-12-30T21:13:34.609Z'
+updatedAt: '2026-12-31T01:50:50.025Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/multimammate-rat-lassa-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/lassa-fever-nigeria-288-deaths-2026'
 sourceName: 3News
 publishedAt: '2026-12-30T15:55:00.000Z'
-updatedAt: '2026-12-30T21:13:34.617Z'
+updatedAt: '2026-12-31T01:50:50.035Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/mtn-house-accra-independence-avenue-1200x675.web
 sourceUrl: 'https://3news.com/business/telecom/mtn-ghana-5g-test-nationwide-data-bundles'
 sourceName: 3News
 publishedAt: '2026-12-30T19:04:00.000Z'
-updatedAt: '2026-12-30T21:13:34.611Z'
+updatedAt: '2026-12-31T01:50:50.028Z'
 draft: false
 ---
 

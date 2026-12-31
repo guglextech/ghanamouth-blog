@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/lawyer Quayson-800x443.webp'
 sourceUrl: 'https://3news.com/news/kusaug-region-lawyer-creation-could-end-decades-bawku'
 sourceName: 3News
 publishedAt: '2026-12-30T20:36:44.000Z'
-updatedAt: '2026-12-30T21:13:34.606Z'
+updatedAt: '2026-12-31T01:50:50.022Z'
 draft: false
 ---
 

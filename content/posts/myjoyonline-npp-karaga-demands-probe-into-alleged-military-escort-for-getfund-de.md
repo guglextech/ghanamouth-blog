@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/npp-karaga-demands-probe-into-alleged-military-escort-for-getfund-deputy-administrator/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T16:38:21.000Z'
-updatedAt: '2026-12-30T21:13:33.095Z'
+updatedAt: '2026-12-31T01:50:48.840Z'
 draft: false
 ---
 

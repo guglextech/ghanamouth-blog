@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/npa-outlines-achievements-challenges-and-development-plans-at-kewukiba-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T09:31:52.000Z'
-updatedAt: '2026-12-30T21:13:33.390Z'
+updatedAt: '2026-12-31T01:50:49.091Z'
 draft: false
 ---
 

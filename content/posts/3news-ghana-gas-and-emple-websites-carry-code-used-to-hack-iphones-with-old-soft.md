@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/iphone-xr-and-iphone-air-1200x675.webp'
 sourceUrl: 'https://3news.com/tech/ghana-gas-emple-websites-iphone-malware'
 sourceName: 3News
 publishedAt: '2026-12-30T16:29:00.000Z'
-updatedAt: '2026-12-30T21:13:34.616Z'
+updatedAt: '2026-12-31T01:50:50.032Z'
 draft: false
 ---
 

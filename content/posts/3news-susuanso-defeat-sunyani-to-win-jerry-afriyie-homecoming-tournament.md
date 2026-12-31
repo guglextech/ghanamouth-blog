@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/dc27513c6b764cf29a0e1c687a42ddbd-800x453.webp'
 sourceUrl: 'https://3news.com/sports/susuanso-defeat-sunyani-win-jerry-afriyie-homecoming'
 sourceName: 3News
 publishedAt: '2026-12-30T20:27:03.000Z'
-updatedAt: '2026-12-30T21:13:34.606Z'
+updatedAt: '2026-12-31T01:50:50.022Z'
 draft: false
 ---
 

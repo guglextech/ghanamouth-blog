@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/the-hypocrisy-of-the-illegal-mining-fight/'
 sourceName: AdomOnline
 publishedAt: '2026-12-30T07:47:20.000Z'
-updatedAt: '2026-12-30T21:13:33.394Z'
+updatedAt: '2026-12-31T01:50:49.095Z'
 draft: false
 ---
 

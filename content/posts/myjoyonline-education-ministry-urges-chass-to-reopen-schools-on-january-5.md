@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/education-ministry-urges-chass-to-reopen-schools-on-january-5/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T14:33:15.000Z'
-updatedAt: '2026-12-30T21:13:33.098Z'
+updatedAt: '2026-12-31T01:50:48.845Z'
 draft: false
 ---
 

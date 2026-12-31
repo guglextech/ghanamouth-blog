@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/ten-mps-no-recorded-speech-parliament-ghana'
 sourceName: 3News
 publishedAt: '2026-12-30T14:08:00.000Z'
-updatedAt: '2026-12-30T21:13:34.618Z'
+updatedAt: '2026-12-31T01:50:50.039Z'
 draft: false
 ---
 

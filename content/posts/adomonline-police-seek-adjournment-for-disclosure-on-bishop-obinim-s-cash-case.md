@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-seek-adjournment-for-disclosure-on-bishop-obinims-cash-case/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T11:38:34.000Z'
-updatedAt: '2026-12-30T21:13:33.386Z'
+updatedAt: '2026-12-31T01:50:49.085Z'
 draft: false
 ---
 

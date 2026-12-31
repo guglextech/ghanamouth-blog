@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/group-calls-on-ndc-to-make-ato-forson-flagbearer-for-2028-elections/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T14:58:00.000Z'
-updatedAt: '2026-12-30T21:13:33.382Z'
+updatedAt: '2026-12-31T01:50:49.079Z'
 draft: false
 ---
 

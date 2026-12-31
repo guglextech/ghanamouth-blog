@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-sports-fund-seeks-turkiye-partnership-for-early-talent-identification-sustainable-sports-infrastructure/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T15:10:49.000Z'
-updatedAt: '2026-12-30T21:13:33.095Z'
+updatedAt: '2026-12-31T01:50:48.841Z'
 draft: false
 ---
 

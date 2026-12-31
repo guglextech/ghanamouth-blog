@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/sports/ghana-sports-fund-eyes-turkiye-partnership-strengthen-sports
 sourceName: 3News
 publishedAt: '2026-12-30T19:32:48.000Z'
-updatedAt: '2026-12-30T21:13:34.610Z'
+updatedAt: '2026-12-31T01:50:50.026Z'
 draft: false
 ---
 

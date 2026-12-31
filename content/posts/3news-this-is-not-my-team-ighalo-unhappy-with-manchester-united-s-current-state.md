@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/ab3151d80cc940c18722f158749d6dd2-800x473.webp'
 sourceUrl: 'https://3news.com/sports/not-my-team-ighalo-unhappy-manchester-uniteds-current'
 sourceName: 3News
 publishedAt: '2026-12-30T16:01:54.000Z'
-updatedAt: '2026-12-30T21:13:34.616Z'
+updatedAt: '2026-12-31T01:50:50.034Z'
 draft: false
 ---
 

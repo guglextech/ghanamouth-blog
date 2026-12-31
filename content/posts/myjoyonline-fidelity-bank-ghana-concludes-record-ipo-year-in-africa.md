@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T15:02:00.000Z'
-updatedAt: '2026-12-30T21:13:33.096Z'
+updatedAt: '2026-12-31T01:50:48.843Z'
 draft: false
 ---
 

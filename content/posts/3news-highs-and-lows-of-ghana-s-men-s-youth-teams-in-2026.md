@@ -16,7 +16,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-27 at 15.39.01-1200x1458.
 sourceUrl: 'https://3news.com/sports/highs-lows-ghanas-mens-youth-teams-2026'
 sourceName: 3News
 publishedAt: '2026-12-30T13:02:19.000Z'
-updatedAt: '2026-12-30T21:13:34.622Z'
+updatedAt: '2026-12-31T01:50:50.045Z'
 draft: false
 ---
 

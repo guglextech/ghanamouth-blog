@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nhyira-fm-brings-christmas-cheer-to-300-children-from-25-ashanti-region-orphanages-at-2026-aboodoo/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T15:03:59.000Z'
-updatedAt: '2026-12-30T21:13:33.096Z'
+updatedAt: '2026-12-31T01:50:48.842Z'
 draft: false
 ---
 
@@ -35,13 +35,15 @@ More than 300 children from 25 registered orphanages across the Ashanti Region a
 
 The children, 10 selected from each home, are being hosted at the forecourt of the radio station for a Christmas celebration featuring food, music and live performances.
 
-Beyond the event, the station will distribute food items, including rice and cooking oil, clothing and cash support to the orphanages.
+Beyond the event, the station will distribute food items, including rice and cooking oil; clothing; and cash support to the orphanages.
+
+![](https://www.myjoyonline.com/wp-content/uploads/2026/12/Aboodoo-2.jpg-1024x473.jpeg)
 
 Speaking to JoyNews, Head of Events and Promotions at Nhyira FM, Eric Inkoom, said the cash donations would help the homes meet the educational and welfare needs of the children.
 
 He said the support was intended to assist with school fees for children enrolled in various institutions, from basic school to the university, as well as contribute to their feeding.
 
-“We are feeding over 300 kids this afternoon. Like I said, there are more than 300 kids, but we selected 10 from each home, because if we ask all of them to come here, we cannot accommodate them here at our forecourt,” he said.
+“We are feeding over 300 kids this afternoon. As I said, there are more than 300 kids, but we selected 10 from each home, because if we ask all of them to come here, we cannot accommodate them here at our forecourt,” he said.
 
 ![](https://www.myjoyonline.com/wp-content/uploads/2026/12/Aboodoo-3-1024x473.jpg)
 

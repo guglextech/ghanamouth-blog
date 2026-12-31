@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/gwl-clarifies-why-customers-may-receive-bills-despite-no-water-supply/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T15:32:00.000Z'
-updatedAt: '2026-12-30T21:13:33.380Z'
+updatedAt: '2026-12-31T01:50:49.076Z'
 draft: false
 ---
 

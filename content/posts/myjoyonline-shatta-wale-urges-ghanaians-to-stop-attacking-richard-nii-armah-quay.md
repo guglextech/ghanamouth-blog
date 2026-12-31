@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/shatta-wale-urges-ghanaians-to-stop-attacking-richard-nii-armah-quaye-over-marriage/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T19:00:00.000Z'
-updatedAt: '2026-12-30T21:13:33.087Z'
+updatedAt: '2026-12-31T01:50:48.829Z'
 draft: false
 ---
 

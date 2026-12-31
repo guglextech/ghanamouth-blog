@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/style/titus-nartey-doku-kantamanto-upcycled-fashion-osu
 sourceName: 3News
 publishedAt: '2026-12-30T17:40:00.000Z'
-updatedAt: '2026-12-30T21:13:34.615Z'
+updatedAt: '2026-12-31T01:50:50.031Z'
 draft: false
 ---
 

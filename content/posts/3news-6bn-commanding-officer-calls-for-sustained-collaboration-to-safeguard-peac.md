@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-30 at 15.52.32-1200x675.w
 sourceUrl: 'https://3news.com/news/6bn-commanding-officer-calls-sustained-collaboration'
 sourceName: 3News
 publishedAt: '2026-12-30T16:06:32.000Z'
-updatedAt: '2026-12-30T21:13:34.616Z'
+updatedAt: '2026-12-31T01:50:50.033Z'
 draft: false
 ---
 

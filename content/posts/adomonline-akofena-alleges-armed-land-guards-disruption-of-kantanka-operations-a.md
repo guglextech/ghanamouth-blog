@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/akofena-alleges-armed-land-guards-disruption-of-kantanka-operations-at-mpota/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T07:00:32.000Z'
-updatedAt: '2026-12-30T21:13:33.396Z'
+updatedAt: '2026-12-31T01:50:49.098Z'
 draft: false
 ---
 

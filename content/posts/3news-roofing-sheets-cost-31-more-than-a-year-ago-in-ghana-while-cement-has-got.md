@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/real-estate/building-costs-ghana-november-2026-roofing-cement
 sourceName: 3News
 publishedAt: '2026-12-30T18:53:00.000Z'
-updatedAt: '2026-12-30T21:13:34.612Z'
+updatedAt: '2026-12-31T01:50:50.030Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/traditional-councils-gh200000-assemblies-2027-ayariga'
 sourceName: 3News
 publishedAt: '2026-12-30T13:40:00.000Z'
-updatedAt: '2026-12-30T21:13:34.619Z'
+updatedAt: '2026-12-31T01:50:50.042Z'
 draft: false
 ---
 

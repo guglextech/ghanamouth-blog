@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/muntaka-urges-pastors-imams-to-scrutinise-sources-of-wealth-of-church-mosque-donors/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T09:42:31.000Z'
-updatedAt: '2026-12-30T21:13:33.389Z'
+updatedAt: '2026-12-31T01:50:49.089Z'
 draft: false
 ---
 

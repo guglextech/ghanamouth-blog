@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/anomabo-beach-resort-beachfront-1200x675.webp'
 sourceUrl: 'https://3news.com/news/24-leave-days-65-days-off-2027-ghana'
 sourceName: 3News
 publishedAt: '2026-12-30T20:55:00.000Z'
-updatedAt: '2026-12-30T21:13:34.605Z'
+updatedAt: '2026-12-31T01:50:50.019Z'
 draft: false
 ---
 

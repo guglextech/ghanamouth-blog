@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanaian-reggae-artist-educator-luntera-set-to-release-a-10-track-album-titled-music-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T17:30:00.000Z'
-updatedAt: '2026-12-30T21:13:33.093Z'
+updatedAt: '2026-12-31T01:50:48.837Z'
 draft: false
 ---
 

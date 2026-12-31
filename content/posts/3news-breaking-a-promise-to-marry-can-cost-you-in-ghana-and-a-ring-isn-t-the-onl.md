@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/relationships-family/breach-of-promise-to-marry-ghana-law
 sourceName: 3News
 publishedAt: '2026-12-30T15:13:00.000Z'
-updatedAt: '2026-12-30T21:13:34.617Z'
+updatedAt: '2026-12-31T01:50:50.037Z'
 draft: false
 ---
 

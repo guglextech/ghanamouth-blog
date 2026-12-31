@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/us-citizenship-immigration-services-sign-1200x67
 sourceUrl: 'https://3news.com/news/diaspora/us-eb-5-investor-green-card-1-january-2027'
 sourceName: 3News
 publishedAt: '2026-12-30T15:55:00.000Z'
-updatedAt: '2026-12-30T21:13:34.617Z'
+updatedAt: '2026-12-31T01:50:50.036Z'
 draft: false
 ---
 

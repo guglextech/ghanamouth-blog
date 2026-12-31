@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/accra-sports-stadium-2023-1200x674.webp'
 sourceUrl: 'https://3news.com/news/alpha-hour-31st-night-start-time-4-30pm'
 sourceName: 3News
 publishedAt: '2026-12-30T21:02:00.000Z'
-updatedAt: '2026-12-30T21:13:34.604Z'
+updatedAt: '2026-12-31T01:50:50.018Z'
 draft: false
 ---
 

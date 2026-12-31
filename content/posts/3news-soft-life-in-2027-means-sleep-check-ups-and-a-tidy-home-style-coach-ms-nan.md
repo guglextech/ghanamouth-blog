@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/home-living/soft-life-2027-sleep-check-ups-tidy-home-ms-nancy
 sourceName: 3News
 publishedAt: '2026-12-30T18:38:00.000Z'
-updatedAt: '2026-12-30T21:13:34.613Z'
+updatedAt: '2026-12-31T01:50:50.030Z'
 draft: false
 ---
 

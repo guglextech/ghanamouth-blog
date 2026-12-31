@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/govt-urges-chass-to-reopen-schools-on-january-5/'
 sourceName: AdomOnline
 publishedAt: '2026-12-30T14:28:36.000Z'
-updatedAt: '2026-12-30T21:13:33.384Z'
+updatedAt: '2026-12-31T01:50:49.082Z'
 draft: false
 ---
 

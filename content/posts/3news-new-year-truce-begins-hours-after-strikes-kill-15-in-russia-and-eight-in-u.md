@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/lgov-russia-kyiv-firefighters-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/strikes-kursk-ukraine-before-new-year-truce'
 sourceName: 3News
 publishedAt: '2026-12-30T18:45:00.000Z'
-updatedAt: '2026-12-30T21:13:34.613Z'
+updatedAt: '2026-12-31T01:50:50.030Z'
 draft: false
 ---
 

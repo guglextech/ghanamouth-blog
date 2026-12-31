@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/kenyasi-camp-prison-broken-bunk-beds-1200x675.we
 sourceUrl: 'https://3news.com/news/kenyasi-camp-prison-beds-mattresses-appeal'
 sourceName: 3News
 publishedAt: '2026-12-30T14:01:00.000Z'
-updatedAt: '2026-12-30T21:13:34.619Z'
+updatedAt: '2026-12-31T01:50:50.041Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/gun-permit-renewal-ghana-after-31-december-2026'
 sourceName: 3News
 publishedAt: '2026-12-30T20:15:00.000Z'
-updatedAt: '2026-12-30T21:13:34.607Z'
+updatedAt: '2026-12-31T01:50:50.024Z'
 draft: false
 ---
 

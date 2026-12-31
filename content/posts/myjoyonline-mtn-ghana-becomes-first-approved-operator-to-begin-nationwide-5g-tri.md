@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:56:45.000Z'
-updatedAt: '2026-12-30T21:13:33.087Z'
+updatedAt: '2026-12-31T01:50:48.830Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/epa-gives-businesses-up-to-six-months-to-transition-from-styrofoam-products/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T13:42:37.000Z'
-updatedAt: '2026-12-30T21:13:33.384Z'
+updatedAt: '2026-12-31T01:50:49.083Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gwl-explains-why-customers-may-receive-water-bills-despite-supply-interruptions/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T17:34:54.000Z'
-updatedAt: '2026-12-30T21:13:33.093Z'
+updatedAt: '2026-12-31T01:50:48.836Z'
 draft: false
 ---
 

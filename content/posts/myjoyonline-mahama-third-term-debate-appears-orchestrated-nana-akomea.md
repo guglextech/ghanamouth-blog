@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-third-term-debate-appears-orchestrated-nana-akomea/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T14:17:22.000Z'
-updatedAt: '2026-12-30T21:13:33.099Z'
+updatedAt: '2026-12-31T01:50:48.849Z'
 draft: false
 ---
 

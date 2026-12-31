@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/six-major-infrastructure-and-industrial-projects-expected-to-commence-in-ghana-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T19:24:56.000Z'
-updatedAt: '2026-12-30T21:13:33.086Z'
+updatedAt: '2026-12-31T01:50:48.828Z'
 draft: false
 ---
 
