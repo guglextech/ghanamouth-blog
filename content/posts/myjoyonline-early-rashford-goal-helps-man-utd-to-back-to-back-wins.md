@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/early-rashford-goal-helps-man-utd-to-back-to-back-wins/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T22:04:24.000Z'
-updatedAt: '2026-12-31T01:50:48.816Z'
+updatedAt: '2026-12-31T09:00:23.793Z'
 draft: false
 ---
 

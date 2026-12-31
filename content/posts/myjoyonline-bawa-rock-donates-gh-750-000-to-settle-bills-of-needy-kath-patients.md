@@ -29,7 +29,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawa-rock-donates-gh%c2%a2750000-to-settle-bills-of-needy-kath-patients/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:14:34.000Z'
-updatedAt: '2026-12-31T01:50:48.833Z'
+updatedAt: '2026-12-31T09:00:23.812Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/education-ministry-appeals-to-ecg-nedco-and-gwcl-to-halt-shs-disconnections/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T14:44:25.000Z'
-updatedAt: '2026-12-31T01:50:48.844Z'
+updatedAt: '2026-12-31T09:00:23.824Z'
 draft: false
 ---
 

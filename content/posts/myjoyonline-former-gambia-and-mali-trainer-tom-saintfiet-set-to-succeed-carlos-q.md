@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/former-gambia-and-mali-trainer-tom-saintfiet-set-to-succeed-carlos-queiroz-as-black-stars-coach/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T19:55:08.000Z'
-updatedAt: '2026-12-31T01:50:48.828Z'
+updatedAt: '2026-12-31T09:00:23.806Z'
 draft: false
 ---
 

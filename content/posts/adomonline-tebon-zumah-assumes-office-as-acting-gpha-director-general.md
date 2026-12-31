@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/tebon-zumah-assumes-office-as-acting-gpha-director-general/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T16:11:22.000Z'
-updatedAt: '2026-12-31T01:50:49.073Z'
+updatedAt: '2026-12-31T09:00:23.976Z'
 draft: false
 ---
 

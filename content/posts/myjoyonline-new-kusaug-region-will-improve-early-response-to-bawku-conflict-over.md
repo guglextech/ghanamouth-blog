@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/new-kusaug-region-will-improve-early-response-to-bawku-conflict-overlords-spokesperson/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:52:04.000Z'
-updatedAt: '2026-12-31T01:50:48.821Z'
+updatedAt: '2026-12-31T09:00:23.799Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-30 at 18.11.02-1200x790.w
 sourceUrl: 'https://3news.com/opinion/transforming-ghanas-legal-sector-top-5-reforms'
 sourceName: 3News
 publishedAt: '2026-12-30T22:22:59.000Z'
-updatedAt: '2026-12-31T01:50:50.017Z'
+updatedAt: '2026-12-31T09:00:24.806Z'
 draft: false
 ---
 

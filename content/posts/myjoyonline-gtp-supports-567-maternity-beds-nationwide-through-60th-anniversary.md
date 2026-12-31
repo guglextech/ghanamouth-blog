@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/gtp-supports-567-maternity-beds-nationwide-through-60th-anniversary-initiative/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T17:27:26.000Z'
-updatedAt: '2026-12-31T01:50:48.838Z'
+updatedAt: '2026-12-31T09:00:23.816Z'
 draft: false
 ---
 

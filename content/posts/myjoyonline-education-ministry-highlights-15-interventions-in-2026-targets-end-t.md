@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:25:40.000Z'
-updatedAt: '2026-12-31T01:50:48.831Z'
+updatedAt: '2026-12-31T09:00:23.810Z'
 draft: false
 ---
 

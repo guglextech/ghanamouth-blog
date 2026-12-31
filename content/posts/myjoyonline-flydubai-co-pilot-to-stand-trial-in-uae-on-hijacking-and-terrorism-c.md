@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/flydubai-co-pilot-to-stand-trial-in-uae-on-hijacking-and-terrorism-charges/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:10:35.000Z'
-updatedAt: '2026-12-31T01:50:48.834Z'
+updatedAt: '2026-12-31T09:00:23.813Z'
 draft: false
 ---
 

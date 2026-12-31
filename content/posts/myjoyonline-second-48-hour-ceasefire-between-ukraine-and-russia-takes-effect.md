@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/second-48-hour-ceasefire-between-ukraine-and-russia-takes-effect/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:50:00.000Z'
-updatedAt: '2026-12-31T01:50:48.822Z'
+updatedAt: '2026-12-31T09:00:23.800Z'
 draft: false
 ---
 

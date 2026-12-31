@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/meta-ai-boss-apologises-for-using-slur-and-calling-humans-stupid-in-leaked-audio/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T17:11:27.000Z'
-updatedAt: '2026-12-31T01:50:48.838Z'
+updatedAt: '2026-12-31T09:00:23.817Z'
 draft: false
 ---
 

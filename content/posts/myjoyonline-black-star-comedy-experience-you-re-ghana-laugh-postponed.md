@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/black-star-comedy-experience-youre-ghana-laugh-postponed/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:18:50.000Z'
-updatedAt: '2026-12-31T01:50:48.832Z'
+updatedAt: '2026-12-31T09:00:23.810Z'
 draft: false
 ---
 

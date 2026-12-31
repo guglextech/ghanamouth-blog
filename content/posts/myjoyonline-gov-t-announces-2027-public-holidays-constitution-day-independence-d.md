@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-announces-2027-public-holidays-constitution-day-independence-day-to-be-observed-on-different-dates/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T14:24:13.000Z'
-updatedAt: '2026-12-31T01:50:48.849Z'
+updatedAt: '2026-12-31T09:00:23.827Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-wish-ghanaians-were-paying-more-for-water-to-improve-supply-stanley-martey/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:16:27.000Z'
-updatedAt: '2026-12-31T01:50:48.832Z'
+updatedAt: '2026-12-31T09:00:23.811Z'
 draft: false
 ---
 

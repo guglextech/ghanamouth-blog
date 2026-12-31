@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/rupag-rebuts-rubber-exporters-claims-urges-government-to-protect-national-interest/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T15:00:00.000Z'
-updatedAt: '2026-12-31T01:50:49.078Z'
+updatedAt: '2026-12-31T09:00:23.981Z'
 draft: false
 ---
 

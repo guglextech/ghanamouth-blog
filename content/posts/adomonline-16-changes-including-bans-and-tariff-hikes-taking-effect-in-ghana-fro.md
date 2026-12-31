@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T15:22:46.000Z'
-updatedAt: '2026-12-31T01:50:49.077Z'
+updatedAt: '2026-12-31T09:00:23.980Z'
 draft: false
 ---
 

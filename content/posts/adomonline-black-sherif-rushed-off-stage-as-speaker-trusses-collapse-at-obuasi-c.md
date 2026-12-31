@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/black-sherif-rushed-off-stage-as-speaker-trusses-collapse-at-obuasi-carnival-several-injured/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T12:35:35.000Z'
-updatedAt: '2026-12-31T01:50:49.084Z'
+updatedAt: '2026-12-31T09:00:23.986Z'
 draft: false
 ---
 

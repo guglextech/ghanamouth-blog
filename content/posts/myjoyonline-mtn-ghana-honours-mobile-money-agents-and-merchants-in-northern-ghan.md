@@ -30,7 +30,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-transactions-hit-one-billion-in-a-month/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T01:27:04.000Z'
-updatedAt: '2026-12-31T01:50:48.809Z'
+updatedAt: '2026-12-31T09:00:23.787Z'
 draft: false
 ---
 

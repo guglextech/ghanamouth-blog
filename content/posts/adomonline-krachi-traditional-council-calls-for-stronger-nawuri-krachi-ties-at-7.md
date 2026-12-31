@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/krachi-traditional-council-calls-for-stronger-nawuri-krachi-ties-at-7th-kewukiba-celebration/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T08:18:32.000Z'
-updatedAt: '2026-12-31T01:50:49.092Z'
+updatedAt: '2026-12-31T09:00:23.994Z'
 draft: false
 ---
 

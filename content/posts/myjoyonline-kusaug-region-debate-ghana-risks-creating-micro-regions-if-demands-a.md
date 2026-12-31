@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kusaug-region-debate-ghana-risks-creating-micro-regions-if-demands-are-not-checked-prof-agyemang-duah/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:50:08.000Z'
-updatedAt: '2026-12-31T01:50:48.830Z'
+updatedAt: '2026-12-31T09:00:23.809Z'
 draft: false
 ---
 

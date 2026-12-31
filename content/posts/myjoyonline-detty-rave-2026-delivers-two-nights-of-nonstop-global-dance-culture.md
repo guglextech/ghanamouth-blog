@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T22:05:00.000Z'
-updatedAt: '2026-12-31T01:50:48.816Z'
+updatedAt: '2026-12-31T09:00:23.792Z'
 draft: false
 ---
 

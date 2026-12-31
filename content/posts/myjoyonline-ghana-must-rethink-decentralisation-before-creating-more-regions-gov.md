@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-must-rethink-decentralisation-before-creating-more-regions-governance-analyst/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:56:56.000Z'
-updatedAt: '2026-12-31T01:50:48.819Z'
+updatedAt: '2026-12-31T09:00:23.796Z'
 draft: false
 ---
 

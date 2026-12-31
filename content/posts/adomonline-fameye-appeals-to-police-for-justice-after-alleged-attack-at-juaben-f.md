@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/fameye-appeals-to-police-for-justice-after-alleged-attack-at-juaben-festival/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T10:53:40.000Z'
-updatedAt: '2026-12-31T01:50:49.089Z'
+updatedAt: '2026-12-31T09:00:23.991Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/mps-spoke-most-parliament-2026'
 sourceName: 3News
 publishedAt: '2026-12-30T22:59:00.000Z'
-updatedAt: '2026-12-31T01:50:50.016Z'
+updatedAt: '2026-12-31T09:00:24.804Z'
 draft: false
 ---
 

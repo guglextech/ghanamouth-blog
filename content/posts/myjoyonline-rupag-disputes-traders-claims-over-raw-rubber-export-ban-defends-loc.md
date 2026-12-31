@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/rupag-disputes-traders-claims-over-raw-rubber-export-ban-defends-local-processors/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:18:00.000Z'
-updatedAt: '2026-12-31T01:50:48.825Z'
+updatedAt: '2026-12-31T09:00:23.804Z'
 draft: false
 ---
 

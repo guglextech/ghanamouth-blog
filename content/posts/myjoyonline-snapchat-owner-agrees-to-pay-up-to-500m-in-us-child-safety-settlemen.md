@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:33:00.000Z'
-updatedAt: '2026-12-31T01:50:48.823Z'
+updatedAt: '2026-12-31T09:00:23.801Z'
 draft: false
 ---
 

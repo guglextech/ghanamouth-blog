@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mtn-ghana-announces-appointment-of-former-fidelity-bank-md-edward-oppong-effah-as-independent-non-executive-director/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:20:11.000Z'
-updatedAt: '2026-12-31T01:50:48.825Z'
+updatedAt: '2026-12-31T09:00:23.803Z'
 draft: false
 ---
 

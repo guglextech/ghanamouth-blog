@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/three-coaches-have-been-shortlisted-for-black-stars-vacant-job-fred-pappoe/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T23:05:00.000Z'
-updatedAt: '2026-12-31T01:50:49.066Z'
+updatedAt: '2026-12-31T09:00:23.968Z'
 draft: false
 ---
 

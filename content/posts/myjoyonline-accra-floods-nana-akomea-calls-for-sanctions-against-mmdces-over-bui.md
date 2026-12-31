@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/accra-floods-nana-akomea-calls-for-sanctions-against-mmdces-over-building-in-waterways/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T22:02:41.000Z'
-updatedAt: '2026-12-31T01:50:48.817Z'
+updatedAt: '2026-12-31T09:00:23.794Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/transforming-ghanas-legal-sector-5-major-reform-developments-under-ayine-in-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:53:00.000Z'
-updatedAt: '2026-12-31T01:50:48.820Z'
+updatedAt: '2026-12-31T09:00:23.798Z'
 draft: false
 ---
 

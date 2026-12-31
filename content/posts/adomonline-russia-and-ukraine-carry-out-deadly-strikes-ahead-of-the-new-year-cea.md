@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/russia-and-ukraine-carry-out-deadly-strikes-ahead-of-the-new-year-ceasefire/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T15:42:14.000Z'
-updatedAt: '2026-12-31T01:50:49.074Z'
+updatedAt: '2026-12-31T09:00:23.978Z'
 draft: false
 ---
 

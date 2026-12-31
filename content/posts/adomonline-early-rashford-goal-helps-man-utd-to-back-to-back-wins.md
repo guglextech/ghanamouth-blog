@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/early-rashford-goal-helps-man-utd-to-back-to-back-wins/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T22:35:30.000Z'
-updatedAt: '2026-12-31T01:50:49.070Z'
+updatedAt: '2026-12-31T09:00:23.974Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/govt-to-support-a-national-regional-houses-of-queen-mothers-ayariga/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T20:49:00.000Z'
-updatedAt: '2026-12-31T01:50:48.827Z'
+updatedAt: '2026-12-31T09:00:23.806Z'
 draft: false
 ---
 

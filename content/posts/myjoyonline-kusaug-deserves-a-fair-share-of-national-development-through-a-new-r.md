@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kusaug-deserves-a-fair-share-of-national-development-through-a-new-region-overlords-spokesperson/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:46:07.000Z'
-updatedAt: '2026-12-31T01:50:48.822Z'
+updatedAt: '2026-12-31T09:00:23.801Z'
 draft: false
 ---
 

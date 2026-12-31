@@ -27,7 +27,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/maritime-workers-union-chairman-challenges-new-gpha-director-general-to-deliver-on-longstanding-workers-demands/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:07:13.000Z'
-updatedAt: '2026-12-31T01:50:48.827Z'
+updatedAt: '2026-12-31T09:00:23.805Z'
 draft: false
 ---
 

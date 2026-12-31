@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ndc-removes-unauthorised-asiedu-nketiah-campaign-billboards-in-sunyani/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T15:21:33.000Z'
-updatedAt: '2026-12-31T01:50:49.077Z'
+updatedAt: '2026-12-31T09:00:23.980Z'
 draft: false
 ---
 

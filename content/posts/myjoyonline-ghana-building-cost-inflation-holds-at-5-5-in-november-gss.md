@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-building-cost-inflation-holds-at-5-5-in-november-gss/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T18:07:22.000Z'
-updatedAt: '2026-12-31T01:50:48.835Z'
+updatedAt: '2026-12-31T09:00:23.814Z'
 draft: false
 ---
 

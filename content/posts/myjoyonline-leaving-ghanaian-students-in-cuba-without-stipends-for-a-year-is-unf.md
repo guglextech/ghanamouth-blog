@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/leaving-ghanaian-students-in-cuba-without-stipends-for-a-year-is-unfortunate-dr-hlovor/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-30T21:58:55.000Z'
-updatedAt: '2026-12-31T01:50:48.818Z'
+updatedAt: '2026-12-31T09:00:23.795Z'
 draft: false
 ---
 
