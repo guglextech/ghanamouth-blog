@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawumia-calls-for-ghana-to-harness-artificial-intelligence-and-emerging-technologies-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T11:15:27.000Z'
-updatedAt: '2027-01-01T12:15:12.592Z'
+updatedAt: '2027-01-01T20:16:03.512Z'
 draft: false
 ---
 

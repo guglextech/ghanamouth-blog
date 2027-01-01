@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/you-are-his-hand-his-masterpiece-pastor-tells-president-mahama-at-31st-night-service/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T10:08:16.000Z'
-updatedAt: '2027-01-01T12:15:12.596Z'
+updatedAt: '2027-01-01T20:16:03.513Z'
 draft: false
 ---
 

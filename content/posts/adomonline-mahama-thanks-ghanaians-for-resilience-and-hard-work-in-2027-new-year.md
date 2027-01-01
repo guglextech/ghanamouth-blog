@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-thanks-ghanaians-for-resilience-and-hard-work-in-2027-new-year-message/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T08:50:23.000Z'
-updatedAt: '2027-01-01T12:15:12.881Z'
+updatedAt: '2027-01-01T20:16:03.678Z'
 draft: false
 ---
 

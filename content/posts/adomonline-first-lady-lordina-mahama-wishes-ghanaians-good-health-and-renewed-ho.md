@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/first-lady-lordina-mahama-wishes-ghanaians-good-health-and-renewed-hope-in-2027/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T08:42:46.000Z'
-updatedAt: '2027-01-01T12:15:12.882Z'
+updatedAt: '2027-01-01T20:16:03.679Z'
 draft: false
 ---
 

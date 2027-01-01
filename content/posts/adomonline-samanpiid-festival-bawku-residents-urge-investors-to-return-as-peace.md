@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/samanpiid-festival-bawku-residents-urge-investors-to-return-as-peace-improves/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T09:51:29.000Z'
-updatedAt: '2027-01-01T12:15:12.880Z'
+updatedAt: '2027-01-01T20:16:03.677Z'
 draft: false
 ---
 

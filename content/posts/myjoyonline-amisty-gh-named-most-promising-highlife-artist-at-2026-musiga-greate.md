@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/amisty-gh-named-most-promising-highlife-artist-at-2026-musiga-greater-accra-awards/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T11:22:05.000Z'
-updatedAt: '2027-01-01T12:15:12.591Z'
+updatedAt: '2027-01-01T20:16:03.511Z'
 draft: false
 ---
 

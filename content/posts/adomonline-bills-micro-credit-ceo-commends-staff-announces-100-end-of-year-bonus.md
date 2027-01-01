@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/bills-micro-credit-ceo-commends-staff-announces-100-end-of-year-bonus/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T08:43:22.000Z'
-updatedAt: '2027-01-01T12:15:12.881Z'
+updatedAt: '2027-01-01T20:16:03.678Z'
 draft: false
 ---
 

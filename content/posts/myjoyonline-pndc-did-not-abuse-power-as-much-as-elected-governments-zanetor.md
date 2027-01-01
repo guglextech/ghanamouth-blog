@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/pndc-did-not-abuse-power-as-much-as-elected-governments-zanetor/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T11:34:26.000Z'
-updatedAt: '2027-01-01T12:15:12.591Z'
+updatedAt: '2027-01-01T20:16:03.511Z'
 draft: false
 ---
 

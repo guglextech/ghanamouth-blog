@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/ahmed-ibrahim-outlines-development-priorities-for-banda-in-2027/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:40:01.000Z'
-updatedAt: '2027-01-01T12:15:12.877Z'
+updatedAt: '2027-01-01T20:16:03.675Z'
 draft: false
 ---
 

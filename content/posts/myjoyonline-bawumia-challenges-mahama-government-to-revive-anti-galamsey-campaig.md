@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawumia-challenges-mahama-government-to-revive-anti-galamsey-campaign-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T11:54:31.000Z'
-updatedAt: '2027-01-01T12:15:12.588Z'
+updatedAt: '2027-01-01T20:16:03.510Z'
 draft: false
 ---
 

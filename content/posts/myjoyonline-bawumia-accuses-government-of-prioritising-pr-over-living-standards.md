@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bawumia-accuses-government-of-prioritising-pr-over-living-standards/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T10:53:51.000Z'
-updatedAt: '2027-01-01T12:15:12.594Z'
+updatedAt: '2027-01-01T20:16:03.512Z'
 draft: false
 ---
 

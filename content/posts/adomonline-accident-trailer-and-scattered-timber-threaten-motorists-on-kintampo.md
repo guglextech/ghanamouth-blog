@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/accident-trailer-and-scattered-timber-threaten-motorists-on-kintampo-babatokuma-highway/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T09:50:27.000Z'
-updatedAt: '2027-01-01T12:15:12.880Z'
+updatedAt: '2027-01-01T20:16:03.678Z'
 draft: false
 ---
 

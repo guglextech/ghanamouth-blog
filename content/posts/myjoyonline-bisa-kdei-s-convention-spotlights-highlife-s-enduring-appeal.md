@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bisa-kdeis-convention-spotlights-highlifes-enduring-appeal/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T10:56:39.000Z'
-updatedAt: '2027-01-01T12:15:12.593Z'
+updatedAt: '2027-01-01T20:16:03.512Z'
 draft: false
 ---
 

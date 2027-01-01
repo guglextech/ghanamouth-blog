@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/upnmg-threatens-action-over-unpaid-13th-month-salaries-after-december-31-deadline/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T10:16:20.000Z'
-updatedAt: '2027-01-01T12:15:12.595Z'
+updatedAt: '2027-01-01T20:16:03.513Z'
 draft: false
 ---
 

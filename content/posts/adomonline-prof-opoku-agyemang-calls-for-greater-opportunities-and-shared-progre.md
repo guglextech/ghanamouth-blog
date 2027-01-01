@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/prof-opoku-agyemang-calls-for-greater-opportunities-and-shared-progress-in-2027-new-year-message/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T08:43:13.000Z'
-updatedAt: '2027-01-01T12:15:12.882Z'
+updatedAt: '2027-01-01T20:16:03.679Z'
 draft: false
 ---
 

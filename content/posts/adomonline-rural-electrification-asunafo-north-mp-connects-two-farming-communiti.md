@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/rural-electrification-asunafo-north-mp-connects-two-farming-communities-to-national-grid/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:07:45.000Z'
-updatedAt: '2027-01-01T12:15:12.878Z'
+updatedAt: '2027-01-01T20:16:03.676Z'
 draft: false
 ---
 

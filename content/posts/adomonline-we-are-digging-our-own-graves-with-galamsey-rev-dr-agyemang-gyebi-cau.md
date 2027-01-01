@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/we-are-digging-our-own-graves-with-galamsey-rev-dr-agyemang-gyebi-cautions/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:00:28.000Z'
-updatedAt: '2027-01-01T12:15:12.879Z'
+updatedAt: '2027-01-01T20:16:03.677Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/using-knusts-seap-programme-to-improve-green-ghana/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T10:52:34.000Z'
-updatedAt: '2027-01-01T12:15:12.594Z'
+updatedAt: '2027-01-01T20:16:03.513Z'
 draft: false
 ---
 
