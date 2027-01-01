@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Dr Bawumia B-718x501.webp'
 sourceUrl: 'https://3news.com/opinion/bawumia-solar-energy-consistent-vision-cheaper-power'
 sourceName: 3News
 publishedAt: '2026-12-31T19:01:27.000Z'
-updatedAt: '2026-12-31T22:47:25.728Z'
+updatedAt: '2027-01-01T03:34:08.306Z'
 draft: false
 ---
 

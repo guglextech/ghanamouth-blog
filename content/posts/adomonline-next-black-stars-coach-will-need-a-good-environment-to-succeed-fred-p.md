@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/next-black-stars-coach-will-need-a-good-environment-to-succeed-fred-pappoe/
 sourceName: AdomOnline
 publishedAt: '2026-12-30T22:59:00.000Z'
-updatedAt: '2026-12-31T22:47:24.613Z'
+updatedAt: '2027-01-01T03:34:07.583Z'
 draft: false
 ---
 

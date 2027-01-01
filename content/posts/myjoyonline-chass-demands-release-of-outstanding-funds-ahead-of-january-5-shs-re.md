@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/chass-demands-release-of-outstanding-funds-ahead-of-january-5-shs-reopening/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:23:21.000Z'
-updatedAt: '2026-12-31T22:47:24.302Z'
+updatedAt: '2027-01-01T03:34:07.345Z'
 draft: false
 ---
 

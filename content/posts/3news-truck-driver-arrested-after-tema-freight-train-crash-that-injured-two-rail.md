@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/tema-freight-train-truck-crash-ghacem-level-crossing'
 sourceName: 3News
 publishedAt: '2026-12-31T20:03:00.000Z'
-updatedAt: '2026-12-31T22:47:25.723Z'
+updatedAt: '2027-01-01T03:34:08.301Z'
 draft: false
 ---
 

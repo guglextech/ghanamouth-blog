@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/showbiz/families-deceased-entertainers-must-protect-legacies-ameyaw
 sourceName: 3News
 publishedAt: '2026-12-31T20:11:23.000Z'
-updatedAt: '2026-12-31T22:47:25.723Z'
+updatedAt: '2027-01-01T03:34:08.300Z'
 draft: false
 ---
 

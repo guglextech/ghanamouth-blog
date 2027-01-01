@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/benin-failed-coup-16-arrested'
 sourceName: 3News
 publishedAt: '2026-12-31T14:17:00.000Z'
-updatedAt: '2026-12-31T22:47:25.745Z'
+updatedAt: '2027-01-01T03:34:08.323Z'
 draft: false
 ---
 

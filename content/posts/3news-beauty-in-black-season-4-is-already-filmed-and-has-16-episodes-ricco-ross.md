@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/ricco-ross-afternoon-show-season-4-1200x675.webp
 sourceUrl: 'https://3news.com/showbiz/movies/beauty-in-black-season-4-filmed-ricco-ross'
 sourceName: 3News
 publishedAt: '2026-12-31T16:58:00.000Z'
-updatedAt: '2026-12-31T22:47:25.738Z'
+updatedAt: '2027-01-01T03:34:08.317Z'
 draft: false
 ---
 

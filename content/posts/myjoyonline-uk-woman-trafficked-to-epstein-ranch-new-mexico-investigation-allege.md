@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/uk-woman-trafficked-to-epstein-ranch-new-mexico-investigation-alleges/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:06:16.000Z'
-updatedAt: '2026-12-31T22:47:24.304Z'
+updatedAt: '2027-01-01T03:34:07.347Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/parliament-2027-budget-request-mps-rent-foreign-travel
 sourceName: 3News
 publishedAt: '2026-12-31T17:42:00.000Z'
-updatedAt: '2026-12-31T22:47:25.735Z'
+updatedAt: '2027-01-01T03:34:08.314Z'
 draft: false
 ---
 

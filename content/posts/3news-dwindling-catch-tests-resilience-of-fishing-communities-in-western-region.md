@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/agribusiness/dwindling-catch-tests-resilience-fishing-communities-western
 sourceName: 3News
 publishedAt: '2026-12-31T18:23:18.000Z'
-updatedAt: '2026-12-31T22:47:25.733Z'
+updatedAt: '2027-01-01T03:34:08.312Z'
 draft: false
 ---
 

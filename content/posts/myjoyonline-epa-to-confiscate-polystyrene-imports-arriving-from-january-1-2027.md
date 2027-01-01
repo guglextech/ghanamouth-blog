@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/epa-to-seize-polystyrene-products-arriving-at-ports-after-january-1-2027/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T18:04:23.000Z'
-updatedAt: '2026-12-31T22:47:24.294Z'
+updatedAt: '2027-01-01T03:34:07.338Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawumia-urges-govt-to-invest-in-solar-power-instead-of-1450mw-thermal-plant/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T14:00:57.000Z'
-updatedAt: '2026-12-31T22:47:24.594Z'
+updatedAt: '2027-01-01T03:34:07.562Z'
 draft: false
 ---
 

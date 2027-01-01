@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nsa-thanks-mahama-for-increasing-national-service-allowance-to-gh%c2%a21200/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T16:58:34.000Z'
-updatedAt: '2026-12-31T22:47:24.298Z'
+updatedAt: '2027-01-01T03:34:07.342Z'
 draft: false
 ---
 

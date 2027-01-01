@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/adams-karim-challenges-bawumias-solar-power-proposal-amidst-planned-thermal-plant-facility/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T16:24:28.000Z'
-updatedAt: '2026-12-31T22:47:24.590Z'
+updatedAt: '2027-01-01T03:34:07.558Z'
 draft: false
 ---
 

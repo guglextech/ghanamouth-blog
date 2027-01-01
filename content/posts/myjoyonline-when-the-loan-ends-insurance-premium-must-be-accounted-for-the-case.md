@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/when-the-loan-ends-insurance-premium-must-be-accounted-for-the-case-for-refunding-unearned-insurance-premiums/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T18:05:02.000Z'
-updatedAt: '2026-12-31T22:47:24.293Z'
+updatedAt: '2027-01-01T03:34:07.337Z'
 draft: false
 ---
 

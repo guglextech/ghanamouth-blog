@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/police-seized-motorbikes-accra-1200x675.webp'
 sourceUrl: 'https://3news.com/news/crime/police-arrest-95-swoops-tesano-haatso-avenor'
 sourceName: 3News
 publishedAt: '2026-12-31T18:52:00.000Z'
-updatedAt: '2026-12-31T22:47:25.731Z'
+updatedAt: '2027-01-01T03:34:08.309Z'
 draft: false
 ---
 

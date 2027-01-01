@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/korean-war-orphans-jeju-island-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/south-korea-no-foreign-adoptions-2026'
 sourceName: 3News
 publishedAt: '2026-12-31T14:16:00.000Z'
-updatedAt: '2026-12-31T22:47:25.747Z'
+updatedAt: '2027-01-01T03:34:08.324Z'
 draft: false
 ---
 

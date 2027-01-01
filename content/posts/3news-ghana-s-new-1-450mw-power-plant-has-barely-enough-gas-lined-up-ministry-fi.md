@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/yussif-sulemana-kwadwo-nsafoah-poku-1200x675.web
 sourceUrl: 'https://3news.com/business/energy/1450mw-power-plant-gas-supply-sulemana'
 sourceName: 3News
 publishedAt: '2026-12-31T18:49:00.000Z'
-updatedAt: '2026-12-31T22:47:25.731Z'
+updatedAt: '2027-01-01T03:34:08.310Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/afrobeat-dj-of-the-year-dj-ikon-names-top-songs-of-2026/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T17:27:21.000Z'
-updatedAt: '2026-12-31T22:47:24.296Z'
+updatedAt: '2027-01-01T03:34:07.340Z'
 draft: false
 ---
 

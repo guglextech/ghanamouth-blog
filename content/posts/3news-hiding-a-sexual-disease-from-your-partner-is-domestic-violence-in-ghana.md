@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/relationships-family/hiding-sexual-disease-partner-domestic-violence-ghana-law
 sourceName: 3News
 publishedAt: '2026-12-31T18:18:00.000Z'
-updatedAt: '2026-12-31T22:47:25.734Z'
+updatedAt: '2027-01-01T03:34:08.313Z'
 draft: false
 ---
 

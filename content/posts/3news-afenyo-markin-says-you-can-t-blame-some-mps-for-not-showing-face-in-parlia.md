@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-11-11 at 20.25.36-1200x641.w
 sourceUrl: 'https://3news.com/news/politics/afenyo-markin-mps-not-showing-face-parliament'
 sourceName: 3News
 publishedAt: '2026-12-31T17:30:00.000Z'
-updatedAt: '2026-12-31T22:47:25.735Z'
+updatedAt: '2027-01-01T03:34:08.315Z'
 draft: false
 ---
 

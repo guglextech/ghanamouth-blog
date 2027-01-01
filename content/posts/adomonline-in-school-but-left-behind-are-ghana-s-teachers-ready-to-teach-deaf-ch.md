@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/in-school-but-left-behind-are-ghanas-teachers-ready-to-teach-deaf-children/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T17:56:36.000Z'
-updatedAt: '2026-12-31T22:47:24.586Z'
+updatedAt: '2027-01-01T03:34:07.552Z'
 draft: false
 ---
 

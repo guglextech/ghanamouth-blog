@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/ambassador-victor-smith-1200x675.webp'
 sourceUrl: 'https://3news.com/business/economy/victor-smith-red-tape-investors-ghana'
 sourceName: 3News
 publishedAt: '2026-12-31T18:55:00.000Z'
-updatedAt: '2026-12-31T22:47:25.729Z'
+updatedAt: '2027-01-01T03:34:08.307Z'
 draft: false
 ---
 

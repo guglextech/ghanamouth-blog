@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/at-least-28-dead-and-dozens-missing-after-avalanche-buries-kashmir-village/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T14:13:57.000Z'
-updatedAt: '2026-12-31T22:47:24.593Z'
+updatedAt: '2027-01-01T03:34:07.561Z'
 draft: false
 ---
 

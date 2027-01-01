@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/atta-akyea-raises-concerns-about-declining-confidence-in-judiciary-under-mahamas-reset/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T17:49:02.000Z'
-updatedAt: '2026-12-31T22:47:24.586Z'
+updatedAt: '2027-01-01T03:34:07.553Z'
 draft: false
 ---
 

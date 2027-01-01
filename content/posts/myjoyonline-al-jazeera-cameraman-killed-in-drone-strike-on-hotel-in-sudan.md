@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:03:55.000Z'
-updatedAt: '2026-12-31T22:47:24.306Z'
+updatedAt: '2027-01-01T03:34:07.348Z'
 draft: false
 ---
 

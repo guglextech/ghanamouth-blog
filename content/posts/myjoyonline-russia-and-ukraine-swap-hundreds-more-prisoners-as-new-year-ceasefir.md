@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/russia-and-ukraine-swap-hundreds-more-prisoners-as-new-year-ceasefire-appears-to-hold/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T15:06:36.000Z'
-updatedAt: '2026-12-31T22:47:24.304Z'
+updatedAt: '2027-01-01T03:34:07.347Z'
 draft: false
 ---
 

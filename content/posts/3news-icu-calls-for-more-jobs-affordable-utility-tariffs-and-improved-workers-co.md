@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/business/icu-calls-more-jobs-affordable-utility-tariffs-improved
 sourceName: 3News
 publishedAt: '2026-12-31T17:44:53.000Z'
-updatedAt: '2026-12-31T22:47:25.734Z'
+updatedAt: '2027-01-01T03:34:08.314Z'
 draft: false
 ---
 

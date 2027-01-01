@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/mps-chamber-2027-budget-day-1200x675.webp'
 sourceUrl: 'https://3news.com/news/five-bills-drew-44-percent-recorded-exchanges-62'
 sourceName: 3News
 publishedAt: '2026-12-31T19:19:08.000Z'
-updatedAt: '2026-12-31T22:47:25.727Z'
+updatedAt: '2027-01-01T03:34:08.305Z'
 draft: false
 ---
 

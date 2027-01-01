@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/accra-kumasi-expressway-cleared-route-1200x675.w
 sourceUrl: 'https://3news.com/business/economy/accra-kumasi-expressway-chinese-contractor'
 sourceName: 3News
 publishedAt: '2026-12-31T19:28:00.000Z'
-updatedAt: '2026-12-31T22:47:25.726Z'
+updatedAt: '2027-01-01T03:34:08.305Z'
 draft: false
 ---
 

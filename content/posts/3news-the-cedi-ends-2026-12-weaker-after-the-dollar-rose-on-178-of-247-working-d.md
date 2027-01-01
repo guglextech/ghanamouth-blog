@@ -1,5 +1,7 @@
 ---
-title: The cedi ends 2026 12% weaker after the dollar rose on 178 of 247 working days
+title: >-
+  The cedi ended 2026 12% weaker after the dollar rose on 178 of 247 working
+  days
 description: >-
   US$100 cost GH¢1,045 at the end of 2025. It costs GH¢1,185 now, and five days
   made up just over half of the ground the cedi won back.
@@ -15,7 +17,7 @@ cover: 'https://media.3news.com/bank-square-accra-night-1200x675.webp'
 sourceUrl: 'https://3news.com/business/economy/cedi-dollar-2026-year-end'
 sourceName: 3News
 publishedAt: '2026-12-31T17:23:00.000Z'
-updatedAt: '2026-12-31T22:47:25.735Z'
+updatedAt: '2027-01-01T03:34:08.315Z'
 draft: false
 ---
 

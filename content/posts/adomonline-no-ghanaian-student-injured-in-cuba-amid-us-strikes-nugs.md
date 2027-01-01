@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/no-ghanaian-student-injured-in-cuba-amid-us-strikes-nugs/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T10:19:41.000Z'
-updatedAt: '2026-12-31T22:47:24.605Z'
+updatedAt: '2027-01-01T03:34:07.573Z'
 draft: false
 ---
 

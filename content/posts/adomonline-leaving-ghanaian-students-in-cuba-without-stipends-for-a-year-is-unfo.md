@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/leaving-ghanaian-students-in-cuba-without-stipends-for-a-year-is-unfortunate-dr-hlovor/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T05:55:38.000Z'
-updatedAt: '2026-12-31T22:47:24.610Z'
+updatedAt: '2027-01-01T03:34:07.580Z'
 draft: false
 ---
 

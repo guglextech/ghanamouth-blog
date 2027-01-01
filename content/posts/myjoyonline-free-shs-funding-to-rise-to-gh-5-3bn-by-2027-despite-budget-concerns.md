@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/free-shs-funding-to-rise-to-gh%c2%a25-3bn-by-2027-despite-budget-concerns-kofi-asare/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T18:33:29.000Z'
-updatedAt: '2026-12-31T22:47:24.291Z'
+updatedAt: '2027-01-01T03:34:07.336Z'
 draft: false
 ---
 

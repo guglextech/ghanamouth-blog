@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-sometimes-wish-i-were-back-in-parliament-debating-atta-akyea-on-life-after-parliament/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T16:02:34.000Z'
-updatedAt: '2026-12-31T22:47:24.301Z'
+updatedAt: '2027-01-01T03:34:07.345Z'
 draft: false
 ---
 

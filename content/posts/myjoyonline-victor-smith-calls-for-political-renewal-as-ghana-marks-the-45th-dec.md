@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/victor-smith-calls-for-political-renewal-as-ghana-marks-the-45th-december-31-revolution-anniversary/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T19:01:20.000Z'
-updatedAt: '2026-12-31T22:47:24.289Z'
+updatedAt: '2027-01-01T03:34:07.334Z'
 draft: false
 ---
 

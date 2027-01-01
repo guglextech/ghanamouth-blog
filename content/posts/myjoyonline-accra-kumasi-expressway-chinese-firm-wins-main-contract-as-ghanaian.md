@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/accra-kumasi-expressway-chinese-firm-wins-main-contract-as-ghanaian-company-handles-pavements/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T21:16:00.000Z'
-updatedAt: '2026-12-31T22:47:24.282Z'
+updatedAt: '2027-01-01T03:34:07.328Z'
 draft: false
 ---
 

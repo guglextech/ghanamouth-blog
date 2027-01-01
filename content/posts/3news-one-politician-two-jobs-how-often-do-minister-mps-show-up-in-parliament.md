@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-31 at 20.50.21-655x468.we
 sourceUrl: 'https://3news.com/news/politics/one-politician-two-jobs-how-often-minister-mps'
 sourceName: 3News
 publishedAt: '2026-12-31T20:52:52.000Z'
-updatedAt: '2026-12-31T22:47:25.722Z'
+updatedAt: '2027-01-01T03:34:08.299Z'
 draft: false
 ---
 

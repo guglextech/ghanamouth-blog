@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/william-ruto-brussels-june-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/kenya-host-commonwealth-summit-2028-chogm-ruto'
 sourceName: 3News
 publishedAt: '2026-12-31T19:48:00.000Z'
-updatedAt: '2026-12-31T22:47:25.724Z'
+updatedAt: '2027-01-01T03:34:08.302Z'
 draft: false
 ---
 

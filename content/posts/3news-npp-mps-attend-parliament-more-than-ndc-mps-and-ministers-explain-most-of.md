@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/politics/npp-ndc-mps-attendance-ministers-parliament-2025-2026
 sourceName: 3News
 publishedAt: '2026-12-31T15:26:00.000Z'
-updatedAt: '2026-12-31T22:47:25.742Z'
+updatedAt: '2027-01-01T03:34:08.320Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/sam-george-parliament-26-november-2026-1200x675.
 sourceUrl: 'https://3news.com/news/politics/sam-george-marked-absent-parliament'
 sourceName: 3News
 publishedAt: '2026-12-31T15:57:00.000Z'
-updatedAt: '2026-12-31T22:47:25.741Z'
+updatedAt: '2027-01-01T03:34:08.320Z'
 draft: false
 ---
 

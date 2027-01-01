@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/agbodza-announces-signing-accra-kumasi-expressway-contract
 sourceName: 3News
 publishedAt: '2026-12-31T13:50:11.000Z'
-updatedAt: '2026-12-31T22:47:25.750Z'
+updatedAt: '2027-01-01T03:34:08.327Z'
 draft: false
 ---
 

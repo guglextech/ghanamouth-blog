@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-ayariga-engages-institutions-to-return-to-bawku-as-gcb-bank-plans-reopening/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T09:52:27.000Z'
-updatedAt: '2026-12-31T22:47:24.606Z'
+updatedAt: '2027-01-01T03:34:07.574Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/showbiz/radio-tv/richie-mensah-lola-lazy-mentor-xv-christmas-show
 sourceName: 3News
 publishedAt: '2026-12-31T18:37:00.000Z'
-updatedAt: '2026-12-31T22:47:25.732Z'
+updatedAt: '2027-01-01T03:34:08.311Z'
 draft: false
 ---
 

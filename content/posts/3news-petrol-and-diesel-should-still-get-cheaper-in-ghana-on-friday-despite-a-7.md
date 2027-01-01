@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/petrol-diesel-pumps-ghana-1200x675.webp'
 sourceUrl: 'https://3news.com/business/energy/petrol-price-ghana-january-2027-oil-jumps'
 sourceName: 3News
 publishedAt: '2026-12-31T19:39:00.000Z'
-updatedAt: '2026-12-31T22:47:25.725Z'
+updatedAt: '2027-01-01T03:34:08.303Z'
 draft: false
 ---
 

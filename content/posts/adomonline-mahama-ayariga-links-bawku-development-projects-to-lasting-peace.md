@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-ayariga-links-bawku-development-projects-to-lasting-peace/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T09:49:59.000Z'
-updatedAt: '2026-12-31T22:47:24.606Z'
+updatedAt: '2027-01-01T03:34:07.575Z'
 draft: false
 ---
 

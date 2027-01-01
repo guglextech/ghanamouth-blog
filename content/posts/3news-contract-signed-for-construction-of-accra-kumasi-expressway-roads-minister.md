@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/accra-kumasi-expressway-construction-contract-signed-roads
 sourceName: 3News
 publishedAt: '2026-12-31T13:42:57.000Z'
-updatedAt: '2026-12-31T22:47:25.750Z'
+updatedAt: '2027-01-01T03:34:08.327Z'
 draft: false
 ---
 

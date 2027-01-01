@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/kufuor-ablakwa-gifted-my-son-humility'
 sourceName: 3News
 publishedAt: '2026-12-31T20:25:00.000Z'
-updatedAt: '2026-12-31T22:47:25.723Z'
+updatedAt: '2027-01-01T03:34:08.300Z'
 draft: false
 ---
 

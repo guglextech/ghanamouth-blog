@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/how-to-get-a-cannabis-licence-in-ghana/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T18:26:10.000Z'
-updatedAt: '2026-12-31T22:47:24.292Z'
+updatedAt: '2027-01-01T03:34:07.337Z'
 draft: false
 ---
 

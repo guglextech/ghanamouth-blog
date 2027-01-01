@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/obuase-beverages-apologises-over-obuasi-carnival-collapse
 sourceName: 3News
 publishedAt: '2026-12-31T18:08:52.000Z'
-updatedAt: '2026-12-31T22:47:25.734Z'
+updatedAt: '2027-01-01T03:34:08.313Z'
 draft: false
 ---
 

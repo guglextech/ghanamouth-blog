@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2026-12-31 at 11.22.30-1-800x410.
 sourceUrl: 'https://3news.com/news/education/weight-school-bags-hurting-children'
 sourceName: 3News
 publishedAt: '2026-12-31T13:59:40.000Z'
-updatedAt: '2026-12-31T22:47:25.748Z'
+updatedAt: '2027-01-01T03:34:08.325Z'
 draft: false
 ---
 

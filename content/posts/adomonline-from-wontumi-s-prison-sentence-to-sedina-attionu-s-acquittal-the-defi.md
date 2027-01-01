@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/from-wontumis-prison-sentence-to-sedina-attionus-acquittal-the-defining-court-battles-in-2026/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T20:03:33.000Z'
-updatedAt: '2026-12-31T22:47:24.585Z'
+updatedAt: '2027-01-01T03:34:07.551Z'
 draft: false
 ---
 

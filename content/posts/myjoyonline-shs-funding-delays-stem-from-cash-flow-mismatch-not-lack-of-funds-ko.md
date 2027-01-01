@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/shs-funding-delays-stem-from-cash-flow-mismatch-not-lack-of-funds-kofi-asare/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T16:53:30.000Z'
-updatedAt: '2026-12-31T22:47:24.299Z'
+updatedAt: '2027-01-01T03:34:07.342Z'
 draft: false
 ---
 

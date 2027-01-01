@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/fire-destroys-five-room-residential-building-at-nsuase-damage-estimated-at-gh%c2%a250000/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T17:43:17.000Z'
-updatedAt: '2026-12-31T22:47:24.296Z'
+updatedAt: '2027-01-01T03:34:07.340Z'
 draft: false
 ---
 

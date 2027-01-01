@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/showbiz/movies/racial-barriers-limited-my-opportunities-hollywood-american
 sourceName: 3News
 publishedAt: '2026-12-31T18:54:37.000Z'
-updatedAt: '2026-12-31T22:47:25.730Z'
+updatedAt: '2027-01-01T03:34:08.308Z'
 draft: false
 ---
 

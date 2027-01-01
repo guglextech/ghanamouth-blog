@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/former-asante-akyem-central-mce-joins-mp-to-support-over-500-widows/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T06:12:23.000Z'
-updatedAt: '2026-12-31T22:47:24.609Z'
+updatedAt: '2027-01-01T03:34:07.578Z'
 draft: false
 ---
 

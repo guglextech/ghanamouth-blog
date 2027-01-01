@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/shs-heads-chass-conference-achimota-1200x675.web
 sourceUrl: 'https://3news.com/news/education/chass-no-food-money-since-september'
 sourceName: 3News
 publishedAt: '2026-12-31T16:08:00.000Z'
-updatedAt: '2026-12-31T22:47:25.740Z'
+updatedAt: '2027-01-01T03:34:08.319Z'
 draft: false
 ---
 

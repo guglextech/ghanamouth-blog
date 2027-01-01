@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/grnma-demands-better-conditions-service-retention-packages
 sourceName: 3News
 publishedAt: '2026-12-31T18:30:47.000Z'
-updatedAt: '2026-12-31T22:47:25.733Z'
+updatedAt: '2027-01-01T03:34:08.311Z'
 draft: false
 ---
 

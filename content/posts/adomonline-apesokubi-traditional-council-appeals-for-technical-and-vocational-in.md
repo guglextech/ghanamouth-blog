@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/apesokubi-traditional-council-appeals-for-technical-and-vocational-institution/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T16:25:29.000Z'
-updatedAt: '2026-12-31T22:47:24.589Z'
+updatedAt: '2027-01-01T03:34:07.557Z'
 draft: false
 ---
 

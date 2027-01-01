@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/no-extension-for-styrofoam-ban-despite-three-to-six-month-stock-clearance-window-epa/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T17:12:09.000Z'
-updatedAt: '2026-12-31T22:47:24.297Z'
+updatedAt: '2027-01-01T03:34:07.341Z'
 draft: false
 ---
 

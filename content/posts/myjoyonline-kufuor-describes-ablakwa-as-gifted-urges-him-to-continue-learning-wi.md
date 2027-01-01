@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/kufuor-describes-ablakwa-as-gifted-urges-him-to-continue-learning-with-humility/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T20:32:47.000Z'
-updatedAt: '2026-12-31T22:47:24.287Z'
+updatedAt: '2027-01-01T03:34:07.333Z'
 draft: false
 ---
 

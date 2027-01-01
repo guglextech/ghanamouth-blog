@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/schools-risk-power-cuts-over-unpaid-ecg-bills-africa-education-watch/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T16:42:55.000Z'
-updatedAt: '2026-12-31T22:47:24.299Z'
+updatedAt: '2027-01-01T03:34:07.343Z'
 draft: false
 ---
 

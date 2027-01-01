@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/arab-league-headquarters-cairo-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/ethiopia-rejects-arab-league-resolution-sudan'
 sourceName: 3News
 publishedAt: '2026-12-31T14:16:00.000Z'
-updatedAt: '2026-12-31T22:47:25.746Z'
+updatedAt: '2027-01-01T03:34:08.323Z'
 draft: false
 ---
 

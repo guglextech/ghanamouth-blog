@@ -15,7 +15,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/home-living/phone-charging-under-pillow-fire-service
 sourceName: 3News
 publishedAt: '2026-12-31T17:03:00.000Z'
-updatedAt: '2026-12-31T22:47:25.737Z'
+updatedAt: '2027-01-01T03:34:08.317Z'
 draft: false
 ---
 

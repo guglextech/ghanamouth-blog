@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/politics/where-women-ghanas-parliamentary-debates'
 sourceName: 3News
 publishedAt: '2026-12-31T19:53:56.000Z'
-updatedAt: '2026-12-31T22:47:25.724Z'
+updatedAt: '2027-01-01T03:34:08.301Z'
 draft: false
 ---
 

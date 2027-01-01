@@ -19,8 +19,8 @@ cover: >-
 sourceUrl: >-
   https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/
 sourceName: MyJoyOnline
-publishedAt: '2026-12-31T22:42:39.000Z'
-updatedAt: '2026-12-31T22:47:24.278Z'
+publishedAt: '2026-12-31T22:10:00.000Z'
+updatedAt: '2027-01-01T03:34:07.323Z'
 draft: false
 ---
 
@@ -35,13 +35,13 @@ The two-day gathering features gospel ministers, including Diana Hamilton, Piesi
 
 Elsewhere, the Philadelphia Movement, led by Prophet Stephen Adom Kyei-Duah, is also holding its crossover service at the City of Philadelphia auditorium.
 
-Images from the live broadcast show a large congregation occupying much of the auditorium, with worshippers gathered around the main stage for the service scheduled to begin at 7 p.m.
+Images from the live broadcast show a large congregation occupying much of the auditorium, with worshippers gathered around the main stage for the service.
 
 ![](https://www.myjoyonline.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-222041777-1024x534.png)
 
-The church has reportedly made 100 buses available to transport members to the venue, following traffic disruption associated with its previous crossover gathering along the Accra-Kumasi highway.
+The church made over 100 buses available to transport members to the venue, following traffic disruption associated with its previous crossover gathering along the Accra-Kumasi highway.
 
-Other major services in the capital include the International Central Gospel Church (ICGC), where Pastor Mensa Otabil is leading the crossover service at Christ Temple East, Teshie, while the church’s Zoe Temple in Tema is also holding a watchnight gathering.
+Other major services in the capital include the International Central Gospel Church (ICGC), where Pastor Mensa Otabil is leading the crossover service at Christ Temple East, Teshie.
 
 Archbishop Nicholas Duncan-Williams is leading the service at Action Chapel International’s Prayer Cathedral on the Spintex Road, while Archbishop Charles Agyinasare is hosting worshippers at the Perez Dome at Dzorwulu Junction.
 

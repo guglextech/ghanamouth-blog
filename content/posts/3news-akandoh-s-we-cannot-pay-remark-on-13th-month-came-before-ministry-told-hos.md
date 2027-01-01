@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/health/health-minister-akandoh-13th-month-salary-cannot-pay
 sourceName: 3News
 publishedAt: '2026-12-31T17:15:00.000Z'
-updatedAt: '2026-12-31T22:47:25.736Z'
+updatedAt: '2027-01-01T03:34:08.316Z'
 draft: false
 ---
 

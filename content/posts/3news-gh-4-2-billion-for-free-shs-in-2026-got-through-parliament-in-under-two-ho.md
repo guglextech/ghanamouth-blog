@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/mps-chamber-2027-budget-day-1200x675.webp'
 sourceUrl: 'https://3news.com/news/education/free-shs-getfund-formula-two-hours'
 sourceName: 3News
 publishedAt: '2026-12-31T16:38:00.000Z'
-updatedAt: '2026-12-31T22:47:25.739Z'
+updatedAt: '2027-01-01T03:34:08.318Z'
 draft: false
 ---
 
