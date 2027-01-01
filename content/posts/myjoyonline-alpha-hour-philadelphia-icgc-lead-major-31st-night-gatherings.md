@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/alpha-hour-philadelphia-icgc-lead-major-31st-night-gatherings/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T22:10:00.000Z'
-updatedAt: '2027-01-01T03:34:07.323Z'
+updatedAt: '2027-01-01T12:15:12.609Z'
 draft: false
 ---
 

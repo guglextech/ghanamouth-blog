@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/china-railway-no-5-wins-major-contracts-for-us2-986bn-accra-kumasi-expressway/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T20:46:38.000Z'
-updatedAt: '2027-01-01T03:34:07.332Z'
+updatedAt: '2027-01-01T12:15:12.617Z'
 draft: false
 ---
 

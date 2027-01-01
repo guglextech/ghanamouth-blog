@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-thank-osp-for-clearing-my-name-but-im-disappointed-with-how-the-case-was-handled-atta-akyea/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T02:22:54.000Z'
-updatedAt: '2027-01-01T03:34:07.550Z'
+updatedAt: '2027-01-01T12:15:12.884Z'
 draft: false
 ---
 

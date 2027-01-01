@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/ghanas-gold-export-revenue-could-end-2026-at-25bn/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T23:37:46.000Z'
-updatedAt: '2027-01-01T03:34:07.319Z'
+updatedAt: '2027-01-01T12:15:12.606Z'
 draft: false
 ---
 

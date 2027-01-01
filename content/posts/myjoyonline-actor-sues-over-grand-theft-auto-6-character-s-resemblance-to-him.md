@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/actor-sues-over-grand-theft-auto-6-characters-resemblance-to-him/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T21:09:49.000Z'
-updatedAt: '2027-01-01T03:34:07.329Z'
+updatedAt: '2027-01-01T12:15:12.614Z'
 draft: false
 ---
 

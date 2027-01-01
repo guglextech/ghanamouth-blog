@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/police-arrest-95-in-christmas-security-swoops-across-accra/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T00:15:58.000Z'
-updatedAt: '2027-01-01T03:34:07.316Z'
+updatedAt: '2027-01-01T12:15:12.605Z'
 draft: false
 ---
 

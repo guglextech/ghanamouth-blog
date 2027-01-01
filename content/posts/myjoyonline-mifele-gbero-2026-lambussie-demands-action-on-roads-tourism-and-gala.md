@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mifele-gbero-2026-lambussie-demands-action-on-roads-tourism-and-galamsey-as-black-hunters-stun-crowds/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T21:39:00.000Z'
-updatedAt: '2027-01-01T03:34:07.325Z'
+updatedAt: '2027-01-01T12:15:12.611Z'
 draft: false
 ---
 

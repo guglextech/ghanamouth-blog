@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-senior-high-schools-should-not-reopen-on-financial-promises-alone/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T17:47:34.000Z'
-updatedAt: '2027-01-01T03:34:07.339Z'
+updatedAt: '2027-01-01T12:15:12.623Z'
 draft: false
 ---
 

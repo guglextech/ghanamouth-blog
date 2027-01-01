@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/ghanaian-celebrities-who-died-in-2026/'
 sourceName: AdomOnline
 publishedAt: '2026-12-31T17:24:59.000Z'
-updatedAt: '2027-01-01T03:34:07.554Z'
+updatedAt: '2027-01-01T12:15:12.890Z'
 draft: false
 ---
 

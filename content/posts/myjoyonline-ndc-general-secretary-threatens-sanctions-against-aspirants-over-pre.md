@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-general-secretary-threatens-sanctions-against-aspirants-over-premature-campaigning/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T18:38:12.000Z'
-updatedAt: '2027-01-01T03:34:07.335Z'
+updatedAt: '2027-01-01T12:15:12.620Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/if-you-cant-cover-your-pits-dont-mine-small-scale-miners-warned/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T11:57:53.000Z'
-updatedAt: '2027-01-01T03:34:07.568Z'
+updatedAt: '2027-01-01T12:15:12.902Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trumps-latest-plans-to-reshape-washington-face-dramatic-new-years-eve-vote/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T21:44:00.000Z'
-updatedAt: '2027-01-01T03:34:07.324Z'
+updatedAt: '2027-01-01T12:15:12.610Z'
 draft: false
 ---
 

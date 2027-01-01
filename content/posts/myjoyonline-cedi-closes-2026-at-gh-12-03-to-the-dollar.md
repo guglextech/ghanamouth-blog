@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/cedi-closes-2026-at-gh%c2%a212-03-to-the-dollar/'
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T23:35:00.000Z'
-updatedAt: '2027-01-01T03:34:07.319Z'
+updatedAt: '2027-01-01T12:15:12.607Z'
 draft: false
 ---
 

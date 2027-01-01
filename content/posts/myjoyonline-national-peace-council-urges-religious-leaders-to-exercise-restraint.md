@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/national-peace-council-urges-religious-leaders-to-exercise-restraint-over-31st-december-prophecies/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T21:31:00.000Z'
-updatedAt: '2027-01-01T03:34:07.326Z'
+updatedAt: '2027-01-01T12:15:12.611Z'
 draft: false
 ---
 

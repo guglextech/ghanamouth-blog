@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/basis-for-torkornoos-removal-was-childish-atta-akyea/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T17:27:40.000Z'
-updatedAt: '2027-01-01T03:34:07.554Z'
+updatedAt: '2027-01-01T12:15:12.889Z'
 draft: false
 ---
 

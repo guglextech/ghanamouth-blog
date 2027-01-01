@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bono-east-police-deploy-hundreds-for-new-years-eve-security-warn-criminals-to-stay-away/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T20:55:00.000Z'
-updatedAt: '2027-01-01T03:34:07.330Z'
+updatedAt: '2027-01-01T12:15:12.615Z'
 draft: false
 ---
 

@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/icu-ghana-urges-govt-to-tackle-unemployment-make-utility-tariffs-affordable-in-2027/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T17:23:38.000Z'
-updatedAt: '2027-01-01T03:34:07.555Z'
+updatedAt: '2027-01-01T12:15:12.891Z'
 draft: false
 ---
 

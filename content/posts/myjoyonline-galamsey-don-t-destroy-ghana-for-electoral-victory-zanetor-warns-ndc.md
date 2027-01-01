@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/galamsey-dont-destroy-ghana-for-electoral-victory-zanetor-warns-ndc/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T00:05:08.000Z'
-updatedAt: '2027-01-01T03:34:07.318Z'
+updatedAt: '2027-01-01T12:15:12.606Z'
 draft: false
 ---
 

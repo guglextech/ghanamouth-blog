@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/chinese-firm-ghanaian-owned-rolider-to-undertake-accra-kumasi-expressway-works/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T20:30:06.000Z'
-updatedAt: '2027-01-01T03:34:07.551Z'
+updatedAt: '2027-01-01T12:15:12.885Z'
 draft: false
 ---
 

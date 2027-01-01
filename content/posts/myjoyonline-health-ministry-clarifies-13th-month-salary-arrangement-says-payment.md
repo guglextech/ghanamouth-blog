@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/health-ministry-clarifies-13th-month-salary-arrangement-says-payment-responsibility-rests-with-health-facilities/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T20:48:00.000Z'
-updatedAt: '2027-01-01T03:34:07.331Z'
+updatedAt: '2027-01-01T12:15:12.615Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/trump-says-us-working-to-get-stranded-americans-out-of-cuba/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T22:34:00.000Z'
-updatedAt: '2027-01-01T03:34:07.321Z'
+updatedAt: '2027-01-01T12:15:12.609Z'
 draft: false
 ---
 

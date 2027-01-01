@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-informed-akufo-addo-gabby-about-petition-to-osp-against-me-but-atta-akyea/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T02:33:32.000Z'
-updatedAt: '2027-01-01T03:34:07.549Z'
+updatedAt: '2027-01-01T12:15:12.883Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/latif-abubakars-five-hours-with-mario-draws-large-audience-as-spanish-deputy-ambassador-praises-production/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T13:21:16.000Z'
-updatedAt: '2027-01-01T03:34:07.563Z'
+updatedAt: '2027-01-01T12:15:12.897Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/nyantakyi-questions-legality-of-3-levy-on-international-player-transfers-under-sports-fund-act/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T11:42:10.000Z'
-updatedAt: '2027-01-01T03:34:07.568Z'
+updatedAt: '2027-01-01T12:15:12.902Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.adomonline.com/2026-a-year-that-changed-me-in-ways-words-cannot-explain/
 sourceName: AdomOnline
 publishedAt: '2026-12-31T12:51:18.000Z'
-updatedAt: '2027-01-01T03:34:07.564Z'
+updatedAt: '2027-01-01T12:15:12.898Z'
 draft: false
 ---
 

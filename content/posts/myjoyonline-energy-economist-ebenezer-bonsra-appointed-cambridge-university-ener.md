@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/energy-economist-ebenezer-bonsra-appointed-cambridge-university-energy-network-president/
 sourceName: MyJoyOnline
 publishedAt: '2026-12-31T19:52:48.000Z'
-updatedAt: '2027-01-01T03:34:07.334Z'
+updatedAt: '2027-01-01T12:15:12.618Z'
 draft: false
 ---
 
