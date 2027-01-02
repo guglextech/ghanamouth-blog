@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/kuami-eugene-takes-over-drums-at-fadama-presbyterian-church-watchnight-service-video/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T13:00:34.000Z'
-updatedAt: '2027-01-01T20:16:03.671Z'
+updatedAt: '2027-01-02T01:27:20.484Z'
 draft: false
 ---
 

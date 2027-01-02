@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/police-arrest-95-suspects-seize-suspected-drugs-in-swoops-across-greater-accra/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:54:01.000Z'
-updatedAt: '2027-01-01T20:16:03.674Z'
+updatedAt: '2027-01-02T01:27:20.489Z'
 draft: false
 ---
 

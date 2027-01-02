@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-domestic-debt-rose-by-gh%c2%a294-1bn-in-the-first-10-months-of-2026-more-than-in-any-full-year-of-the-past-decade/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T15:36:09.000Z'
-updatedAt: '2027-01-01T20:16:03.501Z'
+updatedAt: '2027-01-02T01:27:20.270Z'
 draft: false
 ---
 

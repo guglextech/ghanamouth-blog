@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/Mahama-new-year-800x949.webp'
 sourceUrl: 'https://3news.com/news/full-text-prez-mahamas-new-year-message'
 sourceName: 3News
 publishedAt: '2027-01-01T20:11:26.000Z'
-updatedAt: '2027-01-01T20:16:05.175Z'
+updatedAt: '2027-01-02T01:27:21.271Z'
 draft: false
 ---
 

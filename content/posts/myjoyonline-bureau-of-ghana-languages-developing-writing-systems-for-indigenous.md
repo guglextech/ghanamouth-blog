@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/bureau-of-ghana-languages-developing-writing-systems-for-indigenous-languages-gomashie/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T17:08:12.000Z'
-updatedAt: '2027-01-01T20:16:03.496Z'
+updatedAt: '2027-01-02T01:27:20.264Z'
 draft: false
 ---
 

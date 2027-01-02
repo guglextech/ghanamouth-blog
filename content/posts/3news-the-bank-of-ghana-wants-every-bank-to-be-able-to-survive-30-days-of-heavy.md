@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/banking/bank-of-ghana-30-days-heavy-withdrawals-rule
 sourceName: 3News
 publishedAt: '2027-01-01T16:41:00.000Z'
-updatedAt: '2027-01-01T20:16:05.184Z'
+updatedAt: '2027-01-02T01:27:21.282Z'
 draft: false
 ---
 

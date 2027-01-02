@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/apostle-afram-urges-mahama-to-sack-underperforming-appointees-by-january-2027/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T13:32:36.000Z'
-updatedAt: '2027-01-01T20:16:03.670Z'
+updatedAt: '2027-01-02T01:27:20.482Z'
 draft: false
 ---
 

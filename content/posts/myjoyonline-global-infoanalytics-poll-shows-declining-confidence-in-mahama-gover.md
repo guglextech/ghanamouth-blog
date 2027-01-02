@@ -28,7 +28,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/global-infoanalytics-poll-shows-declining-confidence-in-mahama-governments-anti-corruption-efforts/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T16:33:53.000Z'
-updatedAt: '2027-01-01T20:16:03.498Z'
+updatedAt: '2027-01-02T01:27:20.267Z'
 draft: false
 ---
 

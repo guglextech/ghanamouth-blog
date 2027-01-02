@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/asiedu-nketia-gains-momentum-as-ato-forsons-lead-shrinks-in-ndc-flagbearer-race/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T18:49:34.000Z'
-updatedAt: '2027-01-01T20:16:03.664Z'
+updatedAt: '2027-01-02T01:27:20.471Z'
 draft: false
 ---
 

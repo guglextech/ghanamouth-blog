@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ndc-flagbearer-early-campaign-fine-disqualification
 sourceName: 3News
 publishedAt: '2027-01-01T16:28:00.000Z'
-updatedAt: '2027-01-01T20:16:05.184Z'
+updatedAt: '2027-01-02T01:27:21.283Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/two-joy-fm-90s-jam-vip-packages-sold-out-ahead-of-show/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T15:46:23.000Z'
-updatedAt: '2027-01-01T20:16:03.500Z'
+updatedAt: '2027-01-02T01:27:20.269Z'
 draft: false
 ---
 

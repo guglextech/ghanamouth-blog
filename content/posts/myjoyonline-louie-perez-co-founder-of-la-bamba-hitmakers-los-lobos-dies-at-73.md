@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/louie-perez-co-founder-of-la-bamba-hitmakers-los-lobos-dies-at-73/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T14:38:09.000Z'
-updatedAt: '2027-01-01T20:16:03.502Z'
+updatedAt: '2027-01-02T01:27:20.273Z'
 draft: false
 ---
 

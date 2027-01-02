@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/nfa-announces-24-projects-selected-for-gh%c2%a220m-film-development-fund/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T15:43:34.000Z'
-updatedAt: '2027-01-01T20:16:03.667Z'
+updatedAt: '2027-01-02T01:27:20.477Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/republic-of-uncommon-sense-dear-2027-dont-mind-the-noise-we-are-the-same-people/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T15:42:02.000Z'
-updatedAt: '2027-01-01T20:16:03.500Z'
+updatedAt: '2027-01-02T01:27:20.270Z'
 draft: false
 ---
 

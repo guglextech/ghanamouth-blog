@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/african-union-condemns-terrorist-attacks-in-mozambique-expresses-solidarity-with-victims/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T14:32:20.000Z'
-updatedAt: '2027-01-01T20:16:03.503Z'
+updatedAt: '2027-01-02T01:27:20.276Z'
 draft: false
 ---
 

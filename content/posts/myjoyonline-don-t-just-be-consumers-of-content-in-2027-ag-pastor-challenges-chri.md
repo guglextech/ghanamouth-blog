@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/dont-just-be-consumers-of-content-in-2027-ag-pastor-challenges-christian-youth/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:14:31.000Z'
-updatedAt: '2027-01-01T20:16:03.490Z'
+updatedAt: '2027-01-02T01:27:20.257Z'
 draft: false
 ---
 

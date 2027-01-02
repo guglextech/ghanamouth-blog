@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-submits-2030-culture-indicators-report-to-unesco-gomashie/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T17:02:41.000Z'
-updatedAt: '2027-01-01T20:16:03.497Z'
+updatedAt: '2027-01-02T01:27:20.265Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/asantehene-christmas-sitting-2026-1200x674.webp'
 sourceUrl: 'https://3news.com/news/asantehene-being-king-not-more-human-new-year-service'
 sourceName: 3News
 publishedAt: '2027-01-01T16:26:00.000Z'
-updatedAt: '2027-01-01T20:16:05.184Z'
+updatedAt: '2027-01-02T01:27:21.283Z'
 draft: false
 ---
 

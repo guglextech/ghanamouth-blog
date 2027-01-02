@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/drug-abuse-and-galamsey-threaten-ghanas-future-ag-pastor-rev-akolbugri/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:11:27.000Z'
-updatedAt: '2027-01-01T20:16:03.492Z'
+updatedAt: '2027-01-02T01:27:20.258Z'
 draft: false
 ---
 

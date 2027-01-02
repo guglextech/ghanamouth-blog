@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/epa-warns-businesses-against-defying-styrofoam-ban-as-enforcement-begins/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T15:38:38.000Z'
-updatedAt: '2027-01-01T20:16:03.668Z'
+updatedAt: '2027-01-02T01:27:20.478Z'
 draft: false
 ---
 

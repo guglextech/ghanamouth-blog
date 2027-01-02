@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/economy/why-ghana-earned-more-gold-2026-price-fell'
 sourceName: 3News
 publishedAt: '2027-01-01T18:20:00.000Z'
-updatedAt: '2027-01-01T20:16:05.179Z'
+updatedAt: '2027-01-02T01:27:21.277Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/mahama-speech-ndc-congress-2026-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/mahama-approval-67-percent-poll-north-east'
 sourceName: 3News
 publishedAt: '2027-01-01T15:55:00.000Z'
-updatedAt: '2027-01-01T20:16:05.187Z'
+updatedAt: '2027-01-02T01:27:21.288Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T14:58:50.000Z'
-updatedAt: '2027-01-01T20:16:03.501Z'
+updatedAt: '2027-01-02T01:27:20.271Z'
 draft: false
 ---
 

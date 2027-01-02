@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/thousands-of-people-receive-new-year-gifts-at-zoomlion-boss-dr-siaw-agyepongs-residence/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T15:54:21.000Z'
-updatedAt: '2027-01-01T20:16:03.499Z'
+updatedAt: '2027-01-02T01:27:20.268Z'
 draft: false
 ---
 

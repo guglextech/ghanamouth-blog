@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/truck-explosion-in-new-york-city-injures-at-least-three/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T18:31:22.000Z'
-updatedAt: '2027-01-01T20:16:03.495Z'
+updatedAt: '2027-01-02T01:27:20.261Z'
 draft: false
 ---
 

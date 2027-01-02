@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/un-tourism-executive-council-chair-role-will-raise-ghanas-global-profile-gomashie/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T17:19:16.000Z'
-updatedAt: '2027-01-01T20:16:03.496Z'
+updatedAt: '2027-01-02T01:27:20.263Z'
 draft: false
 ---
 

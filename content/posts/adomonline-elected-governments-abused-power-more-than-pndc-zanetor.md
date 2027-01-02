@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/elected-governments-abused-power-more-than-pndc-zanetor/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T12:24:07.000Z'
-updatedAt: '2027-01-01T20:16:03.672Z'
+updatedAt: '2027-01-02T01:27:20.486Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2027-01-01 at 16.13.25-1200x1354.
 sourceUrl: 'https://3news.com/opinion/public-money-public-value-ghanas-duty-spend-wisely'
 sourceName: 3News
 publishedAt: '2027-01-01T16:17:49.000Z'
-updatedAt: '2027-01-01T20:16:05.185Z'
+updatedAt: '2027-01-02T01:27:21.285Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/i-am-not-more-human-than-anyone-because-i-am-a-king-otumfuo/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T18:45:58.000Z'
-updatedAt: '2027-01-01T20:16:03.494Z'
+updatedAt: '2027-01-02T01:27:20.259Z'
 draft: false
 ---
 

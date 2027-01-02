@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/tigris-river-baghdad-iraq-2016-1200x675.webp'
 sourceUrl: 'https://3news.com/news/diaspora/women-iraq-twi-video-locked-room-no-food'
 sourceName: 3News
 publishedAt: '2027-01-01T15:32:00.000Z'
-updatedAt: '2027-01-01T20:16:05.187Z'
+updatedAt: '2027-01-02T01:27:21.289Z'
 draft: false
 ---
 

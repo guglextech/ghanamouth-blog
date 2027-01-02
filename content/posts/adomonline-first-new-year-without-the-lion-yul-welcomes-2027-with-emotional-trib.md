@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/first-new-year-without-the-lion-yul-welcomes-2027-with-emotional-tribute-to-pete-edochie/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T16:19:57.000Z'
-updatedAt: '2027-01-01T20:16:03.666Z'
+updatedAt: '2027-01-02T01:27:20.475Z'
 draft: false
 ---
 

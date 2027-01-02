@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ndc-distributes-motorbikes-to-youth-organisers-in-bono-east/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T18:24:52.000Z'
-updatedAt: '2027-01-01T20:16:03.495Z'
+updatedAt: '2027-01-02T01:27:20.262Z'
 draft: false
 ---
 

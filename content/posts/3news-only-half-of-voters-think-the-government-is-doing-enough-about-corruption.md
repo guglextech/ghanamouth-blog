@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/politics/corruption-poll-half-voters-government-doing-enough
 sourceName: 3News
 publishedAt: '2027-01-01T16:52:00.000Z'
-updatedAt: '2027-01-01T20:16:05.183Z'
+updatedAt: '2027-01-02T01:27:21.281Z'
 draft: false
 ---
 

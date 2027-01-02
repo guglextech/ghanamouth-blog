@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/opinion/185-against-87-how-npp-mps-edged-ndc'
 sourceName: 3News
 publishedAt: '2027-01-01T15:36:12.000Z'
-updatedAt: '2027-01-01T20:16:05.187Z'
+updatedAt: '2027-01-02T01:27:21.289Z'
 draft: false
 ---
 

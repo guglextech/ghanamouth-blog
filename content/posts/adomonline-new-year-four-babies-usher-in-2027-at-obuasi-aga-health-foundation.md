@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/new-year-four-babies-usher-in-2027-at-obuasi-aga-health-foundation/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T13:22:18.000Z'
-updatedAt: '2027-01-01T20:16:03.670Z'
+updatedAt: '2027-01-02T01:27:20.483Z'
 draft: false
 ---
 

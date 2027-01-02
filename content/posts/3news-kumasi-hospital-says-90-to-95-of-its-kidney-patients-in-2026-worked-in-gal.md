@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/galamsey-gold-washing-river-ghana-1200x675.webp'
 sourceUrl: 'https://3news.com/news/health/kumasi-hospital-kidney-patients-galamsey-2026'
 sourceName: 3News
 publishedAt: '2027-01-01T19:35:00.000Z'
-updatedAt: '2027-01-01T20:16:05.176Z'
+updatedAt: '2027-01-02T01:27:21.272Z'
 draft: false
 ---
 

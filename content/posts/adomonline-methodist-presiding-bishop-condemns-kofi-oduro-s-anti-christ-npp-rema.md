@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/methodist-presiding-bishop-condemns-kofi-oduros-anti-christ-npp-remark/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:50:45.000Z'
-updatedAt: '2027-01-01T20:16:03.674Z'
+updatedAt: '2027-01-02T01:27:20.490Z'
 draft: false
 ---
 

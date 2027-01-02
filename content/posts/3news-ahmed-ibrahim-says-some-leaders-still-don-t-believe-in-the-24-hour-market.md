@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ahmed-ibrahim-24-hour-market-leaders-doubt-banda
 sourceName: 3News
 publishedAt: '2027-01-01T16:24:00.000Z'
-updatedAt: '2027-01-01T20:16:05.184Z'
+updatedAt: '2027-01-02T01:27:21.284Z'
 draft: false
 ---
 

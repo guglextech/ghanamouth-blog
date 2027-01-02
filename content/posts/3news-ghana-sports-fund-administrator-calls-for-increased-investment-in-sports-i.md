@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/sports/ghana-sports-fund-administrator-calls-increased-investment
 sourceName: 3News
 publishedAt: '2027-01-01T19:18:30.000Z'
-updatedAt: '2027-01-01T20:16:05.176Z'
+updatedAt: '2027-01-02T01:27:21.273Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ cover: >-
 sourceUrl: 'https://3news.com/business/ghana-tourism-authority-electronic-licences-2027'
 sourceName: 3News
 publishedAt: '2027-01-01T16:59:00.000Z'
-updatedAt: '2027-01-01T20:16:05.182Z'
+updatedAt: '2027-01-02T01:27:21.280Z'
 draft: false
 ---
 

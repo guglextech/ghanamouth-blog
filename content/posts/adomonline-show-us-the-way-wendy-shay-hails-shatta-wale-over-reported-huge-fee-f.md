@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/show-us-the-way-wendy-shay-hails-shatta-wale-over-reported-huge-fee-for-upcoming-show/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T15:50:48.000Z'
-updatedAt: '2027-01-01T20:16:03.667Z'
+updatedAt: '2027-01-02T01:27:20.476Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/wa-health-sector-unions-to-strike-from-jan-7-over-unpaid-13th-month-allowance/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T19:45:37.000Z'
-updatedAt: '2027-01-01T20:16:03.663Z'
+updatedAt: '2027-01-02T01:27:20.469Z'
 draft: false
 ---
 

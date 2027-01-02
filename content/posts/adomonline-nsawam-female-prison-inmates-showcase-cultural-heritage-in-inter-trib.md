@@ -23,7 +23,7 @@ sourceUrl: >-
   https://www.adomonline.com/nsawam-female-prison-inmates-showcase-cultural-heritage-in-inter-tribal-cooking-contest/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T11:21:57.000Z'
-updatedAt: '2027-01-01T20:16:03.673Z'
+updatedAt: '2027-01-02T01:27:20.488Z'
 draft: false
 ---
 

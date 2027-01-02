@@ -26,7 +26,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/manchester-based-worship-rally-releases-debut-gospel-single-thank-you-for-jesus/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T16:54:01.000Z'
-updatedAt: '2027-01-01T20:16:03.498Z'
+updatedAt: '2027-01-02T01:27:20.266Z'
 draft: false
 ---
 

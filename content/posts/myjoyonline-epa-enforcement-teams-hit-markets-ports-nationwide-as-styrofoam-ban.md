@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/epa-enforcement-teams-hit-markets-ports-nationwide-as-styrofoam-ban-takes-effect/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T14:35:53.000Z'
-updatedAt: '2027-01-01T20:16:03.503Z'
+updatedAt: '2027-01-02T01:27:20.275Z'
 draft: false
 ---
 

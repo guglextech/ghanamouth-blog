@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/business/ato-forson-makes-new-economy-programme-2027-priority
 sourceName: 3News
 publishedAt: '2027-01-01T18:33:35.000Z'
-updatedAt: '2027-01-01T20:16:05.178Z'
+updatedAt: '2027-01-02T01:27:21.276Z'
 draft: false
 ---
 

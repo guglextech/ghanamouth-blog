@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/gonja-youth-call-for-creation-of-new-district-from-kintampo-municipality/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T14:46:55.000Z'
-updatedAt: '2027-01-01T20:16:03.669Z'
+updatedAt: '2027-01-02T01:27:20.480Z'
 draft: false
 ---
 

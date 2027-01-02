@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/three-injured-as-toyota-corolla-pragya-tricycle-collide-at-boadua/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T19:07:27.000Z'
-updatedAt: '2027-01-01T20:16:03.493Z'
+updatedAt: '2027-01-02T01:27:20.259Z'
 draft: false
 ---
 

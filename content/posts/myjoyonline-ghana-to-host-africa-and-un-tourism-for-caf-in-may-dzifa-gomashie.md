@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-to-host-africa-and-un-tourism-for-caf-in-may-dzifa-gomashie/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T17:04:59.000Z'
-updatedAt: '2027-01-01T20:16:03.497Z'
+updatedAt: '2027-01-02T01:27:20.265Z'
 draft: false
 ---
 

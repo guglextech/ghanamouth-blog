@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/african-union-raises-concerns-over-us-measures-affecting-somalia-rwanda-and-south-africa/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T16:11:09.000Z'
-updatedAt: '2027-01-01T20:16:03.499Z'
+updatedAt: '2027-01-02T01:27:20.267Z'
 draft: false
 ---
 

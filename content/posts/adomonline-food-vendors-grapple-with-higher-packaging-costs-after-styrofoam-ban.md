@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/food-vendors-grapple-with-higher-packaging-costs-after-styrofoam-ban/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T13:22:53.000Z'
-updatedAt: '2027-01-01T20:16:03.670Z'
+updatedAt: '2027-01-02T01:27:20.483Z'
 draft: false
 ---
 

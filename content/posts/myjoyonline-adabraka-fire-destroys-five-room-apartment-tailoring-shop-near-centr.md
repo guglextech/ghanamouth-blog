@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/adabraka-fire-destroys-five-room-apartment-tailoring-shop-near-central-mosque/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T18:37:34.000Z'
-updatedAt: '2027-01-01T20:16:03.494Z'
+updatedAt: '2027-01-02T01:27:20.260Z'
 draft: false
 ---
 

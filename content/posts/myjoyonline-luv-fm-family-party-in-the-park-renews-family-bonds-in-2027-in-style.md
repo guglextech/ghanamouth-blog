@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/luv-fm-family-party-in-the-park-renews-family-bonds-in-2027-in-style/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T18:32:48.000Z'
-updatedAt: '2027-01-01T20:16:03.494Z'
+updatedAt: '2027-01-02T01:27:20.261Z'
 draft: false
 ---
 

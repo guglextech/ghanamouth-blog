@@ -24,7 +24,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/train-crashes-into-truck-at-ghacem-crossing-as-railway-authority-suspects-sabotage/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T14:43:13.000Z'
-updatedAt: '2027-01-01T20:16:03.501Z'
+updatedAt: '2027-01-02T01:27:20.272Z'
 draft: false
 ---
 

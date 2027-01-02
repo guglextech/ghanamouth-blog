@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/ndc-congress-new-executives-stage-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/when-will-ndc-choose-2028-flagbearer-deadline'
 sourceName: 3News
 publishedAt: '2027-01-01T16:48:00.000Z'
-updatedAt: '2027-01-01T20:16:05.183Z'
+updatedAt: '2027-01-02T01:27:21.282Z'
 draft: false
 ---
 

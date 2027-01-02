@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/business/economy/ghana-us709m-eurobond-payment-old-news-shared-on-x
 sourceName: 3News
 publishedAt: '2027-01-01T17:06:00.000Z'
-updatedAt: '2027-01-01T20:16:05.182Z'
+updatedAt: '2027-01-02T01:27:21.280Z'
 draft: false
 ---
 

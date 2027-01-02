@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/sundowns-brazilian-forward-sales-dies-after-training-ground-injury/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T19:11:25.000Z'
-updatedAt: '2027-01-01T20:16:03.664Z'
+updatedAt: '2027-01-02T01:27:20.470Z'
 draft: false
 ---
 
