@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/world/jetblue-plane-lands-without-nose-wheel-florida-2005
 sourceName: 3News
 publishedAt: '2027-01-02T06:25:00.000Z'
-updatedAt: '2027-01-02T08:17:36.725Z'
+updatedAt: '2027-01-02T15:39:14.087Z'
 draft: false
 ---
 

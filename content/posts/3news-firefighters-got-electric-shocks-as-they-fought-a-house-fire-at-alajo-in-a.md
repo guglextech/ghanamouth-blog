@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/alajo-house-fire-firefighters-1200x675.webp'
 sourceUrl: 'https://3news.com/news/alajo-house-fire-firefighters-electric-shocks'
 sourceName: 3News
 publishedAt: '2027-01-02T05:57:00.000Z'
-updatedAt: '2027-01-02T08:17:36.727Z'
+updatedAt: '2027-01-02T15:39:14.089Z'
 draft: false
 ---
 

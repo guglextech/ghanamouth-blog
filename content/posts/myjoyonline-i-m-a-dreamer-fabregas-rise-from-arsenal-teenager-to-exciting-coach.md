@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/im-a-dreamer-fabregas-rise-from-arsenal-teenager-to-exciting-coach/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T08:12:06.000Z'
-updatedAt: '2027-01-02T08:17:35.780Z'
+updatedAt: '2027-01-02T15:39:12.340Z'
 draft: false
 ---
 

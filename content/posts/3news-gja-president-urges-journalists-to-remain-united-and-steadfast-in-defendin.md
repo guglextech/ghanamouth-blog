@@ -20,7 +20,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/gja-president-urges-journalists-remain-united-steadfast'
 sourceName: 3News
 publishedAt: '2027-01-01T23:51:32.000Z'
-updatedAt: '2027-01-02T08:17:36.875Z'
+updatedAt: '2027-01-02T15:39:14.094Z'
 draft: false
 ---
 

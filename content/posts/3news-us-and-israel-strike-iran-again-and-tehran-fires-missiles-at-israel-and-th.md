@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/world/us-israel-strike-iran-again-tehran-fires-missiles'
 sourceName: 3News
 publishedAt: '2027-01-02T05:33:00.000Z'
-updatedAt: '2027-01-02T08:17:36.729Z'
+updatedAt: '2027-01-02T15:39:14.089Z'
 draft: false
 ---
 

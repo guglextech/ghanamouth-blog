@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/one-dead-12-injured-in-bloody-queen-mother-feud-at-miremano/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T06:49:05.000Z'
-updatedAt: '2027-01-02T08:17:35.786Z'
+updatedAt: '2027-01-02T15:39:12.431Z'
 draft: false
 ---
 

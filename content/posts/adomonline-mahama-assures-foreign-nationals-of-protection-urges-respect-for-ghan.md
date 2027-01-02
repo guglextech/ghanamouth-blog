@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/mahama-assures-foreign-nationals-of-protection-urges-respect-for-ghanaian-laws/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T22:28:16.000Z'
-updatedAt: '2027-01-02T08:17:36.028Z'
+updatedAt: '2027-01-02T15:39:12.838Z'
 draft: false
 ---
 

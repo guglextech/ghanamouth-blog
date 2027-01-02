@@ -20,7 +20,7 @@ sourceUrl: >-
   https://3news.com/news/government-done-well-economic-management-despite-external
 sourceName: 3News
 publishedAt: '2027-01-02T08:06:50.000Z'
-updatedAt: '2027-01-02T08:17:36.722Z'
+updatedAt: '2027-01-02T15:39:14.083Z'
 draft: false
 ---
 

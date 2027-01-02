@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/jordan-ayew-sets-championship-record-with-fastest-goal-of-2026-27-season/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T19:42:31.000Z'
-updatedAt: '2027-01-02T08:17:36.033Z'
+updatedAt: '2027-01-02T15:39:12.844Z'
 draft: false
 ---
 

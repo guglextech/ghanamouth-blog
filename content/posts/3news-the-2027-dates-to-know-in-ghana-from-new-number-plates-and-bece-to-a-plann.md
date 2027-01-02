@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/dates-to-know-ghana-2027-1200x675.webp'
 sourceUrl: 'https://3news.com/news/dates-to-know-ghana-2027'
 sourceName: 3News
 publishedAt: '2027-01-02T05:30:11.000Z'
-updatedAt: '2027-01-02T08:17:36.730Z'
+updatedAt: '2027-01-02T15:39:14.090Z'
 draft: false
 ---
 

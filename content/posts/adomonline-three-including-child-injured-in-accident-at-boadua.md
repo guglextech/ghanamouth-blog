@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/three-including-child-injured-in-accident-at-boadua/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T18:49:08.000Z'
-updatedAt: '2027-01-02T08:17:36.036Z'
+updatedAt: '2027-01-02T15:39:12.846Z'
 draft: false
 ---
 

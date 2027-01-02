@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/beyond-the-takeaway-pack-why-ghanas-styrofoam-ban-matters/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T16:34:14.000Z'
-updatedAt: '2027-01-02T08:17:36.037Z'
+updatedAt: '2027-01-02T15:39:12.847Z'
 draft: false
 ---
 

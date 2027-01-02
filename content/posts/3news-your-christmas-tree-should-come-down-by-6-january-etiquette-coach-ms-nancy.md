@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/lifestyle/home-living/when-to-take-down-christmas-tree-6-january
 sourceName: 3News
 publishedAt: '2027-01-02T05:18:11.000Z'
-updatedAt: '2027-01-02T08:17:36.731Z'
+updatedAt: '2027-01-02T15:39:14.092Z'
 draft: false
 ---
 

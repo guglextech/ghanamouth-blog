@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/fire-destroys-five-room-apartment-tailoring-shop-at-adabraka/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T18:59:29.000Z'
-updatedAt: '2027-01-02T08:17:36.034Z'
+updatedAt: '2027-01-02T15:39:12.845Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/no-one-should-use-religion-to-divide-us-mahama-warns/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T22:11:40.000Z'
-updatedAt: '2027-01-02T08:17:36.029Z'
+updatedAt: '2027-01-02T15:39:12.840Z'
 draft: false
 ---
 

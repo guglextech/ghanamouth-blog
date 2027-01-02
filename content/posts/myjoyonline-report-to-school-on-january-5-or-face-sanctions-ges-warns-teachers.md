@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/report-to-school-on-january-5-or-face-sanctions-ges-warns-teachers/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T04:11:21.000Z'
-updatedAt: '2027-01-02T08:17:35.787Z'
+updatedAt: '2027-01-02T15:39:12.454Z'
 draft: false
 ---
 

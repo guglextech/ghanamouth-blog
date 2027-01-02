@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/lower-volta-communities-cry-out-over-lost-livelihoods-push-for-return-of-sand-dredging/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T07:23:00.000Z'
-updatedAt: '2027-01-02T08:17:35.784Z'
+updatedAt: '2027-01-02T15:39:12.366Z'
 draft: false
 ---
 

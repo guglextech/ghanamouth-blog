@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/ghana-weather-forecast-saturday-2-january-2027'
 sourceName: 3News
 publishedAt: '2027-01-02T07:13:44.000Z'
-updatedAt: '2027-01-02T08:17:36.724Z'
+updatedAt: '2027-01-02T15:39:14.086Z'
 draft: false
 ---
 

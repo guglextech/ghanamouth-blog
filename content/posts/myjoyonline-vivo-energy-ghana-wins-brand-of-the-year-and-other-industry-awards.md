@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/vivo-energy-ghana-wins-brand-of-the-year-and-other-industry-awards/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T03:08:10.000Z'
-updatedAt: '2027-01-02T08:17:35.789Z'
+updatedAt: '2027-01-02T15:39:12.504Z'
 draft: false
 ---
 

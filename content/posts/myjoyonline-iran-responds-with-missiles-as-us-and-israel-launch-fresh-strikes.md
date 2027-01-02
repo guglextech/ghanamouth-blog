@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/iran-responds-with-missiles-as-us-and-israel-launch-fresh-strikes/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T03:26:15.000Z'
-updatedAt: '2027-01-02T08:17:35.788Z'
+updatedAt: '2027-01-02T15:39:12.495Z'
 draft: false
 ---
 

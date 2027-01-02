@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/emirates-cancels-accra-dubai-flights-as-renewed-us-israel-strikes-on-iran-disrupt-air-travel/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T07:13:00.000Z'
-updatedAt: '2027-01-02T08:17:35.785Z'
+updatedAt: '2027-01-02T15:39:12.367Z'
 draft: false
 ---
 

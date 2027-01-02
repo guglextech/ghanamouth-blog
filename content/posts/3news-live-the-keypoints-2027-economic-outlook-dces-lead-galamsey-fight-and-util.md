@@ -1,6 +1,6 @@
 ---
 title: >-
-  LIVE: The KeyPoints- 2027 economic outlook, DCEs lead Galamsey fight and
+  PLAYBACK: The KeyPoints- 2027 economic outlook, DCEs lead Galamsey fight and
   utility tariffs
 description: DCEs lead in new approach to fighting Galamsey.
 slug: >-
@@ -16,7 +16,7 @@ sourceUrl: >-
   https://3news.com/news/keypoints-2027-economic-outlook-dces-lead-galamsey-fight
 sourceName: 3News
 publishedAt: '2027-01-02T07:14:32.000Z'
-updatedAt: '2027-01-02T08:17:36.724Z'
+updatedAt: '2027-01-02T15:39:14.085Z'
 draft: false
 ---
 

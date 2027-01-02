@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/i-am-not-more-human-than-anyone-because-i-am-a-king-otumfuo/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T16:22:58.000Z'
-updatedAt: '2027-01-02T08:17:36.038Z'
+updatedAt: '2027-01-02T15:39:12.848Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/2027-will-much-better-year-people-ghana-hamza'
 sourceName: 3News
 publishedAt: '2027-01-02T07:37:08.000Z'
-updatedAt: '2027-01-02T08:17:36.724Z'
+updatedAt: '2027-01-02T15:39:14.085Z'
 draft: false
 ---
 

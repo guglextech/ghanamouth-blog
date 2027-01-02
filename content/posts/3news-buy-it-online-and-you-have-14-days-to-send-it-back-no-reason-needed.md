@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/opening-parcel-online-shopping-return-1200x675.w
 sourceUrl: 'https://3news.com/news/return-online-purchase-14-days-ghana'
 sourceName: 3News
 publishedAt: '2027-01-02T08:00:13.000Z'
-updatedAt: '2027-01-02T08:17:36.723Z'
+updatedAt: '2027-01-02T15:39:14.083Z'
 draft: false
 ---
 

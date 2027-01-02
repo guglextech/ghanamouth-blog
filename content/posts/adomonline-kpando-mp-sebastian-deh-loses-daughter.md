@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://www.adomonline.com/kpando-mp-sebastian-deh-loses-daughter/'
 sourceName: AdomOnline
 publishedAt: '2027-01-01T18:18:39.000Z'
-updatedAt: '2027-01-02T08:17:36.036Z'
+updatedAt: '2027-01-02T15:39:12.846Z'
 draft: false
 ---
 

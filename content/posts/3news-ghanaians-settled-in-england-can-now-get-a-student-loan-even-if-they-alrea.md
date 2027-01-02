@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/diaspora/uk-student-loan-ghanaians-settled-england-2027'
 sourceName: 3News
 publishedAt: '2027-01-02T05:27:11.000Z'
-updatedAt: '2027-01-02T08:17:36.730Z'
+updatedAt: '2027-01-02T15:39:14.091Z'
 draft: false
 ---
 

@@ -15,7 +15,7 @@ cover: 'https://www.myjoyonline.com/wp-content/uploads/2027/01/image-81.png'
 sourceUrl: 'https://www.myjoyonline.com/ena-foundation-feeds-needy-to-mark-new-year/'
 sourceName: MyJoyOnline
 publishedAt: '2027-01-02T07:55:01.000Z'
-updatedAt: '2027-01-02T08:17:35.783Z'
+updatedAt: '2027-01-02T15:39:12.365Z'
 draft: false
 ---
 

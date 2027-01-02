@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/diaspora/emirates-ek789-dubai-accra-cancelled-iran-strikes
 sourceName: 3News
 publishedAt: '2027-01-02T05:32:00.000Z'
-updatedAt: '2027-01-02T08:17:36.729Z'
+updatedAt: '2027-01-02T15:39:14.090Z'
 draft: false
 ---
 

@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/moab-gbu-43-prototype-designer-1200x675.webp'
 sourceUrl: 'https://3news.com/news/world/us-mother-of-all-bombs-iran-farsi-island'
 sourceName: 3News
 publishedAt: '2027-01-02T06:23:00.000Z'
-updatedAt: '2027-01-02T08:17:36.726Z'
+updatedAt: '2027-01-02T15:39:14.087Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/56-percent-believe-conditions-improved-compared-2024-mussa
 sourceName: 3News
 publishedAt: '2027-01-02T07:53:30.000Z'
-updatedAt: '2027-01-02T08:17:36.723Z'
+updatedAt: '2027-01-02T15:39:14.084Z'
 draft: false
 ---
 

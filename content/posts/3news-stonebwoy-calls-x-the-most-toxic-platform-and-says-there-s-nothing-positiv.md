@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/stonebwoy-future-club-accra-1200x675.webp'
 sourceUrl: 'https://3news.com/showbiz/celebrities/stonebwoy-x-most-toxic-platform'
 sourceName: 3News
 publishedAt: '2027-01-02T06:32:00.000Z'
-updatedAt: '2027-01-02T08:17:36.725Z'
+updatedAt: '2027-01-02T15:39:14.086Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/health/cape-coast-teaching-hospital-strike-4-january-13th-month-salary
 sourceName: 3News
 publishedAt: '2027-01-02T05:56:00.000Z'
-updatedAt: '2027-01-02T08:17:36.729Z'
+updatedAt: '2027-01-02T15:39:14.089Z'
 draft: false
 ---
 

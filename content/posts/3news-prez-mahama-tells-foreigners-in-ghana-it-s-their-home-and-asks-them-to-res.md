@@ -18,7 +18,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/mahama-tells-foreigners-ghana-is-your-home-respect-laws'
 sourceName: 3News
 publishedAt: '2027-01-02T05:24:11.000Z'
-updatedAt: '2027-01-02T08:17:36.731Z'
+updatedAt: '2027-01-02T15:39:14.091Z'
 draft: false
 ---
 
