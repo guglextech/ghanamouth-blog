@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/nurses-union-threatens-action-over-unpaid-13th-month-salaries/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:07:36.000Z'
-updatedAt: '2027-01-02T01:27:20.495Z'
+updatedAt: '2027-01-02T08:17:36.058Z'
 draft: false
 ---
 

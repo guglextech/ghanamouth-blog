@@ -17,7 +17,7 @@ cover: >-
 sourceUrl: 'https://www.myjoyonline.com/mahama-urges-ghanaians-to-give-their-best-in-2027/'
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:50:56.000Z'
-updatedAt: '2027-01-02T01:27:20.252Z'
+updatedAt: '2027-01-02T08:17:35.805Z'
 draft: false
 ---
 

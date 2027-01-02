@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-vows-to-prevent-ghana-from-becoming-transit-point-or-market-for-illicit-drugs/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:46:10.000Z'
-updatedAt: '2027-01-02T01:27:20.255Z'
+updatedAt: '2027-01-02T08:17:35.808Z'
 draft: false
 ---
 

@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/asutifi-north-assembly-mp-launch-20-development-projects-across-district/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T14:04:28.000Z'
-updatedAt: '2027-01-02T01:27:20.481Z'
+updatedAt: '2027-01-02T08:17:36.044Z'
 draft: false
 ---
 

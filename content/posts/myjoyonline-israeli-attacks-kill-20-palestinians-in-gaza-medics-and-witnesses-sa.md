@@ -19,8 +19,8 @@ cover: >-
 sourceUrl: >-
   https://www.myjoyonline.com/israeli-attacks-kill-20-palestinians-in-gaza-medics-and-witnesses-say/
 sourceName: MyJoyOnline
-publishedAt: '2027-01-01T22:03:00.000Z'
-updatedAt: '2027-01-02T01:27:20.246Z'
+publishedAt: '2027-01-01T22:13:00.000Z'
+updatedAt: '2027-01-02T08:17:35.799Z'
 draft: false
 ---
 

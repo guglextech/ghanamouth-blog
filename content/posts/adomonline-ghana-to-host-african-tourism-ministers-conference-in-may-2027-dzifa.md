@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ghana-to-host-african-tourism-ministers-conference-in-may-2027-dzifa-gomashie/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T19:52:44.000Z'
-updatedAt: '2027-01-02T01:27:20.468Z'
+updatedAt: '2027-01-02T08:17:36.032Z'
 draft: false
 ---
 

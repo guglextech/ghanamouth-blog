@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-assures-foreign-nationals-of-protection-urges-respect-for-ghanaian-laws/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:51:33.000Z'
-updatedAt: '2027-01-02T01:27:20.252Z'
+updatedAt: '2027-01-02T08:17:35.804Z'
 draft: false
 ---
 

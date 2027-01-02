@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/Rev Rev Isaac-800x496.webp'
 sourceUrl: 'https://3news.com/news/some-pastors-will-exposed-expect-severe-heat-waves'
 sourceName: 3News
 publishedAt: '2027-01-01T21:27:13.000Z'
-updatedAt: '2027-01-02T01:27:21.265Z'
+updatedAt: '2027-01-02T08:17:37.122Z'
 draft: false
 ---
 

@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/many-christian-youth-know-all-tiktok-influencers-but-not-bible-books-ag-pastor-bemoans/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T15:30:00.000Z'
-updatedAt: '2027-01-02T01:27:20.478Z'
+updatedAt: '2027-01-02T08:17:36.042Z'
 draft: false
 ---
 

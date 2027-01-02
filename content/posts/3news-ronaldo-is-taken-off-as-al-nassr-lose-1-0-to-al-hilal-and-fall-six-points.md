@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/sports/football/al-nassr-al-hilal-ronaldo-taken-off-six-points-behind
 sourceName: 3News
 publishedAt: '2027-01-01T18:39:00.000Z'
-updatedAt: '2027-01-02T01:27:21.276Z'
+updatedAt: '2027-01-02T08:17:37.131Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/sports/other/francis-anquandah-francophone-chess-over-50-title-lome
 sourceName: 3News
 publishedAt: '2027-01-01T17:24:00.000Z'
-updatedAt: '2027-01-02T01:27:21.279Z'
+updatedAt: '2027-01-02T08:17:37.134Z'
 draft: false
 ---
 

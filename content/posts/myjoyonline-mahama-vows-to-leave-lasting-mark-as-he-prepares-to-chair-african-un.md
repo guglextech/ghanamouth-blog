@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-vows-to-leave-lasting-mark-as-he-prepares-to-chair-african-union/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T21:05:00.000Z'
-updatedAt: '2027-01-02T01:27:20.248Z'
+updatedAt: '2027-01-02T08:17:35.802Z'
 draft: false
 ---
 

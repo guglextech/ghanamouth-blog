@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghanas-625-peacekeepers-set-for-withdrawal-as-unifil-begins-yearlong-exit-from-lebanon/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:15:12.000Z'
-updatedAt: '2027-01-02T01:27:20.257Z'
+updatedAt: '2027-01-02T08:17:35.809Z'
 draft: false
 ---
 

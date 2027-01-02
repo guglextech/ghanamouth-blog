@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/more-patrons-troop-in-as-andy-dosty-turns-up-excitement-at-joy-fms-90s-jam/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T22:37:00.000Z'
-updatedAt: '2027-01-02T01:27:20.242Z'
+updatedAt: '2027-01-02T08:17:35.796Z'
 draft: false
 ---
 

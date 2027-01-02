@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-beats-nigeria-egypt-kenya-and-south-africa-to-top-african-stock-market-rankings-in-2026/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:15:59.000Z'
-updatedAt: '2027-01-02T01:27:20.256Z'
+updatedAt: '2027-01-02T08:17:35.809Z'
 draft: false
 ---
 

@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/24-hour-economy-is-not-a-slogan-but-a-practical-jobs-plan-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:47:51.000Z'
-updatedAt: '2027-01-02T01:27:20.254Z'
+updatedAt: '2027-01-02T08:17:35.807Z'
 draft: false
 ---
 

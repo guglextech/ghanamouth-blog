@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/sports/football/arthur-sales-mamelodi-sundowns-striker-dies-head-injury-training
 sourceName: 3News
 publishedAt: '2027-01-01T22:13:00.000Z'
-updatedAt: '2027-01-02T01:27:21.264Z'
+updatedAt: '2027-01-02T08:17:37.115Z'
 draft: false
 ---
 

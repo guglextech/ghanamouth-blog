@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/business/economy/why-ghana-debt-fell-in-cedis-rose-in-dollars-2025
 sourceName: 3News
 publishedAt: '2027-01-01T17:16:00.000Z'
-updatedAt: '2027-01-02T01:27:21.279Z'
+updatedAt: '2027-01-02T08:17:37.135Z'
 draft: false
 ---
 

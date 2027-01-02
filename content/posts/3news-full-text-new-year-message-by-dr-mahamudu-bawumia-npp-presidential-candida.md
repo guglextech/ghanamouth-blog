@@ -15,7 +15,7 @@ cover: 'https://media.3news.com/Dr Bawumia-7-800x495.webp'
 sourceUrl: 'https://3news.com/news/politics/full-text-new-year-message-dr-mahamudu-bawumia'
 sourceName: 3News
 publishedAt: '2027-01-01T21:09:11.000Z'
-updatedAt: '2027-01-02T01:27:21.265Z'
+updatedAt: '2027-01-02T08:17:37.122Z'
 draft: false
 ---
 

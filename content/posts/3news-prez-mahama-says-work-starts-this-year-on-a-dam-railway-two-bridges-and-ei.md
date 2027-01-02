@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/prez-mahama-2027-new-year-message-1200x675.webp'
 sourceUrl: 'https://3news.com/business/economy/mahama-new-year-message-2027-projects-start'
 sourceName: 3News
 publishedAt: '2027-01-01T20:17:00.000Z'
-updatedAt: '2027-01-02T01:27:21.271Z'
+updatedAt: '2027-01-02T08:17:37.126Z'
 draft: false
 ---
 

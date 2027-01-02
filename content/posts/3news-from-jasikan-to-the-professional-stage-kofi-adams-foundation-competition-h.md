@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/sports/jasikan-professional-stage-kofi-adams-foundation-competition
 sourceName: 3News
 publishedAt: '2027-01-01T18:03:07.000Z'
-updatedAt: '2027-01-02T01:27:21.278Z'
+updatedAt: '2027-01-02T08:17:37.133Z'
 draft: false
 ---
 

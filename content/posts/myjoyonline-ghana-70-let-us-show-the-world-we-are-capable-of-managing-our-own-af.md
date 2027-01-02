@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/ghana-70-let-us-show-the-world-we-are-capable-of-managing-our-own-affairs-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T22:16:00.000Z'
-updatedAt: '2027-01-02T01:27:20.245Z'
+updatedAt: '2027-01-02T08:17:35.798Z'
 draft: false
 ---
 

@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/education/report-school-january-5-sanctioned-ges-teachers
 sourceName: 3News
 publishedAt: '2027-01-01T23:51:37.000Z'
-updatedAt: '2027-01-02T01:27:21.262Z'
+updatedAt: '2027-01-02T08:17:36.732Z'
 draft: false
 ---
 

@@ -19,7 +19,7 @@ sourceUrl: >-
   https://3news.com/news/world/israeli-strikes-gaza-new-years-day-20-killed-eisenkot
 sourceName: 3News
 publishedAt: '2027-01-01T20:47:00.000Z'
-updatedAt: '2027-01-02T01:27:21.267Z'
+updatedAt: '2027-01-02T08:17:37.123Z'
 draft: false
 ---
 

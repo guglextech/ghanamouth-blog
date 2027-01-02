@@ -16,7 +16,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/africa-must-shape-its-own-future-not-be-a-spectator-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T21:15:00.000Z'
-updatedAt: '2027-01-02T01:27:20.247Z'
+updatedAt: '2027-01-02T08:17:35.801Z'
 draft: false
 ---
 

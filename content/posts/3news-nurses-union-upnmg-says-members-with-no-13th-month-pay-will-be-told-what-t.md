@@ -19,7 +19,7 @@ cover: >-
 sourceUrl: 'https://3news.com/news/health/upnmg-13th-month-salary-unpaid-next-action'
 sourceName: 3News
 publishedAt: '2027-01-01T18:24:00.000Z'
-updatedAt: '2027-01-02T01:27:21.277Z'
+updatedAt: '2027-01-02T08:17:37.132Z'
 draft: false
 ---
 

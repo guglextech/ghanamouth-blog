@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/partisan-politics-tribalism-and-religious-divisions-hindering-ghanas-development-new-apostolic-church-rector/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:14:23.000Z'
-updatedAt: '2027-01-02T01:27:20.494Z'
+updatedAt: '2027-01-02T08:17:36.057Z'
 draft: false
 ---
 

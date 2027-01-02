@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-urges-ghanaians-to-reject-corruption-drug-abuse-and-violence-in-2027/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:49:11.000Z'
-updatedAt: '2027-01-02T01:27:20.254Z'
+updatedAt: '2027-01-02T08:17:35.806Z'
 draft: false
 ---
 

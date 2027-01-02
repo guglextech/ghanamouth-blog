@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/confidence-in-mahama-governments-anti-corruption-fight-drops-to-50-2-poll/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T17:18:16.000Z'
-updatedAt: '2027-01-02T01:27:20.473Z'
+updatedAt: '2027-01-02T08:17:36.037Z'
 draft: false
 ---
 

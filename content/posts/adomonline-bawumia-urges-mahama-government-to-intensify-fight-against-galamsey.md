@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.adomonline.com/bawumia-urges-mahama-government-to-intensify-fight-against-galamsey/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T12:22:22.000Z'
-updatedAt: '2027-01-02T01:27:20.487Z'
+updatedAt: '2027-01-02T08:17:36.051Z'
 draft: false
 ---
 

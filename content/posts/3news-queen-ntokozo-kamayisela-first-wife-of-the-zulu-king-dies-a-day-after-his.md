@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/news/world/queen-ntokozo-kamayisela-king-misuzulu-first-wife-dies
 sourceName: 3News
 publishedAt: '2027-01-01T22:13:00.000Z'
-updatedAt: '2027-01-02T01:27:21.264Z'
+updatedAt: '2027-01-02T08:17:36.999Z'
 draft: false
 ---
 

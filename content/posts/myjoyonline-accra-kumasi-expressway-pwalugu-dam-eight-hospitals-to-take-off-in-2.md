@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/accra-kumasi-expressway-pwalugu-dam-eight-hospitals-to-take-off-in-2027-mahama/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T22:23:00.000Z'
-updatedAt: '2027-01-02T01:27:20.243Z'
+updatedAt: '2027-01-02T08:17:35.797Z'
 draft: false
 ---
 

@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/ato-forson-prioritises-implementation-of-new-economy-programme-in-2027/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T21:13:06.000Z'
-updatedAt: '2027-01-02T01:27:20.467Z'
+updatedAt: '2027-01-02T08:17:36.031Z'
 draft: false
 ---
 

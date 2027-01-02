@@ -22,7 +22,7 @@ sourceUrl: >-
   https://www.adomonline.com/ndc-deputy-youth-organiser-donates-food-supplies-and-cash-to-kenyasi-prison-camp/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T13:41:25.000Z'
-updatedAt: '2027-01-02T01:27:20.482Z'
+updatedAt: '2027-01-02T08:17:36.045Z'
 draft: false
 ---
 

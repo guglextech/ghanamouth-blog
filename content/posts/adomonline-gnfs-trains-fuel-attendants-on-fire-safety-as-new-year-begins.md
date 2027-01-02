@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/gnfs-trains-fuel-attendants-on-fire-safety-as-new-year-begins/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T10:26:45.000Z'
-updatedAt: '2027-01-02T01:27:20.493Z'
+updatedAt: '2027-01-02T08:17:36.056Z'
 draft: false
 ---
 

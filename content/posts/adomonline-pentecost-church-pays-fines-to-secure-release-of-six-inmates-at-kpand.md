@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/pentecost-church-pays-fines-to-secure-release-of-six-inmates-at-kpando-prison/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T11:03:49.000Z'
-updatedAt: '2027-01-02T01:27:20.489Z'
+updatedAt: '2027-01-02T08:17:36.052Z'
 draft: false
 ---
 

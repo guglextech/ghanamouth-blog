@@ -18,7 +18,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-pledges-stronger-borders-intelligence-sharing-to-combat-terrorism/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:52:32.000Z'
-updatedAt: '2027-01-02T01:27:20.251Z'
+updatedAt: '2027-01-02T08:17:35.804Z'
 draft: false
 ---
 

@@ -18,7 +18,7 @@ sourceUrl: >-
   https://3news.com/sports/football/ibrahim-adamu-one-crutch-footballer-obuasi-black-challenge
 sourceName: 3News
 publishedAt: '2027-01-01T20:23:00.000Z'
-updatedAt: '2027-01-02T01:27:21.268Z'
+updatedAt: '2027-01-02T08:17:37.124Z'
 draft: false
 ---
 

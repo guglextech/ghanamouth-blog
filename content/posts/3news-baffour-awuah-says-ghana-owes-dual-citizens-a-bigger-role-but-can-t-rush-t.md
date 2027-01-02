@@ -17,7 +17,7 @@ cover: 'https://media.3news.com/mps-chamber-2027-budget-day-1200x675.webp'
 sourceUrl: 'https://3news.com/news/politics/baffour-awuah-dual-citizenship-bill-not-rushed'
 sourceName: 3News
 publishedAt: '2027-01-01T17:59:00.000Z'
-updatedAt: '2027-01-02T01:27:21.278Z'
+updatedAt: '2027-01-02T08:17:37.134Z'
 draft: false
 ---
 

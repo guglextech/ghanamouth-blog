@@ -17,7 +17,7 @@ sourceUrl: >-
   https://3news.com/news/politics/ndc-yet-establish-timeline-2028-flagbearer-race-tanko
 sourceName: 3News
 publishedAt: '2027-01-01T18:48:09.000Z'
-updatedAt: '2027-01-02T01:27:21.275Z'
+updatedAt: '2027-01-02T08:17:37.130Z'
 draft: false
 ---
 

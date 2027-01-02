@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/lil-win-responds-to-backlash-over-throwing-live-chickens-into-crowd-at-concert/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T12:30:44.000Z'
-updatedAt: '2027-01-02T01:27:20.485Z'
+updatedAt: '2027-01-02T08:17:36.049Z'
 draft: false
 ---
 

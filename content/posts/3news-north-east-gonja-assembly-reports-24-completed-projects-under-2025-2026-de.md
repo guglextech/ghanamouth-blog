@@ -18,7 +18,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2027-01-01 at 19.39.41 (3)-800x67
 sourceUrl: 'https://3news.com/news/north-east-gonja-assembly-reports-24-completed-projects'
 sourceName: 3News
 publishedAt: '2027-01-01T21:03:33.000Z'
-updatedAt: '2027-01-02T01:27:21.266Z'
+updatedAt: '2027-01-02T08:17:37.123Z'
 draft: false
 ---
 

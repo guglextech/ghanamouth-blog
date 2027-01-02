@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/cocaine-sacks-cape-coast-2025-1200x675.webp'
 sourceUrl: 'https://3news.com/news/prez-mahama-vows-ghana-will-not-become-drug'
 sourceName: 3News
 publishedAt: '2027-01-01T20:17:30.000Z'
-updatedAt: '2027-01-02T01:27:21.268Z'
+updatedAt: '2027-01-02T08:17:37.125Z'
 draft: false
 ---
 

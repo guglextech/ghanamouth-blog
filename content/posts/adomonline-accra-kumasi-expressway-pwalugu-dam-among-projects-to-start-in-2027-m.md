@@ -21,7 +21,7 @@ sourceUrl: >-
   https://www.adomonline.com/accra-kumasi-expressway-pwalugu-dam-among-projects-to-start-in-2027-mahama/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T21:50:48.000Z'
-updatedAt: '2027-01-02T01:27:20.466Z'
+updatedAt: '2027-01-02T08:17:36.030Z'
 draft: false
 ---
 

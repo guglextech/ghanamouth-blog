@@ -17,7 +17,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/well-sustain-economic-gains-throughout-2027-mahama-assures/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:47:03.000Z'
-updatedAt: '2027-01-02T01:27:20.255Z'
+updatedAt: '2027-01-02T08:17:35.807Z'
 draft: false
 ---
 

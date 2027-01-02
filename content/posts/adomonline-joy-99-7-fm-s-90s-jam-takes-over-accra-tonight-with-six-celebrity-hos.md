@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.adomonline.com/joy-99-7-fms-90s-jam-takes-over-accra-tonight-with-six-celebrity-hosts/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T16:04:33.000Z'
-updatedAt: '2027-01-02T01:27:20.476Z'
+updatedAt: '2027-01-02T08:17:36.039Z'
 draft: false
 ---
 

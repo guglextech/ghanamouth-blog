@@ -13,7 +13,7 @@ cover: 'https://media.3news.com/WhatsApp Image 2027-01-01 at 23.38.31-600x400.we
 sourceUrl: 'https://3news.com/news/crime/bono-region-1-dead-12-injured-miremano-rival'
 sourceName: 3News
 publishedAt: '2027-01-01T23:40:30.000Z'
-updatedAt: '2027-01-02T01:27:21.263Z'
+updatedAt: '2027-01-02T08:17:36.998Z'
 draft: false
 ---
 

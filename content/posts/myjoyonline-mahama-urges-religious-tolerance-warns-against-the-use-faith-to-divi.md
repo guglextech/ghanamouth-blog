@@ -20,7 +20,7 @@ sourceUrl: >-
   https://www.myjoyonline.com/mahama-urges-religious-tolerance-warns-against-the-use-faith-to-divide-ghanaians/
 sourceName: MyJoyOnline
 publishedAt: '2027-01-01T20:50:10.000Z'
-updatedAt: '2027-01-02T01:27:20.253Z'
+updatedAt: '2027-01-02T08:17:35.806Z'
 draft: false
 ---
 

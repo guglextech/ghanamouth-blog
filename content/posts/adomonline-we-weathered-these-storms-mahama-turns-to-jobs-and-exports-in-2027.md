@@ -19,7 +19,7 @@ sourceUrl: >-
   https://www.adomonline.com/we-weathered-these-storms-mahama-turns-to-jobs-and-exports-in-2027/
 sourceName: AdomOnline
 publishedAt: '2027-01-01T21:41:32.000Z'
-updatedAt: '2027-01-02T01:27:20.466Z'
+updatedAt: '2027-01-02T08:17:36.030Z'
 draft: false
 ---
 

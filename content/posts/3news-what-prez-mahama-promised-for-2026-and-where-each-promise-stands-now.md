@@ -14,7 +14,7 @@ cover: 'https://media.3news.com/mahama-lordina-31st-night-prayer-ringway-1200x67
 sourceUrl: 'https://3news.com/news/politics/mahama-2026-promises-where-each-stands'
 sourceName: 3News
 publishedAt: '2027-01-01T20:17:00.000Z'
-updatedAt: '2027-01-02T01:27:21.270Z'
+updatedAt: '2027-01-02T08:17:37.126Z'
 draft: false
 ---
 
